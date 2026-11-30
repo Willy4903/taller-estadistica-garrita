@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:51:09.672116+00:00",
- "updated_lima": "30/11/2026 08:51",
+ "updated": "2026-11-30T14:51:13.558641+00:00",
+ "updated_lima": "30/11/2026 09:51",
  "schedule_lima": [
   "06:00",
   "12:00",
@@ -17,7 +17,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "gestion-tec",
@@ -87,7 +87,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 55
   },
   {
    "id": "cepal",
@@ -96,8 +96,9 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": true,
-   "count": 87
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "unesco",
@@ -107,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 45
+   "count": 76
   },
   {
    "id": "regulacion-pe",
@@ -117,10 +118,20 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 43
   }
  ],
  "items": [
+  {
+   "t": "LIDZ.ai lleva la IA al sector inmobiliario en Perú y apunta a acelerar la venta de viviendas",
+   "u": "https://gestion.pe/economia/empresas/lidzai-lleva-la-ia-al-sector-inmobiliario-en-peru-y-apunta-a-ganar-mayor-presencia-en-el-mercado-noticia/",
+   "d": "2026-11-30T14:00:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "La startup chilena, que ingresó al mercado peruano en septiembre de 2025, ya cuenta con 25 clientes y proyecta comercializar hasta 600 viviendas mensuales mediante su plataforma de agentes de inteligencia artificial.",
+   "src": "gestion",
+   "c": "misc"
+  },
   {
    "t": "INGEMMET incorpora nuevos mapas de prospectividad mineral con inteligencia artificial para la exploración de oro y minerales críticos",
    "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNWVUVGFYWmw0UWdUd0J5WUpjdmZtcjZPWml6cEh5OHBQenczSjN1azJjeDAwelJFV1FGc2ZvcFZCV2V0c2FQTHZMN00zTmRyYWtXbFFFR1k5el9fR2cwQVJuWVdvTnhidENSemxrOTc0VmtaMVRaTl94QmVmZ19QbllfU1podW00LVZoZ1dtNWVmbGpmY002Z3hvUFpzM1Nfb01pVnpxYmhYWUVHZ2V1S3NaQmt1N3dHS0paM2NGRXA3TGFHYlRFN29rM2tITTVESk5XbDFVNXRDeXBsMGVkdWFDc09VT3hZaUhWbFlOWEZYaDh1SG5TU2lhWVJJcFJTc0tSem1rZjhfVUstYTZ0aXJxT1hDZ3VnQmc?oc=5",
@@ -282,16 +293,6 @@
    "c": "misc"
   },
   {
-   "t": "El valor de la creatividad como recurso clave en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWstRjhkNWdkcE1rczJNQlZ1NldhOEpLd3BRYlZfNFpIOFFCeHFXYUhsTUlPTkFVbDI3TW1PX0NkbFBRV2prX1Y2dHNZMnVkZTZXQlJ4dXdpVXc3RFY5QlFaOTFPc0NpbTZjUHFxcGxidEk5TEZzWVdXQXdCWHdWV096M1ZXVkpWYkNOQnhDSzRtQy1IcWo4MGdKRFNSYVdDckkyNXpadjNxVVRidEYtMVBrMEtienBsVjlWLVozbWE0aFNu0gHfAUFVX3lxTE9nb3ljUS1SOVAxQUl3WlpsU2xTQWgxWWt2ZGR6M3RQRDlZSU5vTzhnejNpMFB1TFltYV9sdHpGTW4zbjNTLTZUYUpIQ1dSRHlManZVOGVCcWZqWi02Sl9UYkpGTnVlcjVqSlVoSXcyNE4xUHN6c0I3VXNPUmxjYzZsRkFOVmluUm81cFZrRnVMM21LTWxBNnJiaVZ6djJZMFoxVWxDcFFZd1E1aFdtZ2NiemY3QzE2NHU3RTRrcFRXM3lYV0hPM1FQOVllblFMemVXRmQtY3gxUEh3a2Zzcjg?oc=5",
-   "d": "2026-11-27T18:29:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "infobae",
-   "c": "misc"
-  },
-  {
    "t": "Wall Street cerró con ganancias semanales por el impulso de las acciones vinculadas a la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdWZXR3FWb1kxeXZjYTVERUJ0TEx6UmJvRlZQaGhRRU01ZDNtMjh4M0lEMHY3ajhNZkhGY1VsMGtMZ3UtbFVmUXd2bWNyTW4tVU43M0J2SWZGNlJlUE41UEhFUlJNdUMwbWpPdHhOdEVSbDczaHFjRUxoUjgxY1dPUmZudW00ZGZRczEzdU1SSmdTTmxqREdUNldrM1ZZWkJ6LW92UDdhQnVOXzNlSUF6UlRkejRHbzBpZGNnWHJSRHVpSEV0WGtfSEk2TzlRLXNidGtLSG4tTzZsS3hQQ1A1QUZ3VWFYR3E2R254Qk1UUmpMUFZG0gGPAkFVX3lxTE5YNEhiNHNlVi12RDNyRFFXeThOeGNFdEtlTXRCNjZpNDB2VXJVekpDZnAxcWgzNW9XUHZ6OEtoNlBIeVg1djI1TmdPQmFsWXhPUUlVYWwzaERsdDNHYnVCLUJHcHhLVmVRSG5zS2NOZFBtUnBlZHRjbGYtRDBrdHZBY0FuU2lnS2t3QXo3U1JWWlZqZTdYR0h5eXFRRzJjU0JjYk9IblRDQ09QM3RrOFdpRmQ1S3FhdVpjbnBPY0JLdkV5dzlNdUVNTUJGejVFVV9yYkF2cVd5MTZwRlRZWm1rYkludk50cFF3TnhFamQ2aDZGVUVsOENQU0FPXy1lZEk5dmRrcTRtclhJM2I0dWM?oc=5",
    "d": "2026-11-27T18:25:00+00:00",
@@ -422,16 +423,6 @@
    "c": "misc"
   },
   {
-   "t": "El rescate de Jensen Huang no será el último del auge de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONnQxcnRuS2pvWHlzMDRWRTBFem5HNzlmLU05MV9uVW5PVHphNElnZUVLVnFKRThQVTZUTkxPbmMyTmlOQmFDdkNkXzlEMU5SZEZEQVk5VlVsaE5qUlo4eEpoYl9lTGRLOUNaQmNXMTZDVkpRSjBxQTlyMjVMQXlpNzFwejdNcC0tZXREeVZRS09HYjBnMlg3ZXB5amJFeWlidW56ajktck4tVWQxaEowOUxic1VHc0VlQ0k1alZWWjVrVDBWUUE3SNIB4wFBVV95cUxNUklocjg2U3RFRjEyMG42Q1U2MFprVEFzcGNVQldkc2ZTT1FQeFRHYnJ2bTF1Q3Z3UlBTcUZwVFhJZW9LMlItVWRxTXltdlZQM1Vnbl9Wdi1BUTV3ZTVsRzVVaHZvM09nQVJROFYzc05vam9JdUFfWFJZeC1ablIwaHNXUUJUMDlhUnE0MFJ2UC03RVVkUE1lRGF3bHRkNnM3eXVlOGpLck52Y2h4ODVocXdabzJidFNDMGlyOXEwako5eFJsTkthVnllR195aW5DTTVXZGNzSzZuOE00U3dIaXdpdw?oc=5",
-   "d": "2026-11-26T11:25:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "infobae",
-   "c": "misc"
-  },
-  {
    "t": "Nvidia vendió chips de inteligencia artificial a dos empresas de California controladas por firmas chinas",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTF3azlfZzJWWEJVY1ZKRERTaFJoNzBuOUttaURJLW9zVGRKcEJ4c2hJdW5MblhBZi1IbGtqUDVqdnV1cXQwMzVTV2VGdjRZYzNDVFFJVzhTY2pTMFdGV2RuS3pnWTUwandDdE1mcFJxYVpCUWlWRnVHWHlXMUFzc3c0SFpJQVdTUks1WnNFb203b0J3b0tiWENjWmFpNmNmMVpnY2Z2ckNKaXNhd2Nya2pjQ3Z4VEJJaXBwMWdLcUlyUmJoSmtvUDhkVmdoUlBRN0FaTFVCX1I1NkdQNzd3ZUx1VFQ1OGpZa0ZIM9IBhwJBVV95cUxOb19vbEVWRUc0eFpfa1JONnZrS2V6dUZpTUxZMG5PWE1HNkM0bXAwVDRCR1JoN1BaWE4wdkNWRUlhY3FwWWxDclFIaDRpV0U4N3AzN0tleGtzOXR0V3pwU2kwMmNjMmhGWUNmWFVpOWY5QW1sT1d0Ri10eGNZWVFpZm81cm5veVFGZldBV1p4YzJNQjIxT2c4RDdZcUQwZXFtOWcxcDk5TjAyVkpDLUFYRkgtVWVrcmViVExGdmU4X29mb1dMZXgxQ21DRHF2RU9jbU5meGx2SVBKckJUeWZfYlVmcGpkbGFtblppV21FRzByOTJFeEc3d0pBU3NldDU5WlRsQjdEZw?oc=5",
    "d": "2026-11-26T11:04:00+00:00",
@@ -520,16 +511,6 @@
    "s": "",
    "src": "cepal",
    "c": "etica"
-  },
-  {
-   "t": "Café Docente: Ping Pong IA para rediseñar una evaluación",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KQXE1LW9tN242MTdyTEt2S1d0RzFFLWdhMHVNU3pvbjBUemgydXh6TDQyQ1BkcGEzOXJtcEFmY2ZWWW8wYnBYamVvR1c4Skg5dkdaZ2lCMDdTa1pGZVMteXVPajlGMG1BM1FJ?oc=5",
-   "d": "2026-11-23T08:43:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "misc"
   },
   {
    "t": "Emprendedores fortalecen sus negocios con Inteligencia Artificial",
