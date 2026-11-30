@@ -519,13 +519,19 @@
       return "<" + (btn ? 'button type="button"' : "div") + ' class="kpi' + cls + '"><small>' + label + '</small><div class="v">' + v + '</div><div class="d">' + d + "</div></" + (btn ? "button" : "div") + ">";
     }
     if (inS) {
-      var home = nu ? nu.homeId === FOCUS : false, dt = nu ? new Date(nu.startsAt) : null;
-      var alt = nu && ALTITUDE[nu.city];
-      cards.push(k(" main", "Semifinal · ida", nu ? limaDay(nu.startsAt) : "28-29<i> nov</i>", esc(rv.short) + (nu ? (home ? " (local)" : " (visita)") + " · " + limaHour(nu.startsAt) : " · fecha por confirmar")));
-      cards.push(k(alt ? "" : "", "Altura del estadio", alt ? alt.m.toLocaleString("en-US") + "<i> m</i>" : "—", alt ? esc(nu.city) + " · s. n. m." : "La vuelta es en Lima"));
+      var home = nu ? nu.homeId === FOCUS : false, ida = semiIda(), leg = nu ? legOf(nu) : "";
+      cards.push(k(" main", "Semifinal · " + (leg || "partido"), nu ? limaDay(nu.startsAt) : "Por confirmar", "vs " + esc(rv.short) + (nu ? " · " + (home ? "local" : "visita") + " · " + limaHour(nu.startsAt) : " · fecha por confirmar")));
+      if (ida) {
+        var altIda = ALTITUDE[ida.city];
+        cards.push(k("", "Resultado de la ida", ida.homeScore + "-" + ida.awayScore, (ida.city ? esc(ida.city) + (altIda ? " (" + altIda.m.toLocaleString("en-US") + " m)" : "") : "") + (leg === "vuelta" ? " · " + globalTxt(ida).replace(/, se define en la vuelta$/, "") : "")));
+      } else {
+        var alt = nu && ALTITUDE[nu.city];
+        cards.push(k("", "Altura del estadio", alt ? alt.m.toLocaleString("en-US") + "<i> m</i>" : "—", alt ? esc(nu.city) + " · s. n. m." : "Estadio en Lima"));
+      }
       var bu = bajasDe(FOCUS);
       cards.push(k(" kpi-fin", "Bajas para la semifinal", bu ? bu.length + "<i> en la U</i>" : "—", esc(shortTxt(bajasTxt(FOCUS), 26)) + " · " + esc(rv.short) + ": " + esc(shortTxt(bajasTxt(rv.id), 18)), true));
       var h2h = D.fixtures.filter(function (f) { return f.hg != null && ((f.h === FOCUS && f.a === rv.id) || (f.a === FOCUS && f.h === rv.id)); }).sort(byWhen);
+      if (ida && ida.homeId && ida.awayId) h2h.push({ h: ida.homeId, a: ida.awayId, hg: ida.homeScore, ag: ida.awayScore });
       var w = 0, e = 0, l = 0;
       h2h.forEach(function (f) { var gf = f.h === FOCUS ? f.hg : f.ag, gc = f.h === FOCUS ? f.ag : f.hg; if (gf > gc) w++; else if (gf === gc) e++; else l++; });
       var lf = h2h[h2h.length - 1];
@@ -561,6 +567,19 @@
     var nu = UNI && UNI.next;
     return nu && /semifinal/i.test(nu.stage || "") && (nu.homeId === FOCUS || nu.awayId === FOCUS) ? nu : null;
   }
+  /* La etapa viene del calendario oficial ("Semifinal - Ida" / "Semifinal - Vuelta"); no se asume que lo próximo sea la ida. */
+  function legOf(m) { return m && /vuelta/i.test(m.stage || "") ? "vuelta" : m && /\bida\b/i.test(m.stage || "") ? "ida" : ""; }
+  function semiIda() {
+    var l = (UNI && UNI.last || []).filter(function (m) {
+      return m.finished && /semifinal/i.test(m.stage || "") && legOf(m) === "ida" && (m.homeId === FOCUS || m.awayId === FOCUS);
+    });
+    return l.length ? l[0] : null;
+  }
+  function globalTxt(m) {
+    var fg = m.homeId === FOCUS ? m.homeScore : m.awayScore, rg = m.homeId === FOCUS ? m.awayScore : m.homeScore;
+    return fg === rg ? "global igualado " + fg + "-" + rg + ", se define en la vuelta" : "global " + fg + "-" + rg + (fg > rg ? " a favor de la U" : " en contra de la U");
+  }
+  function idaTxt(m) { return BY[m.homeId].short + " " + m.homeScore + "-" + m.awayScore + " " + BY[m.awayId].short; }
   function roleTxt(id, N) {
     var r = [];
     if (id === N.ap) r.push("campeón del Apertura");
@@ -573,9 +592,10 @@
     var rival = inSemi ? BY[N.semi[0] === FOCUS ? N.semi[1] : N.semi[0]] : null;
     var localVuelta = BY[S.T[0].id].short, steps = [], home0 = nu ? nu.homeId === FOCUS : false;
     if (inSemi) {
-      var home = nu ? nu.homeId === FOCUS : false;
-      steps.push(["Semifinal, ida: " + me.short + " vs " + rival.short + (nu ? (home ? " (local)" : " (visita)") : ""), nu ? fmtWhen(nu.startsAt) + (nu.venue ? " · " + nu.venue : "") : "28 o 29 de noviembre"]);
-      steps.push(["Semifinal, vuelta" + (nu ? (home ? " (visita)" : " (local)") : ""), "3 o 4 de diciembre (fecha tentativa)"]);
+      var ida = semiIda(), leg = nu ? legOf(nu) : "", home = nu ? nu.homeId === FOCUS : false;
+      if (ida) steps.push(["Semifinal, ida (jugada): " + idaTxt(ida), fmtWhen(ida.startsAt) + (ida.venue ? " · " + ida.venue : "") + " · " + globalTxt(ida)]);
+      steps.push(["Semifinal, " + (leg || "partido") + ": " + me.short + (nu ? (home ? " (local)" : " (visita)") : "") + " vs " + rival.short, nu ? fmtWhen(nu.startsAt) + (nu.venue ? " · " + nu.venue : "") : "Fecha por confirmar"]);
+      if (!ida) steps.push(["Semifinal, vuelta" + (nu ? (home ? " (visita)" : " (local)") : ""), "3 o 4 de diciembre (fecha tentativa)"]);
       steps.push(["Final vs " + BY[N.direct[0]].name, "8 y 13 de diciembre (fechas tentativas) · local en la vuelta: " + localVuelta]);
     } else if (isDir) {
       steps.push(["Final, ida", N.semi.length ? "8 de diciembre (fecha tentativa)" : "28 de noviembre (fecha tentativa)"]);
@@ -591,7 +611,7 @@
       return "<li><b>" + (i + 1) + ". " + esc(BY[r.id].name) + "</b><span>" + r.pts + " pts · Apertura " + ptsOf(S.A, r.id) + " + Clausura " + ptsOf(S.C, r.id) + "</span></li>";
     }).join("") + '</ul><p class="note">Resultados oficiales de la temporada regular.</p></article>';
     var rows = N.semi.length
-      ? [["Semifinal, ida", nu ? fmtDay(nu.startsAt.slice(0, 10), "") : "28 o 29 de noviembre"], ["Semifinal, vuelta", "3 o 4 de diciembre"], ["Final, ida", "8 de diciembre"], ["Final, vuelta", "13 de diciembre"]]
+      ? [["Semifinal, ida", semiIda() ? fmtWhen(semiIda().startsAt) + " · " + idaTxt(semiIda()) : "28 o 29 de noviembre"], ["Semifinal, vuelta", nu && legOf(nu) === "vuelta" ? fmtWhen(nu.startsAt) : "3 o 4 de diciembre"], ["Final, ida", "8 de diciembre"], ["Final, vuelta", "13 de diciembre"]]
       : [["Final, ida", "28 de noviembre"], ["Final, vuelta", "6 de diciembre"]];
     var fin = '<div class="cam-final"><div><h3>¿Y la final del campeonato nacional?</h3>' +
       "<p>El Clausura terminó el 22 de noviembre. " + (N.semi.length ? esc(BY[N.direct[0]].name) + " pasó directo a la final por ser " + roleTxt(N.direct[0], N).replace(/ · .*$/, "") + " y estar entre los dos primeros del acumulado. " + esc(BY[N.semi[0]].short) + " y " + esc(BY[N.semi[1]].short) + " juegan la semifinal por el otro lugar." : "Los dos finalistas pasaron directo a la final.") + "</p>" +
@@ -599,9 +619,11 @@
       '<table class="std compact"><thead><tr><th class="club">Fase</th><th class="club">Fechas tentativas</th></tr></thead><tbody>' +
       rows.map(function (x) { return '<tr><td class="club">' + x[0] + '</td><td class="club">' + x[1] + "</td></tr>"; }).join("") + "</tbody></table></div>";
     var alt = nu && ALTITUDE[nu.city], noticias = (UNI && UNI.news || []).filter(function (n) { return n.category === "Fútbol masculino"; }).slice(0, 3);
+    var idaM = semiIda(), altIda = idaM && ALTITUDE[idaM.city];
     var f1 = '<article class="cam-card"><h3>Altura y viaje</h3><ul class="cam-list">' +
-      (nu ? "<li><b>" + esc(nu.venue || "Estadio") + (nu.city ? ", " + esc(nu.city) : "") + "</b><span>" + fmtWhen(nu.startsAt) + (home0 ? " · la U juega de local" : " · la U juega de visita") + "</span></li>" : "") +
-      (alt ? "<li><b>" + alt.m.toLocaleString("en-US") + " m s. n. m.</b><span>" + esc(alt.txt) + "</span></li>" : "<li><b>Sin dato de altura</b><span>El estadio de la ida no tiene un dato de altura cargado.</span></li>") +
+      (idaM ? "<li><b>Ida: " + esc(idaM.venue || "Estadio") + (idaM.city ? ", " + esc(idaM.city) : "") + "</b><span>" + fmtWhen(idaM.startsAt) + " · " + esc(idaTxt(idaM)) + (altIda ? " · " + altIda.m.toLocaleString("en-US") + " m s. n. m." : "") + "</span></li>" : "") +
+      (nu ? "<li><b>" + (legOf(nu) === "vuelta" ? "Vuelta: " : "") + esc(nu.venue || "Estadio") + (nu.city ? ", " + esc(nu.city) : "") + "</b><span>" + fmtWhen(nu.startsAt) + (home0 ? " · la U juega de local" : " · la U juega de visita") + "</span></li>" : "") +
+      (alt ? "<li><b>" + alt.m.toLocaleString("en-US") + " m s. n. m.</b><span>" + esc(alt.txt) + "</span></li>" : (idaM ? "" : "<li><b>Sin dato de altura</b><span>El estadio no tiene un dato de altura cargado.</span></li>")) +
       "</ul></article>";
     var f2 = '<article class="cam-card"><h3>Bajas y ausencias</h3><ul class="cam-list">' + bajasLista(FOCUS) + (rival ? bajasLista(rival.id) : "") + '</ul><p class="note">' +
       (INJ && INJ.source ? "Fuente: " + esc(INJ.source) + ". " : "") + (INJ && INJ.updated_at ? "Actualizado " + esc(fmtStamp(INJ.updated_at)) + "." : "") + " Suspensiones: ninguna reportada en las fuentes consultadas.</p></article>";
