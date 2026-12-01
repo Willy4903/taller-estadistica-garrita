@@ -141,11 +141,15 @@ jobs:
                 guardado=si
                 break
               fi
-              # Si el único conflicto son las noticias de IA Responsable (el flujo de noticias
-              # guardó una versión al mismo tiempo), se conserva la versión ya publicada en main.
-              if [ "$(git diff --name-only --diff-filter=U)" = "site/etica-ia/data/news.json" ]; then
-                git checkout --ours -- site/etica-ia/data/news.json
-                git add site/etica-ia/data/news.json
+              # Si otro flujo guardó datos generados al mismo tiempo (noticias, Liga 1, Willy Stats),
+              # los conflictos solo afectan a instantáneas de datos: se conserva la versión de esta
+              # ejecución y la siguiente actualización la corrige. Cualquier otro conflicto detiene el flujo.
+              conflictos="$(git diff --name-only --diff-filter=U)"
+              if [ -n "$conflictos" ] && ! echo "$conflictos" | grep -qvE '^site/(data|history|liga1/data|etica-ia/data|futbol/data)/'; then
+                for f in $conflictos; do
+                  git checkout --theirs -- "$f"
+                  git add "$f"
+                done
                 if GIT_EDITOR=true git rebase --continue && git push; then
                   guardado=si
                   break
