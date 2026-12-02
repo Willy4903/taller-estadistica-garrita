@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:24:31.568046+00:00",
- "updated_lima": "02/12/2026 13:24",
+ "updated": "2026-12-02T18:27:47.202352+00:00",
+ "updated_lima": "02/12/2026 13:27",
  "schedule_lima": [
   "06:00",
   "12:00",
@@ -67,7 +67,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 62
+   "count": 94
   },
   {
    "id": "gobpe",
@@ -87,7 +87,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 70
+   "count": 72
   },
   {
    "id": "cepal",
@@ -97,7 +97,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 84
+   "count": 56
   },
   {
    "id": "unesco",
@@ -107,7 +107,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 45
+   "count": 78
   },
   {
    "id": "regulacion-pe",
@@ -117,7 +117,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 95
   }
  ],
  "items": [
@@ -222,6 +222,16 @@
    "c": "etica"
   },
   {
+   "t": "IA: el vacío legal frente a fotos, videos o audios falsos",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0o0MkU5eV9COXd6bDBUWlhtRU41blpkYUdueGMxcmdNNXB4cFhEWEtoUlpPekExc0VYbWFRQW9oY0hDVEQ2UkpjNXJFUURLTUJtbU5vb0RuLUFYdnB3QkktN0VJdjhIZndFY0hQU0I2TG9DeGpxaVd0c3dmSThzZjBjeUc1U3g2TnhGal8yMkJsWEtnM1g1ODItcDMyTGJI0gG7AUFVX3lxTE9fc0R2TWFCY0k2bXozM09mUnRzbDBvdTlidktfd01LY3JHVlBkSW4yeFFSd1YtLWFDd3dkZjhSUjRfemo2RDIxRnAyWFM5bkdZV1dlQkpqV3UzU3lDMERYdFc1WHhFVlRMeU5haFNoZEdpaWw0Y2lpZG1JSVJZNVNXUU9oclNmRlBVYmtrSlJ5YVZoWXhXUkdnUFFvLXgtLUZJbmxGaDloSlEyMXh4NENNMndtV3puckhta3c?oc=5",
+   "d": "2026-12-02T11:35:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
    "t": "Presentan RimAI, inteligencia artificial para la inclusión electoral en quechua",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdm1Wbm9BSDBoT2pGeC0wV0JmUnJjOUdtMnlsY2FqaVBteVJadUxaVzhxUFhSU292RlpBbkRXYWFTbzNFNVNXSm44MVoyRG42RkJ1a3Y4bzRUdVMwNE1VSDZTOWdLcElGUHFKMHloRjhSUm1oazFQX09ZbGE4NDBRdVZvYjlyNE12LUFjSmpPNkxHM0dzTGFjQlNMUGxpd2pqWDhPRDJYc1RQRnRBeDFVazhZRVd1cWhya2dz?oc=5",
    "d": "2026-12-02T10:56:46+00:00",
@@ -290,6 +300,16 @@
    "s": "",
    "src": "gobpe",
    "c": "etica"
+  },
+  {
+   "t": "Automatización y cosecha selectiva: así un robot recolecta arándanos como un humano",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR2xwY2FlNTNRVnFXUjVyMzdVV1JTZHRDTWtjLVZGaWR1bDNaV09nUlJ4dEwxcGxLeU12T3ZvcmJrZGRLOWtkLXdjaXJyMXpTRFJOM3hOMm43S1ZuX2RJVmExR21BMG16SFRqbDdfZWdwUUd0aVpDRUhNZENCRjhnMUFKMXhJbmtEeUZhbkljTTdicW1yZ2czYUlrcTF3Q09CTVRxbWNTMkkyZGpKQnFaRGpwV1V6TXVPbF9TWmpoa2xuQdIB3AFBVV95cUxPVmpHMnpaaGlLdjQzUzhqVmRzUVNZdEEtdUhmMXprbnFHdEk5cUE2aXJoWHR1aFpVdGEyNzRjcWNYUHNhdWhIWDVMazQxV19MQ2F4dG11OTBjSUc1VFI4NXJ1aHpNZ21MWmdXWlNXUGE2S1AyejVlWlNITExBSUw5eG1CUmp1dEFETWhSVy10SXpYeEJGdnhSRFNpcTAtWWVOYW5Bc1RBSXVWNzNhbjQ5TU52N3RUcTBaYlMtMlBXdUdmMDdWRjg5eDR5VXZsVVpscGwtRXNRTnR1elhW?oc=5",
+   "d": "2026-12-01T22:18:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
   },
   {
    "t": "Las redes sociales y la IA ayudan a expandir la ‘esclavitud del siglo XXI’, advierte la ONU",
@@ -439,6 +459,16 @@
    "r": "Perú",
    "s": "",
    "src": "gestion-gn",
+   "c": "etica"
+  },
+  {
+   "t": "CONSULTORÍA EN POLÍTICAS, ESTRATEGIAS Y DIDÁCTICAS EN EDUCACIÓN, TECNOLOGÍAS DIGITALES E IA",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaDFZSWhCc0loNEF0YlRqa3pKWmtGVXBTZThNUWF0SnZ2ZFR0MnpIUDJ6T0JkZ0FEamcwa0d4Ukhpc3VWaEFFOTcyVEtIN2h5WXVjTjVpVmNXY29jMDR4LV9QUGJsZ2M5OFJVNnNQa2RaU18wMF9rMFFvNlZMaV9VSGM1NTcxOVdxSTR4V1czeWhGb0VsRW5Pd19yS3JhMnR2Mm5lMUJaNVIzNzctb3NCQ1IxdGdZNW5ENHBJRXpCTXA2RzFyc3dvN1NBZldMYTZpUlEyRmlSZm4zZUVHSXhpQkFFdlFuTE40U2h2WmpkbEpubncxMnZLd0JPYjBEX0FUZTZoYURR?oc=5",
+   "d": "2026-11-30T21:06:46+00:00",
+   "f": "UNESCO Careers",
+   "r": "Mundo",
+   "s": "",
+   "src": "unesco",
    "c": "etica"
   },
   {
@@ -592,6 +622,16 @@
    "c": "misc"
   },
   {
+   "t": "Empresas: ¿cómo prepararse ante una fiscalización laboral apoyada en inteligencia artificial y cruce de datos?",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNHdEckpEODVaQ1U1aHhDak9jcWFSeXJGTHFPaFVBNnAtM3V1dmNsblpCNmh2dnh0RzZzbkJTVTRLLVVfQ3dTVVlhaVo0WmwtaHd0UUdoUndqeHFSSUh0ZnozVjJLcDNINjM2dm4zSlRTWUdQMmMxaWJFMm1pZU9GSWdvUHpyU1ZpNWJIRmxETEwwZk5yQ015elpnM2JYQm5zRm5wbmVNRW8wMkZ2WnJxNm1XZVViMjloS3RXWW5RSERYQXM0dHJBeE9VR2dIVUUtdFVEZjVxQXFrT1U?oc=5",
+   "d": "2026-11-27T17:03:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "misc"
+  },
+  {
    "t": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0tjRnpIYl8xb1pVSXhRZXlSWjBkWGpTMEJhSVFyZEJiVDN4cDJEU092OS1ieVBMYzhOZElYZDd5QmE3MXlPNDd3ZVZPRzZxSEl3b2pMazc2OXVmWWx6cVp3dEpNWFpaa0tES3UxMWg4cG5Od0JPaU5kaHMwZ1ViR2VFTHNLRGQyRFU3SzdkUXFKTjJtTHFuTzJPTGZrRTI5Zkcwc0VqRnM3VGMwUWdreFJuTnlobFdTS3FqTm80Zm9QdmE2U2hreDZqdS1vaU1HU1NWOA?oc=5",
    "d": "2026-11-27T16:51:00+00:00",
@@ -672,6 +712,16 @@
    "c": "misc"
   },
   {
+   "t": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSDhaWkRJbElEbEdaWFpmYjFUX1VFNzBzYmY2ek9pUE40U1MtcVBlRjJQTXBQUUIyMVNJYzZiU2dVbS1CYXdxd3U0cVUxTDlvbGhRUFZjTFF3U0VVM0pLb21EWmptV0tDWlBTYndnazQ4ZC1YVlRPT3BlZnBuejYzUDkyd0FsMkFFYVk2QjMwOS0waEhweUdGLXVrVEhBRUhZdzBKRlRUdkl0ekM2ODE4cENVT2Rxc1kzc1N4c1NqTGdBbFpuRjlFOXNLLTFqSVJ3b3U0RlBGOA?oc=5",
+   "d": "2026-11-25T18:35:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "misc"
+  },
+  {
    "t": "Hampi Yachay: una aplicación desarrollada en Puno une la inteligencia artificial con los saberes ancestrales sobre plantas medicinales",
    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTkQ2eXpzZzQtdm1jUHRfbzN6VlVXT0ZiN2Mtd3pzUUJaM3pudENNRGR5aGFESllCSm12RjdmZ0ItUW5wd1BoelM5dTgzbXlWM2xGaGgzR2duWkx3UElKcFN1M2dMUHRnMzVuT05aUXJfcDJVWU1yaklHaFVVVnR3dzJzWTZQMHRiOGFWRGo4MHpxU1FvYzAwcTNQV1R2d0NBXzNWVHI3amdDMWhhQkxOSHA1eTBoV2d3eXo1X3UtQnBlUVNJakpKT0d2WW1JdEwzT3hhelhGSFlBbDhOZ2VnUUVWTjZFb0VJNnZLTUt0T0NFT29XeXpIUk5LR3NGaHRCVXUxYzlza2hkS0NxN0Y3VktSTHRwX0E?oc=5",
    "d": "2026-11-24T12:02:00+00:00",
@@ -679,26 +729,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "misc"
-  },
-  {
-   "t": "El gobierno abierto ante las trampas del desarrollo: liderazgos, capacidades estatales e inteligencia artificial para una gobernanza efectiva",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmtkTHpvbHNJSkZKUXlkOHdudEpHdjJENmc0SHp2eUxFV2pvQlhCVDZnMXc3VFVUdjRhR3R2blVnenJ2TnVPQ2NnOWM5SFNUVGNpcHc2Z3NURTN3WkxDMEozdFVXZ1N2b2YxNFY3UGRwMk9DUWxMdVVuX29xVzRvNnh2YlZ4d1FPVkpUNVdTNXBITEU4MnZrN1Z1WVZKbXI1a3R4UWVMTHBtbDVjX2ZRdDl0RDhMdEowdTlzVGw1M3NXT3c?oc=5",
-   "d": "2026-11-23T14:19:29+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica"
-  },
-  {
-   "t": "Inteligencia artificial: ¿qué procesos financieros pueden automatizar las empresas peruanas con agentes de IA?",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnRoekFhQnFabHRjV05wMmZoTUFxOWc2d0cxVXZWQlREYkp1Z3pTSUFSWl9XV3RpOUFFWWRQcjd3ay1STjlDSHBqb2xPV2p3NGRMd19zRUc5RjZIYlRETGtEcEQtcml3T3pSQkllLUhDMGQxYmN5V01JM1Q4WmdkVzlidlU3U1Y3ZjNMaUo0c1VOVlM3OEI3QmJaNF9UbTRfY216MjJ3UmhOSFNYRjBwakVFUHM2bGRuQkNFeGhseHF3WGcxUGtGUU8zNTlsRWFkWHpHWnlRZlRMYkk?oc=5",
-   "d": "2026-11-23T12:03:00+00:00",
-   "f": "El Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "elperuano",
    "c": "misc"
   },
   {
@@ -710,16 +740,6 @@
    "s": "",
    "src": "infobae",
    "c": "etica"
-  },
-  {
-   "t": "Videoconferencia sobre AI Readiness: el acceso a los datos estadísticos en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnNQQ25uRTlScERFN3UyenZ6N08yYmhVSndvOUFGOHF2RnEwY3htQ2hGUGN5TS1ickhDUVlfX3NNZWhxbTB2T08yazhFdzN4TVgzQ2s0NzJUcGRBTEFtMGFRdTRNZEdSOW5BSnI4dEFTbDVNdTdiV3ZHODg4QjV1eFdTbzJkNm9DYUNsUHVTVm9qLUR1cUJJRzB3bjlyMTlCaVZ5VzZJb3lHb2NldnA2dGZzcXNsRFIwejJ1ag?oc=5",
-   "d": "2026-11-19T14:52:42+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "misc"
   },
   {
    "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
@@ -742,24 +762,14 @@
    "c": "etica"
   },
   {
-   "t": "Catálogo de Aplicaciones con Inteligencia Artificial en el Estado Peruano",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVFd2bWlfUjJiaHV0UDZOWms0Wk9OeUtINjBMZjZzdUY2VmwxR05VLW1ZR01uMWRYak5UZWtFX2VwTm5iczF0MUU1Mzk0LWJPUTB2TjFJVGNtaV9VVGVCYnNmaTZGckZjUFlqTVlTUXlXeDV0MkRNNGZvZVJDQktNbjY1cktubDBxeElMa3ZLY09jOHludEQxUGFqakNWUW1lQk5tc3pKVkZCaGJXanVxLXJGVjdnam9UUVJ2ZERScmsyQnZUeUlXMjdfRFpJbjVDeEk0eUtR?oc=5",
+   "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
+   "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
+   "f": "El Comercio Perú",
    "r": "Perú",
    "s": "",
-   "src": "gobpe",
-   "c": "misc"
-  },
-  {
-   "t": "Curso MOOC: Inteligencia Artificial para Servidores Públicos",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1pFS2h2TmQtVnZUdG9LZkVDQTVNRl9zVXZQTnA3SG8xWEFFMDdUaVNnTzRTUVRJTXhBOFdHeUxjU2ZLS3FINXp6b2dyS0h4dEhpS3dFZE5iZ2JWemthSlA2RXc0Y21XbXgyLXlKbUx3R0hycm5QSEVQOG0zQkZsQ2VHNjI0d01rSTBvSkxMS293UDdyWjQ5WG9ZVUtrVm9VYXcxNlhnLXl1MVhaUjJwX3E1bFpYUVk?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "misc"
+   "src": "regulacion-pe",
+   "c": "etica"
   },
   {
    "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos conceptuales, los marcos internacionales y los perfiles nacionales de gobernanza de la…",
@@ -779,6 +789,16 @@
    "r": "Perú",
    "s": "",
    "src": "elperuano",
+   "c": "etica"
+  },
+  {
+   "t": "¿Debe el árbitro revelar que usó inteligencia artificial? Lecciones del caso Quebec para la Ley de Arbitraje peruana",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWo1d0k2dzJYcGdxbTM2NElWZ2tTQ0o3SVpLd0JhMGFrajdkMXpySFo0Uy1COG9XaTViWXczcHFsNjMzWXVGSkUwRnBNNm1LX0xXYnBTeUc2RXZ0elZTSUl2TTUtckE4N1pYZy1CTEpldFNwaEo5eWF4WGJwUXMtc0RrQ0czQ0tnV0RwWmRDM2VJT0pQbEdzR1h6WlpycFVMTjk2bl9ZeXJOTmdLZFdQdUN1b1RxRmRHUHhJOWtTNnBVN2ZtcTRFV1dtc0U2ak9EcXc?oc=5",
+   "d": "2026-11-12T08:00:00+00:00",
+   "f": "LP | Pasión por el Derecho",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
    "c": "etica"
   }
  ]
