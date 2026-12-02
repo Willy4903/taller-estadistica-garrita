@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:29:44.387669+00:00",
- "updated_lima": "02/12/2026 09:29",
+ "updated": "2026-12-02T15:40:24.636210+00:00",
+ "updated_lima": "02/12/2026 10:40",
  "schedule_lima": [
   "06:00",
   "12:00",
@@ -37,7 +37,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -47,7 +47,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "andina",
@@ -67,7 +67,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 92
+   "count": 93
   },
   {
    "id": "gobpe",
@@ -77,7 +77,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 47
+   "count": 51
   },
   {
    "id": "infobae",
@@ -87,7 +87,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 55
   },
   {
    "id": "cepal",
@@ -97,7 +97,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 56
+   "count": 85
   },
   {
    "id": "unesco",
@@ -107,7 +107,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 77
+   "count": 78
   },
   {
    "id": "regulacion-pe",
@@ -121,6 +121,36 @@
   }
  ],
  "items": [
+  {
+   "t": "Janet Tello Gilardi destaca logros de Corte de Lima Norte entre ellos uso de inteligencia artificial en notificaciones",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSmpFaWlYUHBHbVIwU0RVT09JSVBOekMwX1Y1QnA1VzVuM2JaOXdJdWZpX3g4UDJ4dTlLc1lkZUMyMHNJMFhDWWVSUVVudVdqNmdWaldqREVGNjRLYzZXamdnU0l0aGdoMHVpSEo2czM0amNCTEpBQ0FkbEJkNm5VWEdOd2RBQzNKRndVRkwwTFhyQTB1dlpTTXg3Z1ppZEZmTjg2NFB5cGs4UmU1SGhNeHkyVE9acmZLa0FxWlVzdmFfNENJM1dNU3dWUW9hLW5zdERuZWdyMDRqVTFzV3lmbWJzbHQtaU9FMl9neVhBemVzeURReHpocmJzWHFxZw?oc=5",
+   "d": "2026-12-02T15:17:42+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Senace aprobará proyectos con el apoyo de la IA: los 15 ejes en certificación ambiental",
+   "u": "https://gestion.pe/economia/senace-aprobara-proyectos-con-el-apoyo-de-la-ia-los-15-ejes-en-certificacion-ambiental-noticia/",
+   "d": "2026-12-02T14:38:21+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Silvia Cuba, presidenta ejecutiva del Senace, dialogó con Gestión. En total, dentro de su propuesta institucional, hay 15 ejes de todos los procesos de validación que tiene la entidad donde la IA ya está operando o lo hará muy pronto.",
+   "src": "gestion",
+   "c": "misc"
+  },
+  {
+   "t": "León XIV pide a los premios Nobel que ayuden a que la IA sea un instrumento de Paz",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/leon-xiv-pide-a-los-premios-nobel-que-ayuden-a-que-la-ia-sea-un-instrumento-de-paz-vaticano-magnifica-humanitas-noticia/",
+   "d": "2026-12-02T14:31:17+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El papa señaló que la inteligencia artificial es “una herramienta valiosa que requiere vigilancia”. Su mirada sobre esta tecnología se encuentra en su encíclica Magnifica Humanitas",
+   "src": "elcomercio",
+   "c": "etica"
+  },
   {
    "t": "Inteligencia artificial para fraudes digitales",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaW5zMW93QUJoT3ZFMXZaX2xoWmlsbVJIT1lrRFBkdFkyUUhLZWtRU0pmYzh4YVBUblF6Vm5JTS1sNGxxMzJzNTd2UV9ITVV5MG9IQ1Mxem5nU3pkeWtPOTN5dG5ySkxEUmRWNnJyQnJRS3laaDBTVU1PVEx1N2FaN1M0aDZyVEF3Qnc?oc=5",
@@ -149,16 +179,6 @@
    "r": "Perú",
    "s": "",
    "src": "andina",
-   "c": "misc"
-  },
-  {
-   "t": "Senace aprobará proyectos con el apoyo de la IA: los 15 ejes en certificación ambiental",
-   "u": "https://gestion.pe/economia/senace-aprobara-proyectos-con-el-apoyo-de-la-ia-los-15-ejes-en-certificacion-ambiental-noticia/",
-   "d": "2026-12-02T10:09:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "Silvia Cuba, presidenta ejecutiva del Senace, dialogó con Gestión. En total, dentro de su propuesta institucional, hay 15 ejes de todos los procesos de validación que tiene la entidad donde la IA ya está operando o lo hará muy pronto.",
-   "src": "gestion",
    "c": "misc"
   },
   {
@@ -199,6 +219,16 @@
    "r": "Perú",
    "s": "",
    "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Cincuenta agentes de inteligencia artificial, una civilización y una lección para las empresas",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM3FrV2R4THJraC1ibUFHUUxlTndUMlJMMVRQQlNKeXBtaTFURExxcXV0d21lQ3QzelpFellQczJPOWFnMGNzTTBQZlBqaVdoblBOQUMydEFWNTg1cDBfY2g2NGlVZldzOWk2N0NuSTRmR2NNQ0JqSE8zSldSZk9zVWV0ZkVVbTZBRFhSV1FuZVpVQkNxaGVnWDhtbmV6ak1jakV6QU01UEtaQmdobkh6UVVJbDlsVjh2Z3JVdGIzNkpTZFhENXpuRU1aemlNcklYaVBNaTYtWXRLb1hxTkE?oc=5",
+   "d": "2026-12-01T23:26:23+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
    "c": "misc"
   },
   {
@@ -289,16 +319,6 @@
    "r": "Perú",
    "s": "Se trata del superodenador Vera Rubin NVL72 y la herramienta GeoNeMo. Ambos permitirán llevar los centros de datos al espacio, así como impulsar la capacidad de la inteligencia artificial",
    "src": "elcomercio",
-   "c": "misc"
-  },
-  {
-   "t": "Cincuenta agentes de inteligencia artificial, una civilización y una lección para las empresas",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkJVRkxkQjBTNlRqVG1DNlVPcUprS3J1N1NDdEh5Vl91eW5TOEszaFIyM1FFUmxJWTJaSl9GejR0VFFicU55bXJ0RTBmdXFnWk5hZ0ZJRE5mZmZqa01MN3FFSHloVWphVE95ZWRWYlNlTVRrVzVKUlR1RExfTjlDbGQ4Y1lIWjhUUFhzMC1IWEJHdzNQbFBoN0tYNXBPVVJBd2k4dXlXQ3NZbE5RVnJwb2szU0ZFcjFUbFdhVEx3Rk1PdzQzQ0NYOEZnZmM3TkM4X3dWcFFvN2VVN2Jacmc?oc=5",
-   "d": "2026-12-01T15:36:45+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
    "c": "misc"
   },
   {
@@ -553,7 +573,7 @@
   },
   {
    "t": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0tjRnpIYl8xb1pVSXhRZXlSWjBkWGpTMEJhSVFyZEJiVDN4cDJEU092OS1ieVBMYzhOZElYZDd5QmE3MXlPNDd3ZVZPRzZxSEl3b2pMazc2OXVmWWx6cVp3dEpNWFpaa0tES3UxMWg4cG5Od0JPaU5kaHMwZ1ViR2VFTHNLRGQyRFU3SzdkUXFKTjJtTHFuTzJPTGZrRTI5Zkcwc0VqRnM3VGMwUWdreFJuTnlobFdTS3FqTm80Zm9QdmE2U2hreDZqdS1vaU1HU1NWOA?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdGppNkJGQjZZSVV1VEhwX0pySk5PMWU2UE94blBRanl0a3NTU0txcnczR3VLaEZzbElfeGFyXy0xVFpyNEhTSV9mN3ZFU21teFpuZkU1Qk93LVpnQkxDcTR6c3p6LTJ0NFRZc2ZmMEVMZlQ3RnB0LUJ1XzNqTHZjNlcwWTJvdXpCMVZyQkNLRjFFSFdLdm9VNlZyMk5JUk8ySHUtZmpybDNwY2NGS0R0V3JZT2pLSjc4dFhhOVMyZEt4R0NTTElWTlBVbnh6SEU?oc=5",
    "d": "2026-11-27T16:51:00+00:00",
    "f": "El Peruano",
    "r": "Perú",
@@ -642,16 +662,6 @@
    "c": "misc"
   },
   {
-   "t": "Cobre se acerca a mercado bajista mientras venta tecnológica reaviva dudas sobre IA",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXkyTDFXN0t3SDVuYWxyX29QWnFlenRyY2twRFdoMVg1Ny1BNGM4dEp5cGJENzBpSUNoWnhKRmM2dEhmMFJ6U2liWk80NmZzLW5aRllJVnhWVkhxM21sajRtT1QwZHFQTnItSkZkQWprbGZQZkgyR2FqVjJacHZGdnR1eVpEcjN4TnVCYU5VakVTLWk2SjFhSlkzSEFwYlk4eTlVdEdXQUpQWWJDSFlLd0tDMFkwS0FKLUExWHhLaEhqaU04TGtOLXJrRQ?oc=5",
-   "d": "2026-11-26T04:00:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "misc"
-  },
-  {
    "t": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo?",
    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRkaUk4TEgxSXVXdFpCbkp3Qkl6R290QWZmVVhWSjJzWkNCM0tvTGZXNXJ3UHVnN1pIcDlJRUNSTDNOYVBoRnVwZktFaW1oWFVyYW9fOVdlbVNfRmc1WWVnMk9QVHBtOFZVckI4ZFRlZ2l2RGc3NGpEUGJjdlJLVEJtLXF2ZTlIVXJacWd2MG4zbENPQm9mRXhYMnlPY2EtMXpVcktHUFRPWTNZcGJKbE1LOXJFdjJJSGh3VVRkVjdjczVZSGpjbTdhRHMxR0RudHZoVGlmcGtXVkR4ZkczUnZCQ0Y2WFVETWfSAYQCQVVfeXFMUGYxOHNTSWZjSnZ5cUVQaTNSNGQ3amk2VmRnbDNBQWVGcmJOYk1xNTJoUWlTSi1EcE9fRkd5ajA1WlJub0theTk4Z2lMQ0stMWhuOVpBQUhMSm1VR3NYbVVESjhGWkpZLUZQWG9WOVh0bGZtRDJEM3VnQ0dTbVlURnhKZFRYZFNzUFZCUTFxeWtBUFlRYlphV2xOVUdEM2RLT2Nidm5iLV9VRWNYWTV6a1c3TjFSeVZwenM4cnBNUHRXb0pWQUxJOFlTcFA5TDl2LU1scXdqakVyamdpMW1tLU95Y3hRUm9BVU5nT294YWdtN0V3MDRVTEJwcU1PU2xuY1BSZGQ?oc=5",
    "d": "2026-11-25T23:02:00+00:00",
@@ -690,6 +700,16 @@
    "s": "",
    "src": "infobae",
    "c": "misc"
+  },
+  {
+   "t": "El gobierno abierto ante las trampas del desarrollo: liderazgos, capacidades estatales e inteligencia artificial para una gobernanza efectiva",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmtkTHpvbHNJSkZKUXlkOHdudEpHdjJENmc0SHp2eUxFV2pvQlhCVDZnMXc3VFVUdjRhR3R2blVnenJ2TnVPQ2NnOWM5SFNUVGNpcHc2Z3NURTN3WkxDMEozdFVXZ1N2b2YxNFY3UGRwMk9DUWxMdVVuX29xVzRvNnh2YlZ4d1FPVkpUNVdTNXBITEU4MnZrN1Z1WVZKbXI1a3R4UWVMTHBtbDVjX2ZRdDl0RDhMdEowdTlzVGw1M3NXT3c?oc=5",
+   "d": "2026-11-23T14:19:29+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "etica"
   },
   {
    "t": "Inteligencia artificial: ¿qué procesos financieros pueden automatizar las empresas peruanas con agentes de IA?",
@@ -732,6 +752,16 @@
    "c": "etica"
   },
   {
+   "t": "Videoconferencia sobre AI Readiness: el acceso a los datos estadísticos en la era de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnNQQ25uRTlScERFN3UyenZ6N08yYmhVSndvOUFGOHF2RnEwY3htQ2hGUGN5TS1ickhDUVlfX3NNZWhxbTB2T08yazhFdzN4TVgzQ2s0NzJUcGRBTEFtMGFRdTRNZEdSOW5BSnI4dEFTbDVNdTdiV3ZHODg4QjV1eFdTbzJkNm9DYUNsUHVTVm9qLUR1cUJJRzB3bjlyMTlCaVZ5VzZJb3lHb2NldnA2dGZzcXNsRFIwejJ1ag?oc=5",
+   "d": "2026-11-19T14:52:42+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "misc"
+  },
+  {
    "t": "Advierten sobre riesgos de la inteligencia artificial y plantea fortalecer la ciberdefensa del país",
    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMVk0a0FtQWsxV2JUVE4ta244V3RkYTNFdnRtN0YwZjFkSkVrQnIwMUdUUDZMSGZxdHJ3OGNyXzVidG1NM3BjbHF1bVQ3ekhLR20xSVBrVGxXaTFqb1YzTGJoQndnSmNaZ0V6LUFvY2lQWTlQdUpTZS1IeUVnZE1vTjV1RnlGcV9uQzN6d2ZsSVlwaGZTUEpmaFhiTEFrVjNuT2lBbnV6Y1J3N09kNTdUcjNqWjFKMzhfNGdmSlNxajI4VVBBUWVERHpkWXhQeUQ4TWR2aHp0UlJzVWJLdjJRbm1B?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -770,16 +800,6 @@
    "s": "",
    "src": "regulacion-pe",
    "c": "etica"
-  },
-  {
-   "t": "ueti-cpp congregó a más de 400 periodistas y comunicadores para fortalecer la cobertura de la justicia penal frente a los retos de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOLVM3alQ1V0xTTUtjemprejF2NUlzaEFmcDh0QnpITHVOMkVZYWRmaExNeE5rX1l0b0hIQUYyeU52UnZlYVg0QmhiZ2JmVk44cDlYYkUxWmJ4bnNMbUphVWhsMC1SV01aYVkxb0lOMW1rYmoxeU1CNEJuUUNnX2ZYX0VWdXBqZUhYZ1Fwc2RoWkpGRTZBTVdEQ2xWdDctRWQyWmZHSnNvUmhFRjdpTGJCVTN6TTIzMXdzSmFvNkQ1eEpOR2RkRTV6aHRkcExQSGNRd19SV2FzUW1uak5tLV85STFDQkc2TEhrUktyQjZtbnFSWDJERHRteTcwdXNUaHgxY3J1dlRHZHk2eUZQUzFaU00wd3duZlZld24yLWNqRTI2QW1TV1JkUjdfSjdHZDdMSjZDaVc5NmZpa0VsOWotNkdqUThXVzdFbDNDWmF3dzg5NXlX?oc=5",
-   "d": "2026-11-18T21:54:39+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "misc"
   },
   {
    "t": "ENCUENTRO NACIONAL DE JEFES DE ODANC Y JUECES DE CONTROL ABORDARÁ EL CONTROL PREVENTIVO, EL RÉGIMEN DISCIPLINARIO Y LA INTELIGENCIA ARTIFICIAL",
