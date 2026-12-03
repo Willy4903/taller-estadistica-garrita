@@ -1,4 +1,5 @@
 name: Willy Stats - datos deportivos actuales
+# Mantener datos comprobados y conservar el último corte válido ante fallos.
 on:
   workflow_dispatch:
   push:
