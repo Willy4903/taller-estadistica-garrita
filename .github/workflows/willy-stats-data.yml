@@ -1,5 +1,6 @@
 name: Willy Stats - datos deportivos actuales
 # Mantener datos comprobados y conservar el último corte válido ante fallos.
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   workflow_dispatch:
   push:
