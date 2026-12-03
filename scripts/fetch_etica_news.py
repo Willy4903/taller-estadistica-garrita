@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "etica-ia" / "data" / "news.json"
-KEEP_DAYS = 21
+KEEP_DAYS = 30
 LIMA = timezone(timedelta(hours=-5))
 SCHEDULE = [f"{hour:02d}:07" for hour in range(1, 24, 2)]  # 7 */2 UTC, Lima UTC-5
 
@@ -43,21 +43,37 @@ SOURCES = [
     ("regulacion-pe", "Prensa peruana: regulación de IA", gnews('"inteligencia artificial" Perú (ley OR reglamento OR regulación OR "Ley 31814")'), "Perú", "Búsqueda temática en medios", "https://news.google.com"),
 ]
 
+# Exige un nexo explícito con IA y un tema pertinente. No basta "tecnología",
+# "empresa", "datos personales" o una noticia sobre un nuevo producto.
 AI = re.compile(
-    r"inteligencia artificial|\bIA\b|\bI\.A\.|algoritm|chatgpt|openai|anthropic|deepfake|"
-    r"aprendizaje autom|machine learning|\bLLM|modelos? de lenguaje|ley 31814|datos personales|automatizaci",
+    r"inteligencia artificial|artificial intelligence|\bIA\b|\bAI\b|\bI\.A\.|chatgpt|openai|anthropic|"
+    r"deepfakes?|aprendizaje autom|machine learning|\bLLMs?\b|modelos? de lenguaje|ley\s*31814",
     re.I,
 )
-# Noticias de ética, regulación y gobernanza; el resto va a "Miscelánea IA".
-ETHICS = re.compile(
-    r"ética|etic|regula|reglament|\bley\b|leyes|norma|decreto|congreso|pcm|sgtd|oficial de (ia|inteligencia)|"
-    r"gobernanza|derechos|privacidad|datos personales|protección de datos|sesgo|discrimina|deepfake|bulo|"
-    r"desinformaci|fraude|estafa|ciberseg|seguridad digital|transparencia|responsab|sanci|multa|prohib|"
-    r"supervisi|riesgo|AI Act|unesco|ocde|derechos de autor|propiedad intelectual|empleo|trabajadores|"
-    r"oposici|limit|control|vigilancia|polític|elecci|soberan|confianza|tribunal|juez",
-    re.I,
-)
-MAX_PER_CAT = 50
+TOPICS = [
+    ("normativa", r"\b(?:ley(?:es)?|reglament\w*|normativ\w*|decretos?|legislaci[oó]n|regulaci[oó]n|regulaci[oó]nes|regulador\w*|sancion\w*|multa\w*|prohibici[oó]n|vac[ií]o legal|AI Act|regulation|legislation|legal framework|law|liability|copyright|derechos? de autor|propiedad intelectual|proyecto de ley|congreso propone)\b"),
+    ("privacidad", r"datos personales|protecci[oó]n de datos|privacidad|privacy|data protection|consentimiento|biometr[ií]a|vigilancia biom[eé]trica|confidencialidad"),
+    ("seguridad", r"deepfakes?|desinformaci[oó]n|fraudes?|estafas?|ciberseguridad|seguridad (?:digital|inform[aá]tica|avanzada|de (?:la IA|los modelos|los agentes))|medidas de seguridad|cybersecurity|AI safety|agent safety|manipulaci[oó]n|violencia digital|contenido (?:falso|sint[eé]tico)|sin etiquetar|no est[eé] etiquetado|audios? falsos?|fotos? fals[ao]s?|videos? falsos?"),
+    ("gobernanza", r"gobernanza|governance|rendici[oó]n de cuentas|supervisi[oó]n humana|auditor[ií]a algor[ií]tmica|evaluaci[oó]n de riesgos|gesti[oó]n de riesgos|responsabilidad algor[ií]tmica|estrategia nacional de IA|agenda digital|estado de preparaci[oó]n|evaluaci[oó]n del estado de preparaci[oó]n|readiness assessment|marcos? (?:de IA|de gobernanza)|pol[ií]ticas? (?:p[uú]blicas? de IA|de uso de IA)"),
+    ("etica", r"[eé]tica|ethical|uso responsable|responsible (?:AI|use)|sesgos?|discriminaci[oó]n|equidad algor[ií]tmica|transparencia algor[ií]tmica|explicabilidad|derechos? humanos|human rights|integridad acad[eé]mica|plagio|bienestar humano|herramienta valiosa que requiere vigilancia"),
+    ("uso", r"\b(?:uso|utilizaci[oó]n|aplicaci[oó]n|implementaci[oó]n|adopci[oó]n|capacita\w*|formaci[oó]n|alfabetizaci[oó]n|competencias digitales|aprendizaje|educaci[oó]n|docentes?|estudiantes?|trabajadores?|empleo|automatizaci[oó]n|asistencia judicial|notificaciones judiciales|certificaci[oó]n ambiental|sector p[uú]blico|servicios p[uú]blicos|salud p[uú]blica|dengue|huaicos?|diagn[oó]stico)\b"),
+]
+RULES = [(name, re.compile(pattern, re.I)) for name, pattern in TOPICS]
+# Excluir lanzamientos, precios, hardware y noticias comerciales sin dimensión temática.
+PRODUCT = re.compile(r"lanzamiento|lanza\b|nuevo modelo|nueva versi[oó]n|ya disponibles|ahora disponible|precio|chips?|semiconductores|cotizaci[oó]n|valoraci[oó]n|ronda de inversi[oó]n|funding|new model|launches|release\b", re.I)
+MAX_PER_TOPIC = 160
+
+def classify(title, summary=""):
+    text = f"{title} {summary}"
+    if not AI.search(text):
+        return None
+    for name, rule in RULES:
+        if rule.search(text):
+            if name == "uso" and PRODUCT.search(title):
+                continue
+            return name
+    return None
+
 REGION_HINTS = [
     ("Europa", re.compile(r"\bUE\b|Unión Europea|europe|AI Act|Bruselas", re.I)),
     ("Latam", re.compile(r"Chile|Brasil|Colombia|México|Argentina|Uruguay|Ecuador|América Latina|Latinoamérica|CEPAL", re.I)),
@@ -130,8 +146,12 @@ def parse(raw, src):
             if rx.search(title):
                 reg = label
                 break
-        cat = "etica" if ETHICS.search(f"{title} {summary}") else "misc"
-        out.append({"t": title, "u": link, "d": dt.isoformat(), "f": outlet, "r": reg, "s": summary, "src": sid, "c": cat})
+        topic = classify(title, summary)
+        if not topic:
+            continue
+        if urllib.parse.urlsplit(link).scheme not in ("http", "https"):
+            continue
+        out.append({"t": title, "u": link, "d": dt.isoformat(), "f": outlet, "r": reg, "s": summary, "src": sid, "c": "etica" if topic != "uso" else "uso", "topic": topic})
     return out
 
 
@@ -162,19 +182,21 @@ def main():
         print(f"{name}: {'ok' if entry['ok'] else 'ERROR'} ({entry['count']})", file=sys.stderr)
 
     cutoff = now - timedelta(days=KEEP_DAYS)
-    seen, final = set(), []
-    for it in sorted(items, key=lambda x: x["d"], reverse=True):
-        if parse_date(it["d"]) < cutoff:
+    # Conserva el archivo de 30 días aun cuando el RSS deje de mostrar una nota.
+    seen, final, counts = set(), [], {}
+    for item in sorted(items + old.get("items", []), key=lambda x: x["d"], reverse=True):
+        dt = parse_date(item.get("d"))
+        if not dt or dt < cutoff or dt > now + timedelta(minutes=5):
             continue
-        key = norm(it["t"])
-        if key in seen:
+        topic = classify(item.get("t", ""), item.get("s", ""))
+        if not topic or urllib.parse.urlsplit(item.get("u", "")).scheme not in ("http", "https"):
+            continue
+        key = norm(item["t"])
+        if key in seen or counts.get(topic, 0) >= MAX_PER_TOPIC:
             continue
         seen.add(key)
-        final.append(it)
-    for it in final:
-        it.setdefault("c", "etica" if ETHICS.search(f"{it['t']} {it.get('s', '')}") else "misc")
-    final = [i for i in final if i["c"] == "etica"][:MAX_PER_CAT] + [i for i in final if i["c"] == "misc"][:MAX_PER_CAT]
-    final.sort(key=lambda x: x["d"], reverse=True)
+        counts[topic] = counts.get(topic, 0) + 1
+        final.append(dict(item, topic=topic, c="uso" if topic == "uso" else "etica"))
 
     if not any(s["ok"] for s in status):
         print("Todas las fuentes fallaron: se conservan los datos anteriores.", file=sys.stderr)
@@ -195,7 +217,7 @@ def main():
             previous = baseline.get(norm(item["t"]))
             if previous is None:
                 added.append(item)
-            elif any(previous.get(k) != item.get(k) for k in ("t", "u", "d", "f", "r", "s", "c")):
+            elif any(previous.get(k) != item.get(k) for k in ("t", "u", "d", "f", "r", "s")):
                 revised.append(item)
     delta = {
         "checked": now.isoformat(), "baseline": old.get("updated"),
@@ -204,6 +226,13 @@ def main():
         "items": [dict(i, change="new") for i in added] + [dict(i, change="revised") for i in revised],
     }
     last_changes = delta if added or revised else old.get("last_changes")
+    if last_changes:
+        kept = []
+        for item in last_changes.get("items", []):
+            topic = classify(item.get("t", ""), item.get("s", ""))
+            if topic:
+                kept.append(dict(item, topic=topic))
+        last_changes = dict(last_changes, items=kept)
     data = {
         "checked": now.isoformat(),
         "changes": delta,
@@ -212,6 +241,7 @@ def main():
         "updated_lima": now.astimezone(LIMA).strftime("%d/%m/%Y %H:%M"),
         "schedule_lima": SCHEDULE,
         "keep_days": KEEP_DAYS,
+        "topic_schema": 1,
         "sources": status,
         "items": final,
     }
