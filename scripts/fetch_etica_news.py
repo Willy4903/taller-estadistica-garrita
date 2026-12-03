@@ -1,4 +1,4 @@
-"""Noticias sobre IA, ética y regulación para site/etica-ia (cuatro veces al día).
+"""Noticias sobre IA, ética y regulación para site/etica-ia (cada dos horas).
 
 Lee feeds RSS de medios peruanos y de organismos públicos e internacionales, se queda
 solo con lo que trata de inteligencia artificial, datos personales o deepfakes, y escribe
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "etica-ia" / "data" / "news.json"
 KEEP_DAYS = 21
 LIMA = timezone(timedelta(hours=-5))
-SCHEDULE = ["06:00", "12:00", "16:00", "20:00"]
+SCHEDULE = [f"{hour:02d}:07" for hour in range(1, 24, 2)]  # 7 */2 UTC, Lima UTC-5
 
 
 def gnews(query):
@@ -176,14 +176,38 @@ def main():
     final = [i for i in final if i["c"] == "etica"][:MAX_PER_CAT] + [i for i in final if i["c"] == "misc"][:MAX_PER_CAT]
     final.sort(key=lambda x: x["d"], reverse=True)
 
-    if not any(s["ok"] for s in status) and old.get("items"):
+    if not any(s["ok"] for s in status):
         print("Todas las fuentes fallaron: se conservan los datos anteriores.", file=sys.stderr)
         old["checked"] = now.isoformat()
+        old["schedule_lima"] = SCHEDULE
         old["sources"] = status
+        old.setdefault("items", [])
+        OUT.parent.mkdir(parents=True, exist_ok=True)
         OUT.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
 
+    # Comparar con el último corte válido, no con la fecha editorial de la noticia.
+    baseline = {norm(i["t"]): i for i in old.get("items", []) if i.get("t")}
+    comparable = bool(old.get("updated"))
+    added, revised = [], []
+    if comparable:
+        for item in final:
+            previous = baseline.get(norm(item["t"]))
+            if previous is None:
+                added.append(item)
+            elif any(previous.get(k) != item.get(k) for k in ("t", "u", "d", "f", "r", "s", "c")):
+                revised.append(item)
+    delta = {
+        "checked": now.isoformat(), "baseline": old.get("updated"),
+        "comparable": comparable, "added_count": len(added),
+        "revised_count": len(revised),
+        "items": [dict(i, change="new") for i in added] + [dict(i, change="revised") for i in revised],
+    }
+    last_changes = delta if added or revised else old.get("last_changes")
     data = {
+        "checked": now.isoformat(),
+        "changes": delta,
+        "last_changes": last_changes,
         "updated": now.isoformat(),
         "updated_lima": now.astimezone(LIMA).strftime("%d/%m/%Y %H:%M"),
         "schedule_lima": SCHEDULE,
