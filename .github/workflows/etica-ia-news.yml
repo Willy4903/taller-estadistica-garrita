@@ -1,12 +1,9 @@
-name: IA Responsable - noticias (4 veces al día)
+name: IA Responsable - noticias cada dos horas
 
 on:
   schedule:
-    # Hora de Lima (UTC-5): 06:00, 12:00, 16:00 y 20:00.
-    # Equivale a 11:00, 17:00, 21:00 y 01:00 UTC. Se usa el minuto 7 para evitar la congestión de :00;
-    # GitHub Actions puede retrasar las ejecuciones programadas.
-    - cron: "7 11,17,21 * * *"
-    - cron: "7 1 * * *"
+    # Cada dos horas; GitHub Actions puede retrasar la ejecución.
+    - cron: "7 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
