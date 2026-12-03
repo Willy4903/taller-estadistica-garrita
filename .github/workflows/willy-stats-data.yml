@@ -8,8 +8,8 @@ on:
       - scripts/update_cancha.py
       - scripts/test_cancha_provider.py
   schedule:
-    # Cada dos horas; son instantáneas, no un marcador en vivo.
-    - cron: '27 */2 * * *'
+    # Cada cinco minutos; sujeto a disponibilidad del proveedor y de GitHub Actions.
+    - cron: "2-57/5 * * * *"
 permissions:
   contents: write
   pages: write
