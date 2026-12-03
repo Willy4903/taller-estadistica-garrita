@@ -1,5 +1,6 @@
 name: Actualización cada dos horas y despliegue
 
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     # Doce consultas al día, cada dos horas; GitHub Actions puede retrasarlas.
