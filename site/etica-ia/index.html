@@ -677,6 +677,23 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
 .update-list a{font-weight:600;text-decoration:none;color:var(--ink)}.update-list a:hover{text-decoration:underline;color:var(--accent)}
 .update-list small{color:var(--muted);font-size:.76rem}.update-more{font-weight:600;font-size:.85rem}
 @media(max-width:650px){html{scroll-padding-top:185px}.update-box{padding:14px}.update-kpis div{padding:9px}.update-bar .wrap{gap:2px 10px}.update-bar{font-size:.69rem}.update-kpis strong{font-size:1.1rem}}
+/* Radar temático: lectura editorial en tarjetas numeradas */
+#live{background:transparent;padding:0;border:0;box-shadow:none;gap:16px}
+.et-period{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+#livePeriods{display:flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:10px}
+#livePeriods button,.et-filter .tab{background:transparent;color:var(--muted);border:1px solid transparent;border-radius:7px;padding:7px 12px;font-size:.78rem}
+#livePeriods button[aria-pressed="true"],.et-filter .tab[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.et-filter{padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:.84rem}
+.et-filter summary{cursor:pointer;font-weight:600}.et-filter .tabs{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:5px}
+#liveList{gap:14px}.et-card{display:grid;grid-template-columns:54px minmax(0,1fr);gap:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:24px;box-shadow:0 4px 22px rgba(79,209,197,.04)}
+.et-number{font-family:var(--f-display);font-size:1.9rem;font-weight:800;color:var(--accent);line-height:1.2}
+.et-body{min-width:0;display:grid;gap:12px}.et-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--f-mono);font-size:.72rem;color:var(--muted)}
+.et-tag{background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:20px;font-size:.66rem;text-transform:uppercase;letter-spacing:.04em}
+.et-card h3{font-size:clamp(1.15rem,2.3vw,1.65rem);line-height:1.22;overflow-wrap:anywhere}
+.et-q{display:grid;gap:10px;margin:0}.et-q div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px}
+.et-q dt{font:600 .65rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:4px}.et-q dd{margin:0;font-size:.9rem;line-height:1.55;overflow-wrap:anywhere}
+.et-source{font-size:.8rem;color:var(--muted)}.et-source a{color:var(--accent);overflow-wrap:anywhere}
+@media(max-width:650px){.et-card{grid-template-columns:1fr;gap:8px;padding:16px}.et-number{font-size:1.4rem}.et-q div{grid-template-columns:1fr;gap:3px}.et-q dt{padding:0}.et-q dd{font-size:.88rem}}
 </style>
 </head>
 <body>
@@ -760,7 +777,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
       <div class="update-kpis"><div><strong id="changesNew">—</strong><span>Noticias incorporadas</span></div><div><strong id="changesRevised">—</strong><span>Fichas modificadas</span></div><div><strong id="changesSources">—</strong><span>Fuentes disponibles</span></div></div>
       <p class="note" id="changesCaption"></p>
       <ul class="update-list" id="changesList"></ul>
-      <a class="update-more" href="#noticias">Consultar todas las noticias y sus fuentes →</a>
+      <a class="update-more" href="#noticias">Ver novedades de uso y normatividad de IA →</a>
       <p class="note">Se revisan noticias de ética, regulación y actualidad de IA cada dos horas. El contenido formativo y legal tiene su propia revisión editorial; no se modifica automáticamente.</p>
     </div>
     <div class="steps" role="tablist" id="unitTabs"><svg class="curve" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gC" x1="0" x2="1"><stop offset="0" stop-color="#FFC56B" stop-opacity=".25"/><stop offset=".35" stop-color="#FFD98A"/><stop offset=".6" stop-color="#FFFFFF"/><stop offset="1" stop-color="#6FB7FF"/></linearGradient></defs><path d="M0 250 C 150 250, 220 215, 330 205 S 520 150, 640 130 S 860 70, 1000 40" stroke="url(#gC)" stroke-width="3" fill="none" style="filter:drop-shadow(0 0 6px #FFD98A) drop-shadow(0 0 14px rgba(111,183,255,.7))"/></svg></div>
@@ -963,13 +980,16 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Consulta · Lo último</div>
-      <h2>Lo que se está moviendo</h2>
-      <p class="lead">Arriba, las noticias que se revisan automáticamente cada dos horas. Abajo, las notas clave analizadas: tócalas para ver objetivo, público, impacto y ejemplo.</p>
+      <h2>Novedades sobre uso y normatividad de la IA</h2>
+      <p class="lead">Qué ocurrió, por qué importa y a quién afecta. Consulta las novedades de ética, regulación, seguridad y adopción responsable con fecha y fuente original. Revisión cada dos horas.</p>
     </div>
     <div class="live" id="live">
       <div class="live-head"><span class="pulse-dot" aria-hidden="true"></span><b>En vivo</b><span id="liveStamp" class="note">Cargando noticias automáticas…</span></div>
-      <div class="tabs" id="liveTabs" style="margin:0"></div>
-      <div class="live-list" id="liveList"></div>
+      <div class="et-period"><span>Noticias de:</span><div id="livePeriods" role="group" aria-label="Periodo de publicación"></div></div>
+      <details class="et-filter"><summary>Filtrar por tema (opcional)</summary><div class="tabs" id="liveTabs" role="group" aria-label="Temas"></div></details>
+      <p class="note" id="liveCount" aria-live="polite"></p>
+      <div class="live-list" id="liveList" aria-live="polite"></div>
+      <p class="note">La relevancia y el público afectado son orientaciones generales según el tema, no una interpretación legal específica. Si el medio solo ofrece un titular, se indica expresamente.</p>
       <button class="btn ghost" id="liveMore" type="button" hidden>Ver más noticias</button>
     </div>
     <h3 style="margin:34px 0 14px">Notas clave analizadas</h3>
@@ -978,7 +998,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
     <div class="srcbox" id="fuentes-vivo">
       <div class="eyebrow">Fuentes que alimentan esta sección</div>
       <h3 style="margin-top:6px">Cómo se construye "Lo último"</h3>
-      <p class="note" style="margin-top:6px">Un proceso automático revisa estas fuentes cada dos horas al minuto 07 de las horas impares (hora de Lima), conserva solo lo que trata de inteligencia artificial, la separa en "Ética y regulación" (leyes, derechos, datos, sesgos, deepfakes, empleo) y "Miscelánea IA" (productos, empresas, ciencia y usos), elimina duplicados y publica las noticias de los últimos 21 días. Si una fuente falla, se mantienen sus noticias anteriores. Los horarios dependen de GitHub Actions y pueden retrasarse unos minutos.</p>
+      <p class="note" style="margin-top:6px">Un proceso automático revisa estas fuentes cada dos horas al minuto 07 de las horas impares (hora de Lima), selecciona noticias con vínculo explícito a IA y a normatividad, privacidad, seguridad, gobernanza, ética o uso aplicado, elimina duplicados y conserva hasta 30 días de publicaciones. Excluye lanzamientos, hardware y noticias comerciales sin relación temática. Si una fuente falla, se mantienen sus noticias anteriores. Los horarios dependen de GitHub Actions y pueden retrasarse unos minutos.</p>
       <div class="srclist" id="srcList"></div>
       <p class="note" id="srcFoot" style="margin-top:10px"></p>
     </div>
@@ -1597,7 +1617,7 @@ document.querySelectorAll(".cifras b[data-count]").forEach(b=>{const T=+b.datase
   $("#changesSources").textContent=okSources+"/"+(d.sources||[]).length;
   $("#changesNew").textContent=compared?String(change.added_count):"—";
   $("#changesRevised").textContent=compared?String(change.revised_count):"—";
-  const current=compared&&Array.isArray(change.items)?change.items:[];
+  const current=compared&&Array.isArray(change.items)?change.items.filter(n=>n.topic):[];
   let entries=current,caption="";
   if(okSources===0)caption="No respondieron las fuentes en esta comprobación; se conserva el último corte válido. ";
   if(current.length){caption+="Cambios detectados respecto al corte del "+fullDate(change.baseline)+".";}
@@ -1606,25 +1626,46 @@ document.querySelectorAll(".cifras b[data-count]").forEach(b=>{const T=+b.datase
   else{caption+="La comparación histórica aún no está disponible. Se muestran las noticias más recientes del último corte válido.";entries=(d.items||[]).slice(0,5);}
   $("#changesCaption").textContent=caption;
   const changeList=$("#changesList");changeList.replaceChildren();
-  entries.slice(0,8).forEach(n=>{const li=document.createElement("li"),a=document.createElement("a"),meta=document.createElement("small");a.textContent=n.t||"Noticia sin título";try{const url=new URL(n.u);if(["http:","https:"].includes(url.protocol)){a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";}}catch{}meta.textContent=(n.change==="new"?"Nueva · ":n.change==="revised"?"Modificada · ":"")+(n.c==="etica"?"Ética y regulación":"Miscelánea IA")+" · "+(n.f||"Fuente no indicada")+" · Publicada: "+fullDate(n.d);li.append(a,meta);changeList.append(li);});
+  entries.filter(n=>n.topic).slice(0,8).forEach(n=>{const li=document.createElement("li"),a=document.createElement("a"),meta=document.createElement("small");a.textContent=n.t||"Noticia sin título";try{const url=new URL(n.u);if(["http:","https:"].includes(url.protocol)){a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";}}catch{}meta.textContent=(n.change==="new"?"Nueva · ":n.change==="revised"?"Modificada · ":"")+(n.topic?({normativa:"Normatividad",privacidad:"Privacidad",seguridad:"Seguridad",gobernanza:"Gobernanza",etica:"Ética",uso:"Uso aplicado"}[n.topic]||"Uso y normatividad"):"Noticia del archivo")+" · "+(n.f||"Fuente no indicada")+" · Publicada: "+fullDate(n.d);li.append(a,meta);changeList.append(li);});
   drawSrc(d.sources.map(x=>({name:x.name,kind:x.kind,site:x.site,ok:x.ok,count:x.count})));
   const okN=d.sources.filter(x=>x.ok).length;
   foot.textContent=`${okN} de ${d.sources.length} fuentes respondieron en la última revisión. Cada noticia enlaza a la nota original del medio.`;
-  const items=d.items||[];
-  if(!items.length){list.innerHTML=`<p class="note">No hubo noticias nuevas sobre IA en la última revisión.</p>`;return}
-  const CAT=[["todas","Todas"],["etica","Ética y regulación"],["misc","Miscelánea IA"]];let cat="todas",shown=8;
-  const tabs=$("#liveTabs");
-  const cnt=k=>k==="todas"?items.length:items.filter(i=>(i.c||"etica")===k).length;
-  const drawTabs=()=>{tabs.innerHTML="";CAT.forEach(([k,l])=>{const b=el("button",{class:"tab",type:"button","aria-selected":String(k===cat)},`${l} · ${cnt(k)}`);b.onclick=()=>{cat=k;shown=8;drawTabs();draw()};tabs.append(b)})};
-  const draw=()=>{list.innerHTML="";const pool=cat==="todas"?items:items.filter(i=>(i.c||"etica")===cat);pool.slice(0,shown).forEach(n=>{
-   const c=el("article",{class:"lv",tabindex:"0",role:"button"},`<div class="m"><span class="ntag">${n.r}</span><span class="ntag" style="background:${(n.c||"etica")==="etica"?"rgba(243,139,168,.16);color:#F38BA8":"rgba(124,156,245,.18);color:#9DB6FF"}">${(n.c||"etica")==="etica"?"Ética y regulación":"Miscelánea IA"}</span><span>${fmt(n.d)}</span><span>${n.f}</span></div><b>${n.t}</b><div class="more">${n.s?`<p>${n.s}</p>`:""}<a href="${n.u}" target="_blank" rel="noopener">Leer la nota en ${n.f} →</a></div>`);
-   const t=()=>c.classList.toggle("open");
-   c.addEventListener("click",e=>{if(e.target.closest("a"))return;t()});
-   c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}});
-   list.append(c)});
-   more.hidden=shown>=pool.length};
-  more.onclick=()=>{shown+=8;draw()};drawTabs();draw();
-  const tk=$("#tkTrack");if(tk)tk.insertAdjacentHTML("afterbegin",items.slice(0,8).map(n=>`<a href="${n.u}" target="_blank" rel="noopener"><b>${fmt(n.d)} · ${n.f}</b>${n.t}</a>`).join(""));
+  const topics={
+    normativa:["Normatividad y regulación","Las obligaciones, prohibiciones y propuestas regulatorias pueden cambiar los requisitos de diseño, contratación y utilización de IA. Verifica el alcance y la vigencia de cada medida en la fuente.","Equipos legales, cumplimiento, directivos, entidades públicas y proveedores de IA."],
+    privacidad:["Privacidad y datos personales","El tratamiento de datos mediante IA exige revisar finalidad, acceso, seguridad y los derechos de las personas.","Responsables de datos, usuarios, equipos de privacidad y organizaciones que procesan información personal."],
+    seguridad:["Seguridad, fraude y deepfakes","Estos temas ayudan a identificar riesgos de manipulación, fraude y fallos de seguridad, y a evaluar controles de prevención y respuesta.","Usuarios, equipos de seguridad, medios, empresas y entidades públicas."],
+    gobernanza:["Gobernanza y gestión de riesgos","Los marcos de gobernanza ayudan a asignar responsabilidades, revisar riesgos y establecer supervisión humana.","Directivos, oficiales de IA, áreas de riesgo, auditoría y responsables de políticas públicas."],
+    etica:["Ética y derechos","El uso de IA requiere evaluar sesgos, transparencia, equidad y consecuencias sobre las personas.","Personas afectadas por decisiones automatizadas, equipos de producto, educación y responsables de IA."],
+    uso:["Uso aplicado de IA","La adopción de IA permite identificar oportunidades y también revisar controles, competencias, calidad y límites de su aplicación.","Profesionales, usuarios, equipos de transformación digital y organizaciones del sector correspondiente."]
+  };
+  const items=(d.items||[]).filter(n=>Object.hasOwn(topics,n.topic)&&Number.isFinite(Date.parse(n.d))).sort((a,b)=>Date.parse(b.d)-Date.parse(a.d));
+  let cat="todas",days=1,shown=8;
+  const tabs=$("#liveTabs"),periods=$("#livePeriods"),count=$("#liveCount");
+  const node=(tag,text,cls)=>{const x=document.createElement(tag);if(text!=null)x.textContent=text;if(cls)x.className=cls;return x;};
+  const link=(n,label)=>{const a=node("a",label);try{const u=new URL(n.u);if(["http:","https:"].includes(u.protocol)){a.href=u.href;a.target="_blank";a.rel="noopener noreferrer"}}catch{}return a;};
+  const poolFor=()=>items.filter(n=>Date.parse(n.d)>=Date.now()-days*86400000&&Date.parse(n.d)<=Date.now()+300000&&(cat==="todas"||n.topic===cat));
+  const controls=()=>{
+    periods.replaceChildren();[[1,"24 horas"],[7,"7 días"],[30,"30 días"]].forEach(([v,label])=>{const b=node("button",label);b.type="button";b.setAttribute("aria-pressed",String(days===v));b.onclick=()=>{days=v;shown=8;controls();draw()};periods.append(b)});
+    tabs.replaceChildren();[["todas","Todos los temas"],...Object.entries(topics).map(([k,v])=>[k,v[0]])].forEach(([k,label])=>{const b=node("button",label,"tab");b.type="button";b.setAttribute("aria-pressed",String(cat===k));b.onclick=()=>{cat=k;shown=8;controls();draw()};tabs.append(b)});
+  };
+  const draw=()=>{
+    const pool=poolFor();list.replaceChildren();count.textContent=pool.length+" noticias del periodo · ordenadas de la más reciente a la más antigua";
+    if(!pool.length)list.append(node("p","No hay noticias que cumplan el tema y periodo elegidos. Prueba 7 o 30 días; no se muestran noticias de otras categorías.","note"));
+    pool.slice(0,shown).forEach((n,i)=>{
+      const t=topics[n.topic],card=node("article",null,"et-card"),body=node("div",null,"et-body"),meta=node("div",null,"et-meta");
+      meta.append(node("span",t[0],"et-tag"),node("span",n.r||"Ámbito por confirmar"));
+      const date=node("time",fullDate(n.d));date.dateTime=n.d;meta.append(date);
+      const dl=node("dl",null,"et-q");
+      const what=n.s&&n.s.trim()?n.s:"La fuente RSS solo proporciona el titular. Consulta la publicación original para conocer los detalles.";
+      [["Qué pasó",what],["Por qué importa",t[1]+" (lectura por tema)"],["A quién afecta",t[2]]].forEach(([label,value])=>{const r=node("div");r.append(node("dt",label),node("dd",value));dl.append(r)});
+      const src=node("p","Fuente: ","et-source");src.append(link(n,n.f||"Abrir publicación original"));
+      body.append(meta,node("h3",n.t),dl,src);card.append(node("div",String(i+1).padStart(2,"0"),"et-number"),body);list.append(card);
+    });
+    more.hidden=shown>=pool.length;
+  };
+  more.onclick=()=>{shown+=8;draw()};controls();draw();
+  const tk=$("#tkTrack");if(tk&&items.length){tk.replaceChildren();items.slice(0,8).forEach(n=>{const a=link(n,"");a.append(node("b",fmt(n.d)+" · "+n.f),document.createTextNode(n.t));tk.append(a)})}
+
  }).catch(()=>{stamp.textContent="No se pudo consultar el archivo de noticias. Revisión prevista cada dos horas.";$("#updateState").textContent="Datos no disponibles";$("#updateState").dataset.warning="true";$("#changesStamp").textContent="No se pudo consultar la última revisión. Intenta recargar la página.";list.innerHTML="";foot.textContent=""});})();
 
 /* ---------- MENÚ EN CELULAR ---------- */
