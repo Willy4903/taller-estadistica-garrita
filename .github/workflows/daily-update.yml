@@ -1,15 +1,9 @@
-name: Actualización diaria y despliegue
+name: Actualización cada dos horas y despliegue
 
 on:
   schedule:
-    # Cinco consultas programadas, hora de Lima (UTC-5): 06:17, 10:17, 14:17, 18:17 y 22:17.
-    # 11:17, 15:17, 19:17, 23:17 y 03:17 UTC. Se usa el minuto 17 para evitar la franja de minuto 00 a 05, muy saturada.
-    # GitHub Actions puede retrasar las ejecuciones programadas.
-    - cron: "17 11 * * *"
-    - cron: "17 15 * * *"
-    - cron: "17 19 * * *"
-    - cron: "17 23 * * *"
-    - cron: "17 3 * * *"
+    # Doce consultas al día, cada dos horas; GitHub Actions puede retrasarlas.
+    - cron: "17 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
