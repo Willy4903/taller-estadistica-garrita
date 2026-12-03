@@ -41,6 +41,10 @@ SOURCES = [
     ("cepal", "CEPAL (búsqueda IA)", gnews('"inteligencia artificial" site:cepal.org'), "Latam", "Organismo de Naciones Unidas", "https://www.cepal.org"),
     ("unesco", "UNESCO (búsqueda IA)", gnews('"inteligencia artificial" ética site:unesco.org'), "Mundo", "Organismo de Naciones Unidas", "https://www.unesco.org"),
     ("regulacion-pe", "Prensa peruana: regulación de IA", gnews('"inteligencia artificial" Perú (ley OR reglamento OR regulación OR "Ley 31814")'), "Perú", "Búsqueda temática en medios", "https://news.google.com"),
+    ("uso-pe", "Perú: uso responsable y adopción de IA", gnews('"inteligencia artificial" Perú ("uso responsable" OR capacitación OR "sector público" OR educación OR salud)'), "Perú", "Búsqueda temática en medios", "https://news.google.com"),
+    ("privacidad-pe", "Perú: protección de datos y riesgos de IA", gnews('"inteligencia artificial" Perú ("datos personales" OR deepfakes OR fraude OR ciberseguridad)'), "Perú", "Búsqueda temática en medios", "https://news.google.com"),
+    ("normas-latam", "Latinoamérica: regulación y gobernanza de IA", gnews('"inteligencia artificial" (regulación OR gobernanza OR ética OR reglamento) ("América Latina" OR Chile OR Colombia OR Brasil OR México)'), "Latam", "Búsqueda temática en medios", "https://news.google.com"),
+    ("normas-mundo", "Mundo: normatividad y seguridad de IA", gnews('("inteligencia artificial" OR "artificial intelligence") ("AI Act" OR "AI safety" OR "AI governance" OR regulación)'), "Mundo", "Búsqueda temática en medios", "https://news.google.com"),
 ]
 
 # Exige un nexo explícito con IA y un tema pertinente. No basta "tecnología",
