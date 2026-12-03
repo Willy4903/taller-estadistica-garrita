@@ -20,15 +20,12 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: etica-news-refresh
   cancel-in-progress: false
 
 jobs:
-  news-and-deploy:
+  refresh-news:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,6 +43,23 @@ jobs:
           Path("/tmp/etica-check.js").write_text("\n".join(scripts))
           PY
           node --check /tmp/etica-check.js
+          python - <<'PY'
+          from scripts.fetch_etica_news import classify
+          cases = {
+              'Perú debate un reglamento de inteligencia artificial': 'normativa',
+              'ChatGPT y la protección de datos personales': 'privacidad',
+              'Fraude con deepfakes': 'seguridad',
+              'Gobernanza de la IA en entidades públicas': 'gobernanza',
+              'Ética de la inteligencia artificial': 'etica',
+              'Capacitación en inteligencia artificial para docentes': 'uso',
+              'Nuevo modelo de IA para educación': None,
+              'Nvidia presenta nuevos chips de IA': None,
+              'Protección de datos personales sin nexo tecnológico': None,
+          }
+          for title, expected in cases.items():
+              assert classify(title) == expected, (title, classify(title), expected)
+          print('Clasificación temática validada')
+          PY
       - name: Leer fuentes y filtrar noticias de IA
         run: python scripts/fetch_etica_news.py
       - name: Guardar noticias
@@ -68,7 +82,21 @@ jobs:
               fi
               sleep 5
             done
+            git diff --quiet origin/main HEAD || { echo 'No se guardó el corte en main'; exit 1; }
           fi
+  publish-news:
+    needs: refresh-news
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Versionar archivos estáticos (evita caché del navegador)
         run: |
           V=$(date +%s)
