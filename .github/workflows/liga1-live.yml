@@ -1,6 +1,7 @@
 name: Liga 1 - resultados durante partidos
 
 # Mantener datos comprobados y conservar el último corte válido ante fallos.
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     # Cada cinco minutos; sujeto a disponibilidad del proveedor y de GitHub Actions.
