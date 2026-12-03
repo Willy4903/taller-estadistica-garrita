@@ -141,12 +141,12 @@ def main():
 
 
     crons = re.findall(r'^\s*- cron:\s*["\']([^"\']+)["\']', workflow, re.M)
-    if crons != ["17 11 * * *", "17 15 * * *", "17 19 * * *", "17 23 * * *", "17 3 * * *"]:
+    if crons != ["17 */2 * * *"]:
         raise AssertionError(f"Frecuencia incorrecta: {crons}")
     for command in ("scripts/update_data.py", "scripts/fetch_liga1.py", "scripts/build_site.py"):
         if command not in workflow:
             raise AssertionError(f"Se perdió una tarea del flujo: {command}")
-    print("OK: portada, enlaces, navegación, filtros y cinco actualizaciones diarias")
+    print("OK: portada, enlaces, navegación, filtros y doce actualizaciones diarias")
 
 
 if __name__ == "__main__":
