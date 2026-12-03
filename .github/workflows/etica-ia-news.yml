@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - scripts/fetch_etica_news.py
+      - site/etica-ia/index.html
       - .github/workflows/etica-ia-news.yml
 
 permissions:
@@ -33,6 +34,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validar sintaxis del monitor de actualizaciones
+        run: |
+          python -m py_compile scripts/fetch_etica_news.py
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("site/etica-ia/index.html").read_text()
+          scripts = re.findall(r"<script>(.*?)</script>", html, re.S)
+          assert scripts, "Falta el JavaScript de la página"
+          Path("/tmp/etica-check.js").write_text("\n".join(scripts))
+          PY
+          node --check /tmp/etica-check.js
       - name: Leer fuentes y filtrar noticias de IA
         run: python scripts/fetch_etica_news.py
       - name: Guardar noticias
