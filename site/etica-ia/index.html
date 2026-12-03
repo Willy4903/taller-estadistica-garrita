@@ -21,7 +21,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:120px}
+html{scroll-behavior:smooth;scroll-padding-top:165px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{font-size:16.5px;background:radial-gradient(1200px 600px at 85% -10%,rgba(79,209,197,.22),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(124,156,245,.16),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
@@ -661,6 +661,22 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
  .stepf .face{min-height:0}
  .stepf .art img{width:120px;height:120px}
 }
+/* Estado y cambios del último corte editorial */
+.update-bar{background:var(--surface);border-bottom:1px solid var(--line);font-size:.76rem;color:var(--muted)}
+.update-bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding-block:7px}
+.update-bar a{white-space:nowrap;text-decoration:none;font-weight:700}
+#updateState{font-weight:700;color:var(--accent)}
+#updateState[data-warning="true"]{color:var(--ban)}
+.update-box{padding:20px;margin:0 0 28px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:12px}
+.update-box h3{font-size:1.18rem}.update-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.update-kpis div{background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:10px}
+.update-kpis strong{display:block;color:var(--accent);font-size:1.25rem;line-height:1.2}
+.update-kpis span{font-size:.76rem;color:var(--muted)}
+.update-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.update-list li{border-top:1px solid var(--line);padding:9px 0;display:grid;gap:3px}
+.update-list a{font-weight:600;text-decoration:none;color:var(--ink)}.update-list a:hover{text-decoration:underline;color:var(--accent)}
+.update-list small{color:var(--muted);font-size:.76rem}.update-more{font-weight:600;font-size:.85rem}
+@media(max-width:650px){html{scroll-padding-top:185px}.update-box{padding:14px}.update-kpis div{padding:9px}.update-bar .wrap{gap:2px 10px}.update-bar{font-size:.69rem}.update-kpis strong{font-size:1.1rem}}
 </style>
 </head>
 <body>
@@ -693,6 +709,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
 <div class="ticker" aria-label="Últimas noticias">
   <div class="wrap"><a class="tk-label" href="#noticias" style="text-decoration:none">LO ÚLTIMO</a><div class="tk-view"><div class="tk-track" id="tkTrack"></div></div></div>
 </div>
+<div class="update-bar"><div class="wrap"><span><span id="updateState" role="status">Consultando fuentes…</span> · <time id="updateDate">Sin comprobación aún</time></span><a href="#cambios-etica">Ver qué cambió ↓</a></div></div>
 </div>
 
 <header class="hero">
@@ -735,6 +752,16 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
       <h2 class="strat-h"><span>Estrategia</span> <em>IA</em></h2>
       <p class="strat-sub">De los valores a la gobernanza</p>
       <p class="lead">Cuatro pasos, cada uno es una parte de esta página. Elige uno para ver su contenido y saltar a él.</p>
+    </div>
+    <div class="update-box" id="cambios-etica" aria-labelledby="changesHeading">
+      <div class="eyebrow">Monitor de actualizaciones · Hora de Lima</div>
+      <h3 id="changesHeading">¿Qué cambió en IA Responsable?</h3>
+      <p class="note" id="changesStamp" aria-live="polite">Consultando la última revisión…</p>
+      <div class="update-kpis"><div><strong id="changesNew">—</strong><span>Noticias incorporadas</span></div><div><strong id="changesRevised">—</strong><span>Fichas modificadas</span></div><div><strong id="changesSources">—</strong><span>Fuentes disponibles</span></div></div>
+      <p class="note" id="changesCaption"></p>
+      <ul class="update-list" id="changesList"></ul>
+      <a class="update-more" href="#noticias">Consultar todas las noticias y sus fuentes →</a>
+      <p class="note">Se revisan noticias de ética, regulación y actualidad de IA cada dos horas. El contenido formativo y legal tiene su propia revisión editorial; no se modifica automáticamente.</p>
     </div>
     <div class="steps" role="tablist" id="unitTabs"><svg class="curve" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gC" x1="0" x2="1"><stop offset="0" stop-color="#FFC56B" stop-opacity=".25"/><stop offset=".35" stop-color="#FFD98A"/><stop offset=".6" stop-color="#FFFFFF"/><stop offset="1" stop-color="#6FB7FF"/></linearGradient></defs><path d="M0 250 C 150 250, 220 215, 330 205 S 520 150, 640 130 S 860 70, 1000 40" stroke="url(#gC)" stroke-width="3" fill="none" style="filter:drop-shadow(0 0 6px #FFD98A) drop-shadow(0 0 14px rgba(111,183,255,.7))"/></svg></div>
     <div class="panel" id="unitPanel" role="tabpanel" style="margin-top:22px"></div>
@@ -937,7 +964,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
     <div class="sec-head">
       <div class="eyebrow">Consulta · Lo último</div>
       <h2>Lo que se está moviendo</h2>
-      <p class="lead">Arriba, las noticias que se actualizan solas cuatro veces al día. Abajo, las notas clave analizadas: tócalas para ver objetivo, público, impacto y ejemplo.</p>
+      <p class="lead">Arriba, las noticias que se revisan automáticamente cada dos horas. Abajo, las notas clave analizadas: tócalas para ver objetivo, público, impacto y ejemplo.</p>
     </div>
     <div class="live" id="live">
       <div class="live-head"><span class="pulse-dot" aria-hidden="true"></span><b>En vivo</b><span id="liveStamp" class="note">Cargando noticias automáticas…</span></div>
@@ -951,7 +978,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 
     <div class="srcbox" id="fuentes-vivo">
       <div class="eyebrow">Fuentes que alimentan esta sección</div>
       <h3 style="margin-top:6px">Cómo se construye "Lo último"</h3>
-      <p class="note" style="margin-top:6px">Un proceso automático revisa estas fuentes todos los días a las 6:00, 12:00, 16:00 y 20:00 (hora de Lima), conserva solo lo que trata de inteligencia artificial, la separa en "Ética y regulación" (leyes, derechos, datos, sesgos, deepfakes, empleo) y "Miscelánea IA" (productos, empresas, ciencia y usos), elimina duplicados y publica las noticias de los últimos 21 días. Si una fuente falla, se mantienen sus noticias anteriores. Los horarios dependen de GitHub Actions y pueden retrasarse unos minutos.</p>
+      <p class="note" style="margin-top:6px">Un proceso automático revisa estas fuentes cada dos horas al minuto 07 de las horas impares (hora de Lima), conserva solo lo que trata de inteligencia artificial, la separa en "Ética y regulación" (leyes, derechos, datos, sesgos, deepfakes, empleo) y "Miscelánea IA" (productos, empresas, ciencia y usos), elimina duplicados y publica las noticias de los últimos 21 días. Si una fuente falla, se mantienen sus noticias anteriores. Los horarios dependen de GitHub Actions y pueden retrasarse unos minutos.</p>
       <div class="srclist" id="srcList"></div>
       <p class="note" id="srcFoot" style="margin-top:10px"></p>
     </div>
@@ -1556,7 +1583,30 @@ document.querySelectorAll(".cifras b[data-count]").forEach(b=>{const T=+b.datase
  drawSrc(SRC.map(([name,kind,site])=>({name,kind,site})));
  const fmt=d=>new Date(d).toLocaleString("es-PE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Lima"});
  fetch("data/news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  stamp.textContent=`Última actualización: ${d.updated_lima} (hora de Lima) · revisiones diarias: ${d.schedule_lima.join(", ")}`;
+  const fullDate=value=>{const date=new Date(value||"");return Number.isFinite(date.getTime())?new Intl.DateTimeFormat("es-PE",{weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:true,timeZone:"America/Lima"}).format(date):"Sin registro";};
+  const checked=d.checked||d.updated;
+  const okSources=(d.sources||[]).filter(x=>x.ok===true).length;
+  const lag=(Date.now()-Date.parse(checked||""))/3600000;
+  const state=$("#updateState"),late=!Number.isFinite(lag)||lag>2.5||okSources===0;
+  state.textContent=late?"Revisión retrasada o sin fuentes":"Fuentes comprobadas";state.dataset.warning=String(late);
+  $("#updateDate").textContent=fullDate(checked)+" (Lima)";
+  if(checked)$("#updateDate").dateTime=checked;
+  stamp.textContent="Última comprobación: "+fullDate(checked)+" (Lima) · último corte válido: "+fullDate(d.updated)+" · cada 2 horas";
+  $("#changesStamp").textContent="Última comprobación: "+fullDate(checked)+" · último corte válido: "+fullDate(d.updated);
+  const change=d.changes, compared=change&&change.comparable;
+  $("#changesSources").textContent=okSources+"/"+(d.sources||[]).length;
+  $("#changesNew").textContent=compared?String(change.added_count):"—";
+  $("#changesRevised").textContent=compared?String(change.revised_count):"—";
+  const current=compared&&Array.isArray(change.items)?change.items:[];
+  let entries=current,caption="";
+  if(okSources===0)caption="No respondieron las fuentes en esta comprobación; se conserva el último corte válido. ";
+  if(current.length){caption+="Cambios detectados respecto al corte del "+fullDate(change.baseline)+".";}
+  else if(d.last_changes&&Array.isArray(d.last_changes.items)&&d.last_changes.items.length){entries=d.last_changes.items;caption+="Sin novedades en el último corte válido. Estos son los últimos cambios registrados, del "+fullDate(d.last_changes.checked)+".";}
+  else if(compared){caption+="Sin cambios nuevos en el último corte válido. A continuación, las noticias más recientes disponibles (no necesariamente nuevas en esta revisión).";entries=(d.items||[]).slice(0,5);}
+  else{caption+="La comparación histórica aún no está disponible. Se muestran las noticias más recientes del último corte válido.";entries=(d.items||[]).slice(0,5);}
+  $("#changesCaption").textContent=caption;
+  const changeList=$("#changesList");changeList.replaceChildren();
+  entries.slice(0,8).forEach(n=>{const li=document.createElement("li"),a=document.createElement("a"),meta=document.createElement("small");a.textContent=n.t||"Noticia sin título";try{const url=new URL(n.u);if(["http:","https:"].includes(url.protocol)){a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";}}catch{}meta.textContent=(n.change==="new"?"Nueva · ":n.change==="revised"?"Modificada · ":"")+(n.c==="etica"?"Ética y regulación":"Miscelánea IA")+" · "+(n.f||"Fuente no indicada")+" · Publicada: "+fullDate(n.d);li.append(a,meta);changeList.append(li);});
   drawSrc(d.sources.map(x=>({name:x.name,kind:x.kind,site:x.site,ok:x.ok,count:x.count})));
   const okN=d.sources.filter(x=>x.ok).length;
   foot.textContent=`${okN} de ${d.sources.length} fuentes respondieron en la última revisión. Cada noticia enlaza a la nota original del medio.`;
@@ -1575,7 +1625,7 @@ document.querySelectorAll(".cifras b[data-count]").forEach(b=>{const T=+b.datase
    more.hidden=shown>=pool.length};
   more.onclick=()=>{shown+=8;draw()};drawTabs();draw();
   const tk=$("#tkTrack");if(tk)tk.insertAdjacentHTML("afterbegin",items.slice(0,8).map(n=>`<a href="${n.u}" target="_blank" rel="noopener"><b>${fmt(n.d)} · ${n.f}</b>${n.t}</a>`).join(""));
- }).catch(()=>{stamp.textContent="Las noticias automáticas aparecen en el sitio publicado y se renuevan a las 6:00, 12:00, 16:00 y 20:00 (hora de Lima).";list.innerHTML="";foot.textContent=""});})();
+ }).catch(()=>{stamp.textContent="No se pudo consultar el archivo de noticias. Revisión prevista cada dos horas.";$("#updateState").textContent="Datos no disponibles";$("#updateState").dataset.warning="true";$("#changesStamp").textContent="No se pudo consultar la última revisión. Intenta recargar la página.";list.innerHTML="";foot.textContent=""});})();
 
 /* ---------- MENÚ EN CELULAR ---------- */
 (()=>{const nav=document.querySelector(".nav"),b=$("#menuBtn");if(!b)return;
