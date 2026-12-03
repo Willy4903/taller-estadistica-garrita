@@ -1,6 +1,7 @@
 name: IA Responsable - noticias cada dos horas
 
 # Mantener datos comprobados y conservar el último corte válido ante fallos.
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     # Cada dos horas; GitHub Actions puede retrasar la ejecución.
