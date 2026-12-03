@@ -1,5 +1,6 @@
 name: Liga 1 - resultados durante partidos
 
+# Mantener datos comprobados y conservar el último corte válido ante fallos.
 on:
   schedule:
     # Cada cinco minutos; sujeto a disponibilidad del proveedor y de GitHub Actions.
