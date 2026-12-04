@@ -1100,6 +1100,29 @@
       return '<article class="hist-curiosity"><h4>' + esc(c.title) +
         '</h4><p>' + esc(c.text) + '</p>' + srcLink(c) + '</article>';
     }).join("");
+    var M = CT.monumental || null;
+    var monumental = "";
+    if (M) {
+      var mSteps = (M.steps || []).map(function (t) {
+        return '<li class="hist-milestone"><span class="hist-year">' + esc(t.year) +
+          '</span><div class="hist-event"><h4>' + esc(t.title) + '</h4><p>' + esc(t.text) +
+          '</p>' + srcLink(t) + '</div></li>';
+      }).join("");
+      var mStatus = (M.status || []).map(function (f) {
+        return '<article class="hist-fact"><div class="hist-fact-number">' + esc(f.big) +
+          '</div><h3>' + esc(f.label) + '</h3><p>' + esc(f.text) + '</p>' + srcLink(f) + '</article>';
+      }).join("");
+      monumental =
+        '<section id="hist-monumental" class="hist-part hist-monumental" aria-label="El Estadio Monumental, Gremco y la deuda del club">' +
+        '<div class="hist-section-header"><p class="hist-section-kicker">EL COLOSO DE ATE</p><h3>El Monumental, Gremco y la deuda</h3>' +
+        '<p>' + esc(M.intro || "") + '</p></div>' +
+        '<ol class="hist-timeline">' + mSteps + '</ol>' +
+        '<h4 class="hist-monumental-sub">Situación actual de la deuda</h4>' +
+        '<div class="hist-facts">' + mStatus + '</div>' +
+        (M.dispute ? '<p class="hist-monumental-dispute">' + esc(M.dispute) + ' ' + (M.disputeSrc ? srcLink(M.disputeSrc) : '') + '</p>' : '') +
+        (M.note ? '<p class="hist-method">' + esc(M.note) + '</p>' : '') +
+        '</section>';
+    }
     // No utilizar "27 títulos" de la maqueta: el contenido oficial actualizado indica otra cantidad.
     var titleCount = titles ? esc(titles.big) : "—";
     var founded = foundation ? esc(foundation.big) : "1924";
@@ -1140,7 +1163,9 @@
       '<h3>Donde la historia se hace tribuna</h3>' +
       '<p>El Monumental conserva momentos fundamentales del club, desde su estreno hasta las campañas que marcaron a generaciones de hinchas.</p>' +
       (attendance ? '<p class="hist-stadium-key">'+esc(attendance.big)+' <span>'+esc(attendance.label)+'</span></p><p>'+esc(attendance.text)+'</p>'+srcLink(attendance) : '') +
+      (M ? '<button type="button" class="hist-stadium-action" data-hist-go="hist-monumental">Historia del estadio y la deuda</button> ' : '') +
       '<button type="button" class="hist-stadium-action" data-hist-view="tit">Ver títulos y Libertadores</button></div></section>' +
+      monumental +
       '<section id="hist-linea" class="hist-part" aria-label="Fechas históricas">' +
       '<div class="hist-section-header"><p class="hist-section-kicker">MOMENTOS INOLVIDABLES</p><h3>Las fechas que marcaron a Universitario</h3>' +
       '<p>Cada acontecimiento conserva su fuente para su comprobación.</p></div>' +

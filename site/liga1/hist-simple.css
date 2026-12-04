@@ -531,3 +531,11 @@ body[data-view="hist"] #histBox{width:100%}
  }
  .hist-reference .hist-reference-panel{width:calc(100% - 20px);margin:-37px auto 18px;padding:13px 10px 17px}
 }
+
+/* Sección El Monumental, Gremco y la deuda */
+.hist-monumental .hist-timeline{margin-bottom:26px}
+.hist-monumental-sub{font:800 1.12rem/1.3 var(--body);margin:8px 0 14px;color:#2e1820}
+.hist-monumental .hist-fact-number{font-size:clamp(1.5rem,3vw,2rem)}
+.hist-monumental-dispute{margin:16px 0 8px;font-size:.9rem;line-height:1.7;color:#4b3938}
+.hist-monumental-dispute .src-link{display:inline-block;margin-left:4px;font-size:.82rem}
+.hist-stadium-copy .hist-stadium-action+.hist-stadium-action{margin-left:8px}
