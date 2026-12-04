@@ -1,79 +1,66 @@
 {
- "checked": "2026-12-04T19:11:51.860602+00:00",
+ "checked": "2026-12-04T19:15:19.767319+00:00",
  "changes": {
-  "checked": "2026-12-04T19:11:51.860602+00:00",
+  "checked": "2026-12-04T19:15:19.767319+00:00",
   "baseline": "2026-12-04T19:04:59.739984+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "Ministros/as de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTy04QldBd2djOUJkbVhEXzdHM2ppeGluMkVzOFJfV0ZYaGc5WDA1Z2lNd0VuTWYxTnlDUTl0SGFBUHlrTG0wN2dFUF8yWnIxS3YtSDRBRnVuOHVIVW9qLUUyT2N0ckJUTTBWMmJJOTZqTGZmUEhVcWRMWUZFNDU0NXRGVWM3azA1MndjWUNPNzdzdnVWQVJrUzVXVnB1aTdiV3NteTVUMlJvRTZmMTQ5VmJnNEhtcW1fdTdXdGc3ZkpSdDNSWmF3QmNMOWFwcE5pOWlNQVRnQQ?oc=5",
-    "d": "2026-11-26T01:59:07+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
-    "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   },
-   {
-    "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTl9vbWJKb3JJX3pZVkNVbk1jYlVMUDNQQ3JoV2o5LUhCN3prZEVubHR2c1djUW1kcWo0MGtRTVJuVkxmYW5wY2lPLXRra1pmbUxZZHJLVDZESjRIT3dLajVHM0RFNWljSzRpd2ZKaWNrVlpnM3FLSGlsWXRYQk9IbVQwWFBjS004b0RRTWZLRzZueGE0UzZDcUlZT1Y5YkpSSEh3?oc=5",
-    "d": "2026-11-29T08:00:00+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
-    "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   },
-   {
-    "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
-    "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
-    "d": "2026-11-19T08:00:00+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
-  "checked": "2026-12-04T19:11:51.860602+00:00",
-  "baseline": "2026-12-04T19:04:59.739984+00:00",
+  "checked": "2026-12-04T19:04:59.739984+00:00",
+  "baseline": "2026-12-04T18:56:40.697071+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 2,
+  "added_count": 2,
+  "revised_count": 3,
   "items": [
    {
-    "t": "Ministros/as de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTy04QldBd2djOUJkbVhEXzdHM2ppeGluMkVzOFJfV0ZYaGc5WDA1Z2lNd0VuTWYxTnlDUTl0SGFBUHlrTG0wN2dFUF8yWnIxS3YtSDRBRnVuOHVIVW9qLUUyT2N0ckJUTTBWMmJJOTZqTGZmUEhVcWRMWUZFNDU0NXRGVWM3azA1MndjWUNPNzdzdnVWQVJrUzVXVnB1aTdiV3NteTVUMlJvRTZmMTQ5VmJnNEhtcW1fdTdXdGc3ZkpSdDNSWmF3QmNMOWFwcE5pOWlNQVRnQQ?oc=5",
-    "d": "2026-11-26T01:59:07+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
+    "t": "Una de cada cuatro mujeres se capacita en inteligencia artificial para fortalecer su negocio, según estudio",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3MxQUJSck14TEZxZldiUXNNNTloMkFHdnNpUzNBLWVra3ZvOEVnaUUtcTl4RjdvX1F3VkVXLTRyLW8xVUpTYkwxLXFRZFRtREQ3aFdjeGhYcDNHdTNEeFhPVVFOOHc5dzZIY0JzSlNVdVVURHNiVGJKZklaY1owdlZWY3VBWFU4ZmxsVlBRaGZ4ZjRYZ1U2TVUxN25ZNnZNbGhNTHMyMXNfelBfNGtERXV2Rk1PbnM?oc=5",
+    "d": "2026-11-15T18:33:22+00:00",
+    "f": "tvperu.gob.pe",
+    "r": "Perú",
     "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    },
    {
-    "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTl9vbWJKb3JJX3pZVkNVbk1jYlVMUDNQQ3JoV2o5LUhCN3prZEVubHR2c1djUW1kcWo0MGtRTVJuVkxmYW5wY2lPLXRra1pmbUxZZHJLVDZESjRIT3dLajVHM0RFNWljSzRpd2ZKaWNrVlpnM3FLSGlsWXRYQk9IbVQwWFBjS004b0RRTWZLRzZueGE0UzZDcUlZT1Y5YkpSSEh3?oc=5",
-    "d": "2026-11-29T08:00:00+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
+    "t": "MUNICIPALIDAD DE JESÚS MARÍA CAPACITA A SUS FUNCIONARIOS EN EL USO DE INTELIGENCIA ARTIFICIAL",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2NMVmN4S1RxWnlHN0dDcDhCYV9QZnVscnBMZDh3X2pqV2VZZVhuaW5WV1dTUFBNMHUzMnppX01PS3pYRF9UcmNIZ2puVk1iMEwtU0Nlb1Brc3l4NEdLblBHejNkM2k5SWNaRllxbEltN0JmQXJ5c2Q4MWR3bjJqNENZNmlJdVY1SmNUNnM2NFJ0cGQ1REx0MzJYRWxnMVFMRGF3ZUROS3lzNEN2TFRsT0Fkb1o3LXJmSWJCRGxFRnoyZ2hzRFdV?oc=5",
+    "d": "2026-11-06T08:00:00+00:00",
+    "f": "Municipalidad Jesús María",
+    "r": "Perú",
     "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "JANET TELLO GILARDI DESTACA LOGROS DE CORTE DE LIMA NORTE ENTRE ELLOS USO DE INTELIGENCIA ARTIFICIAL EN NOTIFICACIONES",
+    "u": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdVpCdlJLcThhSG5RYWEtZEFRRXdUQTFPaXhUSEVCNENtQUFMNGprM0UzWXJ5WTBwSW9hSWJlUDZVd001YklRSVBjaFhnT0lVb0MzVnZjbV9NT0RyR3N0TDFSeFZoTkU4d1hRdjNGb0NjVHNwSlh3NlJlSHJYaDktWmROak9TejAtVVZ2ZnNyT1laNWFJb2ROeG95VkJIY2JHVnAtZmpHYVVLeDZLR0NOaXQwbTZxdm54dVBrMkhRNUFnNmotVXYyekl0c3JPbU4zbk9aeFkxekIxRlVnRUdFV3I1N1lFNUt0UUxPLXN0a0UyeUFITVdQdWtqbnkybzVHdVlKVTd5UXM2YUI3cERwR3FsQXRJSHgyV25yYzk4YnQ4dklrWC1hMXFYMzV1NTA1YnBEX1JVOXB1OWpPNk5EcHpBdzlKSHoxSkdLX1dWTkF4b1NBUnc?oc=5",
+    "d": "2026-12-02T15:50:24+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Capacitación minera: inteligencia artificial y análisis de datos lideran las demandas de formación del sector",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2c3QWlJZEZObVhkMk5IT2VnSGVqZURmSUlIVmtLcWIwX1N1dWVNeTI0NEF3SUNHNERjRG1NM2RyU2dlV3UyLUZXeS1JOFlhVmZuS3JFS1Y2M3c3YTRpOVIycUVFaEU5bE5KSDBvdDFSWktYTVpucVdSYmtlU1RGblIzUmFmU0FZc0VOWTRacktUaENjS1BlNlpDWEM3THNrN0UyZVZVUmRGREZyTDZodGNNUS1YQ1pTY21DeENXSERjSXlfODNGdDk4YnNLRGpwNDIw?oc=5",
+    "d": "2026-11-30T16:02:37+00:00",
+    "f": "Portal Minero",
+    "r": "Perú",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    },
    {
@@ -81,17 +68,17 @@
     "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
     "d": "2026-11-19T08:00:00+00:00",
     "f": "El Comercio Perú",
-    "r": "Perú",
+    "r": "Mundo",
     "s": "",
-    "src": "regulacion-pe",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-04T19:11:51.860602+00:00",
- "updated_lima": "04/12/2026 14:11",
+ "updated": "2026-12-04T19:15:19.767319+00:00",
+ "updated_lima": "04/12/2026 14:15",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -177,7 +164,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "infobae",
@@ -187,7 +174,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "id": "cepal",
@@ -197,7 +184,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 16
   },
   {
    "id": "unesco",
@@ -217,7 +204,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 66
+   "count": 37
   },
   {
    "id": "uso-pe",
@@ -227,7 +214,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 10
   },
   {
    "id": "privacidad-pe",
@@ -247,7 +234,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 66
+   "count": 51
   },
   {
    "id": "normas-mundo",
@@ -257,7 +244,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 55
+   "count": 54
   }
  ],
  "items": [
@@ -994,7 +981,7 @@
    "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
-   "src": "uso-pe",
+   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   },
@@ -1052,17 +1039,6 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTl9vbWJKb3JJX3pZVkNVbk1jYlVMUDNQQ3JoV2o5LUhCN3prZEVubHR2c1djUW1kcWo0MGtRTVJuVkxmYW5wY2lPLXRra1pmbUxZZHJLVDZESjRIT3dLajVHM0RFNWljSzRpd2ZKaWNrVlpnM3FLSGlsWXRYQk9IbVQwWFBjS004b0RRTWZLRzZueGE0UzZDcUlZT1Y5YkpSSEh3?oc=5",
-   "d": "2026-11-29T08:00:00+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica",
-   "topic": "gobernanza"
   },
   {
    "t": "Adopción de la inteligencia artificial en empresas de América Latina: análisis comparativo regional e internacional",
@@ -1131,17 +1107,6 @@
    "topic": "gobernanza"
   },
   {
-   "t": "Ministros/as de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTy04QldBd2djOUJkbVhEXzdHM2ppeGluMkVzOFJfV0ZYaGc5WDA1Z2lNd0VuTWYxTnlDUTl0SGFBUHlrTG0wN2dFUF8yWnIxS3YtSDRBRnVuOHVIVW9qLUUyT2N0ckJUTTBWMmJJOTZqTGZmUEhVcWRMWUZFNDU0NXRGVWM3azA1MndjWUNPNzdzdnVWQVJrUzVXVnB1aTdiV3NteTVUMlJvRTZmMTQ5VmJnNEhtcW1fdTdXdGc3ZkpSdDNSWmF3QmNMOWFwcE5pOWlNQVRnQQ?oc=5",
-   "d": "2026-11-26T01:59:07+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
    "t": "Regulación de la inteligencia artificial: ONU advierte",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
    "d": "2026-11-25T20:16:00+00:00",
@@ -1159,7 +1124,7 @@
    "f": "Comisión Económica para América Latina y el Caribe",
    "r": "Latam",
    "s": "",
-   "src": "cepal",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
   },
@@ -1223,20 +1188,9 @@
    "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
    "f": "El Comercio Perú",
-   "r": "Perú",
+   "r": "Mundo",
    "s": "",
-   "src": "regulacion-pe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1270,6 +1224,17 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1362,6 +1327,17 @@
    "topic": "normativa"
   },
   {
+   "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos conceptuales, los marcos internacionales y los perfiles nacionales de gobernanza de la…",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzkyMHZnWWRvQkdXdmtsT2JyLUk5czk2ZGRud2xMN0dzVmhxYjQtZ2FQalRIMF84b2JLT2FtUG1NZ1hWRWpEWWtSZ2hlNWpQR3BoQ1JMLTZjMHd0NmlIQ2g4U3Z0WGVKRWZEYVJDZURPeXJEby1LeGkybTVlZ2h2M2QxMFBubGZNNmxNWk9oVmpYNC1Ddm9wT242b2lsV3pxZEdiX2xvYUo2THh0d2d2ZDZLd2RvVXNJeVlOQWdpNEU?oc=5",
+   "d": "2026-11-13T08:00:00+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "etica",
+   "topic": "gobernanza"
+  },
+  {
    "t": "¿Debe el árbitro revelar que usó inteligencia artificial? Lecciones del caso Quebec para la Ley de Arbitraje peruana",
    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWo1d0k2dzJYcGdxbTM2NElWZ2tTQ0o3SVpLd0JhMGFrajdkMXpySFo0Uy1COG9XaTViWXczcHFsNjMzWXVGSkUwRnBNNm1LX0xXYnBTeUc2RXZ0elZTSUl2TTUtckE4N1pYZy1CTEpldFNwaEo5eWF4WGJwUXMtc0RrQ0czQ0tnV0RwWmRDM2VJT0pQbEdzR1h6WlpycFVMTjk2bl9ZeXJOTmdLZFdQdUN1b1RxRmRHUHhJOWtTNnBVN2ZtcTRFV1dtc0U2ak9EcXc?oc=5",
    "d": "2026-11-12T08:00:00+00:00",
@@ -1428,17 +1404,6 @@
    "topic": "gobernanza"
   },
   {
-   "t": "Estancada una regulación profunda de la IA en Latinoamérica",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhZUUNVenc1NHFBSXh0X3JtdTdoSGZmSFgwYlQxUk9FYVNKbU51WWhlaUV2b0FjLVFoRzJHbW52NWw3VTRJcFdmTENsYlJUdm54SDRzZV9MT1BzblFGWFJJTXg2d0RESlVGZWRrbTB2UUt6ZWU0M1R2US04N28tc1ZzWC1LUQ?oc=5",
-   "d": "2026-11-09T08:00:00+00:00",
-   "f": "Avispa Midia",
-   "r": "Latam",
-   "s": "",
-   "src": "regulacion-pe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "IA para conseguir empleo: jóvenes peruanos crean tres propuestas tecnológicas",
    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeDFhX0F5Q2xFX1VxZzlNcjNkY0d0VGUxODlxSWtCYzFWcGVNSjl2aEJqckpndG54cUx0SlBuSFFsa0V2V0p3OFlRaTJibWdEbU5DQVVtN0dyanF0aEdxTkNjeWRxLWt3TlVSQWdodENqRWdWci1NTFBaamJvZ2FmWGRXbHdLMUI0dml1UW9UTFo4WWhyTHFDR1JHR3hmbnhIZUJaWjI4RzFBeGVuRXVjbHZBX3FRZW9KQTVMcjN6b04tTnpZWjYwUHJYMTAtZm4xMDJPNzFBYTBkQm9UYjRKMlM1d09HRjltR2ZuNXlLOTdMazVVX1FMUQ?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
@@ -1479,6 +1444,17 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Estancada una regulación profunda de la IA en Latinoamérica",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhZUUNVenc1NHFBSXh0X3JtdTdoSGZmSFgwYlQxUk9FYVNKbU51WWhlaUV2b0FjLVFoRzJHbW52NWw3VTRJcFdmTENsYlJUdm54SDRzZV9MT1BzblFGWFJJTXg2d0RESlVGZWRrbTB2UUt6ZWU0M1R2US04N28tc1ZzWC1LUQ?oc=5",
+   "d": "2026-11-09T08:00:00+00:00",
+   "f": "Avispa Midia",
+   "r": "Latam",
+   "s": "",
+   "src": "regulacion-pe",
    "c": "etica",
    "topic": "normativa"
   },
