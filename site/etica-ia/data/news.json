@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-06T13:15:33.827813+00:00",
+ "checked": "2026-12-06T13:25:14.858350+00:00",
  "changes": {
-  "checked": "2026-12-06T13:15:33.827813+00:00",
-  "baseline": "2026-12-06T03:14:53.002904+00:00",
+  "checked": "2026-12-06T13:25:14.858350+00:00",
+  "baseline": "2026-12-06T13:15:33.827813+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
-    "d": "2026-12-06T04:00:00+00:00",
-    "f": "El Confidencial",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
-    "d": "2026-12-06T12:46:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-06T13:15:33.827813+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-06T13:15:33.827813+00:00",
- "updated_lima": "06/12/2026 08:15",
+ "updated": "2026-12-06T13:25:14.858350+00:00",
+ "updated_lima": "06/12/2026 08:25",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 62
+   "count": 65
   },
   {
    "id": "uso-pe",
@@ -223,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 69
   },
   {
    "id": "normas-mundo",
@@ -1294,17 +1269,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1334,6 +1298,17 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1536,10 +1511,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Inteligencia artificial y regulación: ¿quién decide y quién responde?",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVVKdFlzVDFFdmVpWUdQR1Rqc2l3cjgydzN1SjRSd3lMNlhvMmRCblFsVG9ocmd1TGo1eVdhdWxGU0JibXVES2lPbVMzNzB2UXdBd3dsN3lWeHJ6Y3JqMGJJYTlEOTVYbDNueklkM1JYenVfbHp6dU50c1NpVmYyQkRzeGtWd2NOaExoWWR3a0JUbF8zNnhrWEVfeDJWb09Pd3lMeGhMWmFIR0hKVDlMR1VzMUxZbFdZOWctb20zMkZMbkhuLWl1TmlrbHQ2NE1zMWVwVmtKSFJWWHhTVEp1X2djcw?oc=5",
+   "t": "León XIV alerta que la inteligencia artificial sin regulación amenaza los empleos",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXJxNTFCU2JDU2ZWU1BkcUtxdzJGSVo2aXAxdE80cl8tTnl0dVctY0JCczJsSUpJSW9ZQlVrTjN1a1FnbllrbHM4SHN4ZVlYNFNjNVoxQmdNamhiR1A3VnJubF96WmVzQWhrOFY5Ym9fTk1fU0FvaGRURGZSejJpSmR2UHREZFBHOVVHa0d4eG9ZWDg1dWFEUEgtM21IUndWR2xpYWwzSUVLMnJzSzBJUGN3XzZJdw?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
-   "f": "BioBioChile",
+   "f": "Comunicación Continua",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1547,10 +1522,10 @@
    "topic": "normativa"
   },
   {
-   "t": "León XIV alerta que la inteligencia artificial sin regulación amenaza los empleos",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXJxNTFCU2JDU2ZWU1BkcUtxdzJGSVo2aXAxdE80cl8tTnl0dVctY0JCczJsSUpJSW9ZQlVrTjN1a1FnbllrbHM4SHN4ZVlYNFNjNVoxQmdNamhiR1A3VnJubF96WmVzQWhrOFY5Ym9fTk1fU0FvaGRURGZSejJpSmR2UHREZFBHOVVHa0d4eG9ZWDg1dWFEUEgtM21IUndWR2xpYWwzSUVLMnJzSzBJUGN3XzZJdw?oc=5",
+   "t": "Inteligencia artificial y regulación: ¿quién decide y quién responde?",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVVKdFlzVDFFdmVpWUdQR1Rqc2l3cjgydzN1SjRSd3lMNlhvMmRCblFsVG9ocmd1TGo1eVdhdWxGU0JibXVES2lPbVMzNzB2UXdBd3dsN3lWeHJ6Y3JqMGJJYTlEOTVYbDNueklkM1JYenVfbHp6dU50c1NpVmYyQkRzeGtWd2NOaExoWWR3a0JUbF8zNnhrWEVfeDJWb09Pd3lMeGhMWmFIR0hKVDlMR1VzMUxZbFdZOWctb20zMkZMbkhuLWl1TmlrbHQ2NE1zMWVwVmtKSFJWWHhTVEp1X2djcw?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
-   "f": "Comunicación Continua",
+   "f": "BioBioChile",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
