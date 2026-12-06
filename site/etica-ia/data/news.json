@@ -1,72 +1,73 @@
 {
- "checked": "2026-12-06T03:14:53.002904+00:00",
+ "checked": "2026-12-06T13:15:33.827813+00:00",
  "changes": {
-  "checked": "2026-12-06T03:14:53.002904+00:00",
-  "baseline": "2026-12-06T03:09:45.185226+00:00",
+  "checked": "2026-12-06T13:15:33.827813+00:00",
+  "baseline": "2026-12-06T03:14:53.002904+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-06T03:09:45.185226+00:00",
-  "baseline": "2026-12-05T21:55:07.431508+00:00",
-  "comparable": true,
-  "added_count": 2,
-  "revised_count": 2,
+  "added_count": 1,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
-    "d": "2026-11-25T21:56:00+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
+    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+    "d": "2026-12-06T04:00:00+00:00",
+    "f": "El Confidencial",
+    "r": "Mundo",
     "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    },
    {
-    "t": "El impacto de la inteligencia artificial en el primer empleo",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
-    "d": "2026-11-16T08:00:00+00:00",
-    "f": "Gestión",
+    "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
+    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+    "d": "2026-12-06T12:46:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
-    "d": "2026-12-03T01:43:01+00:00",
-    "f": "www.radionacional.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
-    "d": "2026-12-02T20:56:33+00:00",
-    "f": "Plataforma del Estado Peruano",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
+    "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-06T03:14:53.002904+00:00",
- "updated_lima": "05/12/2026 22:14",
+ "last_changes": {
+  "checked": "2026-12-06T13:15:33.827813+00:00",
+  "baseline": "2026-12-06T03:14:53.002904+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+    "d": "2026-12-06T04:00:00+00:00",
+    "f": "El Confidencial",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
+    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+    "d": "2026-12-06T12:46:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-06T13:15:33.827813+00:00",
+ "updated_lima": "06/12/2026 08:15",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -142,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -162,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "id": "cepal",
@@ -182,7 +183,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 61
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -192,7 +193,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 66
+   "count": 62
   },
   {
    "id": "uso-pe",
@@ -202,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -212,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -222,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 72
   },
   {
    "id": "normas-mundo",
@@ -232,10 +233,32 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
+   "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+   "d": "2026-12-06T12:46:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
+   "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+   "d": "2026-12-06T04:00:00+00:00",
+   "f": "El Confidencial",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeVUyU1dkQ1I3NkQwd2ZCd0d4U1FWeXR0Y2RvWFE2UnZybTB4Tk1OeXllWFhKSTN5ekxBbXBSdURpbVMxRjM1T2k0MG5ET3Y5ZkNuNFFmVVhjVmJ0bDlQa2VrMnNCcFRLMlJocktYMnA0Zm9hbDdWckxYREhOMTUtZ0VBZmpTaWFrQnNUZWY2THdrR1BJcHJaY1ZUSTR0U3F0alp5LWhhdmRWaHVPSlFGbmNOVTgwM1ZneUh3WXdnM2poUWN4YW11MlZuLTdvRFNzZnlDR3FNd0RBYjhnYzk2NWdDd1Q4ZXZiMGkweGFZWm54YWpBQ29nZ9IBkwJBVV95cUxOdDRMeEZHNVVyUVVCQ1dDN0hTNm5xZXUyN1ExMm10ZkdrTmpvd19IY2lLR3c3WEdzeUVrYXgzcmE4UjVYeG54V1ZhSG8tV0lHSmpsTzg2dkxUTTZpOHNzWWpNS2R6QWIySnFjT21DQnNGdUdWQkIzelZMV0g5eV9tLWd5UWFzVXZBaHJzSVZ1Q3NEVlFfc0ZpYTdPQnh1eG9BeTBYdzdRTXp3QzhxOHJqZ3NxMm9sZWM2RVpBbEVvUkd6WEtzY1BKNURUdHJtaHRfYWlLTVd6dzlVRXNaaWxrMXJqRTUxVTd3SkoxWDFoNmNWeEpvSkdqU3lZdlZzOElhZ0VmNWVjRXk3N2swWnRTRUxRSQ?oc=5",
@@ -279,17 +302,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
-   "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
-   "d": "2026-12-04T18:19:27+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "Dejan la regulación de IA para el 2027",
@@ -562,7 +574,7 @@
    "f": "Diario Presente",
    "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1288,6 +1300,17 @@
    "f": "Mi bolsillo",
    "r": "Latam",
    "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Libertad Digital",
+   "r": "Mundo",
+   "s": "",
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
@@ -1297,17 +1320,6 @@
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
    "f": "sdpnoticias",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1524,10 +1536,10 @@
    "topic": "normativa"
   },
   {
-   "t": "León XIV alerta que la inteligencia artificial sin regulación amenaza los empleos",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXJxNTFCU2JDU2ZWU1BkcUtxdzJGSVo2aXAxdE80cl8tTnl0dVctY0JCczJsSUpJSW9ZQlVrTjN1a1FnbllrbHM4SHN4ZVlYNFNjNVoxQmdNamhiR1A3VnJubF96WmVzQWhrOFY5Ym9fTk1fU0FvaGRURGZSejJpSmR2UHREZFBHOVVHa0d4eG9ZWDg1dWFEUEgtM21IUndWR2xpYWwzSUVLMnJzSzBJUGN3XzZJdw?oc=5",
+   "t": "Inteligencia artificial y regulación: ¿quién decide y quién responde?",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVVKdFlzVDFFdmVpWUdQR1Rqc2l3cjgydzN1SjRSd3lMNlhvMmRCblFsVG9ocmd1TGo1eVdhdWxGU0JibXVES2lPbVMzNzB2UXdBd3dsN3lWeHJ6Y3JqMGJJYTlEOTVYbDNueklkM1JYenVfbHp6dU50c1NpVmYyQkRzeGtWd2NOaExoWWR3a0JUbF8zNnhrWEVfeDJWb09Pd3lMeGhMWmFIR0hKVDlMR1VzMUxZbFdZOWctb20zMkZMbkhuLWl1TmlrbHQ2NE1zMWVwVmtKSFJWWHhTVEp1X2djcw?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
-   "f": "Comunicación Continua",
+   "f": "BioBioChile",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1535,10 +1547,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Inteligencia artificial y regulación: ¿quién decide y quién responde?",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVVKdFlzVDFFdmVpWUdQR1Rqc2l3cjgydzN1SjRSd3lMNlhvMmRCblFsVG9ocmd1TGo1eVdhdWxGU0JibXVES2lPbVMzNzB2UXdBd3dsN3lWeHJ6Y3JqMGJJYTlEOTVYbDNueklkM1JYenVfbHp6dU50c1NpVmYyQkRzeGtWd2NOaExoWWR3a0JUbF8zNnhrWEVfeDJWb09Pd3lMeGhMWmFIR0hKVDlMR1VzMUxZbFdZOWctb20zMkZMbkhuLWl1TmlrbHQ2NE1zMWVwVmtKSFJWWHhTVEp1X2djcw?oc=5",
+   "t": "León XIV alerta que la inteligencia artificial sin regulación amenaza los empleos",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXJxNTFCU2JDU2ZWU1BkcUtxdzJGSVo2aXAxdE80cl8tTnl0dVctY0JCczJsSUpJSW9ZQlVrTjN1a1FnbllrbHM4SHN4ZVlYNFNjNVoxQmdNamhiR1A3VnJubF96WmVzQWhrOFY5Ym9fTk1fU0FvaGRURGZSejJpSmR2UHREZFBHOVVHa0d4eG9ZWDg1dWFEUEgtM21IUndWR2xpYWwzSUVLMnJzSzBJUGN3XzZJdw?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
-   "f": "BioBioChile",
+   "f": "Comunicación Continua",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1588,17 +1600,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "MUNICIPALIDAD DE JESÚS MARÍA CAPACITA A SUS FUNCIONARIOS EN EL USO DE INTELIGENCIA ARTIFICIAL",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2NMVmN4S1RxWnlHN0dDcDhCYV9QZnVscnBMZDh3X2pqV2VZZVhuaW5WV1dTUFBNMHUzMnppX01PS3pYRF9UcmNIZ2puVk1iMEwtU0Nlb1Brc3l4NEdLblBHejNkM2k5SWNaRllxbEltN0JmQXJ5c2Q4MWR3bjJqNENZNmlJdVY1SmNUNnM2NFJ0cGQ1REx0MzJYRWxnMVFMRGF3ZUROS3lzNEN2TFRsT0Fkb1o3LXJmSWJCRGxFRnoyZ2hzRFdV?oc=5",
-   "d": "2026-11-06T08:00:00+00:00",
-   "f": "Municipalidad Jesús María",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
