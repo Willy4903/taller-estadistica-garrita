@@ -1,49 +1,41 @@
 {
- "checked": "2026-12-05T21:55:07.431508+00:00",
+ "checked": "2026-12-06T03:09:45.185226+00:00",
  "changes": {
-  "checked": "2026-12-05T21:55:07.431508+00:00",
-  "baseline": "2026-12-05T21:50:48.892204+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-05T21:50:48.892204+00:00",
-  "baseline": "2026-12-05T13:18:23.792235+00:00",
+  "checked": "2026-12-06T03:09:45.185226+00:00",
+  "baseline": "2026-12-05T21:55:07.431508+00:00",
   "comparable": true,
   "added_count": 2,
-  "revised_count": 3,
+  "revised_count": 2,
   "items": [
    {
-    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
-    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeVUyU1dkQ1I3NkQwd2ZCd0d4U1FWeXR0Y2RvWFE2UnZybTB4Tk1OeXllWFhKSTN5ekxBbXBSdURpbVMxRjM1T2k0MG5ET3Y5ZkNuNFFmVVhjVmJ0bDlQa2VrMnNCcFRLMlJocktYMnA0Zm9hbDdWckxYREhOMTUtZ0VBZmpTaWFrQnNUZWY2THdrR1BJcHJaY1ZUSTR0U3F0alp5LWhhdmRWaHVPSlFGbmNOVTgwM1ZneUh3WXdnM2poUWN4YW11MlZuLTdvRFNzZnlDR3FNd0RBYjhnYzk2NWdDd1Q4ZXZiMGkweGFZWm54YWpBQ29nZ9IBkwJBVV95cUxOdDRMeEZHNVVyUVVCQ1dDN0hTNm5xZXUyN1ExMm10ZkdrTmpvd19IY2lLR3c3WEdzeUVrYXgzcmE4UjVYeG54V1ZhSG8tV0lHSmpsTzg2dkxUTTZpOHNzWWpNS2R6QWIySnFjT21DQnNGdUdWQkIzelZMV0g5eV9tLWd5UWFzVXZBaHJzSVZ1Q3NEVlFfc0ZpYTdPQnh1eG9BeTBYdzdRTXp3QzhxOHJqZ3NxMm9sZWM2RVpBbEVvUkd6WEtzY1BKNURUdHJtaHRfYWlLTVd6dzlVRXNaaWxrMXJqRTUxVTd3SkoxWDFoNmNWeEpvSkdqU3lZdlZzOElhZ0VmNWVjRXk3N2swWnRTRUxRSQ?oc=5",
-    "d": "2026-12-05T12:56:00+00:00",
-    "f": "Infobae",
+    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
+    "d": "2026-11-25T21:56:00+00:00",
+    "f": "tvperu.gob.pe",
     "r": "Perú",
     "s": "",
-    "src": "infobae",
+    "src": "gobpe",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    },
    {
-    "t": "Perú destaca a nivel mundial por legislación sobre IA responsable",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE10dUZVNUMtVnRiLWgyNWp6MTQzZmR2V3VkZzE1UWtyM1NBeDBRcFo0R0xKTllvU1QzUGRnV2ttZDN3VkpJMDVMZm9DS0dkV2EzTW9ZRVZybTZrdS1FTE8zQlg0N29GYkFrVWl3TDN3NlpmYlY2aVlnUXJmbUZyb0UtTHRULXNTNjZPTEZORnBldjI2NERVMWdDclQ2dmEzVWV0T1JQRTg3Ykd0UVE?oc=5",
-    "d": "2026-11-11T16:30:42+00:00",
-    "f": "tvperu.gob.pe",
+    "t": "El impacto de la inteligencia artificial en el primer empleo",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
+    "d": "2026-11-16T08:00:00+00:00",
+    "f": "Gestión",
     "r": "Perú",
     "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    },
    {
-    "t": "ITP capacita a empresarios de Gamarra en inteligencia artificial para potenciar la industria textil",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN3NxclpocVowYUhWWDFTWjhndXFsYjI2RXBtSGp1VTViWGpDeTdyRjdSbDd0NHM5Z21CVm5zQVpGUlozT0tybHFFa1Z2QWh0UDNpbHNfOEYzRGVLQ3plLVRobmJ4Qld2blYzal9OQU5vbzhjdmlXWHEyZ2p3YVVUTU9GTm1kYlhPa0d0QnVtWE1QLUQtSFZIX0ZWWTFPRXZ2ay1CWmlBLUN3N0xTV2wtNGJJaTEteE4yeGZES3l5ZG1hT1BYT2ZxUmo0Ylc4Xzg0aHJSYXNYckNWQmxzUTQwcWU3Q09aR1JJNHgtcw?oc=5",
-    "d": "2026-12-03T16:42:55+00:00",
-    "f": "Plataforma del Estado Peruano",
+    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
+    "d": "2026-12-03T01:43:01+00:00",
+    "f": "www.radionacional.gob.pe",
     "r": "Perú",
     "s": "",
     "src": "gobpe",
@@ -52,21 +44,9 @@
     "change": "revised"
    },
    {
-    "t": "Inteligencia artificial para fraudes digitales",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaW5zMW93QUJoT3ZFMXZaX2xoWmlsbVJIT1lrRFBkdFkyUUhLZWtRU0pmYzh4YVBUblF6Vm5JTS1sNGxxMzJzNTd2UV9ITVV5MG9IQ1Mxem5nU3pkeWtPOTN5dG5ySkxEUmRWNnJyQnJRS3laaDBTVU1PVEx1N2FaN1M0aDZyVEF3Qnc?oc=5",
-    "d": "2026-12-02T18:47:00+00:00",
-    "f": "El Peruano",
-    "r": "Perú",
-    "s": "",
-    "src": "elperuano",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "JANET TELLO GILARDI DESTACA LOGROS DE CORTE DE LIMA NORTE ENTRE ELLOS USO DE INTELIGENCIA ARTIFICIAL EN NOTIFICACIONES",
-    "u": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdVpCdlJLcThhSG5RYWEtZEFRRXdUQTFPaXhUSEVCNENtQUFMNGprM0UzWXJ5WTBwSW9hSWJlUDZVd001YklRSVBjaFhnT0lVb0MzVnZjbV9NT0RyR3N0TDFSeFZoTkU4d1hRdjNGb0NjVHNwSlh3NlJlSHJYaDktWmROak9TejAtVVZ2ZnNyT1laNWFJb2ROeG95VkJIY2JHVnAtZmpHYVVLeDZLR0NOaXQwbTZxdm54dVBrMkhRNUFnNmotVXYyekl0c3JPbU4zbk9aeFkxekIxRlVnRUdFV3I1N1lFNUt0UUxPLXN0a0UyeUFITVdQdWtqbnkybzVHdVlKVTd5UXM2YUI3cERwR3FsQXRJSHgyV25yYzk4YnQ4dklrWC1hMXFYMzV1NTA1YnBEX1JVOXB1OWpPNk5EcHpBdzlKSHoxSkdLX1dWTkF4b1NBUnc?oc=5",
-    "d": "2026-12-02T15:50:24+00:00",
+    "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
+    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
+    "d": "2026-12-02T20:56:33+00:00",
     "f": "Plataforma del Estado Peruano",
     "r": "Perú",
     "s": "",
@@ -77,8 +57,65 @@
    }
   ]
  },
- "updated": "2026-12-05T21:55:07.431508+00:00",
- "updated_lima": "05/12/2026 16:55",
+ "last_changes": {
+  "checked": "2026-12-06T03:09:45.185226+00:00",
+  "baseline": "2026-12-05T21:55:07.431508+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 2,
+  "items": [
+   {
+    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
+    "d": "2026-11-25T21:56:00+00:00",
+    "f": "tvperu.gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "El impacto de la inteligencia artificial en el primer empleo",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
+    "d": "2026-11-16T08:00:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
+    "d": "2026-12-03T01:43:01+00:00",
+    "f": "www.radionacional.gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
+    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
+    "d": "2026-12-02T20:56:33+00:00",
+    "f": "Plataforma del Estado Peruano",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-06T03:09:45.185226+00:00",
+ "updated_lima": "05/12/2026 22:09",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -124,7 +161,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 4
   },
   {
    "id": "elcomercio",
@@ -154,7 +191,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -164,7 +201,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 16
   },
   {
    "id": "infobae",
@@ -174,7 +211,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "cepal",
@@ -184,7 +221,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "unesco",
@@ -204,7 +241,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 67
+   "count": 66
   },
   {
    "id": "uso-pe",
@@ -214,7 +251,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   {
    "id": "privacidad-pe",
@@ -244,7 +281,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 88
   }
  ],
  "items": [
@@ -574,7 +611,7 @@
    "f": "Diario Presente",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -700,6 +737,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
+   "d": "2026-12-03T01:43:01+00:00",
+   "f": "www.radionacional.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Instagram limitará difusión de contenido creado con IA que no esté etiquetado",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0hFZmltZmtaYTRKT2xFcmxlaUlxeWFUdW9YVjNCeHhoUWZ5Vi1pUFI5a0VzbllvdWVaLTMzbm9BbDJoT2wyTkVCSEh1NzhGNzd0aE54VXNJRGZRN3FIVjFmdWFNbG1Kblo4TGpLRjJTSGlVMHR1T1F1YXI3eUlZSVpnckVtRUpsNjBuNHdtSGwtUm9mQl9PWVZNZ3B0a1J5WE91WWVzYm5JeS02V21RUnhWTzlYODQ?oc=5",
    "d": "2026-12-03T01:30:00+00:00",
@@ -780,7 +828,7 @@
    "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
    "d": "2026-12-02T20:56:33+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
+   "f": "Plataforma del Estado Peruano",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
@@ -797,17 +845,6 @@
    "src": "regulacion-pe",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
-   "d": "2026-12-02T20:15:00+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "IA peruana busca anticipar dengue con cuatro semanas",
@@ -1157,7 +1194,7 @@
    "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
-   "src": "uso-pe",
+   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   },
@@ -1182,6 +1219,17 @@
    "src": "cepal",
    "c": "etica",
    "topic": "gobernanza"
+  },
+  {
+   "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
+   "d": "2026-11-25T21:56:00+00:00",
+   "f": "tvperu.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Regulación de la inteligencia artificial: ONU advierte",
@@ -1289,7 +1337,7 @@
    "f": "Mi bolsillo",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1369,6 +1417,17 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "El impacto de la inteligencia artificial en el primer empleo",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
+   "d": "2026-11-16T08:00:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Perú es tercero en Latinoamérica en uso y aprendizaje de IA",
