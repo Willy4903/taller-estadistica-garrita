@@ -1,48 +1,145 @@
 {
- "checked": "2026-12-06T13:25:14.858350+00:00",
+ "checked": "2026-12-06T21:46:24.025049+00:00",
  "changes": {
-  "checked": "2026-12-06T13:25:14.858350+00:00",
-  "baseline": "2026-12-06T13:15:33.827813+00:00",
+  "checked": "2026-12-06T21:46:24.025049+00:00",
+  "baseline": "2026-12-06T13:25:14.858350+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-06T13:15:33.827813+00:00",
-  "baseline": "2026-12-06T03:14:53.002904+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
+  "added_count": 3,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
-    "d": "2026-12-06T04:00:00+00:00",
-    "f": "El Confidencial",
-    "r": "Mundo",
+    "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjY4SkNnaVY4X0ZTYzNOSmF6ekNPLUhpUE9JSjZPMnl5NDZGS1hJQzJWeFFZNWlKdEJhVjc3bkhhcy1Bb2cweVc1c0Y2dXBiMnVtcm01ZmhwUXBDYTFnaGY2ZjZkc25JTXR1X09ibEluWEs5NU11NXEzZ2ZFNlF6dVNSZUxoMVIwdjFqNjZnOHhOSkJvY1VwTVJDM2RXazlhYXFEd1pKbGltYXRGZjRDWTBIc0d3TjBQakpZQXFhaVo5RHRERlJ0YjM3QWQ0TlU0ZnlpUTdWQVEtWVRoWXBMcnRR?oc=5",
+    "d": "2026-12-06T19:36:00+00:00",
+    "f": "El Peruano",
+    "r": "Perú",
     "s": "",
-    "src": "normas-mundo",
+    "src": "elperuano",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "México prepara regulación de inteligencia artificial para 2027; empresas y escuelas podrían enfrentar nuevas reglas",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDhLUXplYWR0WGtnNG91Q1VpRXlTUURSNDhlcHA0ZkdXU2tYcVNrOGNZZzRicERDWF8wcUkwVnlKYzB5NmRRTWs5RzZxS2toTUpreENxTlh0dUVEX196WWRjRHZwUUhjX3k0YlhCSGwwYnRYS0JXZ3ZfeU84QjVueldIbm5tanFtVWwxaVNTZ0s2b3lOQnY2VEptSVlYRmtQZkc1MFFQTWdMdkZMSjlGcHVSN3g3TGhhNWJwdXVtSUNXS0pyYXZHU2dYSXFTdW44azJpTE5LbHlqeUpDRlFJbmdGN2pLc1Zj?oc=5",
+    "d": "2026-12-06T15:19:36+00:00",
+    "f": "Potosinoticias.com",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
    },
    {
-    "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
-    "d": "2026-12-06T12:46:00+00:00",
+    "t": "Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica para analizar el futuro de América Latina",
+    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTm9CM0xWVnUybEtjeVdCOHNoVGZpYVdOY1JScGhyNDdCVDdWM3p0RWZBUlplXzJ1Q2NoS2tzNFU3eXhlR1NZUWRWRnQ0ZlVYSzVOWGZ0OE5nX3JVeTRDNTN6MWFLMlNYbFhpV2VCYnJBY2ppQ2x0b19hTGJBd2o2cUJ4a1FMRjkxbWdZdEVCMVBlV0tRZDdMYTAzQVg3Mm53dS1zMDVQRktZSzBxNjVaekZMMEtGWkt6NHFNY0pjY0VRNnh1cGlHYzkzRXl5Mmt6TlBJcW9uWjM5MUQ1b2ZxRzFCNEVfaW45UjlCTUtTeEhzc2NOemJua2VFUE1pcENoM1FlQ0tn0gGgAkFVX3lxTE9QNVJQV0J1MUh1aFpwa3RVRkJyYUh3ZmVuck9NUzJfZjZqVzQ0NHY1bzhOdUZad2xWWUhDMzVNcWctT21xbjVzcGN0dnFhQXI1elk2Y1hFTjhCZTVQRWVGNVZZaXN3elJpSFlNN1dlbkRod3JjY3JENmhvOEtzdlJCTzNhZTFISkhhbXdtMGg5SGFtTlB3OVJsUEsxYXFsTFhHRUtOQ0twUXFKS3pQMU5ORUNhR25LRUxMYUR1a1JwTHdTdGo2TUl0OU5CZHZWenBjN09TOXFqN0ZjZ2tzUjhKNEVLaHE3ZnllbW9jMS1ta1h0RHhITk5EeHctNHpCWjJhWlh5R2c4YVpEN21qN2xhLTBoZkRJUGZ4NmpiZGlTTA?oc=5",
+    "d": "2026-12-05T04:01:00+00:00",
+    "f": "Infobae",
+    "r": "Latam",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "El impacto de la IA en nuestro bienestar no depende del tiempo de uso, sino de cómo la utilizamos",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/la-forma-en-que-las-personas-usan-la-ia-y-no-el-tiempo-que-le-dedican-imfluye-mas-en-el-bienestar-segun-anthropic-noticia/",
+    "d": "2026-12-06T17:11:00+00:00",
     "f": "El Comercio",
     "r": "Perú",
-    "s": "Los ciberdelincuentes utilizan mensajes aparentemente inofensivos para ganarse la confianza de trabajadores antes de solicitar información, suplantar a directivos o inducir transferencias.",
+    "s": "Una investigación con más de 2.000 usuarios de IA explora la relación entre sus hábitos de uso, la percepción de sus habilidades y el bienestar personal.",
     "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Edición 16 de la Revista Peruana de Derecho Constitucional analiza la bioética, inteligencia artificial y Constitución",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdUE4YTdBSmVvSXRrY3Ayc1ZkazhzeWtxT281cGlQaW00elpUWTYtbFlxdUpWQ0pROUxBNlBsMElvNHBmSS02R3pxS1dJZUo4ZVJuMmFYNWlYSEg4VHNIOGprTzlOb1VYZXhNdU8tLXVmTG1HNVR0SFc2WHdyV09XZFlUNUdmcmFRSThIM29KYVpwUkNtc1BHd2tCRHdNU1drVDBxMHpDSklkVG93dEl5ZnpTbDdRMlhlNnYxbW4tcE9DU1JvZFB0RmM3dE4wTGE2dVF4eHZwclFNMmRCNzhBc2JjTWNETER6UXFnTTllY0RNR3pnNmtqZHpkWlc?oc=5",
+    "d": "2026-12-04T22:16:04+00:00",
+    "f": "Plataforma del Estado Peruano",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
     "c": "etica",
-    "topic": "seguridad",
+    "topic": "etica",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-06T13:25:14.858350+00:00",
- "updated_lima": "06/12/2026 08:25",
+ "last_changes": {
+  "checked": "2026-12-06T21:46:24.025049+00:00",
+  "baseline": "2026-12-06T13:25:14.858350+00:00",
+  "comparable": true,
+  "added_count": 3,
+  "revised_count": 2,
+  "items": [
+   {
+    "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjY4SkNnaVY4X0ZTYzNOSmF6ekNPLUhpUE9JSjZPMnl5NDZGS1hJQzJWeFFZNWlKdEJhVjc3bkhhcy1Bb2cweVc1c0Y2dXBiMnVtcm01ZmhwUXBDYTFnaGY2ZjZkc25JTXR1X09ibEluWEs5NU11NXEzZ2ZFNlF6dVNSZUxoMVIwdjFqNjZnOHhOSkJvY1VwTVJDM2RXazlhYXFEd1pKbGltYXRGZjRDWTBIc0d3TjBQakpZQXFhaVo5RHRERlJ0YjM3QWQ0TlU0ZnlpUTdWQVEtWVRoWXBMcnRR?oc=5",
+    "d": "2026-12-06T19:36:00+00:00",
+    "f": "El Peruano",
+    "r": "Perú",
+    "s": "",
+    "src": "elperuano",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "México prepara regulación de inteligencia artificial para 2027; empresas y escuelas podrían enfrentar nuevas reglas",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDhLUXplYWR0WGtnNG91Q1VpRXlTUURSNDhlcHA0ZkdXU2tYcVNrOGNZZzRicERDWF8wcUkwVnlKYzB5NmRRTWs5RzZxS2toTUpreENxTlh0dUVEX196WWRjRHZwUUhjX3k0YlhCSGwwYnRYS0JXZ3ZfeU84QjVueldIbm5tanFtVWwxaVNTZ0s2b3lOQnY2VEptSVlYRmtQZkc1MFFQTWdMdkZMSjlGcHVSN3g3TGhhNWJwdXVtSUNXS0pyYXZHU2dYSXFTdW44azJpTE5LbHlqeUpDRlFJbmdGN2pLc1Zj?oc=5",
+    "d": "2026-12-06T15:19:36+00:00",
+    "f": "Potosinoticias.com",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica para analizar el futuro de América Latina",
+    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTm9CM0xWVnUybEtjeVdCOHNoVGZpYVdOY1JScGhyNDdCVDdWM3p0RWZBUlplXzJ1Q2NoS2tzNFU3eXhlR1NZUWRWRnQ0ZlVYSzVOWGZ0OE5nX3JVeTRDNTN6MWFLMlNYbFhpV2VCYnJBY2ppQ2x0b19hTGJBd2o2cUJ4a1FMRjkxbWdZdEVCMVBlV0tRZDdMYTAzQVg3Mm53dS1zMDVQRktZSzBxNjVaekZMMEtGWkt6NHFNY0pjY0VRNnh1cGlHYzkzRXl5Mmt6TlBJcW9uWjM5MUQ1b2ZxRzFCNEVfaW45UjlCTUtTeEhzc2NOemJua2VFUE1pcENoM1FlQ0tn0gGgAkFVX3lxTE9QNVJQV0J1MUh1aFpwa3RVRkJyYUh3ZmVuck9NUzJfZjZqVzQ0NHY1bzhOdUZad2xWWUhDMzVNcWctT21xbjVzcGN0dnFhQXI1elk2Y1hFTjhCZTVQRWVGNVZZaXN3elJpSFlNN1dlbkRod3JjY3JENmhvOEtzdlJCTzNhZTFISkhhbXdtMGg5SGFtTlB3OVJsUEsxYXFsTFhHRUtOQ0twUXFKS3pQMU5ORUNhR25LRUxMYUR1a1JwTHdTdGo2TUl0OU5CZHZWenBjN09TOXFqN0ZjZ2tzUjhKNEVLaHE3ZnllbW9jMS1ta1h0RHhITk5EeHctNHpCWjJhWlh5R2c4YVpEN21qN2xhLTBoZkRJUGZ4NmpiZGlTTA?oc=5",
+    "d": "2026-12-05T04:01:00+00:00",
+    "f": "Infobae",
+    "r": "Latam",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "El impacto de la IA en nuestro bienestar no depende del tiempo de uso, sino de cómo la utilizamos",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/la-forma-en-que-las-personas-usan-la-ia-y-no-el-tiempo-que-le-dedican-imfluye-mas-en-el-bienestar-segun-anthropic-noticia/",
+    "d": "2026-12-06T17:11:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Una investigación con más de 2.000 usuarios de IA explora la relación entre sus hábitos de uso, la percepción de sus habilidades y el bienestar personal.",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Edición 16 de la Revista Peruana de Derecho Constitucional analiza la bioética, inteligencia artificial y Constitución",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdUE4YTdBSmVvSXRrY3Ayc1ZkazhzeWtxT281cGlQaW00elpUWTYtbFlxdUpWQ0pROUxBNlBsMElvNHBmSS02R3pxS1dJZUo4ZVJuMmFYNWlYSEg4VHNIOGprTzlOb1VYZXhNdU8tLXVmTG1HNVR0SFc2WHdyV09XZFlUNUdmcmFRSThIM29KYVpwUkNtc1BHd2tCRHdNU1drVDBxMHpDSklkVG93dEl5ZnpTbDdRMlhlNnYxbW4tcE9DU1JvZFB0RmM3dE4wTGE2dVF4eHZwclFNMmRCNzhBc2JjTWNETER6UXFnTTllY0RNR3pnNmtqZHpkWlc?oc=5",
+    "d": "2026-12-04T22:16:04+00:00",
+    "f": "Plataforma del Estado Peruano",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "etica",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-06T21:46:24.025049+00:00",
+ "updated_lima": "06/12/2026 16:46",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,7 +185,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -98,7 +195,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "andina",
@@ -118,7 +215,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -128,7 +225,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "infobae",
@@ -138,7 +235,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 2
   },
   {
    "id": "cepal",
@@ -157,8 +254,9 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 62
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "regulacion-pe",
@@ -168,7 +266,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 65
+   "count": 63
   },
   {
    "id": "uso-pe",
@@ -178,7 +276,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -198,7 +296,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 67
   },
   {
    "id": "normas-mundo",
@@ -207,11 +305,45 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 92
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjY4SkNnaVY4X0ZTYzNOSmF6ekNPLUhpUE9JSjZPMnl5NDZGS1hJQzJWeFFZNWlKdEJhVjc3bkhhcy1Bb2cweVc1c0Y2dXBiMnVtcm01ZmhwUXBDYTFnaGY2ZjZkc25JTXR1X09ibEluWEs5NU11NXEzZ2ZFNlF6dVNSZUxoMVIwdjFqNjZnOHhOSkJvY1VwTVJDM2RXazlhYXFEd1pKbGltYXRGZjRDWTBIc0d3TjBQakpZQXFhaVo5RHRERlJ0YjM3QWQ0TlU0ZnlpUTdWQVEtWVRoWXBMcnRR?oc=5",
+   "d": "2026-12-06T19:36:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "etica",
+   "topic": "etica"
+  },
+  {
+   "t": "El impacto de la IA en nuestro bienestar no depende del tiempo de uso, sino de cómo la utilizamos",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/la-forma-en-que-las-personas-usan-la-ia-y-no-el-tiempo-que-le-dedican-imfluye-mas-en-el-bienestar-segun-anthropic-noticia/",
+   "d": "2026-12-06T17:11:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Una investigación con más de 2.000 usuarios de IA explora la relación entre sus hábitos de uso, la percepción de sus habilidades y el bienestar personal.",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "México prepara regulación de inteligencia artificial para 2027; empresas y escuelas podrían enfrentar nuevas reglas",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDhLUXplYWR0WGtnNG91Q1VpRXlTUURSNDhlcHA0ZkdXU2tYcVNrOGNZZzRicERDWF8wcUkwVnlKYzB5NmRRTWs5RzZxS2toTUpreENxTlh0dUVEX196WWRjRHZwUUhjX3k0YlhCSGwwYnRYS0JXZ3ZfeU84QjVueldIbm5tanFtVWwxaVNTZ0s2b3lOQnY2VEptSVlYRmtQZkc1MFFQTWdMdkZMSjlGcHVSN3g3TGhhNWJwdXVtSUNXS0pyYXZHU2dYSXFTdW44azJpTE5LbHlqeUpDRlFJbmdGN2pLc1Zj?oc=5",
+   "d": "2026-12-06T15:19:36+00:00",
+   "f": "Potosinoticias.com",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
@@ -246,10 +378,21 @@
    "topic": "uso"
   },
   {
+   "t": "Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica para analizar el futuro de América Latina",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTm9CM0xWVnUybEtjeVdCOHNoVGZpYVdOY1JScGhyNDdCVDdWM3p0RWZBUlplXzJ1Q2NoS2tzNFU3eXhlR1NZUWRWRnQ0ZlVYSzVOWGZ0OE5nX3JVeTRDNTN6MWFLMlNYbFhpV2VCYnJBY2ppQ2x0b19hTGJBd2o2cUJ4a1FMRjkxbWdZdEVCMVBlV0tRZDdMYTAzQVg3Mm53dS1zMDVQRktZSzBxNjVaekZMMEtGWkt6NHFNY0pjY0VRNnh1cGlHYzkzRXl5Mmt6TlBJcW9uWjM5MUQ1b2ZxRzFCNEVfaW45UjlCTUtTeEhzc2NOemJua2VFUE1pcENoM1FlQ0tn0gGgAkFVX3lxTE9QNVJQV0J1MUh1aFpwa3RVRkJyYUh3ZmVuck9NUzJfZjZqVzQ0NHY1bzhOdUZad2xWWUhDMzVNcWctT21xbjVzcGN0dnFhQXI1elk2Y1hFTjhCZTVQRWVGNVZZaXN3elJpSFlNN1dlbkRod3JjY3JENmhvOEtzdlJCTzNhZTFISkhhbXdtMGg5SGFtTlB3OVJsUEsxYXFsTFhHRUtOQ0twUXFKS3pQMU5ORUNhR25LRUxMYUR1a1JwTHdTdGo2TUl0OU5CZHZWenBjN09TOXFqN0ZjZ2tzUjhKNEVLaHE3ZnllbW9jMS1ta1h0RHhITk5EeHctNHpCWjJhWlh5R2c4YVpEN21qN2xhLTBoZkRJUGZ4NmpiZGlTTA?oc=5",
+   "d": "2026-12-05T04:01:00+00:00",
+   "f": "Infobae",
+   "r": "Latam",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Edición 16 de la Revista Peruana de Derecho Constitucional analiza la bioética, inteligencia artificial y Constitución",
    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdUE4YTdBSmVvSXRrY3Ayc1ZkazhzeWtxT281cGlQaW00elpUWTYtbFlxdUpWQ0pROUxBNlBsMElvNHBmSS02R3pxS1dJZUo4ZVJuMmFYNWlYSEg4VHNIOGprTzlOb1VYZXhNdU8tLXVmTG1HNVR0SFc2WHdyV09XZFlUNUdmcmFRSThIM29KYVpwUkNtc1BHd2tCRHdNU1drVDBxMHpDSklkVG93dEl5ZnpTbDdRMlhlNnYxbW4tcE9DU1JvZFB0RmM3dE4wTGE2dVF4eHZwclFNMmRCNzhBc2JjTWNETER6UXFnTTllY0RNR3pnNmtqZHpkWlc?oc=5",
    "d": "2026-12-04T22:16:04+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
+   "f": "Plataforma del Estado Peruano",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
@@ -299,17 +442,6 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "El impacto de la IA en nuestro bienestar no depende del tiempo de uso, sino de cómo la utilizamos",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/la-forma-en-que-las-personas-usan-la-ia-y-no-el-tiempo-que-le-dedican-imfluye-mas-en-el-bienestar-segun-anthropic-noticia/",
-   "d": "2026-12-04T16:08:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Una investigación con más de 2.000 usuarios de IA explora la relación entre sus hábitos de uso, la percepción de sus habilidades y el bienestar personal.",
-   "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?",
@@ -1247,17 +1379,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "infobae",
-   "c": "etica",
-   "topic": "privacidad"
-  },
-  {
    "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
    "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1267,6 +1388,17 @@
    "src": "regulacion-pe",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "etica",
+   "topic": "privacidad"
   },
   {
    "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
