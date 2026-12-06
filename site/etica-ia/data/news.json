@@ -1,61 +1,12 @@
 {
- "checked": "2026-12-06T03:09:45.185226+00:00",
+ "checked": "2026-12-06T03:14:53.002904+00:00",
  "changes": {
-  "checked": "2026-12-06T03:09:45.185226+00:00",
-  "baseline": "2026-12-05T21:55:07.431508+00:00",
+  "checked": "2026-12-06T03:14:53.002904+00:00",
+  "baseline": "2026-12-06T03:09:45.185226+00:00",
   "comparable": true,
-  "added_count": 2,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
-    "d": "2026-11-25T21:56:00+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "El impacto de la inteligencia artificial en el primer empleo",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
-    "d": "2026-11-16T08:00:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
-    "d": "2026-12-03T01:43:01+00:00",
-    "f": "www.radionacional.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
-    "d": "2026-12-02T20:56:33+00:00",
-    "f": "Plataforma del Estado Peruano",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-06T03:09:45.185226+00:00",
@@ -114,8 +65,8 @@
    }
   ]
  },
- "updated": "2026-12-06T03:09:45.185226+00:00",
- "updated_lima": "05/12/2026 22:09",
+ "updated": "2026-12-06T03:14:53.002904+00:00",
+ "updated_lima": "05/12/2026 22:14",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -201,7 +152,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 19
   },
   {
    "id": "infobae",
@@ -271,7 +222,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "id": "normas-mundo",
@@ -281,7 +232,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 88
+   "count": 91
   }
  ],
  "items": [
@@ -1194,7 +1145,7 @@
    "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
-   "src": "gobpe",
+   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   },
