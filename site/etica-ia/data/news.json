@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-07T15:02:26.959828+00:00",
+ "checked": "2026-12-07T15:13:13.693265+00:00",
  "changes": {
-  "checked": "2026-12-07T15:02:26.959828+00:00",
-  "baseline": "2026-12-07T03:27:54.229318+00:00",
+  "checked": "2026-12-07T15:13:13.693265+00:00",
+  "baseline": "2026-12-07T15:02:26.959828+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Inteligencia artificial y videovigilancia: el reto de innovar dentro de los límites de la regulación europea",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSS1tOU9NaWY4bC01cHlhaC1aeGJWbkY0S3FlNlBwY2czdV9TRTA5eGFXQmJvbUNQeWhVQnlDZzlMYW9tY2pEZGNXVUFvRXJ2OXVzc0MyMHVGbEJKeXczQXp2c3ZOc2ZHNXFiY1J6Y0M5YUVrd2FvcXdnbENpcUNzbWE3OS11RjhUU0VTVnI2Rm5RWTBTT3hlbTN3d2c0ZUpYbDJleXB2TFdKUlFwQnc?oc=5",
-    "d": "2026-12-07T05:00:00+00:00",
-    "f": "Territorio Fintech",
-    "r": "Europa",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-07T15:02:26.959828+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-07T15:02:26.959828+00:00",
- "updated_lima": "07/12/2026 10:02",
+ "updated": "2026-12-07T15:13:13.693265+00:00",
+ "updated_lima": "07/12/2026 10:13",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "id": "elcomercio",
@@ -109,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "elperuano",
@@ -158,9 +145,8 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -179,8 +165,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 42
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "privacidad-pe",
@@ -200,7 +187,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 71
   },
   {
    "id": "normas-mundo",
@@ -1546,6 +1533,17 @@
    "topic": "uso"
   },
   {
+   "t": "IA para conseguir empleo: jóvenes peruanos crean tres propuestas tecnológicas",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeDFhX0F5Q2xFX1VxZzlNcjNkY0d0VGUxODlxSWtCYzFWcGVNSjl2aEJqckpndG54cUx0SlBuSFFsa0V2V0p3OFlRaTJibWdEbU5DQVVtN0dyanF0aEdxTkNjeWRxLWt3TlVSQWdodENqRWdWci1NTFBaamJvZ2FmWGRXbHdLMUI0dml1UW9UTFo4WWhyTHFDR1JHR3hmbnhIZUJaWjI4RzFBeGVuRXVjbHZBX3FRZW9KQTVMcjN6b04tTnpZWjYwUHJYMTAtZm4xMDJPNzFBYTBkQm9UYjRKMlM1d09HRjltR2ZuNXlLOTdMazVVX1FMUQ?oc=5",
+   "d": "2026-11-09T08:00:00+00:00",
+   "f": "La República",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "El papa León XIV advirtió que la inteligencia artificial sin regulación pone en riesgo puestos de trabajo",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVZKWDNienR1VEFHVUlyWnV4XzVjZHlJdU5SaWIwZmVtSFdYN1czTkpadFplVFB2Rk1NSk1CN0o0Ykl2Q3c0OHhEenJWZl95clRiVW96ZGt6VmdOWUc1WjdaVjZpZDFtN244TnpaTHBuWGdoamh2Q1FhZXYtQlFOdlhRYUltTU9iTXhMUkVlX1V5a19UeFQ2WERTblZ4SFV0Y1UxRllvZzlORE1wR28zeDl3WTVPd3hqbHpIeTdZVnV3VXB5ckFETkttMjZVT2VfRHRvU2h30gHWAUFVX3lxTE0tVkpYM2J6dHVUQUdVSXJadXhfNWNkeUl1TlJpYjBmZW1IV1g3VzNOSlp0WmVUUHZGTU1KTUI3SjRiSXZDdzQ4eER6clZmX3lyVGJVb3pka3pWZ05ZRzVaN1pWNmlkMW03bjhOelpMcG5YZ2hqaHZDUWFldi1CUU52WFFhSW1NT2JNeExSRWVfVXlrX1R4VDZYRFNuVnhIVXRjVTFGWW9nOU5ETXBHbzN4OXdZNU93eGpsekh5N1lWdXdVcHlyQUROS20yNlVPZV9EdG9TaHc?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
@@ -1577,17 +1575,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "IA para conseguir empleo: jóvenes peruanos crean tres propuestas tecnológicas",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeDFhX0F5Q2xFX1VxZzlNcjNkY0d0VGUxODlxSWtCYzFWcGVNSjl2aEJqckpndG54cUx0SlBuSFFsa0V2V0p3OFlRaTJibWdEbU5DQVVtN0dyanF0aEdxTkNjeWRxLWt3TlVSQWdodENqRWdWci1NTFBaamJvZ2FmWGRXbHdLMUI0dml1UW9UTFo4WWhyTHFDR1JHR3hmbnhIZUJaWjI4RzFBeGVuRXVjbHZBX3FRZW9KQTVMcjN6b04tTnpZWjYwUHJYMTAtZm4xMDJPNzFBYTBkQm9UYjRKMlM1d09HRjltR2ZuNXlLOTdMazVVX1FMUQ?oc=5",
-   "d": "2026-11-09T08:00:00+00:00",
-   "f": "La República",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Estancada una regulación profunda de la IA en Latinoamérica",
