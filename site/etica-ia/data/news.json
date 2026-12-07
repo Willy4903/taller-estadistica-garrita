@@ -1,23 +1,39 @@
 {
- "checked": "2026-12-06T21:51:11.588073+00:00",
+ "checked": "2026-12-07T03:19:34.482573+00:00",
  "changes": {
-  "checked": "2026-12-06T21:51:11.588073+00:00",
-  "baseline": "2026-12-06T21:46:24.025049+00:00",
+  "checked": "2026-12-07T03:19:34.482573+00:00",
+  "baseline": "2026-12-06T21:51:11.588073+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-06T21:46:24.025049+00:00",
-  "baseline": "2026-12-06T13:25:14.858350+00:00",
-  "comparable": true,
-  "added_count": 3,
-  "revised_count": 2,
+  "added_count": 1,
+  "revised_count": 4,
   "items": [
    {
+    "t": "El uso de IA generativa y el desarrollo de capacidades avanzan a ritmos distintos",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWEzVXlMS1ROSEJmUEE5dF9lQThtZ01FbzlWbUREdlg0TklUMU43Z1hzUzlsNHFBX1ZVUERNcTFrdmhNRnZ2bEo2M1VydE5TY2EwXzM1NEVjcVBqQjRoWlBVakU2MTlvUV9rQ1BjT0NmckNTRjRoTVRKZkItSUZvODBQM3NSUGlyeXFFVmpIZzVuemt6TGstczYtMjRaMVM4ZUlKTlhfZ3M4cXJLRWdzWjh5M2wzZER3NnhDTWlid3JnUXVsVGdGVWc3My04UQ?oc=5",
+    "d": "2026-11-10T06:25:00+00:00",
+    "f": "Observatorio de Desarrollo Digital",
+    "r": "Latam",
+    "s": "",
+    "src": "cepal",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
+    "d": "2026-12-07T01:48:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   },
+   {
     "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjY4SkNnaVY4X0ZTYzNOSmF6ekNPLUhpUE9JSjZPMnl5NDZGS1hJQzJWeFFZNWlKdEJhVjc3bkhhcy1Bb2cweVc1c0Y2dXBiMnVtcm01ZmhwUXBDYTFnaGY2ZjZkc25JTXR1X09ibEluWEs5NU11NXEzZ2ZFNlF6dVNSZUxoMVIwdjFqNjZnOHhOSkJvY1VwTVJDM2RXazlhYXFEd1pKbGltYXRGZjRDWTBIc0d3TjBQakpZQXFhaVo5RHRERlJ0YjM3QWQ0TlU0ZnlpUTdWQVEtWVRoWXBMcnRR?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0NPQVE1eXFlajF0X0VQTGF6QUNWS0xUeDh0NzUwUXpaM0F4OEtwcDVURkZHNXR2UnFtVXZKXzNZbHVmODdjdHp6UDZxUHJzZlVmVlc3Q09ad0kxTlQ0MXAyS2ZBek5QNzBteXVHY05zR2ZodUVWTVFQQy1UUjQ2V1dDUTlmYW5LUFMyWVN3YWExYkpTaHhMUno3eFk2Wm5uVDRGSnUyM3ZGRW1feGs5cHpRbmY4UXdKSkZESEJObWRUMU9aSmNIYlVwX0ZoWGpJbXQwQVhFemd2MkJH?oc=5",
     "d": "2026-12-06T19:36:00+00:00",
     "f": "El Peruano",
     "r": "Perú",
@@ -25,60 +41,105 @@
     "src": "elperuano",
     "c": "etica",
     "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "México prepara regulación de inteligencia artificial para 2027; empresas y escuelas podrían enfrentar nuevas reglas",
-    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDhLUXplYWR0WGtnNG91Q1VpRXlTUURSNDhlcHA0ZkdXU2tYcVNrOGNZZzRicERDWF8wcUkwVnlKYzB5NmRRTWs5RzZxS2toTUpreENxTlh0dUVEX196WWRjRHZwUUhjX3k0YlhCSGwwYnRYS0JXZ3ZfeU84QjVueldIbm5tanFtVWwxaVNTZ0s2b3lOQnY2VEptSVlYRmtQZkc1MFFQTWdMdkZMSjlGcHVSN3g3TGhhNWJwdXVtSUNXS0pyYXZHU2dYSXFTdW44azJpTE5LbHlqeUpDRlFJbmdGN2pLc1Zj?oc=5",
-    "d": "2026-12-06T15:19:36+00:00",
-    "f": "Potosinoticias.com",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica para analizar el futuro de América Latina",
-    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTm9CM0xWVnUybEtjeVdCOHNoVGZpYVdOY1JScGhyNDdCVDdWM3p0RWZBUlplXzJ1Q2NoS2tzNFU3eXhlR1NZUWRWRnQ0ZlVYSzVOWGZ0OE5nX3JVeTRDNTN6MWFLMlNYbFhpV2VCYnJBY2ppQ2x0b19hTGJBd2o2cUJ4a1FMRjkxbWdZdEVCMVBlV0tRZDdMYTAzQVg3Mm53dS1zMDVQRktZSzBxNjVaekZMMEtGWkt6NHFNY0pjY0VRNnh1cGlHYzkzRXl5Mmt6TlBJcW9uWjM5MUQ1b2ZxRzFCNEVfaW45UjlCTUtTeEhzc2NOemJua2VFUE1pcENoM1FlQ0tn0gGgAkFVX3lxTE9QNVJQV0J1MUh1aFpwa3RVRkJyYUh3ZmVuck9NUzJfZjZqVzQ0NHY1bzhOdUZad2xWWUhDMzVNcWctT21xbjVzcGN0dnFhQXI1elk2Y1hFTjhCZTVQRWVGNVZZaXN3elJpSFlNN1dlbkRod3JjY3JENmhvOEtzdlJCTzNhZTFISkhhbXdtMGg5SGFtTlB3OVJsUEsxYXFsTFhHRUtOQ0twUXFKS3pQMU5ORUNhR25LRUxMYUR1a1JwTHdTdGo2TUl0OU5CZHZWenBjN09TOXFqN0ZjZ2tzUjhKNEVLaHE3ZnllbW9jMS1ta1h0RHhITk5EeHctNHpCWjJhWlh5R2c4YVpEN21qN2xhLTBoZkRJUGZ4NmpiZGlTTA?oc=5",
-    "d": "2026-12-05T04:01:00+00:00",
-    "f": "Infobae",
-    "r": "Latam",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "El impacto de la IA en nuestro bienestar no depende del tiempo de uso, sino de cómo la utilizamos",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/la-forma-en-que-las-personas-usan-la-ia-y-no-el-tiempo-que-le-dedican-imfluye-mas-en-el-bienestar-segun-anthropic-noticia/",
-    "d": "2026-12-06T17:11:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Una investigación con más de 2.000 usuarios de IA explora la relación entre sus hábitos de uso, la percepción de sus habilidades y el bienestar personal.",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
     "change": "revised"
    },
    {
-    "t": "Edición 16 de la Revista Peruana de Derecho Constitucional analiza la bioética, inteligencia artificial y Constitución",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdUE4YTdBSmVvSXRrY3Ayc1ZkazhzeWtxT281cGlQaW00elpUWTYtbFlxdUpWQ0pROUxBNlBsMElvNHBmSS02R3pxS1dJZUo4ZVJuMmFYNWlYSEg4VHNIOGprTzlOb1VYZXhNdU8tLXVmTG1HNVR0SFc2WHdyV09XZFlUNUdmcmFRSThIM29KYVpwUkNtc1BHd2tCRHdNU1drVDBxMHpDSklkVG93dEl5ZnpTbDdRMlhlNnYxbW4tcE9DU1JvZFB0RmM3dE4wTGE2dVF4eHZwclFNMmRCNzhBc2JjTWNETER6UXFnTTllY0RNR3pnNmtqZHpkWlc?oc=5",
-    "d": "2026-12-04T22:16:04+00:00",
-    "f": "Plataforma del Estado Peruano",
-    "r": "Perú",
+    "t": "Aprendiendo a usar la Inteligencia Artificial: buenas prácticas, ética y regulación",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
+    "d": "2026-12-06T11:46:38+00:00",
+    "f": "ULL",
+    "r": "Mundo",
     "s": "",
-    "src": "gobpe",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "El papa León XIV advirtió que la inteligencia artificial sin regulación pone en riesgo puestos de trabajo",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVZKWDNienR1VEFHVUlyWnV4XzVjZHlJdU5SaWIwZmVtSFdYN1czTkpadFplVFB2Rk1NSk1CN0o0Ykl2Q3c0OHhEenJWZl95clRiVW96ZGt6VmdOWUc1WjdaVjZpZDFtN244TnpaTHBuWGdoamh2Q1FhZXYtQlFOdlhRYUltTU9iTXhMUkVlX1V5a19UeFQ2WERTblZ4SFV0Y1UxRllvZzlORE1wR28zeDl3WTVPd3hqbHpIeTdZVnV3VXB5ckFETkttMjZVT2VfRHRvU2h30gHWAUFVX3lxTE0tVkpYM2J6dHVUQUdVSXJadXhfNWNkeUl1TlJpYjBmZW1IV1g3VzNOSlp0WmVUUHZGTU1KTUI3SjRiSXZDdzQ4eER6clZmX3lyVGJVb3pka3pWZ05ZRzVaN1pWNmlkMW03bjhOelpMcG5YZ2hqaHZDUWFldi1CUU52WFFhSW1NT2JNeExSRWVfVXlrX1R4VDZYRFNuVnhIVXRjVTFGWW9nOU5ETXBHbzN4OXdZNU93eGpsekh5N1lWdXdVcHlyQUROS20yNlVPZV9EdG9TaHc?oc=5",
+    "d": "2026-11-09T08:00:00+00:00",
+    "f": "MinutoUno",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-06T21:51:11.588073+00:00",
- "updated_lima": "06/12/2026 16:51",
+ "last_changes": {
+  "checked": "2026-12-07T03:19:34.482573+00:00",
+  "baseline": "2026-12-06T21:51:11.588073+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 4,
+  "items": [
+   {
+    "t": "El uso de IA generativa y el desarrollo de capacidades avanzan a ritmos distintos",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWEzVXlMS1ROSEJmUEE5dF9lQThtZ01FbzlWbUREdlg0TklUMU43Z1hzUzlsNHFBX1ZVUERNcTFrdmhNRnZ2bEo2M1VydE5TY2EwXzM1NEVjcVBqQjRoWlBVakU2MTlvUV9rQ1BjT0NmckNTRjRoTVRKZkItSUZvODBQM3NSUGlyeXFFVmpIZzVuemt6TGstczYtMjRaMVM4ZUlKTlhfZ3M4cXJLRWdzWjh5M2wzZER3NnhDTWlid3JnUXVsVGdGVWc3My04UQ?oc=5",
+    "d": "2026-11-10T06:25:00+00:00",
+    "f": "Observatorio de Desarrollo Digital",
+    "r": "Latam",
+    "s": "",
+    "src": "cepal",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
+    "d": "2026-12-07T01:48:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   },
+   {
+    "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0NPQVE1eXFlajF0X0VQTGF6QUNWS0xUeDh0NzUwUXpaM0F4OEtwcDVURkZHNXR2UnFtVXZKXzNZbHVmODdjdHp6UDZxUHJzZlVmVlc3Q09ad0kxTlQ0MXAyS2ZBek5QNzBteXVHY05zR2ZodUVWTVFQQy1UUjQ2V1dDUTlmYW5LUFMyWVN3YWExYkpTaHhMUno3eFk2Wm5uVDRGSnUyM3ZGRW1feGs5cHpRbmY4UXdKSkZESEJObWRUMU9aSmNIYlVwX0ZoWGpJbXQwQVhFemd2MkJH?oc=5",
+    "d": "2026-12-06T19:36:00+00:00",
+    "f": "El Peruano",
+    "r": "Perú",
+    "s": "",
+    "src": "elperuano",
+    "c": "etica",
+    "topic": "etica",
+    "change": "revised"
+   },
+   {
+    "t": "Aprendiendo a usar la Inteligencia Artificial: buenas prácticas, ética y regulación",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
+    "d": "2026-12-06T11:46:38+00:00",
+    "f": "ULL",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "El papa León XIV advirtió que la inteligencia artificial sin regulación pone en riesgo puestos de trabajo",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVZKWDNienR1VEFHVUlyWnV4XzVjZHlJdU5SaWIwZmVtSFdYN1czTkpadFplVFB2Rk1NSk1CN0o0Ykl2Q3c0OHhEenJWZl95clRiVW96ZGt6VmdOWUc1WjdaVjZpZDFtN244TnpaTHBuWGdoamh2Q1FhZXYtQlFOdlhRYUltTU9iTXhMUkVlX1V5a19UeFQ2WERTblZ4SFV0Y1UxRllvZzlORE1wR28zeDl3WTVPd3hqbHpIeTdZVnV3VXB5ckFETkttMjZVT2VfRHRvU2h30gHWAUFVX3lxTE0tVkpYM2J6dHVUQUdVSXJadXhfNWNkeUl1TlJpYjBmZW1IV1g3VzNOSlp0WmVUUHZGTU1KTUI3SjRiSXZDdzQ4eER6clZmX3lyVGJVb3pka3pWZ05ZRzVaN1pWNmlkMW03bjhOelpMcG5YZ2hqaHZDUWFldi1CUU52WFFhSW1NT2JNeExSRWVfVXlrX1R4VDZYRFNuVnhIVXRjVTFGWW9nOU5ETXBHbzN4OXdZNU93eGpsekh5N1lWdXdVcHlyQUROS20yNlVPZV9EdG9TaHc?oc=5",
+    "d": "2026-11-09T08:00:00+00:00",
+    "f": "MinutoUno",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-07T03:19:34.482573+00:00",
+ "updated_lima": "06/12/2026 22:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -124,7 +185,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "elcomercio",
@@ -134,7 +195,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -144,7 +205,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "elperuano",
@@ -164,7 +225,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "id": "infobae",
@@ -204,7 +265,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 65
+   "count": 61
   },
   {
    "id": "uso-pe",
@@ -224,7 +285,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -234,7 +295,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "id": "normas-mundo",
@@ -244,13 +305,24 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 90
+   "count": 89
   }
  ],
  "items": [
   {
+   "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
+   "d": "2026-12-07T01:48:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
    "t": "Judicatura analizará implicancias éticas y ventajas de la inteligencia artificial en el servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjY4SkNnaVY4X0ZTYzNOSmF6ekNPLUhpUE9JSjZPMnl5NDZGS1hJQzJWeFFZNWlKdEJhVjc3bkhhcy1Bb2cweVc1c0Y2dXBiMnVtcm01ZmhwUXBDYTFnaGY2ZjZkc25JTXR1X09ibEluWEs5NU11NXEzZ2ZFNlF6dVNSZUxoMVIwdjFqNjZnOHhOSkJvY1VwTVJDM2RXazlhYXFEd1pKbGltYXRGZjRDWTBIc0d3TjBQakpZQXFhaVo5RHRERlJ0YjM3QWQ0TlU0ZnlpUTdWQVEtWVRoWXBMcnRR?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0NPQVE1eXFlajF0X0VQTGF6QUNWS0xUeDh0NzUwUXpaM0F4OEtwcDVURkZHNXR2UnFtVXZKXzNZbHVmODdjdHp6UDZxUHJzZlVmVlc3Q09ad0kxTlQ0MXAyS2ZBek5QNzBteXVHY05zR2ZodUVWTVFQQy1UUjQ2V1dDUTlmYW5LUFMyWVN3YWExYkpTaHhMUno3eFk2Wm5uVDRGSnUyM3ZGRW1feGs5cHpRbmY4UXdKSkZESEJObWRUMU9aSmNIYlVwX0ZoWGpJbXQwQVhFemd2MkJH?oc=5",
    "d": "2026-12-06T19:36:00+00:00",
    "f": "El Peruano",
    "r": "Perú",
@@ -291,6 +363,17 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "Aprendiendo a usar la Inteligencia Artificial: buenas prácticas, ética y regulación",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
+   "d": "2026-12-06T11:46:38+00:00",
+   "f": "ULL",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
@@ -689,17 +772,6 @@
    "topic": "uso"
   },
   {
-   "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
-   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
-   "d": "2026-12-03T13:16:25+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
-  },
-  {
    "t": "Janet Tello destaca logros de Corte de Lima Norte como el uso de la IA en notificaciones",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjVmaElkclk1WWN0aV93TmdhaEpCVy1laWxDOWVia193WkZhZE9MakdFTms5TXRsSTByUU5UQjM2MnRKeDRfQWdUQkpjTUliZ2V5Q05YTkJjMDhKLURLNjBoSktOOU02WnBDUy14QTRyaS1XLS1UenJEUWJpQW9pWHhQV2ZnTTRTTEN5bU5OXzNIRHNLR0VWSUQ5Nl9EX0JRQS1aVW9RbzhtQ2hRanVxRDEwMF8wSlIxUDRHWA?oc=5",
    "d": "2026-12-03T11:57:27+00:00",
@@ -935,17 +1007,6 @@
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
    "d": "2026-12-02T12:04:56+00:00",
    "f": "Blogthinkbig.com",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Aprendiendo a usar la Inteligencia Artificial: buenas prácticas, ética y regulación",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
-   "d": "2026-12-02T11:08:33+00:00",
-   "f": "ULL",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1558,6 +1619,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "El uso de IA generativa y el desarrollo de capacidades avanzan a ritmos distintos",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWEzVXlMS1ROSEJmUEE5dF9lQThtZ01FbzlWbUREdlg0TklUMU43Z1hzUzlsNHFBX1ZVUERNcTFrdmhNRnZ2bEo2M1VydE5TY2EwXzM1NEVjcVBqQjRoWlBVakU2MTlvUV9rQ1BjT0NmckNTRjRoTVRKZkItSUZvODBQM3NSUGlyeXFFVmpIZzVuemt6TGstczYtMjRaMVM4ZUlKTlhfZ3M4cXJLRWdzWjh5M2wzZER3NnhDTWlid3JnUXVsVGdGVWc3My04UQ?oc=5",
+   "d": "2026-11-10T06:25:00+00:00",
+   "f": "Observatorio de Desarrollo Digital",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "IA para conseguir empleo: jóvenes peruanos crean tres propuestas tecnológicas",
    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeDFhX0F5Q2xFX1VxZzlNcjNkY0d0VGUxODlxSWtCYzFWcGVNSjl2aEJqckpndG54cUx0SlBuSFFsa0V2V0p3OFlRaTJibWdEbU5DQVVtN0dyanF0aEdxTkNjeWRxLWt3TlVSQWdodENqRWdWci1NTFBaamJvZ2FmWGRXbHdLMUI0dml1UW9UTFo4WWhyTHFDR1JHR3hmbnhIZUJaWjI4RzFBeGVuRXVjbHZBX3FRZW9KQTVMcjN6b04tTnpZWjYwUHJYMTAtZm4xMDJPNzFBYTBkQm9UYjRKMlM1d09HRjltR2ZuNXlLOTdMazVVX1FMUQ?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
@@ -1572,7 +1644,7 @@
    "t": "El papa León XIV advirtió que la inteligencia artificial sin regulación pone en riesgo puestos de trabajo",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVZKWDNienR1VEFHVUlyWnV4XzVjZHlJdU5SaWIwZmVtSFdYN1czTkpadFplVFB2Rk1NSk1CN0o0Ykl2Q3c0OHhEenJWZl95clRiVW96ZGt6VmdOWUc1WjdaVjZpZDFtN244TnpaTHBuWGdoamh2Q1FhZXYtQlFOdlhRYUltTU9iTXhMUkVlX1V5a19UeFQ2WERTblZ4SFV0Y1UxRllvZzlORE1wR28zeDl3WTVPd3hqbHpIeTdZVnV3VXB5ckFETkttMjZVT2VfRHRvU2h30gHWAUFVX3lxTE0tVkpYM2J6dHVUQUdVSXJadXhfNWNkeUl1TlJpYjBmZW1IV1g3VzNOSlp0WmVUUHZGTU1KTUI3SjRiSXZDdzQ4eER6clZmX3lyVGJVb3pka3pWZ05ZRzVaN1pWNmlkMW03bjhOelpMcG5YZ2hqaHZDUWFldi1CUU52WFFhSW1NT2JNeExSRWVfVXlrX1R4VDZYRFNuVnhIVXRjVTFGWW9nOU5ETXBHbzN4OXdZNU93eGpsekh5N1lWdXdVcHlyQUROS20yNlVPZV9EdG9TaHc?oc=5",
    "d": "2026-11-09T08:00:00+00:00",
-   "f": "Minutouno",
+   "f": "MinutoUno",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
