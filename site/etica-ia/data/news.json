@@ -1,61 +1,12 @@
 {
- "checked": "2026-12-08T04:57:01.785362+00:00",
+ "checked": "2026-12-08T05:02:37.797521+00:00",
  "changes": {
-  "checked": "2026-12-08T04:57:01.785362+00:00",
-  "baseline": "2026-12-07T15:13:13.693265+00:00",
+  "checked": "2026-12-08T05:02:37.797521+00:00",
+  "baseline": "2026-12-08T04:57:01.785362+00:00",
   "comparable": true,
-  "added_count": 4,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZmdZRmZma3RWVVlBbUQ4bUU2UHczSXIyS1RJZmhUTEJEY1hoT1RoRU9nbkUwbEZRb0g4eXJwMHJnbC1ZTzBYc00zXzZiMVhzVTdZSndqY0NleUtGQkNrRzMtX2s0OUlpMjE0QVhLLUF4bDg4bWFxUU1XR0M1QQ?oc=5",
-    "d": "2026-12-07T21:04:25+00:00",
-    "f": "DPL News",
-    "r": "Latam",
-    "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   },
-   {
-    "t": "EN CÁTEDRA INTERNACIONAL DE DERECHO CONSTITUCIONAL ABORDARÁN SOBRE EDUCACIÓN UNIVERSITARIA, DERECHOS FUNDAMENTALES Y LA INTELIGENCIA ARTIFICIAL | TC",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmw0SnZ5c2VVT0VJSlFieVVVeUhSTDJoSVA1UmhQTzNBbGY2OFpyTEZoSlJ0YmdLQWJSWGZ1ZDVWQmxDTU0xTC1OSmJyZVBxRTV6eUg1X2FSNWt4VU9UQjFGTW10LXZUaFhQRUZqbjNlRkdjODVVMGh0eFZLYzNWa0tvRTdqVVJTdXFtMG9HY3FsUDhqazF5WUFlUzV5ek9DWWY5LXE1VzJLOTZQXzV1T1hoanpQTUE3U3c?oc=5",
-    "d": "2026-12-07T21:00:59+00:00",
-    "f": "TC | Portal Web",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "La trampa digital de Cuba: la IA rusa y los trabajadores que pueden perder su empleo por no replicar consignas del régimen",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTU1xazA3SGdDR09GX1ZKcFNiOHA3UXlDWmRfNFJPSzBXWFpLRTFzbEV6VGtESVJjeGJTMTZKZzU0bmxLaXozVzE1YmNlTE1nQm9iV2VuWmRkYWF6WFVQRHdaQmR2UkFXbWxGcHE5UXB3OFpZM0EzWGxXd1hZa18zdjBvWWdaRlJfdVYyWnVTeWJHWkdqdUk1bFM0TnEwbFFoNkxkZ3poTW1YNldrUU5jOWFyT3k0VUYxdGVCNjVXTmVnX05TN1VPLWplX3FhZGZLaXBvZG9WUmF2b3p3NGRGOURxN2VNZGp1bXl4bVFGVDVjNFFU0gGPAkFVX3lxTE9ZbTV4TWtuYlpkcF8wakpDeWVtZXd6b2tNYnFJOTQyc0dvRkFjcmkzNzBtSDZPRVBiM0NzYmQ0bUJoU2M4aElzSENzWXQzVl91OUVPUHdlNThiMTRIN3N5VUV3a29aNDJlaTNkVlYxeHAyZzB2YWlfLXhURTJPeEwxTEEyQVpaN01BSzVabzJaWkFsZ3kxd094dmdQNWwzMTlKS1pkY2Q4Zi11S0ZKMmNXbkplZ3dXSEJCVUZhUTJjUnN1enUtUlJlUEMtVF9DV2ZjMk5BbTFSRl9kNUlEbUVWVm5fc1dwM0JabXl5VzNtSmdpMUM2ckFkTmRPQVFWUnkxUlJRN3c0Q0JnOVVRSkk?oc=5",
-    "d": "2026-12-07T14:29:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-    "d": "2026-12-06T08:00:00+00:00",
-    "f": "Plataforma del Estado Peruano",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-08T04:57:01.785362+00:00",
@@ -114,8 +65,8 @@
    }
   ]
  },
- "updated": "2026-12-08T04:57:01.785362+00:00",
- "updated_lima": "07/12/2026 23:57",
+ "updated": "2026-12-08T05:02:37.797521+00:00",
+ "updated_lima": "08/12/2026 00:02",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -271,7 +222,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 68
   },
   {
    "id": "normas-mundo",
