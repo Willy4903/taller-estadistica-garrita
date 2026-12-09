@@ -1,217 +1,49 @@
 {
- "checked": "2026-12-09T03:40:56.811893+00:00",
+ "checked": "2026-12-09T03:46:13.287323+00:00",
  "changes": {
-  "checked": "2026-12-09T03:40:56.811893+00:00",
-  "baseline": "2026-12-08T18:15:42.020282+00:00",
+  "checked": "2026-12-09T03:46:13.287323+00:00",
+  "baseline": "2026-12-09T03:40:56.811893+00:00",
   "comparable": true,
-  "added_count": 7,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "BUAP prepara regulación del uso de inteligencia artificial; facultades definirán restricciones",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUd1VGhndWdfOGdRVEh1bXgzNHNLSkY5bnhBSks0dFlQenBUZWlOalFUYW9ZcDh0dzExOURnbVZJZnE0ejAwZWFMc3JFODVMRkM5UUpHalBhZ2I5MndFUWV2cjlZTkhTY0p2SlFnNnQ2RWxiOExWRFNTNHBtQ056TXdZTS1jT1NIZjJIZWtObE9lM0xqSUNlNGlQZXNDZloyN0xiT3VadmpXOUttNk1MM2JzUnRDZw?oc=5",
-    "d": "2026-12-09T01:29:34+00:00",
-    "f": "Curul Puebla",
+    "t": "regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdzFQNm5CekNaeUttZnBqY1Y4WWJabVhJeV9tbnV4RjBicm5VS1pnVW9WVWRkNW95SkEtZVpvNDBMU3FLUC0xMUlsX2FXeVp4MHpPWnhZQlVfX2Jod1h3alNnMmlhT1lRSDhTQnBKODdSM01GS3RMUjJITTZxdw?oc=5",
+    "d": "2026-12-07T21:44:56+00:00",
+    "f": "El Momento Yucatán",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
-   },
-   {
-    "t": "The New York Times demanda a filial de SpaceX por uso de sus artículos para entrenar a Grok",
-    "u": "https://gestion.pe/mundo/internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-de-sus-articulos-para-entrenar-a-grok-noticia/",
-    "d": "2026-12-08T23:57:53+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "The New York Times presentó una demanda contra SpaceX Super Intelligence (SpaceXSI), la división de inteligencia artificial de la compañía de Elon Musk, por utilizar millones de sus artículos sin autorización para entrenar a Grok, su asistente de IA.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Presidente de Microsoft pide al Congreso de Estados Unidos una ley para restringir la IA",
-    "u": "https://gestion.pe/economia/empresas/presidente-de-microsoft-pide-al-congreso-de-estados-unidos-una-ley-para-restringir-la-ia-noticia/",
-    "d": "2026-12-08T22:02:39+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "El presidente de Microsoft, Brad Smith, pidió este martes al Congreso de Estados Unidos que apruebe una ley para limitar la inteligencia artificial (IA) y garantizar la seguridad de esta tecnología.",
-    "src": "gestion",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "BUAP avanza en regulación y aplicación de inteligencia artificial; capacita a 791 docentes",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXBrOUJoYUVfcTNqZnZiUnZTRFdSVWJCcDhqS2VSOFVLdGRwUU9tN2oxcURGR0JRZTRvUTUtWlI3a09UZmtYWU43WlNXSzV2RllIYWE0Y0llWWVYVTRPS2wwUWFmTEMxR2Q0NWZJLUNhaHpmOThGSXVudnRObkhiQlhadHBTRllOUHF0Qm9wWU5VREtHcTRiMG91QnpBamFNT29hRUdCWW10SU9DQ1B1Z2o1Uk9FQ09tSWRieFRQQVdEUi1zX3FOdlVYamdCQQ?oc=5",
-    "d": "2026-12-08T18:12:00+00:00",
-    "f": "El Popular, periodismo con causa",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft pide prohibir las capacidades peligrosas de la inteligencia artificial y reclama una regulación urgente",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeldUcmVmSjd4N1d0a0Y5cS1BbVAwNlRKNURRc21vckNVV1ZjWEFSRU45SGEwM3Z4NGh0Mk9udmRiR1NGd3pkRkVnX3BpT2hET3c2TElnR2RONl9BZGtRNUtnVHE2Y3E0LW50d3RBM3NvSTlOZ1lsT3MxdFl2MGl2UHdEWlpZTHI0RnlONHZaOEk0T0hzMEpXcE5ORE9ic3Nqa3BuSmVFZktCZkM5b0hJQUtTV3Y5XzJLRmtuOGx2MmpCbUp2M3pESXdJMXRaVnhmbHByY25LZGVGc1NFXzNfNV9uNURBQkhiZDFrS3YxSlBkQWM3cjFfdjY2RXHSAYICQVVfeXFMTjZDQWk4cDNkbHZDQWZPaGJBRVlpLXpTelRJSzJkQlg4c2dXekJwTjhCSmM0bVlNX1AydlRxMlRaQTZpR0hZRDZCVjJPMFlRNG8xQVdxWUNLdzJYZm1qR3NxQXI1STdPT1ZCVkpOdkJtQmJTSDhXaFE3R09FV3h0c052clVBY0h6bkU3eGZqM1pzZXVfN2V6cXVldjFmdVk3RVUwaTlqTXM3UG9lSDJESW5vdTdDbUdGbVZseUZDQWlKVXlVdms1MDhQMk9wR0NiaG8wNHhnUUxLSWJPeDZtdFhuUEIxNnQyNUoyMk9fZWdhY3ROVmd5bHVrQWZ2ZXFTX3FB?oc=5",
-    "d": "2026-12-08T14:25:00+00:00",
-    "f": "La Estrella de Panamá",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
-    "d": "2026-12-08T11:09:19+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Sistema aéreo con visión térmica e inteligencia artificial para la búsqueda de personas y la caracterización de infraestructura expuesta a huaicos",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThlTVRDQU93YmZfUUdwdzExZXhsQTJ6NGpTOHFHY3RabWVRM2sxbHh3ZEw5b3ZybWxCaE1HN0tvVjdEX3pRZ1RTVkZoQzdJMEpTNzhlaU1GSFFqSDhLUEZ6clB5NXlRU0JYdFZmTndTR1lLTUluNkNaMGltVzExTjl5WXd2RFVyajNF?oc=5",
-    "d": "2026-12-08T06:17:12+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
-    "d": "2026-12-08T22:02:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-09T03:40:56.811893+00:00",
-  "baseline": "2026-12-08T18:15:42.020282+00:00",
+  "checked": "2026-12-09T03:46:13.287323+00:00",
+  "baseline": "2026-12-09T03:40:56.811893+00:00",
   "comparable": true,
-  "added_count": 7,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "BUAP prepara regulación del uso de inteligencia artificial; facultades definirán restricciones",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUd1VGhndWdfOGdRVEh1bXgzNHNLSkY5bnhBSks0dFlQenBUZWlOalFUYW9ZcDh0dzExOURnbVZJZnE0ejAwZWFMc3JFODVMRkM5UUpHalBhZ2I5MndFUWV2cjlZTkhTY0p2SlFnNnQ2RWxiOExWRFNTNHBtQ056TXdZTS1jT1NIZjJIZWtObE9lM0xqSUNlNGlQZXNDZloyN0xiT3VadmpXOUttNk1MM2JzUnRDZw?oc=5",
-    "d": "2026-12-09T01:29:34+00:00",
-    "f": "Curul Puebla",
+    "t": "regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdzFQNm5CekNaeUttZnBqY1Y4WWJabVhJeV9tbnV4RjBicm5VS1pnVW9WVWRkNW95SkEtZVpvNDBMU3FLUC0xMUlsX2FXeVp4MHpPWnhZQlVfX2Jod1h3alNnMmlhT1lRSDhTQnBKODdSM01GS3RMUjJITTZxdw?oc=5",
+    "d": "2026-12-07T21:44:56+00:00",
+    "f": "El Momento Yucatán",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
-   },
-   {
-    "t": "The New York Times demanda a filial de SpaceX por uso de sus artículos para entrenar a Grok",
-    "u": "https://gestion.pe/mundo/internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-de-sus-articulos-para-entrenar-a-grok-noticia/",
-    "d": "2026-12-08T23:57:53+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "The New York Times presentó una demanda contra SpaceX Super Intelligence (SpaceXSI), la división de inteligencia artificial de la compañía de Elon Musk, por utilizar millones de sus artículos sin autorización para entrenar a Grok, su asistente de IA.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Presidente de Microsoft pide al Congreso de Estados Unidos una ley para restringir la IA",
-    "u": "https://gestion.pe/economia/empresas/presidente-de-microsoft-pide-al-congreso-de-estados-unidos-una-ley-para-restringir-la-ia-noticia/",
-    "d": "2026-12-08T22:02:39+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "El presidente de Microsoft, Brad Smith, pidió este martes al Congreso de Estados Unidos que apruebe una ley para limitar la inteligencia artificial (IA) y garantizar la seguridad de esta tecnología.",
-    "src": "gestion",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "BUAP avanza en regulación y aplicación de inteligencia artificial; capacita a 791 docentes",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXBrOUJoYUVfcTNqZnZiUnZTRFdSVWJCcDhqS2VSOFVLdGRwUU9tN2oxcURGR0JRZTRvUTUtWlI3a09UZmtYWU43WlNXSzV2RllIYWE0Y0llWWVYVTRPS2wwUWFmTEMxR2Q0NWZJLUNhaHpmOThGSXVudnRObkhiQlhadHBTRllOUHF0Qm9wWU5VREtHcTRiMG91QnpBamFNT29hRUdCWW10SU9DQ1B1Z2o1Uk9FQ09tSWRieFRQQVdEUi1zX3FOdlVYamdCQQ?oc=5",
-    "d": "2026-12-08T18:12:00+00:00",
-    "f": "El Popular, periodismo con causa",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft pide prohibir las capacidades peligrosas de la inteligencia artificial y reclama una regulación urgente",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeldUcmVmSjd4N1d0a0Y5cS1BbVAwNlRKNURRc21vckNVV1ZjWEFSRU45SGEwM3Z4NGh0Mk9udmRiR1NGd3pkRkVnX3BpT2hET3c2TElnR2RONl9BZGtRNUtnVHE2Y3E0LW50d3RBM3NvSTlOZ1lsT3MxdFl2MGl2UHdEWlpZTHI0RnlONHZaOEk0T0hzMEpXcE5ORE9ic3Nqa3BuSmVFZktCZkM5b0hJQUtTV3Y5XzJLRmtuOGx2MmpCbUp2M3pESXdJMXRaVnhmbHByY25LZGVGc1NFXzNfNV9uNURBQkhiZDFrS3YxSlBkQWM3cjFfdjY2RXHSAYICQVVfeXFMTjZDQWk4cDNkbHZDQWZPaGJBRVlpLXpTelRJSzJkQlg4c2dXekJwTjhCSmM0bVlNX1AydlRxMlRaQTZpR0hZRDZCVjJPMFlRNG8xQVdxWUNLdzJYZm1qR3NxQXI1STdPT1ZCVkpOdkJtQmJTSDhXaFE3R09FV3h0c052clVBY0h6bkU3eGZqM1pzZXVfN2V6cXVldjFmdVk3RVUwaTlqTXM3UG9lSDJESW5vdTdDbUdGbVZseUZDQWlKVXlVdms1MDhQMk9wR0NiaG8wNHhnUUxLSWJPeDZtdFhuUEIxNnQyNUoyMk9fZWdhY3ROVmd5bHVrQWZ2ZXFTX3FB?oc=5",
-    "d": "2026-12-08T14:25:00+00:00",
-    "f": "La Estrella de Panamá",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
-    "d": "2026-12-08T11:09:19+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Sistema aéreo con visión térmica e inteligencia artificial para la búsqueda de personas y la caracterización de infraestructura expuesta a huaicos",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThlTVRDQU93YmZfUUdwdzExZXhsQTJ6NGpTOHFHY3RabWVRM2sxbHh3ZEw5b3ZybWxCaE1HN0tvVjdEX3pRZ1RTVkZoQzdJMEpTNzhlaU1GSFFqSDhLUEZ6clB5NXlRU0JYdFZmTndTR1lLTUluNkNaMGltVzExTjl5WXd2RFVyajNF?oc=5",
-    "d": "2026-12-08T06:17:12+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
-    "d": "2026-12-08T22:02:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-09T03:40:56.811893+00:00",
- "updated_lima": "08/12/2026 22:40",
+ "updated": "2026-12-09T03:46:13.287323+00:00",
+ "updated_lima": "08/12/2026 22:46",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -257,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -297,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "infobae",
@@ -367,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -377,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 88
+   "count": 89
   }
  ],
  "items": [
@@ -468,6 +300,17 @@
    "src": "gobpe",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdzFQNm5CekNaeUttZnBqY1Y4WWJabVhJeV9tbnV4RjBicm5VS1pnVW9WVWRkNW95SkEtZVpvNDBMU3FLUC0xMUlsX2FXeVp4MHpPWnhZQlVfX2Jod1h3alNnMmlhT1lRSDhTQnBKODdSM01GS3RMUjJITTZxdw?oc=5",
+   "d": "2026-12-07T21:44:56+00:00",
+   "f": "El Momento Yucatán",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina",
@@ -1603,6 +1446,17 @@
    "topic": "privacidad"
   },
   {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1632,17 +1486,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
