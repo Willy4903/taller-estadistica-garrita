@@ -1,101 +1,41 @@
 {
- "checked": "2026-12-09T17:49:38.124066+00:00",
+ "checked": "2026-12-09T17:55:41.029821+00:00",
  "changes": {
-  "checked": "2026-12-09T17:49:38.124066+00:00",
-  "baseline": "2026-12-09T03:46:13.287323+00:00",
+  "checked": "2026-12-09T17:55:41.029821+00:00",
+  "baseline": "2026-12-09T17:49:38.124066+00:00",
   "comparable": true,
-  "added_count": 7,
-  "revised_count": 3,
+  "added_count": 2,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Regulación de la inteligencia artificial: pide la ONU",
-    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzhZajByWF9ZTy11aFRudktiMWNabEhvQjhuZzd2d21qenlydlVkeC1MMEFPb2FPakNQcEFyREpxcDBoZVBJcGNLTlFzZ3ROUXpKUGx3U3JWeFM5b1BBNFc0NXJfV1FDdGlCME50dHoyLUdNbHhPUlJ1dHVNUDVsMFBtLThCSFh5?oc=5",
-    "d": "2026-12-09T16:24:26+00:00",
-    "f": "ABC Economía",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Inteligencia artificial: el pedido de regulación de Microsoft al gobierno de EE.UU.",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXZkc0ktTElDZ1J4clVVMkpVR2djMFRwNGdjN2ZrNllnX3FvRGl0Mkl0TzlHZHZGVHpHb05EUS1HWDNBSFFFVXFWbUdic1BJQ2sxc054WmxYOG9xbG9SUGI3ZlZVTDJSRUhIRk9tTkhXcmxRWTVuLXNRNWluTDduakIxa05pUVU4ci1DYW9MNkVOWnlkeUdUSmx3aUzSAaIBQVVfeXFMTkw3cWpUY1JxSlF5bk9KUnBUblJDcENncjdCUGl3VzhzTW5MdkJQbWFteHRNeXBkd2xaS2xRSzhSMXgzZzdHRDdXLTZUeWhaY09vWU9fM3dRZmlWaUNPcnNxdVotYVc5eUZlbWlTX3h5TGtOTHNLcElkaUtRd1RITk13clVVRzQ3elVITTZXRUkzQnpSZ25Pd0VKSy1lNWhpMG1n?oc=5",
-    "d": "2026-12-09T12:05:00+00:00",
-    "f": "Corta",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft pide una regulación urgente de la IA: \"Está escapándose del control humano\"",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2J2TUdySTVPaWhiRmt5SlVRaUNSVWtOVVcyN3lRV2hJaW1YM01XNktNU1RCTHdhNjFkTGZYV2VXUG1kamg3RHFzbFBpRl9DNldtWS0tT0RrOElUVkJoU19NRkRsTlpVYjBoV1REN3V1ZW1Hd180RjF6TVVVLUNaTnNkVzRjMGNhRVMzVzFBUTRLXy15X0dFMmhnTDJ5OHhldGJqUzRCcnFHMUhFRG1tVlhLLVNhdkRQVk1zNzF0enk1ZHJFUnUwT0hFM043YWpIc0Vra3FyTGdqR1hIenJyONIB4AFBVV95cUxNNG1hOTJNNERGRnFvQzNrQkdzTllVNTMycXQwaTliNDFmTnVjWFhNVWtCXy1lSE1zSjBSUFE2azBMRlpMQy1QQV96YzJqVDlDS281Vjl5VEh1bzNjckNnRm56Tl9UUGtqcm5vVzNPTGNIbUp0djhYM3NWcFExWnNuM3czWWdGRXJXLUlVQXlNclIycjczYWVEYkkydVM2dzUtLW5zemZBQmdYbVphMTZ0ajNDR2YyZm9ZUlgwNVUyeGxSZ1Q5OTBYMmZyVVVzMlhfWkxoOFZhVmJtZUxUV0NVOQ?oc=5",
-    "d": "2026-12-09T12:04:06+00:00",
-    "f": "Antena 3 Noticias",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "El CEO de Anthropic admite que no leyó el borrador de la ley de IA que su empresa presentó en el Congreso",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VdIBhwJBVV95cUxNcDJ2NjZlZkhoYkNCdTNPdGdaaVZKUVBIZm91TFdrMUV5UmdTbExyMTgxal93Mmt4MHl2Y3otV0V6U3lMX1M3M2UtdGJBRFh4d0MwNjd6VkRVejJQeFdiNWt6SmpCWHZRR0p5TTB3dFlJekd2M3Y2dHBxNE5NVWhCdmhmVDlJU2dQeEx5d2pzc3pQVDFEUTBGdmNSX0I4TEx2SlFYbkpEQjZGdUdodjc0TVowMV9HaGRpTkxTRVVsU2YxWHF1eWlocUdSbzEwU2ZoYlF4aUNUMGpneFVlb1hraGZwN01GejRoUFdtRFI2cEU2aDc5TUs5cU4xMlFyMDhIRHdyUTNHMA?oc=5",
-    "d": "2026-12-09T10:13:00+00:00",
-    "f": "Infobae",
+    "t": "Canva presenta Cora, su nuevo agente de IA que unifica la creación y edición de diseños en toda su plataforma",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/canva-presenta-cora-su-nuevo-agente-de-ia-que-unifica-la-creacion-y-edicion-de-disenos-en-toda-su-plataforma-diseno-redes-sociales-fotografia-video-noticia/",
+    "d": "2026-12-09T17:51:29+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
-    "d": "2026-12-09T08:08:00+00:00",
-    "f": "Reason Why",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "“Tenemos que actuar ahora”: Bill Gates pide acelerar las medidas de seguridad de la IA",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOem9rWjg3RWlmUnRwS1FHOGpTQUVOSzFKRC1SbDMzTHVOVHA0RXNqRnhsUjAtb29sUVU4cWh2RkJQU2otRi01bUplcFNoemMySmJQalEyd1ZtcU1aN1MwbU1hVlNraWFJV0oza0ZiVjRydlBUTkYxUDlQYTluWHlZcjhUbzk2MmVLUHktLVN0dXQyWHhZWUFOczZPYzQwVzFSaXJtWW5weEk1N042Z3RndjctTFRjWGc2NmxRdDQ3VXNDdmvSAd4BQVVfeXFMTzZSOVl1SlhnVFFWVmdSMDlrMUgyNGlod2NkbXNoZFJLNlBocjBpVXptMVJtZ2dISjlWVHpuTjIxdjRONkRtNF92aVhZMWt5cnVKMGRCczl3czVwZC1UeEVSUkEzTzJxWkJ0QWRIenNOXzBTcE4yT001RFZPcnRCQWxydVlBSU1GOVo1M1NGQy1qRXBvck1BUWM0alU3eEJEdmotUF83SGhOQ1JYTHVvZlg3bkpmblRLMUNPdnVFM2ctRmJnRkZBSEFNQ3hfMG1YdlBwTEROQU51N1ZZVXl3?oc=5",
-    "d": "2026-12-08T20:55:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Kevin Feige habla del uso de la IA en el Universo Cinematográfico de Marvel: “No tenemos ningún interés en eso”",
-    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnpjVTJ0MmFYTmtxdGFJQ0t4N0JsN0hPTnlJVnZvQjJTSHllME50ZEg4NVFKNzdoTVNPWjdYdnNLZnZMazZCUF9JeTlWVjVzdUg0RjVaWXNxWjBrakdsd3hWV2tuTUxGUzI2UUlfQUdaam5URGRwSTZaeDZ1SUxWYjZPUmJ3aDVfSTRkU1lNT1JvUlppcW1yYlNQMGo1c0lwcHlYdHoxaWhwWnJkbWJEcGgzTmtFQ0U2N3EtdGZ5QU5ZaWFUYzFYYW9maEd3alE5WVQ3TExwQzgtUEQ2VHFvTzJJYXU2REpWM0Nja19wMWtqZ9IBjAJBVV95cUxPaWRidVZUbTFwVFNfQjhFY1Bna19DeGNESXM3SExjUEc3N0NkdzJDdnVkb1NTYUFBMHlsZy1jOHRsb0UtbS13WnBqbkxTWmlMeEQ0aW9tRVVRSkw4NW9FVTAtLWxDaFZYMnNxZnRUekpDRm00UENadkZkalgxMWpSOHV6RzZxWlVfZUhvRjYzRnNYbW40cUYtUWVFakxiZVBXS1JzbXZ5emdnb1JGeWpDb0czTU0yb0Mwc19BSG11RnBaREZnT3FzajNqVVpKVkRVbVhHX2pXU3dmUGhqRG9YODE2UmRRX2l2Z2IxTElBMXV1Nm5QalA3YVBuSUlxakZoVUFzQkRxS1A3SENC?oc=5",
-    "d": "2026-12-08T19:30:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
+    "s": "El asistente está disponible en el plan gratuito y en los planes de pago de forma global. Basa su uso en nuevas funciones que mejoran la experiencia de los ‘prompts’",
+    "src": "elcomercio",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    },
    {
-    "t": "BUAP prepara regulación del uso de inteligencia artificial; facultades definirán restricciones",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUd1VGhndWdfOGdRVEh1bXgzNHNLSkY5bnhBSks0dFlQenBUZWlOalFUYW9ZcDh0dzExOURnbVZJZnE0ejAwZWFMc3JFODVMRkM5UUpHalBhZ2I5MndFUWV2cjlZTkhTY0p2SlFnNnQ2RWxiOExWRFNTNHBtQ056TXdZTS1jT1NIZjJIZWtObE9lM0xqSUNlNGlQZXNDZloyN0xiT3VadmpXOUttNk1MM2JzUnRDZw?oc=5",
-    "d": "2026-12-09T01:34:14+00:00",
-    "f": "Curul Puebla",
+    "t": "Trump rechaza la regulación internacional de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1RxQ25WbDMtcm1OaHAtTjBUNXJTbURDT1ZBRVJQMFk0SHQ3QmZpNFFjM0F5Z1BxVldiQllMYkUxUE5MQnBVazlRSHN4TVRvS1FkWUh3eVlKbDlxOW9jX2NGRFFqZXNhRkFPbVNXeGJrQ0pFTXlnYlJTaC1GcmFVLVZOcldNSzdSZ2RqQ2F4N2l3a0Z2NEQ1ellzQXppanNySVE?oc=5",
+    "d": "2026-11-19T11:24:47+00:00",
+    "f": "Plaza de Armas | Querétaro",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Regulación de la inteligencia artificial: ONU advierte",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+    "d": "2026-12-06T08:30:00+00:00",
+    "f": "Diario Occidente",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
@@ -104,127 +44,55 @@
     "change": "revised"
    },
    {
-    "t": "JUEZAS Y JUECES ANALIZARÁN IMPLICANCIAS ÉTICAS Y VENTAJAS DE INTELIGENCIA ARTIFICIAL EN SERVICIO DE JUSTICIA",
-    "u": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSWpkeTBjbmk5MXFfT2RtQzdsR2xxYXVvNHhvdjNRVTZyaWZtTVZyNUdTbC1TT2JnY1ZIT3ZEaVNHclVYdHFqNTNYa0NQQTI1VDA0ZDdBckRDeGhlLUk4bnJEeXRZYWRQOW9xNGxCcnVuZl9qZ0xUVEE1aWpwdjFnc01TVFZPT1V6cEVPMEM3NnJsVkI4cnluajdVbmtITk00d1l5TXB6WVdGek02S3pva0dETnZJRWFPeGdJbVVSV1VESXcwbkhwUHhOb0R1cUtadi1uNXhaZUFLWGRYMmcxRjlxN2U5LWNnb3A3WC03MjNtbk9nZXVMdkJRcV9MMmRIYkxpbWZiZXNkUWllQ3ZiWHJnUHRtUVVoRnRGN2Vqa1JGYzlWLVNDYktkdnI3b3pkWkVUV3FSWWdiWllpT2lXRWctQ2NmMVRGMVc5ejdfNFZaaEhlNVgzTEczOWptSTZ0Mm8tT2Z0dmtzcnRVbTZFZFM0Z00?oc=5",
-    "d": "2026-12-06T08:00:00+00:00",
-    "f": "Plataforma del Estado Peruano",
+    "t": "La ciberseguridad y la censura en la era de la inteligencia artificial – Diario Sin Fronteras -Tu",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BOdjhVTEROX2JEa0ZienlvY3E0b0RFSElEb0hILUZSVGt2ODk0czZsVU85VjhkV0c2NjN0cWJxLVh6c1FBUlFrSVQ5OTJlc2c1cVJIMmlMbk5YX3VSTXhpVG9qalhJUFc3Q0xwTmg4SE9hNWJiX0wyYTlZUFEteXJhZXQxMloyejgtSTZfZnZ5eUQ0anJ1WjJwVXd0OVFNRkdZYVlvZEtPN3NvcXBVQWxhYW5CQlHSAbwBQVVfeXFMT3dIYzhGbWlmUkVEalpaeWZVMHlyMXVpblFsU08tbkFDVkZ2QjRiNVhKa0toTGlzVGIyT1V6c1pLSTRieldvelFIajIzQXZGWngwckxwRnFoNS1zbE1DbFBmUFlfQmxHN1JDUDFnTW5jMzNwT0FMZWRKS1RuRDNHLXZTdkZHTTczMkFmU2RlaEpFRGZtaGhvR0hoQlI4aFVqN2l1ZUZvaGFMcDdwZDE2ZVBfcWNZVUNHZlk4THM?oc=5",
+    "d": "2026-11-30T12:04:55+00:00",
+    "f": "Diario Sin Fronteras",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "privacidad-pe",
     "c": "etica",
-    "topic": "etica",
-    "change": "revised"
-   },
-   {
-    "t": "Sheinbaum destaca indispensable regulación de la IA: \"México no puede quedarse atrás\"",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmJYN2NueE1QeXVpUXZQNjhuRHVxZzc0cFNWVW9HcW5EVlJfeUluRzBfeFpKS2N2M2w1bGg2OFVTZ2xTM3VLbGpRQTA1M1I3Tm80MXpkTXBtSUFwTGNfUDNiVkwzbXE2VERUbUdFcDNWOWQtWUVPTlhOVkwySUtjOEpkT0Y3UmdDZ1gwWk5RWDd2V3k1WEFUZlFzZ9IBmwFBVV95cUxNUl9hMTcyb1p6bDlNYVIxR2F6bTdjUUhUT01QT21tRW55eFpwMDYyTklRdDdjYWRHbkl0ZWlpdGdOenJUOHdpUXQ3cVp0Nk9SeGFmM1BLMmZCamZ6Z0U3ZDJSUHB0RGI4Z014TnlpVkpWTFcxSjRrUk9NX3V1V25FUkNaUFFXSVdMVG5YYll2d1gyT2VaNXAyeDM3SQ?oc=5",
-    "d": "2026-12-03T19:17:00+00:00",
-    "f": "Milenio",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-09T17:49:38.124066+00:00",
-  "baseline": "2026-12-09T03:46:13.287323+00:00",
+  "checked": "2026-12-09T17:55:41.029821+00:00",
+  "baseline": "2026-12-09T17:49:38.124066+00:00",
   "comparable": true,
-  "added_count": 7,
-  "revised_count": 3,
+  "added_count": 2,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Regulación de la inteligencia artificial: pide la ONU",
-    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzhZajByWF9ZTy11aFRudktiMWNabEhvQjhuZzd2d21qenlydlVkeC1MMEFPb2FPakNQcEFyREpxcDBoZVBJcGNLTlFzZ3ROUXpKUGx3U3JWeFM5b1BBNFc0NXJfV1FDdGlCME50dHoyLUdNbHhPUlJ1dHVNUDVsMFBtLThCSFh5?oc=5",
-    "d": "2026-12-09T16:24:26+00:00",
-    "f": "ABC Economía",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Inteligencia artificial: el pedido de regulación de Microsoft al gobierno de EE.UU.",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXZkc0ktTElDZ1J4clVVMkpVR2djMFRwNGdjN2ZrNllnX3FvRGl0Mkl0TzlHZHZGVHpHb05EUS1HWDNBSFFFVXFWbUdic1BJQ2sxc054WmxYOG9xbG9SUGI3ZlZVTDJSRUhIRk9tTkhXcmxRWTVuLXNRNWluTDduakIxa05pUVU4ci1DYW9MNkVOWnlkeUdUSmx3aUzSAaIBQVVfeXFMTkw3cWpUY1JxSlF5bk9KUnBUblJDcENncjdCUGl3VzhzTW5MdkJQbWFteHRNeXBkd2xaS2xRSzhSMXgzZzdHRDdXLTZUeWhaY09vWU9fM3dRZmlWaUNPcnNxdVotYVc5eUZlbWlTX3h5TGtOTHNLcElkaUtRd1RITk13clVVRzQ3elVITTZXRUkzQnpSZ25Pd0VKSy1lNWhpMG1n?oc=5",
-    "d": "2026-12-09T12:05:00+00:00",
-    "f": "Corta",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft pide una regulación urgente de la IA: \"Está escapándose del control humano\"",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2J2TUdySTVPaWhiRmt5SlVRaUNSVWtOVVcyN3lRV2hJaW1YM01XNktNU1RCTHdhNjFkTGZYV2VXUG1kamg3RHFzbFBpRl9DNldtWS0tT0RrOElUVkJoU19NRkRsTlpVYjBoV1REN3V1ZW1Hd180RjF6TVVVLUNaTnNkVzRjMGNhRVMzVzFBUTRLXy15X0dFMmhnTDJ5OHhldGJqUzRCcnFHMUhFRG1tVlhLLVNhdkRQVk1zNzF0enk1ZHJFUnUwT0hFM043YWpIc0Vra3FyTGdqR1hIenJyONIB4AFBVV95cUxNNG1hOTJNNERGRnFvQzNrQkdzTllVNTMycXQwaTliNDFmTnVjWFhNVWtCXy1lSE1zSjBSUFE2azBMRlpMQy1QQV96YzJqVDlDS281Vjl5VEh1bzNjckNnRm56Tl9UUGtqcm5vVzNPTGNIbUp0djhYM3NWcFExWnNuM3czWWdGRXJXLUlVQXlNclIycjczYWVEYkkydVM2dzUtLW5zemZBQmdYbVphMTZ0ajNDR2YyZm9ZUlgwNVUyeGxSZ1Q5OTBYMmZyVVVzMlhfWkxoOFZhVmJtZUxUV0NVOQ?oc=5",
-    "d": "2026-12-09T12:04:06+00:00",
-    "f": "Antena 3 Noticias",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "El CEO de Anthropic admite que no leyó el borrador de la ley de IA que su empresa presentó en el Congreso",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VdIBhwJBVV95cUxNcDJ2NjZlZkhoYkNCdTNPdGdaaVZKUVBIZm91TFdrMUV5UmdTbExyMTgxal93Mmt4MHl2Y3otV0V6U3lMX1M3M2UtdGJBRFh4d0MwNjd6VkRVejJQeFdiNWt6SmpCWHZRR0p5TTB3dFlJekd2M3Y2dHBxNE5NVWhCdmhmVDlJU2dQeEx5d2pzc3pQVDFEUTBGdmNSX0I4TEx2SlFYbkpEQjZGdUdodjc0TVowMV9HaGRpTkxTRVVsU2YxWHF1eWlocUdSbzEwU2ZoYlF4aUNUMGpneFVlb1hraGZwN01GejRoUFdtRFI2cEU2aDc5TUs5cU4xMlFyMDhIRHdyUTNHMA?oc=5",
-    "d": "2026-12-09T10:13:00+00:00",
-    "f": "Infobae",
+    "t": "Canva presenta Cora, su nuevo agente de IA que unifica la creación y edición de diseños en toda su plataforma",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/canva-presenta-cora-su-nuevo-agente-de-ia-que-unifica-la-creacion-y-edicion-de-disenos-en-toda-su-plataforma-diseno-redes-sociales-fotografia-video-noticia/",
+    "d": "2026-12-09T17:51:29+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
-    "d": "2026-12-09T08:08:00+00:00",
-    "f": "Reason Why",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "“Tenemos que actuar ahora”: Bill Gates pide acelerar las medidas de seguridad de la IA",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOem9rWjg3RWlmUnRwS1FHOGpTQUVOSzFKRC1SbDMzTHVOVHA0RXNqRnhsUjAtb29sUVU4cWh2RkJQU2otRi01bUplcFNoemMySmJQalEyd1ZtcU1aN1MwbU1hVlNraWFJV0oza0ZiVjRydlBUTkYxUDlQYTluWHlZcjhUbzk2MmVLUHktLVN0dXQyWHhZWUFOczZPYzQwVzFSaXJtWW5weEk1N042Z3RndjctTFRjWGc2NmxRdDQ3VXNDdmvSAd4BQVVfeXFMTzZSOVl1SlhnVFFWVmdSMDlrMUgyNGlod2NkbXNoZFJLNlBocjBpVXptMVJtZ2dISjlWVHpuTjIxdjRONkRtNF92aVhZMWt5cnVKMGRCczl3czVwZC1UeEVSUkEzTzJxWkJ0QWRIenNOXzBTcE4yT001RFZPcnRCQWxydVlBSU1GOVo1M1NGQy1qRXBvck1BUWM0alU3eEJEdmotUF83SGhOQ1JYTHVvZlg3bkpmblRLMUNPdnVFM2ctRmJnRkZBSEFNQ3hfMG1YdlBwTEROQU51N1ZZVXl3?oc=5",
-    "d": "2026-12-08T20:55:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Kevin Feige habla del uso de la IA en el Universo Cinematográfico de Marvel: “No tenemos ningún interés en eso”",
-    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnpjVTJ0MmFYTmtxdGFJQ0t4N0JsN0hPTnlJVnZvQjJTSHllME50ZEg4NVFKNzdoTVNPWjdYdnNLZnZMazZCUF9JeTlWVjVzdUg0RjVaWXNxWjBrakdsd3hWV2tuTUxGUzI2UUlfQUdaam5URGRwSTZaeDZ1SUxWYjZPUmJ3aDVfSTRkU1lNT1JvUlppcW1yYlNQMGo1c0lwcHlYdHoxaWhwWnJkbWJEcGgzTmtFQ0U2N3EtdGZ5QU5ZaWFUYzFYYW9maEd3alE5WVQ3TExwQzgtUEQ2VHFvTzJJYXU2REpWM0Nja19wMWtqZ9IBjAJBVV95cUxPaWRidVZUbTFwVFNfQjhFY1Bna19DeGNESXM3SExjUEc3N0NkdzJDdnVkb1NTYUFBMHlsZy1jOHRsb0UtbS13WnBqbkxTWmlMeEQ0aW9tRVVRSkw4NW9FVTAtLWxDaFZYMnNxZnRUekpDRm00UENadkZkalgxMWpSOHV6RzZxWlVfZUhvRjYzRnNYbW40cUYtUWVFakxiZVBXS1JzbXZ5emdnb1JGeWpDb0czTU0yb0Mwc19BSG11RnBaREZnT3FzajNqVVpKVkRVbVhHX2pXU3dmUGhqRG9YODE2UmRRX2l2Z2IxTElBMXV1Nm5QalA3YVBuSUlxakZoVUFzQkRxS1A3SENC?oc=5",
-    "d": "2026-12-08T19:30:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
+    "s": "El asistente está disponible en el plan gratuito y en los planes de pago de forma global. Basa su uso en nuevas funciones que mejoran la experiencia de los ‘prompts’",
+    "src": "elcomercio",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    },
    {
-    "t": "BUAP prepara regulación del uso de inteligencia artificial; facultades definirán restricciones",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUd1VGhndWdfOGdRVEh1bXgzNHNLSkY5bnhBSks0dFlQenBUZWlOalFUYW9ZcDh0dzExOURnbVZJZnE0ejAwZWFMc3JFODVMRkM5UUpHalBhZ2I5MndFUWV2cjlZTkhTY0p2SlFnNnQ2RWxiOExWRFNTNHBtQ056TXdZTS1jT1NIZjJIZWtObE9lM0xqSUNlNGlQZXNDZloyN0xiT3VadmpXOUttNk1MM2JzUnRDZw?oc=5",
-    "d": "2026-12-09T01:34:14+00:00",
-    "f": "Curul Puebla",
+    "t": "Trump rechaza la regulación internacional de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1RxQ25WbDMtcm1OaHAtTjBUNXJTbURDT1ZBRVJQMFk0SHQ3QmZpNFFjM0F5Z1BxVldiQllMYkUxUE5MQnBVazlRSHN4TVRvS1FkWUh3eVlKbDlxOW9jX2NGRFFqZXNhRkFPbVNXeGJrQ0pFTXlnYlJTaC1GcmFVLVZOcldNSzdSZ2RqQ2F4N2l3a0Z2NEQ1ellzQXppanNySVE?oc=5",
+    "d": "2026-11-19T11:24:47+00:00",
+    "f": "Plaza de Armas | Querétaro",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Regulación de la inteligencia artificial: ONU advierte",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+    "d": "2026-12-06T08:30:00+00:00",
+    "f": "Diario Occidente",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
@@ -233,33 +101,21 @@
     "change": "revised"
    },
    {
-    "t": "JUEZAS Y JUECES ANALIZARÁN IMPLICANCIAS ÉTICAS Y VENTAJAS DE INTELIGENCIA ARTIFICIAL EN SERVICIO DE JUSTICIA",
-    "u": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSWpkeTBjbmk5MXFfT2RtQzdsR2xxYXVvNHhvdjNRVTZyaWZtTVZyNUdTbC1TT2JnY1ZIT3ZEaVNHclVYdHFqNTNYa0NQQTI1VDA0ZDdBckRDeGhlLUk4bnJEeXRZYWRQOW9xNGxCcnVuZl9qZ0xUVEE1aWpwdjFnc01TVFZPT1V6cEVPMEM3NnJsVkI4cnluajdVbmtITk00d1l5TXB6WVdGek02S3pva0dETnZJRWFPeGdJbVVSV1VESXcwbkhwUHhOb0R1cUtadi1uNXhaZUFLWGRYMmcxRjlxN2U5LWNnb3A3WC03MjNtbk9nZXVMdkJRcV9MMmRIYkxpbWZiZXNkUWllQ3ZiWHJnUHRtUVVoRnRGN2Vqa1JGYzlWLVNDYktkdnI3b3pkWkVUV3FSWWdiWllpT2lXRWctQ2NmMVRGMVc5ejdfNFZaaEhlNVgzTEczOWptSTZ0Mm8tT2Z0dmtzcnRVbTZFZFM0Z00?oc=5",
-    "d": "2026-12-06T08:00:00+00:00",
-    "f": "Plataforma del Estado Peruano",
+    "t": "La ciberseguridad y la censura en la era de la inteligencia artificial – Diario Sin Fronteras -Tu",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BOdjhVTEROX2JEa0ZienlvY3E0b0RFSElEb0hILUZSVGt2ODk0czZsVU85VjhkV0c2NjN0cWJxLVh6c1FBUlFrSVQ5OTJlc2c1cVJIMmlMbk5YX3VSTXhpVG9qalhJUFc3Q0xwTmg4SE9hNWJiX0wyYTlZUFEteXJhZXQxMloyejgtSTZfZnZ5eUQ0anJ1WjJwVXd0OVFNRkdZYVlvZEtPN3NvcXBVQWxhYW5CQlHSAbwBQVVfeXFMT3dIYzhGbWlmUkVEalpaeWZVMHlyMXVpblFsU08tbkFDVkZ2QjRiNVhKa0toTGlzVGIyT1V6c1pLSTRieldvelFIajIzQXZGWngwckxwRnFoNS1zbE1DbFBmUFlfQmxHN1JDUDFnTW5jMzNwT0FMZWRKS1RuRDNHLXZTdkZHTTczMkFmU2RlaEpFRGZtaGhvR0hoQlI4aFVqN2l1ZUZvaGFMcDdwZDE2ZVBfcWNZVUNHZlk4THM?oc=5",
+    "d": "2026-11-30T12:04:55+00:00",
+    "f": "Diario Sin Fronteras",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "privacidad-pe",
     "c": "etica",
-    "topic": "etica",
-    "change": "revised"
-   },
-   {
-    "t": "Sheinbaum destaca indispensable regulación de la IA: \"México no puede quedarse atrás\"",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmJYN2NueE1QeXVpUXZQNjhuRHVxZzc0cFNWVW9HcW5EVlJfeUluRzBfeFpKS2N2M2w1bGg2OFVTZ2xTM3VLbGpRQTA1M1I3Tm80MXpkTXBtSUFwTGNfUDNiVkwzbXE2VERUbUdFcDNWOWQtWUVPTlhOVkwySUtjOEpkT0Y3UmdDZ1gwWk5RWDd2V3k1WEFUZlFzZ9IBmwFBVV95cUxNUl9hMTcyb1p6bDlNYVIxR2F6bTdjUUhUT01QT21tRW55eFpwMDYyTklRdDdjYWRHbkl0ZWlpdGdOenJUOHdpUXQ3cVp0Nk9SeGFmM1BLMmZCamZ6Z0U3ZDJSUHB0RGI4Z014TnlpVkpWTFcxSjRrUk9NX3V1V25FUkNaUFFXSVdMVG5YYll2d1gyT2VaNXAyeDM3SQ?oc=5",
-    "d": "2026-12-03T19:17:00+00:00",
-    "f": "Milenio",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-09T17:49:38.124066+00:00",
- "updated_lima": "09/12/2026 12:49",
+ "updated": "2026-12-09T17:55:41.029821+00:00",
+ "updated_lima": "09/12/2026 12:55",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -315,7 +171,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "andina",
@@ -325,7 +181,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -355,7 +211,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 18
   },
   {
    "id": "cepal",
@@ -395,7 +251,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -415,7 +271,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "id": "normas-mundo",
@@ -425,10 +281,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "Canva presenta Cora, su nuevo agente de IA que unifica la creación y edición de diseños en toda su plataforma",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/canva-presenta-cora-su-nuevo-agente-de-ia-que-unifica-la-creacion-y-edicion-de-disenos-en-toda-su-plataforma-diseno-redes-sociales-fotografia-video-noticia/",
+   "d": "2026-12-09T17:51:29+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El asistente está disponible en el plan gratuito y en los planes de pago de forma global. Basa su uso en nuevas funciones que mejoran la experiencia de los ‘prompts’",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Regulación de la inteligencia artificial: pide la ONU",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzhZajByWF9ZTy11aFRudktiMWNabEhvQjhuZzd2d21qenlydlVkeC1MMEFPb2FPakNQcEFyREpxcDBoZVBJcGNLTlFzZ3ROUXpKUGx3U3JWeFM5b1BBNFc0NXJfV1FDdGlCME50dHoyLUdNbHhPUlJ1dHVNUDVsMFBtLThCSFh5?oc=5",
@@ -698,6 +565,17 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
    "d": "2026-12-06T11:46:38+00:00",
    "f": "ULL",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Regulación de la inteligencia artificial: ONU advierte",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+   "d": "2026-12-06T08:30:00+00:00",
+   "f": "Diario Occidente",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1519,6 +1397,17 @@
    "topic": "normativa"
   },
   {
+   "t": "La ciberseguridad y la censura en la era de la inteligencia artificial – Diario Sin Fronteras -Tu",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BOdjhVTEROX2JEa0ZienlvY3E0b0RFSElEb0hILUZSVGt2ODk0czZsVU85VjhkV0c2NjN0cWJxLVh6c1FBUlFrSVQ5OTJlc2c1cVJIMmlMbk5YX3VSTXhpVG9qalhJUFc3Q0xwTmg4SE9hNWJiX0wyYTlZUFEteXJhZXQxMloyejgtSTZfZnZ5eUQ0anJ1WjJwVXd0OVFNRkdZYVlvZEtPN3NvcXBVQWxhYW5CQlHSAbwBQVVfeXFMT3dIYzhGbWlmUkVEalpaeWZVMHlyMXVpblFsU08tbkFDVkZ2QjRiNVhKa0toTGlzVGIyT1V6c1pLSTRieldvelFIajIzQXZGWngwckxwRnFoNS1zbE1DbFBmUFlfQmxHN1JDUDFnTW5jMzNwT0FMZWRKS1RuRDNHLXZTdkZHTTczMkFmU2RlaEpFRGZtaGhvR0hoQlI4aFVqN2l1ZUZvaGFMcDdwZDE2ZVBfcWNZVUNHZlk4THM?oc=5",
+   "d": "2026-11-30T12:04:55+00:00",
+   "f": "Diario Sin Fronteras",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
    "t": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRnZ4cjJIWFVNNzZDeXo1Rk9XZkV4RXlBNmt0LXFRVVZscGRQLTJBVGJFcFg4Vi1YRWZxUG9vUXhQWFZoNWJZZHdiU0dsZjdhdnBRMWhNNkRhUzVpVVJEakZwSTZNOEJHTkwtcDlKb1MydmlWNGhGVmlIakd6NTFmMW5FZFZObXI4NVZ3blpVTi1KLUh0ZU1vMnNqak5tZXExYkFVOUgyVEVOWGNBOUxrc0pxTHJnZHBlQWpPOC1fZi1DQTBJWkJYeXJBbV9tMjFfaDd0RnREZjJGTzB4TDAwLXlNWUM4TFQyZGfSAe8BQVVfeXFMUE5HMk9ISkJibU1ydzNHc2o1VFM1VURSVGNJRHpPS2RaSEJTVTM0OXJXMmtMb05zWFhDVXFTWXh2X3E5TG8xcDdaODA2akpzSk50OG56MHlRc09zVlZFY0o4MmJBYXhWOVJETzdIVWlFWlpoeEM2RGZPN2U5Q3c2eE1pWTZqRDdvWGVJNllabDM0VTVEeGFGeWJNeUtaeWNtYTByZGlBRDItOFZpdlNGTkN0NHIycThSVG9JNmlVWFpiem56VUVMaWY5Ti1ZSVBHd1VtNXk3YnBIQU04RnU0RUNCbi00ZDd6SzQ5NXI4RE0?oc=5",
    "d": "2026-11-30T03:30:00+00:00",
@@ -1640,17 +1529,6 @@
    "topic": "uso"
   },
   {
-   "t": "Regulación de la inteligencia artificial: ONU advierte",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
-   "d": "2026-11-25T20:16:00+00:00",
-   "f": "Diario Occidente",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "El gobierno abierto ante las trampas del desarrollo: liderazgos, capacidades estatales e inteligencia artificial para una gobernanza efectiva",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmtkTHpvbHNJSkZKUXlkOHdudEpHdjJENmc0SHp2eUxFV2pvQlhCVDZnMXc3VFVUdjRhR3R2blVnenJ2TnVPQ2NnOWM5SFNUVGNpcHc2Z3NURTN3WkxDMEozdFVXZ1N2b2YxNFY3UGRwMk9DUWxMdVVuX29xVzRvNnh2YlZ4d1FPVkpUNVdTNXBITEU4MnZrN1Z1WVZKbXI1a3R4UWVMTHBtbDVjX2ZRdDl0RDhMdEowdTlzVGw1M3NXT3c?oc=5",
    "d": "2026-11-23T14:19:29+00:00",
@@ -1706,6 +1584,17 @@
    "topic": "uso"
   },
   {
+   "t": "Trump rechaza la regulación internacional de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1RxQ25WbDMtcm1OaHAtTjBUNXJTbURDT1ZBRVJQMFk0SHQ3QmZpNFFjM0F5Z1BxVldiQllMYkUxUE5MQnBVazlRSHN4TVRvS1FkWUh3eVlKbDlxOW9jX2NGRFFqZXNhRkFPbVNXeGJrQ0pFTXlnYlJTaC1GcmFVLVZOcldNSzdSZ2RqQ2F4N2l3a0Z2NEQ1ellzQXppanNySVE?oc=5",
+   "d": "2026-11-19T11:24:47+00:00",
+   "f": "Plaza de Armas | Querétaro",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump rechaza la regulación global de la inteligencia artificial y abre un pulso con Bruselas por el AI Act",
    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUtSX08tNlJVS256alRrZFdBQkZNQzdRa2NlRmt5MUVDTENBR1RrRzdMZXZkWVJhWGpRQnpQbG0xXzdILUlRa25DX2lXNXI5RE9ITWNPdUJqUnFqeUVHa21lS2dldUROOTBRb1BDMlhqZGlrTnY1VXlURmZmdmQxVG1wQ09FbXB0SzVoWQ?oc=5",
    "d": "2026-11-19T09:07:58+00:00",
@@ -1739,21 +1628,21 @@
    "topic": "normativa"
   },
   {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
+   "f": "sdpnoticias",
+   "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
   {
-   "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "sdpnoticias",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1772,11 +1661,11 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
-   "r": "Mundo",
+   "f": "Mi bolsillo",
+   "r": "Latam",
    "s": "",
    "src": "normas-mundo",
    "c": "etica",
@@ -1814,17 +1703,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "La ciberseguridad y la censura en la era de la inteligencia artificial – Diario Sin Fronteras -Tu",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BOdjhVTEROX2JEa0ZienlvY3E0b0RFSElEb0hILUZSVGt2ODk0czZsVU85VjhkV0c2NjN0cWJxLVh6c1FBUlFrSVQ5OTJlc2c1cVJIMmlMbk5YX3VSTXhpVG9qalhJUFc3Q0xwTmg4SE9hNWJiX0wyYTlZUFEteXJhZXQxMloyejgtSTZfZnZ5eUQ0anJ1WjJwVXd0OVFNRkdZYVlvZEtPN3NvcXBVQWxhYW5CQlHSAbwBQVVfeXFMT3dIYzhGbWlmUkVEalpaeWZVMHlyMXVpblFsU08tbkFDVkZ2QjRiNVhKa0toTGlzVGIyT1V6c1pLSTRieldvelFIajIzQXZGWngwckxwRnFoNS1zbE1DbFBmUFlfQmxHN1JDUDFnTW5jMzNwT0FMZWRKS1RuRDNHLXZTdkZHTTczMkFmU2RlaEpFRGZtaGhvR0hoQlI4aFVqN2l1ZUZvaGFMcDdwZDE2ZVBfcWNZVUNHZlk4THM?oc=5",
-   "d": "2026-11-16T20:49:09+00:00",
-   "f": "Diario Sin Fronteras",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "Perú es tercero en Latinoamérica en uso y aprendizaje de IA",
