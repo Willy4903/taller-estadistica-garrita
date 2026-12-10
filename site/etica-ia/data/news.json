@@ -1,97 +1,12 @@
 {
- "checked": "2026-12-10T07:32:48.308627+00:00",
+ "checked": "2026-12-10T07:38:50.140899+00:00",
  "changes": {
-  "checked": "2026-12-10T07:32:48.308627+00:00",
-  "baseline": "2026-12-09T17:55:41.029821+00:00",
+  "checked": "2026-12-10T07:38:50.140899+00:00",
+  "baseline": "2026-12-10T07:32:48.308627+00:00",
   "comparable": true,
-  "added_count": 3,
-  "revised_count": 4,
-  "items": [
-   {
-    "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
-    "d": "2026-12-10T04:06:07+00:00",
-    "f": "Enfoque Digital TV",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Concluye SESAEMM ciclo de conferencias con análisis sobre inteligencia artificial y ética pública",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFl6RDh3d3M5U0hJeVRUNHNKNzlpQ1hZQWUyUlJweE1INkVWeWlMZ0RSaERXRE4tdWZlajU1OFRnT1dHRGd6ZVVpWTZ2cmxDUVY2UmFqWGFRVGs3cWhydUxrWHdGMmdIYVlzVVNuRTUtSkswd0t0Qm9PZXVPQjYwcTRaQUlZTzVoZ3BNVnFYNTNKNHBoSWxoQzAtN0MxVVVVcWJTX0RXamtZcG9ETWJ1MmJnSFFVMTlZUUJLVWZtSGxURG9lMXFjRldkSkJJWEhSYTF5VjJWVQ?oc=5",
-    "d": "2026-12-09T23:44:12+00:00",
-    "f": "8 Columnas",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "Alcance de la Política de Uso de Inteligencia Artificial y Gobernanza Algorítmica del Ministerio de Salud de Chile",
-    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWXpDRU5WU0NRRDBxTmZ4bVFBUVlfMXo3dXlNNnlaek1QcFhYVDZUVjhhU2gtNFZJMDNTTnVWMVhPLXpCWFJacUFXWXdpeVZLdi1sRGFvZHpJdHdPanB0QXVqS084NXZ3UXhWZzhnZVdjakJLVEc2bUI1UHJUcG9JUHJ0bGp5UHBTNzR1SllJVnV4ZnRMc0JoeWhBQUx6akN0Z1hjZjV0RTBQYWRaN1NkbFBmdGxRUE1va2Yxb1N1Mzc2WmR2c2w0RmhLeVB4UGN3U19pNVJZZjg3YkE?oc=5",
-    "d": "2026-12-09T20:36:49+00:00",
-    "f": "Ehealth Reporter",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   },
-   {
-    "t": "El CEO de Anthropic admite que no leyó el borrador de la ley de IA que su empresa presentó en el Congreso",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VQ?oc=5",
-    "d": "2026-12-09T10:13:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Presidente de Microsoft pide al Congreso de Estados Unidos una ley para restringir la IA",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY1M5UFF4OGhIMGZvX3BHWkJEV3hLZGlKUTlTM0ZWellhZkxrUHVRRHFMWGR6aDIxbjFPR0JTcGJMUXdBYW5ra0EyU0NDWXA4TWprOEwwUW1FeUNFVlNHTzIwLUhOMGdHaV9HOV9ncVBiZTViSjJuUlMxRDd1bE5MOUxzRFpRc1IwbmVJLVRIQUJ4OFhmSkt1OXpyM1pUVWVnemZyd0tmUEtZdERWMEtvQWcxRmdQS1ZSUWprY19HTW1YZmxnUGpiS2pHVG5YQk0?oc=5",
-    "d": "2026-12-08T22:02:39+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-    "d": "2026-12-06T08:00:00+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "etica",
-    "change": "revised"
-   },
-   {
-    "t": "Sheinbaum destaca indispensable regulación de la IA: \"México no puede quedarse atrás\"",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmJYN2NueE1QeXVpUXZQNjhuRHVxZzc0cFNWVW9HcW5EVlJfeUluRzBfeFpKS2N2M2w1bGg2OFVTZ2xTM3VLbGpRQTA1M1I3Tm80MXpkTXBtSUFwTGNfUDNiVkwzbXE2VERUbUdFcDNWOWQtWUVPTlhOVkwySUtjOEpkT0Y3UmdDZ1gwWk5RWDd2V3k1WEFUZlFzZ9IBmwFBVV95cUxNUl9hMTcyb1p6bDlNYVIxR2F6bTdjUUhUT01QT21tRW55eFpwMDYyTklRdDdjYWRHbkl0ZWlpdGdOenJUOHdpUXQ3cVp0Nk9SeGFmM1BLMmZCamZ6Z0U3ZDJSUHB0RGI4Z014TnlpVkpWTFcxSjRrUk9NX3V1V25FUkNaUFFXSVdMVG5YYll2d1gyT2VaNXAyeDM3SQ?oc=5",
-    "d": "2026-12-03T19:17:00+00:00",
-    "f": "MILENIO",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-10T07:32:48.308627+00:00",
@@ -186,8 +101,8 @@
    }
   ]
  },
- "updated": "2026-12-10T07:32:48.308627+00:00",
- "updated_lima": "10/12/2026 02:32",
+ "updated": "2026-12-10T07:38:50.140899+00:00",
+ "updated_lima": "10/12/2026 02:38",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -283,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "cepal",
@@ -313,7 +228,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 67
+   "count": 65
   },
   {
    "id": "uso-pe",
@@ -323,7 +238,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -343,7 +258,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 69
   },
   {
    "id": "normas-mundo",
@@ -1733,6 +1648,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1760,17 +1686,6 @@
    "d": "2026-11-19T08:00:00+00:00",
    "f": "el boletin",
    "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
    "s": "",
    "src": "normas-mundo",
    "c": "etica",
