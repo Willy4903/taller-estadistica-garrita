@@ -1,97 +1,12 @@
 {
- "checked": "2026-12-11T17:58:55.399941+00:00",
+ "checked": "2026-12-11T18:07:26.382460+00:00",
  "changes": {
-  "checked": "2026-12-11T17:58:55.399941+00:00",
-  "baseline": "2026-12-11T01:33:32.176283+00:00",
+  "checked": "2026-12-11T18:07:26.382460+00:00",
+  "baseline": "2026-12-11T17:58:55.399941+00:00",
   "comparable": true,
-  "added_count": 3,
-  "revised_count": 4,
-  "items": [
-   {
-    "t": "Empleo femenino en riesgo: la IA amenaza revertir 50 años de igualdad laboral",
-    "u": "https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/",
-    "d": "2026-12-11T17:23:06+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Una nueva investigación advierte que la creciente implementación de la inteligencia artificial (IA) en las empresas implica que las mujeres corren mayor peligro de perder sus empleos que los hombres. La IA representa un mayor riesgo para los empleos relacionados con funciones administrativas y de apoyo, en las que…",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
-    "r": "Latam",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Concurso de la mejor foto del papa León XIV en su visita al Perú: Bases prohíben el uso de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajdJS2dWSzVRcEhwS2FtM0g1WFlPODNlMUlkLW5rb3JlcnVHM0ZJdHd1R2tfY0hmcUpnWHNxR0dzZ25CZnJmaF94RGRYRldtYzA0eEpjOHNvYlI2VGJPdlpPMTFyR1NBWHdZRzRzVERPRzZaYTFnUDZzeHhabFUzS0tsY0VLNEdmZWx3cVJXdVh6bjNkVHU1SE9seHpReHpFYlRyUGl3eS04Y0VrMDBlal9GR2lnZ2VDR1VmTnowOGJJTVRFdU5RZ0YtME1FNWtWaDJHS3pUMmxEX3lo0gH3AUFVX3lxTE9RVmJrQ1JYQWV6emZCTzNDR2RHSkN2MUktWHQtaHdMMW0weUJoWmM5aGxLUnQ1Rm80R1E3Ym01OGlVZkg5Njl6U1JkTURIb2NRczFRQ3pIUkhSYzlBNjZQOHgxU0JFQnpBYTJhWlRtUTYzUUtNZ19xUkd5Vl9CWDdZaEZBVlNhaEwzbVFHU0hqSEpoV1lSanVfcElEOEU4Sk4xQllnak4tcDNkam1vZHMtQ1VMa085NjRBNmY4UERmMmJoYUJRRlpOaVQzWmNrelA3T3JvMVhHMENMMXgzMDRleDczNTlSajNndXhSMnhGdmRaRWJ0eW8?oc=5",
-    "d": "2026-11-28T08:00:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
-    "d": "2026-12-11T16:06:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
-    "d": "2026-12-11T05:19:17+00:00",
-    "f": "Enfoque Digital TV",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-    "d": "2026-12-09T08:47:00+00:00",
-    "f": "Blogthinkbig.com",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
-    "d": "2026-12-08T18:30:00+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-11T17:58:55.399941+00:00",
@@ -186,8 +101,8 @@
    }
   ]
  },
- "updated": "2026-12-11T17:58:55.399941+00:00",
- "updated_lima": "11/12/2026 12:58",
+ "updated": "2026-12-11T18:07:26.382460+00:00",
+ "updated_lima": "11/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -233,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "elcomercio",
@@ -273,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -283,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "cepal",
@@ -313,7 +228,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 65
+   "count": 66
   },
   {
    "id": "uso-pe",
@@ -333,7 +248,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 48
   },
   {
    "id": "normas-latam",
@@ -343,7 +258,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 69
   },
   {
    "id": "normas-mundo",
@@ -1843,17 +1758,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "infobae",
-   "c": "etica",
-   "topic": "privacidad"
-  },
-  {
    "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
    "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1865,13 +1769,24 @@
    "topic": "normativa"
   },
   {
+   "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "etica",
+   "topic": "privacidad"
+  },
+  {
    "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
    "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
    "f": "Mi bolsillo",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1887,10 +1802,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
+   "f": "el boletin",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1898,10 +1813,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "el boletin",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
