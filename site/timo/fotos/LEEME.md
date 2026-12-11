@@ -32,3 +32,9 @@ Si falta una foto, ese color sigue mostrando la ilustración.
 1. Abre esta carpeta (`site/timo/fotos`) en github.com.
 2. Pulsa "Add file" y luego "Upload files".
 3. Arrastra las fotos y pulsa "Commit changes".
+
+## Recortes para el probador (`fotos/recorte/`)
+
+El probador y la guía de tallas usan el polo recortado, sin fondo, piel ni pantalón: `fotos/recorte/<color>.webp` (WebP con transparencia, 640 px de ancho). Se generaron a partir de las fotos de esta carpeta.
+
+Si cambias una foto, hay que regenerar su recorte y actualizar en `CONFIG.recortes` (en `index.html`) tres valores de ese color: `ax` y `ay` (punto del cuello, en px) y `tw` (ancho del torso, en px). Sirven para que todos los colores queden del mismo tamaño y en la misma posición. Si un recorte falta, el probador usa la ilustración de ese color.

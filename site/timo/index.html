@@ -19,6 +19,7 @@
   --r:4px;--shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06);
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 img,svg,canvas{display:block;max-width:100%}
@@ -702,6 +703,19 @@ const CONFIG = {
   // Se aceptan .jpg, .webp o .png. Si falta una foto, ese color muestra la ilustración.
   // También puedes poner una URL completa en 'foto' para usar otra dirección.
   carpetaFotos: 'fotos/',
+  // Recortes sin fondo para el probador (fotos/recorte/<id>.webp): punto del cuello (ax, ay) y ancho del torso (tw) en px.
+  carpetaRecortes: 'fotos/recorte/',
+  recortes: {
+    'verde': { ax: 340.1, ay: 34.8, tw: 401.0 },
+    'negro': { ax: 343.0, ay: 32.8, tw: 419.0 },
+    'azul-rey': { ax: 343.5, ay: 32.3, tw: 401.0 },
+    'grafito': { ax: 333.1, ay: 28.8, tw: 394.0 },
+    'azul-acero': { ax: 330.2, ay: 32.9, tw: 415.0 },
+    'vino': { ax: 363.8, ay: 29.2, tw: 432.0 },
+    'beige': { ax: 345.5, ay: 34.6, tw: 390.0 },
+    'blanco': { ax: 339.2, ay: 34.8, tw: 409.0 },
+    'celeste': { ax: 353.6, ay: 33.9, tw: 409.0 }
+  },
   extensionesFoto: ['jpg', 'webp', 'png'],
   colores: [
     { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
@@ -1067,18 +1081,31 @@ function initHero() {
 }
 
 /* ============================ probador ============================ */
-const TRY = { photo: null, a: 'celeste', b: 'negro', compare: false, split: .5, enh: true, shadow: true, x: 300, y: 292, s: 1.18, rot: 0, sh: 1 };
-const DEF_MANNEQUIN = { x: 300, y: 292, s: 1.18, rot: 0, sh: 1 };
+const TRY = { photo: null, a: 'celeste', b: 'negro', compare: false, split: .5, enh: true, shadow: true, x: 300, y: 282, s: 1.34, rot: 0, sh: 1 };
+const DEF_MANNEQUIN = { x: 300, y: 282, s: 1.34, rot: 0, sh: 1 };
 const DEF_PHOTO = { x: 300, y: 330, s: 1.05, rot: 0, sh: 1 };
 const cv = $('#tryCanvas'), ctx = cv.getContext('2d');
 const W = cv.width, H = cv.height;
 const FILTER_OK = typeof ctx.filter === 'string';
 const polImgs = {};
+// Usa el recorte real del polo; si no carga, la ilustración. TORSO = ancho del torso al que se normalizan todos.
+const TORSO = 206;
+function svgPoloImg(id) {
+  const img = new Image();
+  img.meta = { ax: 200, ay: 36, k: 1 };
+  img.onload = () => scheduleRender();
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(poloSVG(byId[id], { tryon: true, label: false }));
+  return img;
+}
 function poloImg(id) {
   if (!polImgs[id]) {
+    const r = CONFIG.recortes && CONFIG.recortes[id];
+    if (!r) { polImgs[id] = svgPoloImg(id); return polImgs[id]; }
     const img = new Image();
+    img.meta = { ax: r.ax, ay: r.ay, k: TORSO / r.tw };
     img.onload = () => scheduleRender();
-    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(poloSVG(byId[id], { tryon: true, label: false }));
+    img.onerror = () => { polImgs[id] = svgPoloImg(id); };
+    img.src = CONFIG.carpetaRecortes + id + '.webp';
     polImgs[id] = img;
   }
   return polImgs[id];
@@ -1106,8 +1133,9 @@ function drawBg(c) {
 }
 function drawPolo(c, id) {
   const img = poloImg(id); if (!img.complete || !img.naturalWidth) return;
-  c.save(); c.translate(TRY.x, TRY.y); c.rotate(TRY.rot * Math.PI / 180); c.scale(TRY.s * TRY.sh, TRY.s);
-  c.drawImage(img, -200, -36, 400, 440); c.restore();
+  const m = img.meta;
+  c.save(); c.translate(TRY.x, TRY.y); c.rotate(TRY.rot * Math.PI / 180); c.scale(TRY.s * TRY.sh * m.k, TRY.s * m.k);
+  c.drawImage(img, -m.ax, -m.ay); c.restore();
 }
 // Toma las luces y sombras de la foto bajo el polo, las normaliza a gris medio y las mezcla con "soft-light".
 function shadowPass(c, id) {
@@ -1126,7 +1154,11 @@ function shadowPass(c, id) {
   oc.globalCompositeOperation = 'destination-in'; drawPolo(oc, id);
   c.save(); c.globalCompositeOperation = 'soft-light'; c.globalAlpha = .85; c.drawImage(o, 0, 0); c.restore();
 }
-function composite(c, id) { c.clearRect(0, 0, W, H); drawBg(c); drawPolo(c, id); shadowPass(c, id); }
+let shadowBroken = false;
+function composite(c, id) {
+  c.clearRect(0, 0, W, H); drawBg(c); drawPolo(c, id);
+  if (!shadowBroken) { try { shadowPass(c, id); } catch (e) { shadowBroken = true; } }
+}
 
 function render() {
   composite(ctx, TRY.a);
@@ -1246,6 +1278,7 @@ function initTry() {
   if (!navigator.share) $('#btnShare').textContent = 'Copiar enlace';
 
   syncControls(); setTryColor(TRY.a);
+  (window.requestIdleCallback || (f => setTimeout(f, 1500)))(() => loadAllPolos());
 }
 
 function finalCanvas() {
@@ -1262,6 +1295,7 @@ function finalCanvas() {
 }
 function exportImage(share) {
   let o; try { o = finalCanvas(); } catch (e) { toast('Tu navegador no permite exportar esta imagen.'); return; }
+  try { o.toDataURL('image/png', 0); } catch (e) { toast('Abre la página desde internet para descargar la imagen.'); return; }
   o.toBlob(async blob => {
     if (!blob) { toast('No pudimos generar la imagen.'); return; }
     const name = `timo-polo-${TRY.a}${TRY.compare ? '-vs-' + TRY.b : ''}.png`;
@@ -1280,7 +1314,18 @@ function exportImage(share) {
   }, 'image/png');
 }
 
-function open9() {
+// Espera a que carguen todos los recortes (o su ilustración de respaldo).
+function loadAllPolos() {
+  return Promise.all(CONFIG.colores.map(c => new Promise(res => {
+    const img = poloImg(c.id);
+    if (img.complete && img.naturalWidth) return res();
+    const done = () => { const cur = polImgs[c.id]; if (cur !== img && !(cur.complete && cur.naturalWidth)) cur.addEventListener('load', res, { once: true }); else res(); };
+    img.addEventListener('load', done, { once: true }); img.addEventListener('error', () => setTimeout(done, 0), { once: true });
+    setTimeout(res, 4000);
+  })));
+}
+async function open9() {
+  await loadAllPolos();
   const g = $('#grid9'); g.innerHTML = '';
   const tmp = off('nine'), tc = tmp.getContext('2d');
   const wasCmp = TRY.compare;
@@ -1304,14 +1349,30 @@ function initSizes() {
   $('#sizeTable tbody').addEventListener('click', e => { const tr = e.target.closest('tr'); if (tr) pickSize(tr.dataset.t, true); });
   $('#sizeTable tbody').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset.t) { e.preventDefault(); pickSize(e.target.dataset.t, true); } });
   const c = { hex: '#ffffff', tono: 'claro', nombre: 'guía', tip: '#222' };
-  $('#diagram').innerHTML = `<svg viewBox="0 0 400 470" role="img" aria-label="Cómo medir el polo: largo desde el hombro y ancho de axila a axila">
+  const guia = () => { $('#diagram').innerHTML = `<svg viewBox="0 0 400 470" role="img" aria-label="Cómo medir el polo: largo desde el hombro y ancho de axila a axila">
     <g transform="translate(0 10)">${poloSVG(c, { label: false }).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '')}</g>
     <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d0d0d"/></marker></defs>
     <line x1="104" y1="172" x2="296" y2="172" stroke="#0d0d0d" stroke-width="2.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
     <rect x="164" y="180" width="72" height="24" fill="#0d0d0d"/><text x="200" y="197" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#fff" letter-spacing="1.5">ANCHO</text>
     <line x1="60" y1="52" x2="60" y2="428" stroke="#0d0d0d" stroke-width="2.5" stroke-dasharray="6 4" marker-start="url(#ar)" marker-end="url(#ar)"/>
     <rect x="30" y="226" width="60" height="24" fill="#0d0d0d"/><text x="60" y="243" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#fff" letter-spacing="1.5">LARGO</text>
-  </svg>`;
+  </svg>`; };
+  const g = new Image();
+  g.onload = () => {
+    const w = g.naturalWidth, hh = g.naturalHeight, ar = 'marker-start="url(#ar)" marker-end="url(#ar)"';
+    // ancho: torso bajo la manga; largo: del hombro al borde inferior (medidas sobre el recorte del polo blanco)
+    const A = [67, 485, 432], Lg = [150, 110, 948];
+    $('#diagram').innerHTML = `<svg viewBox="0 0 ${w + 40} ${hh}" role="img" aria-label="Cómo medir el polo: ancho de axila a axila y largo desde el hombro">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d0d0d"/></marker></defs>
+      <image href="${g.src}" x="40" y="0" width="${w}" height="${hh}"/>
+      <line x1="${A[0] + 48}" y1="${A[2]}" x2="${A[1] + 32}" y2="${A[2]}" stroke="#0d0d0d" stroke-width="5" ${ar}/>
+      <rect x="${(A[0] + A[1]) / 2 + 40 - 70}" y="${A[2] + 14}" width="140" height="40" fill="#0d0d0d"/><text x="${(A[0] + A[1]) / 2 + 40}" y="${A[2] + 41}" text-anchor="middle" font-family="Arial" font-weight="700" font-size="22" fill="#fff" letter-spacing="2">ANCHO</text>
+      <line x1="22" y1="${Lg[1]}" x2="22" y2="${Lg[2]}" stroke="#0d0d0d" stroke-width="5" stroke-dasharray="12 8" ${ar}/>
+      <rect x="0" y="${(Lg[1] + Lg[2]) / 2 + 40}" width="118" height="40" fill="#0d0d0d"/><text x="59" y="${(Lg[1] + Lg[2]) / 2 + 67}" text-anchor="middle" font-family="Arial" font-weight="700" font-size="22" fill="#fff" letter-spacing="2">LARGO</text>
+    </svg>`;
+  };
+  g.onerror = guia;
+  g.src = CONFIG.carpetaRecortes + 'blanco.webp';
   let rec = null;
   const calc = () => {
     const a = parseFloat($('#mA').value), l = parseFloat($('#mL').value), out = $('#recoOut');
