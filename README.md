@@ -61,3 +61,7 @@ Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muest
 ## IA Responsable (`site/etica-ia/`)
 
 Guía interactiva sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. La sección "Lo último" se alimenta de `site/etica-ia/data/news.json`, que genera `scripts/fetch_etica_news.py` desde Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO (feeds RSS y búsquedas de Google Noticias por sitio). El flujo `etica-ia-news.yml` lo ejecuta a las 06:00, 12:00, 16:00 y 20:00 de Lima y publica el sitio. Si una fuente falla, se conservan sus noticias anteriores y el error queda en `sources` dentro del JSON.
+
+## TIMO Polos Camiseros (`site/timo/`)
+
+Tienda de una sola página (HTML autocontenido): catálogo de 9 colores con filtros, probador con foto (arrastrar, pellizcar, comparar dos colores, ver los 9 colores, descargar imagen), armado de uno o varios packs de 3 con talla por polo, recomendador de talla por medidas, calculadora de margen para distribuidores y pedido armado por WhatsApp. Precios, colores, envíos, códigos y preguntas se editan en el objeto `CONFIG` al inicio del script. Para usar fotos reales del producto, llena el campo `foto` de cada color.

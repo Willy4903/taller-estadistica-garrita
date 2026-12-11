@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TIMO Polos Camiseros</title>
+<meta name="description" content="Polos camiseros para hombre. Arma tu pack de 3 colores por S/ 98, pruébatelo con tu foto y pídelo por WhatsApp. Envíos a Lima y provincias.">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230d0d0d'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Impact,Arial' font-size='30' fill='%23fff'%3ET%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d0d0d;--ink-2:#1b1c1b;--paper:#f3f4f2;--card:#fff;--line:#d9dbd6;--line-2:#e8e9e6;
+  --muted:#5b605c;--soft:#e9ebe7;--wa:#1d9e4f;--wa-2:#17853f;--ok:#1d7a43;--danger:#b3261e;
+  --display:'Anton',Impact,'Haettenschweiler','Arial Narrow Bold',sans-serif;
+  --body:'Work Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --r:4px;--shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+img,svg,canvas{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #2f6fed;outline-offset:2px}
+h1,h2,h3,.display{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95;margin:0}
+.eyebrow{font:700 11px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* ticker */
+.ticker{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-flex;animation:tick 36s linear infinite}
+.ticker span{font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:13px 28px;position:relative}
+.ticker span::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;background:#fff;opacity:.45;border-radius:50%;transform:translateY(-50%)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* header */
+header.site{position:sticky;top:0;z-index:40;background:rgba(243,244,242,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:24px;height:68px}
+.logo{font-family:var(--display);font-size:34px;letter-spacing:.02em;text-decoration:none;line-height:1}
+nav.main{display:flex;gap:22px;margin-left:12px}
+nav.main a{font:600 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a.on{border-color:var(--ink)}
+.hactions{margin-left:auto;display:flex;gap:8px;align-items:center}
+.icon-btn{width:42px;height:42px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:var(--r);background:transparent;cursor:pointer;text-decoration:none}
+.icon-btn:hover{background:var(--ink);color:#fff}
+.icon-btn svg{width:20px;height:20px}
+.pack-btn{display:flex;align-items:center;gap:10px;height:42px;padding:0 14px;border:2px solid var(--ink);border-radius:var(--r);background:transparent;cursor:pointer;font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.pack-btn .count{background:var(--ink);color:#fff;padding:4px 7px;border-radius:2px;letter-spacing:.06em;min-width:38px;text-align:center}
+.pack-btn.bump{animation:bump .45s ease}
+@keyframes bump{30%{transform:scale(1.08)}60%{transform:scale(.97)}}
+.menu-btn{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:2px solid var(--ink);border-radius:var(--r);background:var(--ink);color:#fff;font:700 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .12s ease,background .15s,color .15s}
+.btn:hover{background:#2a2b2a}
+.btn:active{transform:translateY(1px)}
+.btn.o{background:transparent;color:var(--ink)}
+.btn.o:hover{background:var(--ink);color:#fff}
+.btn.sm{min-height:36px;padding:0 12px;font-size:11px;letter-spacing:.12em}
+.btn.wa{background:var(--wa);border-color:var(--wa)}
+.btn.wa:hover{background:var(--wa-2);border-color:var(--wa-2)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.ghost-light{background:transparent;color:#fff;border-color:#4a4c4a}
+.btn.ghost-light:hover{border-color:#fff;background:transparent}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;pointer-events:none}
+.btn svg{width:18px;height:18px}
+.btn.block{width:100%}
+.link-btn{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13px;color:var(--muted)}
+.link-btn:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(56px,8.4vw,116px)}
+.hero h1 .thin{display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
+.hero .lead{font-size:18px;max-width:30em;margin:22px 0 26px;color:#2b2d2b}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:#2b2d2b}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;flex:none}
+.stage{position:relative;background:linear-gradient(160deg,#e9eae7,#dcdeda);border:3px solid var(--ink);border-radius:6px;aspect-ratio:1/1.02;display:grid;place-items:center;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:auto 18% 9% 18%;height:22px;background:radial-gradient(closest-side,rgba(0,0,0,.25),transparent);filter:blur(2px)}
+.stage .polo{width:78%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.18));transition:opacity .25s ease,transform .35s ease}
+.stage .polo.swap{opacity:0;transform:translateY(6px) scale(.985)}
+.stage .tag{position:absolute;left:14px;bottom:14px;background:var(--ink);color:#fff;font:700 12px/1 var(--body);letter-spacing:.14em;padding:10px 12px;text-transform:uppercase}
+.stage .name{position:absolute;right:14px;top:14px;background:#fff;font:700 12px/1 var(--body);letter-spacing:.14em;padding:9px 11px;text-transform:uppercase;border:1px solid var(--line)}
+.hero-swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}
+
+/* swatches */
+.sw{width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #b9bcb7;cursor:pointer;padding:0;position:relative;transition:transform .12s}
+.sw:hover{transform:scale(1.08)}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
+.sw.xs{width:22px;height:22px;border-width:2px}
+.sw.xs[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
+
+/* sections */
+section.block{padding:72px 0;border-top:1px solid var(--line)}
+.shead{display:grid;grid-template-columns:1fr minmax(260px,420px);gap:24px;align-items:end;margin-bottom:28px}
+.shead h2{font-size:clamp(40px,5.4vw,64px)}
+.shead p{margin:0;color:var(--muted);font-size:15px}
+
+/* catalog */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:600 13px/1 var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line-2);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.card[hidden]{display:none}
+.media{position:relative;background:linear-gradient(170deg,#eeefec,#e0e2de);aspect-ratio:4/4.4;display:grid;place-items:center;overflow:hidden}
+.media .polo{width:84%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.16));transition:transform .35s ease}
+.card:hover .media .polo{transform:scale(1.035)}
+.media img{width:100%;height:100%;object-fit:cover}
+.in-pack{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font:700 11px/1 var(--body);letter-spacing:.1em;padding:7px 9px;text-transform:uppercase;border-radius:2px}
+.in-pack[hidden]{display:none}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:26px}
+.price{font-size:13px;color:var(--muted);margin:0}
+.price b{color:var(--ink)}
+.card .acts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:auto;padding-top:8px}
+
+/* try-on */
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,440px);gap:28px;align-items:start}
+.canvas-wrap{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#dfe1dd;touch-action:none;user-select:none}
+.canvas-wrap canvas{width:100%;height:auto;cursor:grab}
+.canvas-wrap canvas:active{cursor:grabbing}
+.canvas-wrap.drop{outline:3px dashed var(--ink);outline-offset:-10px}
+.canvas-badge{position:absolute;top:12px;left:12px;background:rgba(13,13,13,.85);color:#fff;font:700 11px/1 var(--body);letter-spacing:.12em;padding:7px 9px;text-transform:uppercase;border-radius:2px}
+.canvas-tools{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.canvas-tools button{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,0,0,.2);cursor:pointer;font:700 18px/1 var(--body);display:grid;place-items:center}
+.canvas-tools button svg{width:18px;height:18px}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-bottom:12px}
+.panel h3{font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.panel h3 .n{display:inline-grid;place-items:center;width:24px;height:24px;background:var(--ink);color:#fff;font:700 12px/1 var(--body);border-radius:50%}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sws{display:flex;flex-wrap:wrap;gap:8px}
+.range{display:grid;grid-template-columns:78px 1fr 44px;align-items:center;gap:10px;font-size:14px;margin:6px 0}
+.range output{font-size:12px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.check{display:flex;gap:10px;align-items:center;font-size:14px;margin:8px 0 0;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--ink)}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden}
+.seg button{border:0;background:#fff;padding:9px 14px;font:700 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.compare-opts[hidden]{display:none}
+.try-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+/* pack */
+.pack{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+.pgroup{margin-bottom:18px}
+.pgroup-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.pgroup-head h3{font-size:24px}
+.progress{flex:1;height:6px;background:var(--soft);border-radius:4px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--ink);transition:width .35s ease}
+.slot{display:grid;grid-template-columns:84px 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:10px;transition:border-color .2s,box-shadow .2s}
+.slot.empty{border-style:dashed}
+.slot.flash{box-shadow:0 0 0 3px rgba(13,13,13,.18)}
+.slot .thumb{width:84px;height:92px;background:linear-gradient(170deg,#eeefec,#e0e2de);border-radius:4px;display:grid;place-items:center;overflow:hidden}
+.slot .thumb .polo{width:88%}
+.slot .thumb.none{font:700 11px/1.2 var(--body);letter-spacing:.12em;color:#8b8f8a;text-transform:uppercase;text-align:center}
+.slot h4{font:400 20px/1 var(--display);text-transform:uppercase;margin:0 0 8px}
+.slot .sws{gap:6px;margin-bottom:8px}
+.sizes{display:flex;gap:6px;align-items:center}
+.sizes .lbl{font-size:12px;color:var(--muted);margin-right:4px}
+.sz{min-width:38px;height:32px;border:1.5px solid var(--line);background:#fff;border-radius:3px;font:700 12px/1 var(--body);cursor:pointer}
+.sz[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.x{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+.x:hover{color:var(--ink);border-color:var(--ink)}
+.x svg{width:14px;height:14px}
+.pack-tools{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px}
+.combos{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.combo{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px;cursor:pointer;text-align:left;transition:border-color .15s,box-shadow .15s}
+.combo:hover{border-color:var(--ink);box-shadow:var(--shadow)}
+.combo .trio{display:flex;margin-bottom:10px}
+.combo .trio .polo{width:33.3%;margin-right:-6%}
+.combo b{font:400 20px/1 var(--display);text-transform:uppercase;display:block}
+.combo span{font-size:13px;color:var(--muted)}
+.summary{position:sticky;top:88px;background:var(--ink);color:#fff;border-radius:6px;padding:20px}
+.summary h3{font-size:26px;margin-bottom:14px}
+.summary .eyebrow{color:#a3a7a2;margin:14px 0 8px}
+.ship label{display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:center;padding:8px 0;font-size:14px;cursor:pointer;border-bottom:1px solid #262826}
+.ship label:last-child{border-bottom:0}
+.ship input{accent-color:#fff;width:16px;height:16px;margin:0}
+.ship small{display:block;color:#a3a7a2;font-size:12px}
+.lines{margin:14px 0 0;padding:14px 0 0;border-top:1px solid #333}
+.line{display:flex;justify-content:space-between;font-size:14px;margin:6px 0}
+.line.total{border-top:1px solid #444;margin-top:12px;padding-top:12px;align-items:baseline}
+.line.total span:first-child{font:400 26px/1 var(--display);text-transform:uppercase}
+.line.total span:last-child{font:400 34px/1 var(--display)}
+.line.disc{color:#7fe0a5}
+.field{display:grid;gap:6px;margin:8px 0}
+.field label{font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.summary .field label{color:#a3a7a2}
+.inp{width:100%;height:44px;border:1.5px solid var(--line);border-radius:var(--r);padding:0 12px;background:#fff}
+.summary .inp{background:#161716;border-color:#3a3c3a;color:#fff}
+.summary .inp::placeholder{color:#7d817c}
+.inp:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(47,111,237,.25)}
+.summary .inp:focus{border-color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.code-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+.code-msg{font-size:12px;min-height:16px;margin:4px 0 0}
+.summary .stack{display:grid;gap:8px;margin-top:16px}
+.notice{font-size:12px;color:#a3a7a2;margin:10px 0 0}
+.dist-nudge{background:#1f2a22;border:1px solid #2f4a37;color:#cfeedd;border-radius:4px;padding:10px 12px;font-size:13px;margin-top:12px}
+.dist-nudge[hidden]{display:none}
+details.msg{margin-top:12px;font-size:13px}
+details.msg summary{cursor:pointer;color:#cfd2ce}
+details.msg pre{white-space:pre-wrap;background:#161716;border:1px solid #333;border-radius:4px;padding:10px;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;max-height:220px;overflow:auto;margin:8px 0 0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:16px}
+.step .num{font:400 44px/1 var(--display)}
+.step h3{font-size:26px;margin:6px 0 6px}
+.step p{margin:0;color:#2b2d2b;font-size:15px}
+
+/* sizes */
+.sizes-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.diagram{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px}
+.diagram svg{width:100%;height:auto}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:14px}
+th{font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}
+td{padding:14px 16px;border-bottom:1px solid var(--line-2);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.size-table tbody tr{cursor:pointer;transition:background .15s}
+.size-table tbody tr:hover{background:#f6f7f5}
+.size-table tbody tr.hit{background:var(--ink);color:#fff}
+.size-table td:first-child{font-weight:700}
+.num-r{text-align:right}
+.reco{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-top:16px}
+.reco h3{font-size:22px;margin-bottom:6px}
+.reco .two{margin:10px 0}
+.reco-out{font-size:15px;margin:8px 0 12px;min-height:24px}
+.reco-out b{font-family:var(--display);font-weight:400;font-size:22px}
+
+/* distribuidores */
+.dist{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.calc{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-top:16px}
+.calc h3{font-size:22px;margin-bottom:8px}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.kpi{background:var(--paper);border-radius:4px;padding:10px 12px}
+.kpi span{display:block;font-size:12px;color:var(--muted)}
+.kpi b{font:400 26px/1.1 var(--display)}
+.err{color:var(--danger);font-size:13px;min-height:18px;margin:4px 0 0}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:8px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 24px/1 var(--body);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 18px 18px;color:#2b2d2b;max-width:62em}
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+.help{background:var(--ink);color:#fff;border-radius:6px;padding:22px}
+.help h3{font-size:28px;margin-bottom:8px}
+.help p{color:#c9ccc8;margin:0 0 16px;font-size:15px}
+
+/* footer */
+footer{background:var(--ink);color:#d7dad6;padding:48px 0 28px;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:24px}
+footer .logo{color:#fff}
+footer h4{font:400 18px/1 var(--display);text-transform:uppercase;color:#fff;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.fbot{border-top:1px solid #2a2b2a;margin-top:32px;padding-top:18px;font-size:12px;color:#8e928d;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* floating pack bar */
+.fbar{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:45;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 24px)}
+.fbar.show{transform:translate(-50%,0)}
+.fbar .dots{display:flex;gap:5px}
+.fbar .dot{width:18px;height:18px;border-radius:50%;border:2px solid #fff;background:transparent}
+.fbar .dot.empty{border-style:dashed;border-color:#7d817c}
+.fbar .txt{font-size:13px;white-space:nowrap}
+.fbar .txt b{font-weight:700}
+.fbar .btn{white-space:nowrap;min-height:40px;border-radius:999px;background:#fff;color:var(--ink);border-color:#fff}
+
+/* toast */
+.toasts{position:fixed;top:84px;right:16px;z-index:60;display:grid;gap:8px;pointer-events:none}
+.toast{pointer-events:auto;background:#fff;border:1px solid var(--line);border-left:4px solid var(--ink);box-shadow:var(--shadow);border-radius:4px;padding:12px 14px;display:flex;gap:14px;align-items:center;font-size:14px;max-width:360px;animation:tin .25s ease}
+.toast button{background:none;border:0;font:700 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;cursor:pointer;white-space:nowrap}
+@keyframes tin{from{opacity:0;transform:translateY(-6px)}}
+
+/* dialog */
+dialog{border:0;border-radius:8px;padding:0;max-width:min(940px,94vw);width:100%;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,10,10,.6)}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dlg-head h3{font-size:26px}
+.dlg-body{padding:16px 18px 20px}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid9 button{border:2px solid transparent;border-radius:6px;padding:0;background:#eee;cursor:pointer;overflow:hidden;position:relative}
+.grid9 button:hover,.grid9 button[aria-pressed="true"]{border-color:var(--ink)}
+.grid9 canvas{width:100%;height:auto}
+.grid9 span{position:absolute;left:8px;bottom:8px;background:#fff;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;border-radius:2px}
+
+@media (max-width:1060px){
+  nav.main{gap:14px}
+  nav.main a{font-size:12px;letter-spacing:.08em}
+}
+@media (max-width:960px){
+  .menu-btn{display:grid}
+  nav.main{position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;gap:0;margin:0;padding:6px 24px 14px;display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line-2);font-size:13px}
+  .hero-grid,.try,.pack,.sizes-grid,.dist,.faq-grid{grid-template-columns:1fr}
+  .summary{position:static}
+  .shead{grid-template-columns:1fr}
+  .hero{padding:36px 0 48px}
+  .stage{max-width:520px;margin:0 auto;width:100%}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hbar{gap:12px}
+  .pack-btn .lbl{display:none}
+  .icon-btn.ig{display:none}
+  section.block{padding:52px 0}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .card h3{font-size:21px}
+  .card .acts{grid-template-columns:1fr}
+  .card .body{padding:10px 10px 12px}
+  .price .cu{display:none}
+  .steps{grid-template-columns:1fr}
+  .slot{grid-template-columns:64px 1fr auto;gap:10px}
+  .slot .thumb{width:64px;height:72px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .try-actions{grid-template-columns:1fr}
+  .grid9{grid-template-columns:repeat(3,1fr);gap:6px}
+  .fbar .txt .long{display:none}
+  .toasts{left:16px;right:16px;top:auto;bottom:84px}
+  .combos{grid-template-columns:1fr 1fr;gap:8px}
+  .combo{padding:10px}
+  .combo b{font-size:17px}
+  .combo span{font-size:12px}
+  .toast{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="sr" href="#polos">Saltar al catálogo</a>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<header class="site">
+  <div class="wrap hbar">
+    <a class="logo" href="#inicio" aria-label="TIMO, inicio">TIMO</a>
+    <nav class="main" id="nav" aria-label="Secciones">
+      <a href="#polos">Polos</a>
+      <a href="#probador">Probador</a>
+      <a href="#pack">Tu pack</a>
+      <a href="#tallas">Tallas</a>
+      <a href="#envios">Envíos</a>
+      <a href="#distribuidores">Distribuidores</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="hactions">
+      <a class="icon-btn ig" id="igLink" target="_blank" rel="noopener" aria-label="Instagram de TIMO">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="icon-btn" id="waHead" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.4 5.6 5.6 6.4l1.2-1.3-1.8-1-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-1-1.8z" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="pack-btn" href="#pack" id="packBtn"><span class="lbl">Mi pack</span><span class="count" id="packCount">0/3</span></a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Pack x3 · S/ 98 · <span id="heroCu"></span> por polo</p>
+        <h1 style="margin-top:14px">Polos camiseros <span class="thin">para hombre</span></h1>
+        <p class="lead">Elige tus 3 colores, pruébate el estilo con tu foto y pide por WhatsApp. El pedido sale armado con colores, tallas y total.</p>
+        <div class="cta-row">
+          <a class="btn" href="#pack" id="heroStart">Arma tu pack</a>
+          <a class="btn o" href="#probador">Probar con mi foto</a>
+        </div>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Lima desde S/ 10 · provincias S/ 12.50</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Tu foto no sale de tu celular</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/></svg>Tallas S a XL con guía en cm</li>
+        </ul>
+      </div>
+      <div>
+        <div class="stage" id="heroStage">
+          <div class="polo" id="heroPolo"></div>
+          <span class="name" id="heroName"></span>
+          <span class="tag">Pack x3 · S/ 98</span>
+        </div>
+        <div class="hero-swatches" id="heroSw" role="group" aria-label="Ver color"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="block" id="polos">
+    <div class="wrap">
+      <div class="shead">
+        <h2>Polos camiseros</h2>
+        <p>Agrega tres al pack; puedes armar más de un pack. Confirmamos el stock de cada color por WhatsApp.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar colores"></div>
+      <div class="grid" id="catalog"></div>
+    </div>
+  </section>
+
+  <!-- PROBADOR -->
+  <section class="block" id="probador">
+    <div class="wrap">
+      <div class="shead">
+        <h2>Pruébate el polo</h2>
+        <p>Sube una foto tuya o de un amigo, de frente y con los hombros a la vista. Arrastra el polo, pellizca para cambiar el tamaño y compara colores lado a lado.</p>
+      </div>
+      <div class="try">
+        <div>
+          <div class="canvas-wrap" id="canvasWrap">
+            <canvas id="tryCanvas" width="600" height="800" tabindex="0" aria-label="Vista previa del probador. Usa las flechas para mover el polo, más y menos para el tamaño."></canvas>
+            <span class="canvas-badge" id="tryBadge">Foto de ejemplo</span>
+            <div class="canvas-tools">
+              <button type="button" id="zIn" aria-label="Agrandar polo">+</button>
+              <button type="button" id="zOut" aria-label="Achicar polo">−</button>
+              <button type="button" id="zReset" aria-label="Reiniciar posición"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/></svg></button>
+            </div>
+          </div>
+          <p class="hint">Arrastra el polo para moverlo. En computadora usa la rueda del mouse para el tamaño. Suelta una foto sobre el cuadro para cambiarla.</p>
+        </div>
+        <div>
+          <div class="panel">
+            <h3><span class="n">1</span>Foto</h3>
+            <div class="row">
+              <label class="btn sm" for="fileIn">Subir foto</label>
+              <label class="btn sm o" for="camIn">Tomar foto</label>
+              <button class="link-btn" id="clearPhoto" type="button" hidden>Quitar foto</button>
+            </div>
+            <input class="sr" type="file" id="fileIn" accept="image/*">
+            <input class="sr" type="file" id="camIn" accept="image/*" capture="user">
+            <p class="hint" style="margin-top:10px">La foto no sale de tu dispositivo. Se procesa en esta página y no se guarda.</p>
+          </div>
+          <div class="panel">
+            <h3><span class="n">2</span>Color</h3>
+            <div class="row" style="margin-bottom:10px">
+              <div class="seg" role="group" aria-label="Modo de vista">
+                <button type="button" id="modeOne" aria-pressed="true">Un color</button>
+                <button type="button" id="modeCmp" aria-pressed="false">Comparar 2</button>
+              </div>
+            </div>
+            <div class="sws" id="trySw" role="group" aria-label="Color A"></div>
+            <p class="small muted" id="tryName" style="margin:8px 0 0"></p>
+            <div class="compare-opts" id="cmpOpts" hidden>
+              <p class="small" style="margin:12px 0 6px;font-weight:600">Color B (lado derecho)</p>
+              <div class="sws" id="trySwB" role="group" aria-label="Color B"></div>
+              <div class="range"><label for="split">Divisor</label><input type="range" id="split" min="10" max="90" value="50"><output id="splitO">50 %</output></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h3><span class="n">3</span>Ajuste</h3>
+            <div class="range"><label for="rS">Tamaño</label><input type="range" id="rS" min="40" max="220" step="1"><output id="rSo"></output></div>
+            <div class="range"><label for="rY">Altura</label><input type="range" id="rY" min="60" max="760" step="1"><output id="rYo"></output></div>
+            <div class="range"><label for="rR">Giro</label><input type="range" id="rR" min="-25" max="25" step="0.5"><output id="rRo"></output></div>
+            <div class="range"><label for="rH">Hombros</label><input type="range" id="rH" min="80" max="130" step="1"><output id="rHo"></output></div>
+            <label class="check"><input type="checkbox" id="cEnh" checked> Mejorar luz y color de la foto</label>
+            <label class="check"><input type="checkbox" id="cShadow" checked> Usar las sombras de mi foto (más realista)</label>
+          </div>
+          <div class="try-actions">
+            <button class="btn" type="button" id="btnAll">Verme en los 9 colores</button>
+            <button class="btn o" type="button" id="btnAddTry">Agregar al pack</button>
+            <button class="btn o" type="button" id="btnDl">Descargar imagen</button>
+            <button class="btn o" type="button" id="btnShare">Compartir</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACK -->
+  <section class="block" id="pack">
+    <div class="wrap">
+      <div class="shead">
+        <h2>Tu pack de 3</h2>
+        <p>Elige el color y la talla de cada polo. Si quieres más, abre otro pack. El pedido se envía armado por WhatsApp.</p>
+      </div>
+      <div class="pack">
+        <div>
+          <div id="packList"></div>
+          <div class="pack-tools">
+            <button class="btn sm o" type="button" id="btnSuggest">Completar con sugerencia</button>
+            <button class="btn sm o" type="button" id="btnAddPack">Agregar otro pack</button>
+            <button class="btn sm o" type="button" id="btnAllSize">Misma talla para todos</button>
+            <button class="link-btn" type="button" id="btnClear">Vaciar</button>
+          </div>
+          <p class="eyebrow" style="margin-bottom:12px">Packs sugeridos · un clic y listo</p>
+          <div class="combos" id="combos"></div>
+        </div>
+        <aside class="summary" aria-labelledby="sumTitle">
+          <h3 id="sumTitle">Resumen</h3>
+          <p class="eyebrow">Envío a</p>
+          <div class="ship" id="ship" role="radiogroup" aria-label="Destino del envío"></div>
+          <p class="eyebrow">Tus datos (opcional)</p>
+          <div class="two">
+            <div class="field"><label for="fNom" class="sr">Nombre</label><input class="inp" id="fNom" placeholder="Tu nombre" autocomplete="given-name"></div>
+            <div class="field"><label for="fLug" class="sr">Distrito o ciudad</label><input class="inp" id="fLug" placeholder="Distrito o ciudad" autocomplete="address-level2"></div>
+          </div>
+          <div id="codeBox" hidden>
+            <div class="code-row" style="margin-top:8px">
+              <label for="fCode" class="sr">Código de lanzamiento</label>
+              <input class="inp" id="fCode" placeholder="Código de lanzamiento" autocomplete="off">
+              <button class="btn sm ghost-light" type="button" id="btnCode">Aplicar</button>
+            </div>
+            <p class="code-msg" id="codeMsg" aria-live="polite"></p>
+          </div>
+          <div class="lines" id="lines"></div>
+          <div class="dist-nudge" id="distNudge" hidden></div>
+          <div class="stack">
+            <a class="btn wa block" id="waOrder" target="_blank" rel="noopener" aria-disabled="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/></svg>
+              <span id="waOrderTxt">Elige 3 polos para pedir</span>
+            </a>
+            <div class="two">
+              <button class="btn sm ghost-light" type="button" id="btnCopy">Copiar pedido</button>
+              <button class="btn sm ghost-light" type="button" id="btnLink">Enlace del pack</button>
+            </div>
+          </div>
+          <details class="msg"><summary>Ver el mensaje que se enviará</summary><pre id="msgPre"></pre></details>
+          <p class="notice" id="notice">Confirmamos stock, fecha y forma de pago por WhatsApp antes de enviar.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO COMPRAR -->
+  <section class="block" id="como">
+    <div class="wrap">
+      <div class="shead"><h2>Cómo comprar</h2><p>Tres pasos, sin registrarte.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Elige</h3><p>Agrega tres polos al pack y prueba el estilo con tu foto.</p></div>
+        <div class="step"><div class="num">2</div><h3>Escríbenos</h3><p>Con el botón de WhatsApp el pedido sale armado con colores, tallas y total.</p></div>
+        <div class="step"><div class="num">3</div><h3>Recibe</h3><p>Confirmamos el stock, coordinamos el pago y enviamos a tu distrito o a tu provincia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALLAS -->
+  <section class="block" id="tallas">
+    <div class="wrap sizes-grid">
+      <div class="diagram" id="diagram"></div>
+      <div>
+        <h2 style="font-size:clamp(40px,5vw,58px)">Polo camisero TIMO</h2>
+        <p class="eyebrow" style="margin:10px 0 18px">Guía de tallas · prenda plana</p>
+        <table class="size-table" id="sizeTable">
+          <thead><tr><th>Talla</th><th>Largo</th><th>Ancho</th><th>Contorno aprox.</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="small muted" style="margin:10px 0 0">Las medidas pueden variar ±1 cm. El contorno es el ancho por dos. Toca una fila para usar esa talla en tu pack.</p>
+        <div class="reco">
+          <h3>¿Cuál es mi talla?</h3>
+          <p class="small muted" style="margin:0">Mide un polo que te quede bien, estirado sobre una mesa: ancho de axila a axila y largo desde el hombro.</p>
+          <div class="two">
+            <div class="field"><label for="mA">Ancho (cm)</label><input class="inp" id="mA" type="number" inputmode="decimal" min="40" max="70" step="0.5" placeholder="Ej. 52"></div>
+            <div class="field"><label for="mL">Largo (cm), opcional</label><input class="inp" id="mL" type="number" inputmode="decimal" min="55" max="85" step="0.5" placeholder="Ej. 70"></div>
+          </div>
+          <p class="reco-out" id="recoOut" aria-live="polite"></p>
+          <button class="btn sm" type="button" id="recoUse" hidden>Usar esta talla en mi pack</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENVÍOS -->
+  <section class="block" id="envios">
+    <div class="wrap">
+      <div class="shead"><h2>Envíos</h2><p>El costo de envío lo paga el cliente y se suma al pedido.</p></div>
+      <table>
+        <thead><tr><th>Destino</th><th>Cómo enviamos</th><th class="num-r">Costo</th></tr></thead>
+        <tbody id="shipTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DISTRIBUIDORES -->
+  <section class="block" id="distribuidores">
+    <div class="wrap">
+      <div class="shead"><h2>Distribuidores</h2><p>¿Quieres vender TIMO en tu tienda o en tus redes? Estas son las condiciones de lanzamiento.</p></div>
+      <div class="dist">
+        <div>
+          <table>
+            <tbody id="distTable"></tbody>
+          </table>
+          <p class="small muted" style="margin:10px 0 0">Precios con IGV. El envío se paga aparte, según el destino. Los términos finales se acuerdan por WhatsApp.</p>
+          <div class="calc">
+            <h3>Calcula tu margen</h3>
+            <div class="range"><label for="dN">Packs</label><input type="range" id="dN" min="6" max="60" value="10"><output id="dNo">10</output></div>
+            <div class="kpis" id="kpis"></div>
+            <p class="small muted" style="margin:10px 0 0">Estimación bruta vendiendo cada pack a S/ 98, antes de envío y otros gastos.</p>
+          </div>
+        </div>
+        <form class="panel" id="distForm" novalidate style="margin:0">
+          <h3>Quiero ser distribuidor</h3>
+          <div class="field"><label for="dNom">Nombre o tienda</label><input class="inp" id="dNom" required autocomplete="organization"></div>
+          <div class="field"><label for="dCiu">Ciudad</label><input class="inp" id="dCiu" required autocomplete="address-level2"></div>
+          <div class="field"><label for="dPk">Packs por pedido</label><input class="inp" id="dPk" type="number" inputmode="numeric" min="6" required></div>
+          <div class="field"><label for="dCom">Comentario (opcional)</label><input class="inp" id="dCom" placeholder="Colores que te interesan, canal de venta..."></div>
+          <p class="err" id="distErr" aria-live="polite"></p>
+          <button class="btn block wa" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section class="block" id="preguntas">
+    <div class="wrap faq-grid">
+      <div class="faq">
+        <h2 style="font-size:clamp(40px,5.4vw,64px);margin-bottom:24px">Preguntas</h2>
+        <div id="faq"></div>
+      </div>
+      <aside class="help">
+        <h3>¿Otra duda?</h3>
+        <p>Escríbenos y te respondemos por WhatsApp.</p>
+        <a class="btn wa block" id="waHelp" target="_blank" rel="noopener">WhatsApp <span id="waNum"></span></a>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="#inicio">TIMO</a><p style="margin:10px 0 0">Polos camiseros para hombre.</p></div>
+      <div><h4>Atención</h4><ul><li><a href="#envios">Envíos</a></li><li><a href="#distribuidores">Distribuidores</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#tallas">Guía de tallas</a></li></ul></div>
+      <div><h4>Síguenos</h4><ul><li><a id="igFoot" target="_blank" rel="noopener"></a></li><li><a id="waFoot" target="_blank" rel="noopener"></a></li></ul></div>
+      <div><h4>Tienda</h4><ul><li><a href="#polos">Polos</a></li><li><a href="#probador">Probador</a></li><li><a href="#pack">Mi pack</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© <span id="yr"></span> TIMO. Todos los derechos reservados.</span><span>Los colores en pantalla son referenciales.</span></div>
+  </div>
+</footer>
+
+<div class="fbar" id="fbar" aria-hidden="true">
+  <div class="dots" id="fdots"></div>
+  <div class="txt" id="ftxt"></div>
+  <a class="btn sm" href="#pack" id="fgo" tabindex="-1">Ver pack</a>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<dialog id="dlg9" aria-labelledby="dlg9t">
+  <div class="dlg-head"><h3 id="dlg9t">Tus 9 colores</h3><button class="x" type="button" id="dlg9x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="dlg-body"><p class="small muted" style="margin:0 0 12px">Toca un color para verlo en grande. Mantén presionado o usa el botón para agregarlo.</p><div class="grid9" id="grid9"></div></div>
+</dialog>
+
+<noscript><p style="padding:24px;text-align:center">Activa JavaScript para armar tu pack. También puedes escribirnos por WhatsApp al 973 044 693.</p></noscript>
+
+<script>
+/* =========================================================
+   CONFIGURACIÓN: edita aquí precios, colores, envíos y textos
+   ========================================================= */
+const CONFIG = {
+  whatsapp: '51973044693',
+  whatsappVisible: '973 044 693',
+  instagram: 'timo.peru2026',
+  precioPack: 98,
+  precioDistribuidor: 88,
+  minDistribuidor: 6,
+  entregaDistribuidor: '5 a 7 días hábiles tras confirmar el pedido',
+  envios: [
+    { id: 'lima', nombre: 'Lima norte y centro', modo: 'Motorizado', costo: 10 },
+    { id: 'sur',  nombre: 'Lima sur alejada',    modo: 'Motorizado', costo: 12 },
+    { id: 'prov', nombre: 'Provincia',           modo: 'Shalom Empresas', costo: 12.5 }
+  ],
+  // Códigos de lanzamiento. Vacío = el campo no se muestra.
+  // Ejemplo: { 'TIMO10': { tipo: 'monto', valor: 10 }, 'LANZA5': { tipo: 'porcentaje', valor: 5 } }
+  codigos: {},
+  tallas: [
+    { t: 'S',  largo: 68, ancho: 50 },
+    { t: 'M',  largo: 70, ancho: 52 },
+    { t: 'L',  largo: 72, ancho: 54 },
+    { t: 'XL', largo: 74, ancho: 56 }
+  ],
+  // foto: URL opcional de la foto real del producto; si está vacía se usa la ilustración.
+  colores: [
+    { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
+    { id: 'negro',      nombre: 'Negro',        hex: '#141414', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
+    { id: 'azul-rey',   nombre: 'Azul rey',     hex: '#1c3f9c', tono: 'oscuro', grupos: ['oscuros', 'azules'], foto: '' },
+    { id: 'grafito',    nombre: 'Negro grafito',hex: '#323436', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
+    { id: 'azul-acero', nombre: 'Azul acero',   hex: '#7d9bc1', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' },
+    { id: 'vino',       nombre: 'Vino',         hex: '#5b1a20', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
+    { id: 'beige',      nombre: 'Beige',        hex: '#cdb999', tono: 'claro',  grupos: ['claros', 'tierra'], foto: '' },
+    { id: 'blanco',     nombre: 'Blanco',       hex: '#f4f4f1', tono: 'claro',  grupos: ['claros'], foto: '', tip: '#151515' },
+    { id: 'celeste',    nombre: 'Celeste',      hex: '#7db4e6', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' }
+  ],
+  combos: [
+    { nombre: 'Clásico',  desc: 'Va con todo, de lunes a domingo', colores: ['negro', 'blanco', 'azul-rey'] },
+    { nombre: 'Oficina',  desc: 'Tonos sobrios para el trabajo',   colores: ['azul-acero', 'celeste', 'blanco'] },
+    { nombre: 'Tierra',   desc: 'Combina con jean y beige',        colores: ['verde', 'beige', 'vino'] },
+    { nombre: 'Nocturno', desc: 'Oscuros que no se manchan',       colores: ['negro', 'grafito', 'vino'] }
+  ],
+  filtros: [
+    { id: 'todos', nombre: 'Todos' }, { id: 'oscuros', nombre: 'Oscuros' }, { id: 'claros', nombre: 'Claros' },
+    { id: 'azules', nombre: 'Azules' }, { id: 'tierra', nombre: 'Tierra' }
+  ],
+  faq: [
+    ['¿Cómo sé qué talla pedir?', 'Mide un polo que te quede bien, de axila a axila y desde el hombro hasta abajo, y escribe las medidas en "¿Cuál es mi talla?" de la guía de tallas. Te sugerimos la talla más cercana y la puedes aplicar a todo tu pack.'],
+    ['¿Puedo elegir tres colores distintos?', 'Sí. Cada polo del pack tiene su propio color y su propia talla. Si quieres más de tres, agrega otro pack.'],
+    ['¿Cómo pago?', 'Al recibir tu pedido por WhatsApp confirmamos el stock y coordinamos contigo la forma de pago antes del envío.'],
+    ['¿Cuánto demora mi pedido?', 'Te confirmamos la fecha de entrega por WhatsApp al validar el stock. En Lima enviamos con motorizado y a provincias por Shalom Empresas.'],
+    ['¿Puedo cambiar o devolver mi pedido?', 'Escríbenos por WhatsApp y revisamos tu caso. Antes de pedir, usa la guía de tallas para acertar con la medida.'],
+    ['¿Hay mínimo para distribuidores?', 'Sí, el pedido mínimo es de 6 packs, a S/ 88 por pack. Los términos finales se acuerdan por WhatsApp.'],
+    ['¿Se guarda mi foto en el probador?', 'No. La foto se procesa en tu navegador, no se sube a ningún servidor y se borra al cerrar o recargar la página.'],
+    ['¿El probador muestra el polo exacto?', 'Es una referencia de color y estilo. El tono real puede variar según tu pantalla y la luz de la foto.']
+  ]
+};
+
+/* ========================= utilidades ========================= */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const byId = Object.fromEntries(CONFIG.colores.map(c => [c.id, c]));
+const money = n => 'S/ ' + (Math.round(n * 100) % 100 === 0 ? String(Math.round(n)) : n.toFixed(2));
+const wa = text => `https://wa.me/${CONFIG.whatsapp}${text ? '?text=' + encodeURIComponent(text) : ''}`;
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function hexRgb(h) { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); }
+function mix(hex, to, t) {
+  const a = hexRgb(hex), b = hexRgb(to);
+  return '#' + a.map((v, i) => Math.round(v + (b[i] - v) * t).toString(16).padStart(2, '0')).join('');
+}
+
+/* ===================== ilustración del polo ===================== */
+let uidN = 0;
+const BODY = 'M150,36 C128,46 100,56 72,68 L22,150 C36,162 50,170 64,177 L96,142 L98,414 C160,426 240,426 302,414 L304,142 L336,177 C350,170 364,162 378,150 L328,68 C300,56 272,46 250,36 C236,50 220,56 200,56 C180,56 164,50 150,36 Z';
+const LF = 'M150,36 Q176,50 200,66 L180,112 Q160,84 136,50 Z';
+const RF = 'M250,36 Q224,50 200,66 L220,112 Q240,84 264,50 Z';
+
+function poloSVG(c, { tryon = false, label = true } = {}) {
+  const u = 'p' + (++uidN);
+  const base = c.hex, light = c.tono === 'claro';
+  const edge = mix(base, '#000000', light ? .26 : .38);
+  const deep = mix(base, '#000000', .58);
+  const band = mix(base, '#000000', .1);
+  const tip = c.tip || '#f3f3f0';
+  const btn = light ? '#3a3a3a' : '#e9e8e3';
+  const a = light ? .17 : .32;
+  const logoInk = light ? '#262626' : '#f0f0f0';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440"${label ? ` role="img" aria-label="Polo camisero ${esc(c.nombre)}"` : ' aria-hidden="true"'}>
+<defs>
+<clipPath id="${u}b"><path d="${BODY}"/></clipPath>
+<clipPath id="${u}l"><path d="${LF}"/></clipPath>
+<clipPath id="${u}r"><path d="${RF}"/></clipPath>
+<linearGradient id="${u}h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="${a}"/><stop offset=".2" stop-color="#000" stop-opacity="${a * .2}"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset=".8" stop-color="#000" stop-opacity="${a * .22}"/><stop offset="1" stop-color="#000" stop-opacity="${a * 1.1}"/></linearGradient>
+<linearGradient id="${u}v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="${a * .55}"/></linearGradient>
+</defs>
+<path d="${BODY}" fill="${base}"/>
+<g clip-path="url(#${u}b)">
+<rect width="400" height="440" fill="url(#${u}h)"/>
+<rect width="400" height="440" fill="url(#${u}v)"/>
+<path d="M130,196 Q140,300 124,414" stroke="#000" stroke-opacity="${a * .3}" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M272,206 Q262,300 280,414" stroke="#000" stroke-opacity="${a * .26}" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M98,146 Q106,172 101,206" stroke="#000" stroke-opacity="${a * .5}" stroke-width="10" fill="none"/>
+<path d="M302,146 Q294,172 299,206" stroke="#000" stroke-opacity="${a * .5}" stroke-width="10" fill="none"/>
+<path d="M72,68 C84,95 92,118 96,142" stroke="${edge}" stroke-width="1.6" fill="none" opacity=".8"/>
+<path d="M328,68 C316,95 308,118 304,142" stroke="${edge}" stroke-width="1.6" fill="none" opacity=".8"/>
+<g stroke="${tip}" stroke-width="3.2" fill="none"><path d="M13.2,136 L80.4,179.2"/><path d="M15.6,131.2 L82.8,174.4"/><path d="M386.8,136 L319.6,179.2"/><path d="M384.4,131.2 L317.2,174.4"/></g>
+<path d="M100,402 C160,414 240,414 300,402" stroke="${edge}" stroke-width="1.4" stroke-dasharray="5 4" fill="none" opacity=".7"/>
+</g>
+<path d="${BODY}" fill="none" stroke="${edge}" stroke-width="2"/>
+${tryon ? '' : `<path d="M156,40 Q200,28 244,40 L200,68 Z" fill="${deep}"/>`}
+<path d="M150,36 Q200,20 250,36 L244,44 Q200,30 156,44 Z" fill="${band}" stroke="${edge}" stroke-width="1.2"/>
+<rect x="189" y="56" width="22" height="98" rx="2" fill="${base}" stroke="${edge}" stroke-width="1.3"/>
+<g fill="${btn}" stroke="${edge}" stroke-width=".8"><circle cx="200" cy="84" r="3.6"/><circle cx="200" cy="114" r="3.6"/><circle cx="200" cy="142" r="3.6"/></g>
+<path d="${LF}" transform="translate(2 3)" fill="#000" opacity=".14"/>
+<path d="${RF}" transform="translate(-2 3)" fill="#000" opacity=".14"/>
+<path d="${LF}" fill="${base}" stroke="${edge}" stroke-width="1.5"/>
+<path d="${RF}" fill="${base}" stroke="${edge}" stroke-width="1.5"/>
+<g clip-path="url(#${u}l)" stroke="${tip}" stroke-width="2.6" fill="none"><path d="M140,47.5 Q164,81.5 184,109.5"/><path d="M144,45 Q168,79 188,107"/></g>
+<g clip-path="url(#${u}r)" stroke="${tip}" stroke-width="2.6" fill="none"><path d="M260,47.5 Q236,81.5 216,109.5"/><path d="M256,45 Q232,79 212,107"/></g>
+<g transform="translate(248 114)"><text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="${logoInk}">TIMO</text><rect x="1" y="4" width="8" height="3" fill="#1d3f9e"/><rect x="9" y="4" width="8" height="3" fill="#ffffff"/><rect x="17" y="4" width="8" height="3" fill="#c8102e"/></g>
+</svg>`;
+}
+function poloHTML(c, opts) {
+  if (c.foto) return `<img src="${esc(c.foto)}" alt="Polo camisero ${esc(c.nombre)}" loading="lazy">`;
+  return `<div class="polo">${poloSVG(c, opts)}</div>`;
+}
+function swatch(c, pressed, cls = '') {
+  return `<button type="button" class="sw ${cls}" data-c="${c.id}" style="background:${c.hex}" aria-pressed="${pressed}" title="${esc(c.nombre)}" aria-label="${esc(c.nombre)}"></button>`;
+}
+
+/* ============================ estado ============================ */
+const STORE = 'timo-pack-v2';
+const emptySlot = t => ({ c: null, t: t || 'M' });
+let state = { slots: [emptySlot(), emptySlot(), emptySlot()], envio: CONFIG.envios[0].id, tallaPref: 'M', nombre: '', lugar: '', codigo: '' };
+
+function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(STORE) || 'null');
+    if (s && Array.isArray(s.slots) && s.slots.length >= 3) state = Object.assign(state, s);
+  } catch (e) {}
+  state.slots = state.slots.filter(x => x && (x.c === null || byId[x.c]));
+  while (state.slots.length % 3) state.slots.push(emptySlot(state.tallaPref));
+  if (!state.slots.length) state.slots = [emptySlot(), emptySlot(), emptySlot()];
+  if (!CONFIG.envios.some(e => e.id === state.envio)) state.envio = CONFIG.envios[0].id;
+  if (!CONFIG.codigos[state.codigo]) state.codigo = '';
+  // Pack compartido por enlace: #pack=verde.M,negro.L,blanco.XL
+  const m = location.hash.match(/pack=([^&]+)/);
+  if (m) {
+    const items = decodeURIComponent(m[1]).split(',').map(p => p.split('.')).filter(([c]) => byId[c]);
+    if (items.length) {
+      const slots = items.map(([c, t]) => ({ c, t: CONFIG.tallas.some(x => x.t === t) ? t : 'M' }));
+      while (slots.length % 3) slots.push(emptySlot());
+      state.slots = slots;
+      setTimeout(() => toast('Cargamos el pack que te compartieron.'), 400);
+    }
+    history.replaceState(null, '', location.pathname + location.search + '#pack');
+  }
+}
+
+const packsOf = () => { const out = []; for (let i = 0; i < state.slots.length; i += 3) out.push(state.slots.slice(i, i + 3)); return out; };
+const filled = () => state.slots.filter(s => s.c).length;
+const countColor = id => state.slots.filter(s => s.c === id).length;
+
+function totals() {
+  const nPacks = state.slots.length / 3;
+  const sub = nPacks * CONFIG.precioPack;
+  const env = CONFIG.envios.find(e => e.id === state.envio);
+  let desc = 0;
+  const code = CONFIG.codigos[state.codigo];
+  if (code) desc = code.tipo === 'porcentaje' ? Math.round(sub * code.valor) / 100 : Math.min(code.valor, sub);
+  return { nPacks, sub, env, desc, total: sub + env.costo - desc, ready: filled() === state.slots.length };
+}
+
+let undoSnap = null;
+function snapshot() { undoSnap = JSON.stringify(state.slots); }
+function undo() { if (!undoSnap) return; state.slots = JSON.parse(undoSnap); undoSnap = null; commit(); toast('Listo, deshicimos el cambio.'); }
+
+function addColor(id, from) {
+  snapshot();
+  let i = state.slots.findIndex(s => !s.c);
+  let opened = false;
+  if (i < 0) { addPack(true); i = state.slots.findIndex(s => !s.c); opened = true; }
+  state.slots[i] = { c: id, t: state.slots[i].t || state.tallaPref };
+  commit({ flash: i });
+  const n = filled(), tot = state.slots.length;
+  const packNo = Math.floor(i / 3) + 1;
+  const msg = opened ? `${byId[id].nombre} abrió el pack ${packNo}.` : n === tot ? `${byId[id].nombre} agregado. ¡Pack completo!` : `${byId[id].nombre} agregado · ${n}/${tot}`;
+  toast(msg, [['Deshacer', undo]].concat(n === tot ? [['Ir al pedido', () => location.hash = '#pack']] : []));
+  bumpPackBtn();
+}
+function addPack(silent) { for (let k = 0; k < 3; k++) state.slots.push(emptySlot(state.tallaPref)); if (!silent) { commit(); toast(`Abrimos el pack ${state.slots.length / 3}.`); } }
+function removePack(p) { snapshot(); state.slots.splice(p * 3, 3); if (!state.slots.length) state.slots = [emptySlot(), emptySlot(), emptySlot()]; commit(); toast('Pack quitado.', [['Deshacer', undo]]); }
+function clearSlot(i) { snapshot(); state.slots[i].c = null; commit(); toast('Polo quitado del pack.', [['Deshacer', undo]]); }
+
+function suggestFill() {
+  const order = ['negro', 'blanco', 'azul-rey', 'azul-acero', 'verde', 'celeste', 'vino', 'beige', 'grafito'];
+  if (filled() === state.slots.length) { toast('Tu pack ya está completo.'); return; }
+  snapshot();
+  packsOf().forEach((pk, p) => {
+    const chosen = pk.filter(s => s.c).map(s => s.c);
+    if (chosen.length === 3) return;
+    const best = CONFIG.combos.map(cb => ({ cb, hits: cb.colores.filter(c => chosen.includes(c)).length })).sort((a, b) => b.hits - a.hits)[0];
+    const pool = (best.hits ? best.cb.colores : []).concat(order).filter((c, i, arr) => arr.indexOf(c) === i && byId[c]);
+    pk.forEach((s, k) => {
+      if (s.c) return;
+      const pick = pool.find(c => !chosen.includes(c));
+      state.slots[p * 3 + k].c = pick; chosen.push(pick);
+    });
+  });
+  commit(); toast('Completamos tu pack con colores que combinan.', [['Deshacer', undo]]);
+}
+function useCombo(cb) {
+  snapshot();
+  let p = packsOf().findIndex(pk => pk.every(s => !s.c));
+  if (p < 0) { addPack(true); p = state.slots.length / 3 - 1; }
+  cb.colores.forEach((c, k) => { state.slots[p * 3 + k] = { c, t: state.slots[p * 3 + k].t || state.tallaPref }; });
+  commit(); toast(`Pack ${cb.nombre} listo en el pack ${p + 1}.`, [['Deshacer', undo]]);
+  bumpPackBtn();
+}
+function setAllSizes(t) { state.tallaPref = t; state.slots.forEach(s => s.t = t); commit(); toast(`Talla ${t} para todos los polos.`); }
+
+/* ============================ render ============================ */
+function commit(opts = {}) { save(); renderPack(opts); renderCatalogBadges(); renderHeader(); renderFbar(); }
+
+function renderHeader() {
+  const n = filled(), tot = state.slots.length;
+  $('#packCount').textContent = `${n}/${tot}`;
+}
+function bumpPackBtn() { if (reduced) return; const b = $('#packBtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+
+function renderCatalog() {
+  $('#filters').innerHTML = CONFIG.filtros.map((f, i) => `<button type="button" class="chip" data-f="${f.id}" aria-pressed="${i === 0}">${f.nombre}</button>`).join('');
+  $('#catalog').innerHTML = CONFIG.colores.map(c => `
+    <article class="card" data-id="${c.id}" data-g="${c.grupos.join(' ')}">
+      <div class="media">${poloHTML(c)}<span class="in-pack" hidden></span></div>
+      <div class="body">
+        <p class="eyebrow">Polo camisero</p>
+        <h3>${esc(c.nombre)}</h3>
+        <p class="price"><b>En pack</b> 3 por ${money(CONFIG.precioPack)} <span class="cu">· ${money(CONFIG.precioPack / 3)} c/u</span></p>
+        <div class="acts">
+          <button class="btn sm" type="button" data-add="${c.id}">Agregar al pack</button>
+          <button class="btn sm o" type="button" data-try="${c.id}">Probar</button>
+        </div>
+      </div>
+    </article>`).join('');
+  renderCatalogBadges();
+}
+function renderCatalogBadges() {
+  $$('#catalog .card').forEach(card => {
+    const n = countColor(card.dataset.id), b = $('.in-pack', card);
+    b.hidden = !n; b.textContent = n === 1 ? 'En tu pack' : `${n} en tu pack`;
+  });
+}
+
+function renderPack({ flash } = {}) {
+  const pk = packsOf(), multi = pk.length > 1;
+  $('#packList').innerHTML = pk.map((pack, p) => {
+    const n = pack.filter(s => s.c).length;
+    return `<div class="pgroup">
+      <div class="pgroup-head"><h3>${multi ? 'Pack ' + (p + 1) : 'Tus 3 polos'}</h3>
+        <div class="progress" aria-hidden="true"><i style="width:${n / 3 * 100}%"></i></div>
+        <span class="small muted">${n}/3 · ${money(CONFIG.precioPack)}</span>
+        ${multi ? `<button class="link-btn" type="button" data-rmpack="${p}">Quitar pack</button>` : ''}
+      </div>
+      ${pack.map((s, k) => slotHTML(s, p * 3 + k)).join('')}
+    </div>`;
+  }).join('');
+  if (flash != null) { const el = $(`.slot[data-i="${flash}"]`); if (el) { el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 900); } }
+  renderSummary();
+}
+function slotHTML(s, i) {
+  const c = s.c && byId[s.c];
+  const sizes = CONFIG.tallas.map(x => `<button type="button" class="sz" data-sz="${x.t}" data-i="${i}" aria-pressed="${s.t === x.t}">${x.t}</button>`).join('');
+  return `<div class="slot ${c ? '' : 'empty'}" data-i="${i}">
+    <div class="thumb ${c ? '' : 'none'}">${c ? poloHTML(c, { label: false }) : 'Vacío'}</div>
+    <div>
+      <h4>${c ? esc(c.nombre) : `Polo ${i % 3 + 1}: elige un color`}</h4>
+      <div class="sws" role="group" aria-label="Color del polo ${i % 3 + 1}">${CONFIG.colores.map(x => swatch(x, s.c === x.id, 'xs').replace('class="sw', `data-i="${i}" class="sw`)).join('')}</div>
+      <div class="sizes" role="group" aria-label="Talla del polo ${i % 3 + 1}"><span class="lbl">Talla</span>${sizes}</div>
+    </div>
+    ${c ? `<button class="x" type="button" data-clear="${i}" aria-label="Quitar ${esc(c.nombre)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button>` : '<span></span>'}
+  </div>`;
+}
+
+function buildMessage() {
+  const t = totals();
+  const L = ['Hola TIMO, quiero hacer este pedido:', ''];
+  packsOf().forEach((pk, p) => {
+    L.push(`${t.nPacks > 1 ? 'Pack ' + (p + 1) : 'Pack de 3 polos camiseros'} (${money(CONFIG.precioPack)})`);
+    pk.forEach((s, k) => L.push(`${k + 1}) ${s.c ? byId[s.c].nombre : 'sin elegir'}, talla ${s.t}`));
+    L.push('');
+  });
+  L.push(`Envío: ${t.env.nombre}, ${t.env.modo} (${money(t.env.costo)})`);
+  if (t.desc) L.push(`Código ${state.codigo}: -${money(t.desc)}`);
+  L.push(`Total: ${money(t.total)}`);
+  if (state.nombre || state.lugar) { L.push(''); if (state.nombre) L.push(`Nombre: ${state.nombre}`); if (state.lugar) L.push(`Distrito o ciudad: ${state.lugar}`); }
+  return L.join('\n');
+}
+function renderSummary() {
+  const t = totals();
+  $('#ship').innerHTML = CONFIG.envios.map(e => `<label><input type="radio" name="envio" value="${e.id}" ${e.id === state.envio ? 'checked' : ''}><span>${esc(e.nombre)}<small>${esc(e.modo)}</small></span><span>${money(e.costo)}</span></label>`).join('');
+  $('#lines').innerHTML = `
+    <div class="line"><span>${t.nPacks > 1 ? t.nPacks + ' packs de 3 polos' : 'Pack de 3 polos'}</span><span>${money(t.sub)}</span></div>
+    <div class="line"><span>Envío</span><span>${money(t.env.costo)}</span></div>
+    ${t.desc ? `<div class="line disc"><span>Código ${esc(state.codigo)}</span><span>-${money(t.desc)}</span></div>` : ''}
+    <div class="line total"><span>Total</span><span>${money(t.total)}</span></div>`;
+  const missing = state.slots.length - filled();
+  const a = $('#waOrder');
+  a.setAttribute('aria-disabled', String(!t.ready));
+  if (t.ready) a.href = wa(buildMessage()); else a.removeAttribute('href');
+  $('#waOrderTxt').textContent = t.ready ? 'Pedir por WhatsApp' : `Falta${missing > 1 ? 'n' : ''} ${missing} polo${missing > 1 ? 's' : ''} para pedir`;
+  $('#msgPre').textContent = buildMessage();
+  const nudge = $('#distNudge');
+  nudge.hidden = t.nPacks < CONFIG.minDistribuidor;
+  $('#notice').textContent = 'Confirmamos stock, fecha y forma de pago por WhatsApp antes de enviar.' + (t.nPacks > 1 ? ' Con varios packs, el costo de envío se confirma por WhatsApp.' : '');
+  nudge.innerHTML = `Con ${CONFIG.minDistribuidor} packs o más accedes al precio de distribuidor (${money(CONFIG.precioDistribuidor)} por pack). <a href="#distribuidores" style="color:#fff">Ver condiciones</a>`;
+}
+
+function renderFbar() {
+  const n = filled(), tot = state.slots.length, t = totals();
+  $('#fdots').innerHTML = state.slots.slice(0, 6).map(s => s.c ? `<span class="dot" style="background:${byId[s.c].hex}"></span>` : '<span class="dot empty"></span>').join('') + (tot > 6 ? `<span class="small" style="align-self:center">+${tot - 6}</span>` : '');
+  $('#ftxt').innerHTML = t.ready ? `<b>Pack listo</b> <span class="long">· ${money(t.total)} con envío</span>` : `<b>${n}/${tot}</b> <span class="long">· falta${tot - n > 1 ? 'n' : ''} ${tot - n}</span>`;
+  $('#fgo').textContent = t.ready ? 'Pedir' : 'Ver pack';
+  updateFbarVisibility();
+}
+let packVisible = false, heroVisible = true;
+function updateFbarVisibility() {
+  const show = filled() > 0 && !packVisible && !heroVisible;
+  const bar = $('#fbar');
+  bar.classList.toggle('show', show);
+  bar.setAttribute('aria-hidden', String(!show));
+  $('#fgo').tabIndex = show ? 0 : -1;
+}
+
+/* ============================ toasts ============================ */
+function toast(msg, actions = []) {
+  const box = $('#toasts');
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = `<span>${esc(msg)}</span>`;
+  actions.forEach(([label, fn]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.onclick = () => { fn(); el.remove(); }; el.appendChild(b); });
+  box.appendChild(el);
+  while (box.children.length > 3) box.firstChild.remove();
+  setTimeout(() => el.remove(), actions.length ? 6000 : 3200);
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {
+    const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {} ta.remove(); return ok;
+  }
+}
+
+/* ============================== hero ============================== */
+let heroIdx = 2, heroTimer = null;
+function setHero(i, user) {
+  heroIdx = (i + CONFIG.colores.length) % CONFIG.colores.length;
+  const c = CONFIG.colores[heroIdx], el = $('#heroPolo');
+  const apply = () => { el.innerHTML = poloSVG(c); el.classList.remove('swap'); $('#heroName').textContent = c.nombre; };
+  if (reduced || !el.innerHTML) apply(); else { el.classList.add('swap'); setTimeout(apply, 180); }
+  $$('#heroSw .sw').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.c === c.id)));
+  if (user) { clearInterval(heroTimer); heroTimer = null; }
+}
+function initHero() {
+  $('#heroSw').innerHTML = CONFIG.colores.map(c => swatch(c, false)).join('');
+  $('#heroSw').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) setHero(CONFIG.colores.findIndex(c => c.id === b.dataset.c), true); });
+  $('#heroStage').addEventListener('click', () => { const c = CONFIG.colores[heroIdx]; addColor(c.id); });
+  $('#heroStage').title = 'Toca para agregar este color a tu pack';
+  $('#heroCu').textContent = money(CONFIG.precioPack / 3);
+  setHero(heroIdx);
+  if (!reduced) heroTimer = setInterval(() => setHero(heroIdx + 1), 3200);
+}
+
+/* ============================ probador ============================ */
+const TRY = { photo: null, a: 'celeste', b: 'negro', compare: false, split: .5, enh: true, shadow: true, x: 300, y: 292, s: 1.18, rot: 0, sh: 1 };
+const DEF_MANNEQUIN = { x: 300, y: 292, s: 1.18, rot: 0, sh: 1 };
+const DEF_PHOTO = { x: 300, y: 330, s: 1.05, rot: 0, sh: 1 };
+const cv = $('#tryCanvas'), ctx = cv.getContext('2d');
+const W = cv.width, H = cv.height;
+const FILTER_OK = typeof ctx.filter === 'string';
+const polImgs = {};
+function poloImg(id) {
+  if (!polImgs[id]) {
+    const img = new Image();
+    img.onload = () => scheduleRender();
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(poloSVG(byId[id], { tryon: true, label: false }));
+    polImgs[id] = img;
+  }
+  return polImgs[id];
+}
+const offs = {};
+function off(name, w = W, h = H) { if (!offs[name]) { const c = document.createElement('canvas'); c.width = w; c.height = h; offs[name] = c; } return offs[name]; }
+
+function drawCover(c, img) {
+  const r = Math.max(W / img.width, H / img.height), w = img.width * r, h = img.height * r;
+  c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+}
+function drawBg(c) {
+  if (TRY.photo) {
+    if (FILTER_OK && TRY.enh) c.filter = 'brightness(1.06) contrast(1.08) saturate(1.1)';
+    drawCover(c, TRY.photo);
+    c.filter = 'none';
+    return;
+  }
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#e6e8e4'); g.addColorStop(1, '#d4d7d2');
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.fillStyle = '#a9adab';
+  c.beginPath(); c.ellipse(300, 170, 62, 80, 0, 0, Math.PI * 2); c.fill();
+  c.fillRect(268, 226, 64, 80);
+  c.beginPath(); c.moveTo(300, 286); c.bezierCurveTo(220, 286, 150, 300, 118, 352); c.lineTo(100, 800); c.lineTo(500, 800); c.lineTo(482, 352); c.bezierCurveTo(450, 300, 380, 286, 300, 286); c.fill();
+}
+function drawPolo(c, id) {
+  const img = poloImg(id); if (!img.complete || !img.naturalWidth) return;
+  c.save(); c.translate(TRY.x, TRY.y); c.rotate(TRY.rot * Math.PI / 180); c.scale(TRY.s * TRY.sh, TRY.s);
+  c.drawImage(img, -200, -36, 400, 440); c.restore();
+}
+// Toma las luces y sombras de la foto bajo el polo, las normaliza a gris medio y las mezcla con "soft-light".
+function shadowPass(c, id) {
+  if (!TRY.photo || !TRY.shadow || !FILTER_OK) return;
+  const sm = off('sm', 60, 80), sc = sm.getContext('2d', { willReadFrequently: true });
+  sc.globalCompositeOperation = 'source-over'; sc.clearRect(0, 0, 60, 80);
+  sc.save(); sc.scale(60 / W, 80 / H); sc.filter = 'grayscale(1)'; drawCover(sc, TRY.photo); sc.filter = 'none';
+  sc.globalCompositeOperation = 'destination-in'; drawPolo(sc, id); sc.restore();
+  const d = sc.getImageData(0, 0, 60, 80).data; let sum = 0, n = 0;
+  for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200) { sum += d[i]; n++; }
+  if (!n) return;
+  const k = Math.max(.4, Math.min(4, 128 / Math.max(8, sum / n)));
+  const o = off('sh'), oc = o.getContext('2d');
+  oc.globalCompositeOperation = 'source-over'; oc.clearRect(0, 0, W, H);
+  oc.filter = `grayscale(1) brightness(${k.toFixed(3)}) contrast(1.35)`; drawCover(oc, TRY.photo); oc.filter = 'none';
+  oc.globalCompositeOperation = 'destination-in'; drawPolo(oc, id);
+  c.save(); c.globalCompositeOperation = 'soft-light'; c.globalAlpha = .85; c.drawImage(o, 0, 0); c.restore();
+}
+function composite(c, id) { c.clearRect(0, 0, W, H); drawBg(c); drawPolo(c, id); shadowPass(c, id); }
+
+function render() {
+  composite(ctx, TRY.a);
+  if (TRY.compare) {
+    const o = off('cmp'), oc = o.getContext('2d');
+    composite(oc, TRY.b);
+    const sx = Math.round(W * TRY.split);
+    ctx.drawImage(o, sx, 0, W - sx, H, sx, 0, W - sx, H);
+    ctx.fillStyle = '#fff'; ctx.fillRect(sx - 1.5, 0, 3, H);
+    ctx.beginPath(); ctx.arc(sx, H / 2, 16, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#0d0d0d'; ctx.font = '700 14px Arial'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('⇆', sx, H / 2 + 1);
+    label(ctx, byId[TRY.a].nombre, 14, H - 44, 'left'); label(ctx, byId[TRY.b].nombre, W - 14, H - 44, 'right');
+  }
+}
+function label(c, text, x, y, align) {
+  c.font = '700 15px Arial'; const w = c.measureText(text.toUpperCase()).width + 20;
+  const bx = align === 'left' ? x : x - w;
+  c.fillStyle = 'rgba(13,13,13,.85)'; c.fillRect(bx, y, w, 30);
+  c.fillStyle = '#fff'; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(text.toUpperCase(), bx + 10, y + 16);
+}
+let rafId = 0;
+function scheduleRender() { if (!rafId) rafId = requestAnimationFrame(() => { rafId = 0; render(); }); }
+
+function syncControls() {
+  $('#rS').value = Math.round(TRY.s * 100); $('#rSo').textContent = Math.round(TRY.s * 100) + ' %';
+  $('#rY').value = Math.round(TRY.y); $('#rYo').textContent = Math.round(TRY.y);
+  $('#rR').value = TRY.rot; $('#rRo').textContent = TRY.rot.toFixed(1) + '°';
+  $('#rH').value = Math.round(TRY.sh * 100); $('#rHo').textContent = Math.round(TRY.sh * 100) + ' %';
+}
+function resetPos() { Object.assign(TRY, TRY.photo ? DEF_PHOTO : DEF_MANNEQUIN); syncControls(); scheduleRender(); }
+function setTryColor(id, which = 'a') {
+  TRY[which] = id;
+  $$(which === 'a' ? '#trySw .sw' : '#trySwB .sw').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.c === id)));
+  if (which === 'a') $('#tryName').textContent = 'Polo camisero ' + byId[id].nombre.toLowerCase();
+  poloImg(id); scheduleRender();
+}
+function loadPhoto(file) {
+  if (!file || !/^image\//.test(file.type)) { toast('Ese archivo no es una imagen.'); return; }
+  const url = URL.createObjectURL(file), img = new Image();
+  img.onload = () => {
+    TRY.photo = img; $('#tryBadge').textContent = 'Tu foto'; $('#clearPhoto').hidden = false;
+    $('#cShadow').disabled = !FILTER_OK;
+    resetPos(); toast('Foto lista. Arrastra el polo hasta tus hombros.');
+  };
+  img.onerror = () => toast('No pudimos abrir esa foto. Prueba con otra.');
+  img.src = url;
+}
+function canvasPoint(e) { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height }; }
+
+function initTry() {
+  $('#trySw').innerHTML = CONFIG.colores.map(c => swatch(c, c.id === TRY.a)).join('');
+  $('#trySwB').innerHTML = CONFIG.colores.map(c => swatch(c, c.id === TRY.b)).join('');
+  $('#trySw').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) setTryColor(b.dataset.c, 'a'); });
+  $('#trySwB').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) setTryColor(b.dataset.c, 'b'); });
+  const setMode = cmp => {
+    TRY.compare = cmp; $('#modeOne').setAttribute('aria-pressed', String(!cmp)); $('#modeCmp').setAttribute('aria-pressed', String(cmp));
+    $('#cmpOpts').hidden = !cmp; if (cmp) poloImg(TRY.b); scheduleRender();
+  };
+  $('#modeOne').onclick = () => setMode(false);
+  $('#modeCmp').onclick = () => setMode(true);
+  $('#split').oninput = e => { TRY.split = e.target.value / 100; $('#splitO').textContent = e.target.value + ' %'; scheduleRender(); };
+  $('#rS').oninput = e => { TRY.s = e.target.value / 100; syncControls(); scheduleRender(); };
+  $('#rY').oninput = e => { TRY.y = +e.target.value; syncControls(); scheduleRender(); };
+  $('#rR').oninput = e => { TRY.rot = +e.target.value; syncControls(); scheduleRender(); };
+  $('#rH').oninput = e => { TRY.sh = e.target.value / 100; syncControls(); scheduleRender(); };
+  $('#cEnh').onchange = e => { TRY.enh = e.target.checked; scheduleRender(); };
+  $('#cShadow').onchange = e => { TRY.shadow = e.target.checked; scheduleRender(); };
+  if (!FILTER_OK) { $('#cShadow').checked = false; $('#cShadow').disabled = true; TRY.shadow = false; }
+  $('#zIn').onclick = () => { TRY.s = Math.min(2.2, TRY.s * 1.06); syncControls(); scheduleRender(); };
+  $('#zOut').onclick = () => { TRY.s = Math.max(.4, TRY.s / 1.06); syncControls(); scheduleRender(); };
+  $('#zReset').onclick = resetPos;
+  $('#fileIn').onchange = e => { loadPhoto(e.target.files[0]); e.target.value = ''; };
+  $('#camIn').onchange = e => { loadPhoto(e.target.files[0]); e.target.value = ''; };
+  $('#clearPhoto').onclick = () => { TRY.photo = null; $('#tryBadge').textContent = 'Foto de ejemplo'; $('#clearPhoto').hidden = true; resetPos(); };
+
+  // Arrastrar y pellizcar
+  const ptrs = new Map(); let start = null;
+  cv.addEventListener('pointerdown', e => {
+    cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, canvasPoint(e));
+    start = { x: TRY.x, y: TRY.y, s: TRY.s, pts: new Map(ptrs) };
+  });
+  cv.addEventListener('pointermove', e => {
+    if (!ptrs.has(e.pointerId) || !start) return;
+    ptrs.set(e.pointerId, canvasPoint(e));
+    const ids = [...ptrs.keys()];
+    if (ids.length === 1) {
+      const p0 = start.pts.get(ids[0]), p = ptrs.get(ids[0]); if (!p0) return;
+      TRY.x = start.x + p.x - p0.x; TRY.y = Math.max(60, Math.min(760, start.y + p.y - p0.y));
+    } else if (ids.length >= 2) {
+      const [a, b] = ids.slice(0, 2), a0 = start.pts.get(a), b0 = start.pts.get(b); if (!a0 || !b0) return;
+      const d0 = Math.hypot(a0.x - b0.x, a0.y - b0.y), d = Math.hypot(ptrs.get(a).x - ptrs.get(b).x, ptrs.get(a).y - ptrs.get(b).y);
+      if (d0 > 10) TRY.s = Math.max(.4, Math.min(2.2, start.s * d / d0));
+    }
+    syncControls(); scheduleRender();
+  });
+  const end = e => { ptrs.delete(e.pointerId); start = ptrs.size ? { x: TRY.x, y: TRY.y, s: TRY.s, pts: new Map(ptrs) } : null; };
+  cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+  cv.addEventListener('wheel', e => { e.preventDefault(); TRY.s = Math.max(.4, Math.min(2.2, TRY.s * (e.deltaY < 0 ? 1.04 : 1 / 1.04))); syncControls(); scheduleRender(); }, { passive: false });
+  cv.addEventListener('keydown', e => {
+    const k = e.key, st = e.shiftKey ? 20 : 5; let used = true;
+    if (k === 'ArrowLeft') TRY.x -= st; else if (k === 'ArrowRight') TRY.x += st;
+    else if (k === 'ArrowUp') TRY.y -= st; else if (k === 'ArrowDown') TRY.y += st;
+    else if (k === '+' || k === '=') TRY.s = Math.min(2.2, TRY.s * 1.04); else if (k === '-') TRY.s = Math.max(.4, TRY.s / 1.04);
+    else if (k === '[') TRY.rot = Math.max(-25, TRY.rot - 1); else if (k === ']') TRY.rot = Math.min(25, TRY.rot + 1);
+    else used = false;
+    if (used) { e.preventDefault(); syncControls(); scheduleRender(); }
+  });
+  const wrap = $('#canvasWrap');
+  ['dragenter', 'dragover'].forEach(t => wrap.addEventListener(t, e => { e.preventDefault(); wrap.classList.add('drop'); }));
+  ['dragleave', 'drop'].forEach(t => wrap.addEventListener(t, e => { e.preventDefault(); wrap.classList.remove('drop'); }));
+  wrap.addEventListener('drop', e => loadPhoto(e.dataTransfer.files[0]));
+
+  $('#btnAddTry').onclick = () => addColor(TRY.a);
+  $('#btnAll').onclick = open9;
+  $('#btnDl').onclick = () => exportImage(false);
+  $('#btnShare').onclick = () => exportImage(true);
+  if (!navigator.share) $('#btnShare').textContent = 'Copiar enlace';
+
+  syncControls(); setTryColor(TRY.a);
+}
+
+function finalCanvas() {
+  render();
+  const o = document.createElement('canvas'); o.width = W; o.height = H + 96; const c = o.getContext('2d');
+  c.drawImage(cv, 0, 0);
+  c.fillStyle = '#0d0d0d'; c.fillRect(0, H, W, 96);
+  c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.textAlign = 'left';
+  c.font = '400 40px Anton, Impact, Arial Narrow, sans-serif'; c.fillText('TIMO', 22, H + 48);
+  c.font = '700 15px Arial'; const names = TRY.compare ? `${byId[TRY.a].nombre} vs ${byId[TRY.b].nombre}` : byId[TRY.a].nombre;
+  c.fillText(('Polo camisero ' + names).toUpperCase(), 140, H + 36);
+  c.font = '400 14px Arial'; c.fillStyle = '#cfd2ce'; c.fillText(`Pack x3 ${money(CONFIG.precioPack)} · WhatsApp ${CONFIG.whatsappVisible}`, 140, H + 62);
+  return o;
+}
+function exportImage(share) {
+  let o; try { o = finalCanvas(); } catch (e) { toast('Tu navegador no permite exportar esta imagen.'); return; }
+  o.toBlob(async blob => {
+    if (!blob) { toast('No pudimos generar la imagen.'); return; }
+    const name = `timo-polo-${TRY.a}${TRY.compare ? '-vs-' + TRY.b : ''}.png`;
+    if (share) {
+      const file = new File([blob], name, { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: 'Mi polo TIMO', text: '¿Qué color me queda mejor?' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+      }
+      const ok = await copyText(location.href.split('#')[0] + '#probador');
+      toast(ok ? 'Enlace copiado. La foto no se comparte: descárgala si quieres enviarla.' : 'No pudimos copiar el enlace.');
+      return;
+    }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast('Imagen descargada.');
+  }, 'image/png');
+}
+
+function open9() {
+  const g = $('#grid9'); g.innerHTML = '';
+  const tmp = off('nine'), tc = tmp.getContext('2d');
+  const wasCmp = TRY.compare;
+  CONFIG.colores.forEach(c => {
+    composite(tc, c.id);
+    const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(c.id === TRY.a)); b.setAttribute('aria-label', c.nombre);
+    const small = document.createElement('canvas'); small.width = 240; small.height = 320; small.getContext('2d').drawImage(tmp, 0, 0, 240, 320);
+    b.appendChild(small); const s = document.createElement('span'); s.textContent = c.nombre; b.appendChild(s);
+    b.onclick = () => { setTryColor(c.id, 'a'); $('#dlg9').close(); };
+    let lp; b.addEventListener('pointerdown', () => { lp = setTimeout(() => { addColor(c.id); lp = null; }, 600); });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => b.addEventListener(t, () => clearTimeout(lp)));
+    g.appendChild(b);
+  });
+  TRY.compare = wasCmp;
+  const d = $('#dlg9'); if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+}
+
+/* ============================== tallas ============================== */
+function initSizes() {
+  $('#sizeTable tbody').innerHTML = CONFIG.tallas.map(x => `<tr data-t="${x.t}" tabindex="0"><td>${x.t}</td><td>${x.largo} cm</td><td>${x.ancho} cm</td><td>${x.ancho * 2} cm</td></tr>`).join('');
+  $('#sizeTable tbody').addEventListener('click', e => { const tr = e.target.closest('tr'); if (tr) pickSize(tr.dataset.t, true); });
+  $('#sizeTable tbody').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset.t) { e.preventDefault(); pickSize(e.target.dataset.t, true); } });
+  const c = { hex: '#ffffff', tono: 'claro', nombre: 'guía', tip: '#222' };
+  $('#diagram').innerHTML = `<svg viewBox="0 0 400 470" role="img" aria-label="Cómo medir el polo: largo desde el hombro y ancho de axila a axila">
+    <g transform="translate(0 10)">${poloSVG(c, { label: false }).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '')}</g>
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d0d0d"/></marker></defs>
+    <line x1="104" y1="172" x2="296" y2="172" stroke="#0d0d0d" stroke-width="2.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <rect x="164" y="180" width="72" height="24" fill="#0d0d0d"/><text x="200" y="197" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#fff" letter-spacing="1.5">ANCHO</text>
+    <line x1="60" y1="52" x2="60" y2="428" stroke="#0d0d0d" stroke-width="2.5" stroke-dasharray="6 4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <rect x="30" y="226" width="60" height="24" fill="#0d0d0d"/><text x="60" y="243" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#fff" letter-spacing="1.5">LARGO</text>
+  </svg>`;
+  let rec = null;
+  const calc = () => {
+    const a = parseFloat($('#mA').value), l = parseFloat($('#mL').value), out = $('#recoOut');
+    $$('#sizeTable tbody tr').forEach(tr => tr.classList.remove('hit'));
+    if (!(a > 30 && a < 90)) { out.innerHTML = ''; $('#recoUse').hidden = true; rec = null; return; }
+    const sc = CONFIG.tallas.map(x => ({ x, d: Math.abs(x.ancho - a) * 2 + (l > 40 ? Math.abs(x.largo - l) : 0) })).sort((p, q) => p.d - q.d);
+    rec = sc[0].x;
+    const first = CONFIG.tallas[0], last = CONFIG.tallas[CONFIG.tallas.length - 1];
+    let note = '';
+    if (a > last.ancho + 1.5) note = ` Es nuestra talla más grande; te puede quedar más ajustado que tu polo de referencia.`;
+    else if (a < first.ancho - 1.5) note = ` Es nuestra talla más pequeña; te puede quedar más suelto que tu polo de referencia.`;
+    else if (Math.abs(rec.ancho - a) >= 1) note = a > rec.ancho ? ` Si prefieres holgado, considera ${CONFIG.tallas[Math.min(CONFIG.tallas.indexOf(rec) + 1, CONFIG.tallas.length - 1)].t}.` : '';
+    out.innerHTML = `Te recomendamos la talla <b>${rec.t}</b> (ancho ${rec.ancho} cm, largo ${rec.largo} cm).${note}`;
+    $(`#sizeTable tbody tr[data-t="${rec.t}"]`).classList.add('hit');
+    $('#recoUse').hidden = false; $('#recoUse').textContent = `Usar talla ${rec.t} en mi pack`;
+  };
+  $('#mA').addEventListener('input', calc); $('#mL').addEventListener('input', calc);
+  $('#recoUse').onclick = () => rec && pickSize(rec.t, false);
+}
+function pickSize(t, fromTable) {
+  $$('#sizeTable tbody tr').forEach(tr => tr.classList.toggle('hit', tr.dataset.t === t));
+  setAllSizes(t);
+}
+
+/* ============================ envíos / distribuidores ============================ */
+function initStatic() {
+  $('#shipTable').innerHTML = CONFIG.envios.map(e => `<tr><td>${esc(e.nombre)}</td><td>${esc(e.modo)}</td><td class="num-r">${money(e.costo)}</td></tr>`).join('');
+  const rows = [
+    ['Pedido mínimo', `${CONFIG.minDistribuidor} packs`],
+    ['Precio por pack de 3 polos', `${money(CONFIG.precioDistribuidor)} (en vez de ${money(CONFIG.precioPack)})`],
+    ['Precio al público', `${money(CONFIG.precioPack)} por pack`],
+    ['Entrega', CONFIG.entregaDistribuidor],
+    ['Colores y tallas', 'Los del catálogo']
+  ];
+  $('#distTable').innerHTML = rows.map(([a, b]) => `<tr><td>${a}</td><td class="num-r">${b}</td></tr>`).join('');
+  const calc = () => {
+    const n = +$('#dN').value; $('#dNo').textContent = n;
+    const inv = n * CONFIG.precioDistribuidor, venta = n * CONFIG.precioPack, gan = venta - inv;
+    $('#kpis').innerHTML = `
+      <div class="kpi"><span>Polos</span><b>${n * 3}</b></div>
+      <div class="kpi"><span>Tu inversión</span><b>${money(inv)}</b></div>
+      <div class="kpi"><span>Venta al público</span><b>${money(venta)}</b></div>
+      <div class="kpi"><span>Ganancia bruta</span><b>${money(gan)}</b><span>${(gan / inv * 100).toFixed(1)} % sobre la inversión</span></div>`;
+  };
+  $('#dN').min = CONFIG.minDistribuidor; $('#dN').addEventListener('input', calc); calc();
+  $('#dPk').min = CONFIG.minDistribuidor; $('#dPk').placeholder = `Mínimo ${CONFIG.minDistribuidor}`;
+  $('#distForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const nom = $('#dNom').value.trim(), ciu = $('#dCiu').value.trim(), pk = parseInt($('#dPk').value, 10), com = $('#dCom').value.trim();
+    const err = !nom ? 'Escribe tu nombre o el de tu tienda.' : !ciu ? 'Escribe tu ciudad.' : !(pk >= CONFIG.minDistribuidor) ? `El pedido mínimo es de ${CONFIG.minDistribuidor} packs.` : '';
+    $('#distErr').textContent = err;
+    if (err) { (!nom ? $('#dNom') : !ciu ? $('#dCiu') : $('#dPk')).focus(); return; }
+    const msg = [`Hola TIMO, quiero ser distribuidor.`, `Nombre o tienda: ${nom}`, `Ciudad: ${ciu}`, `Packs por pedido: ${pk} (${pk * 3} polos, ${money(pk * CONFIG.precioDistribuidor)} a precio distribuidor)`].concat(com ? [`Comentario: ${com}`] : []).join('\n');
+    window.open(wa(msg), '_blank', 'noopener');
+  });
+  $('#faq').innerHTML = CONFIG.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  const t = ['Polos camiseros para hombre', 'Pack x3 a ' + money(CONFIG.precioPack), 'Elige colores y talla', 'Pruébatelo con tu foto', 'Pedido por WhatsApp', 'Envíos a Lima y provincias'];
+  $('#ticker').innerHTML = t.concat(t).map(x => `<span>${x}</span>`).join('');
+  ['#waHead', '#waHelp'].forEach(s => $(s).href = wa('Hola TIMO, tengo una consulta.'));
+  $('#waFoot').href = wa(); $('#waFoot').textContent = 'WhatsApp ' + CONFIG.whatsappVisible; $('#waNum').textContent = CONFIG.whatsappVisible;
+  const ig = 'https://instagram.com/' + CONFIG.instagram;
+  $('#igLink').href = ig; $('#igFoot').href = ig; $('#igFoot').textContent = '@' + CONFIG.instagram;
+  $('#yr').textContent = new Date().getFullYear();
+  $('#codeBox').hidden = !Object.keys(CONFIG.codigos).length;
+}
+
+/* ============================ combos ============================ */
+function renderCombos() {
+  $('#combos').innerHTML = CONFIG.combos.map((cb, i) => `<button type="button" class="combo" data-combo="${i}">
+    <div class="trio">${cb.colores.map(id => poloHTML(byId[id], { label: false })).join('')}</div>
+    <b>${esc(cb.nombre)}</b><span>${cb.colores.map(id => byId[id].nombre).join(', ')}. ${esc(cb.desc)}.</span></button>`).join('');
+}
+
+/* ============================ eventos ============================ */
+function bind() {
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-add],[data-try],[data-clear],[data-rmpack],[data-combo],.slot .sw,.sz,.chip');
+    if (!t) return;
+    if (t.dataset.add) addColor(t.dataset.add);
+    else if (t.dataset.try) { setTryColor(t.dataset.try, 'a'); $('#probador').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); }
+    else if (t.dataset.clear) clearSlot(+t.dataset.clear);
+    else if (t.dataset.rmpack) removePack(+t.dataset.rmpack);
+    else if (t.dataset.combo) useCombo(CONFIG.combos[+t.dataset.combo]);
+    else if (t.classList.contains('sz')) { const i = +t.dataset.i; state.slots[i].t = t.dataset.sz; state.tallaPref = t.dataset.sz; commit(); }
+    else if (t.classList.contains('sw')) { const i = +t.dataset.i; const prev = state.slots[i].c; state.slots[i].c = t.dataset.c; commit({ flash: prev ? null : i }); if (!prev) bumpPackBtn(); }
+    else if (t.classList.contains('chip')) {
+      $$('#filters .chip').forEach(c => c.setAttribute('aria-pressed', String(c === t)));
+      const f = t.dataset.f; $$('#catalog .card').forEach(card => card.hidden = f !== 'todos' && !card.dataset.g.split(' ').includes(f));
+    }
+  });
+  $('#ship').addEventListener('change', e => { state.envio = e.target.value; commit(); });
+  $('#fNom').value = state.nombre; $('#fLug').value = state.lugar;
+  $('#fNom').addEventListener('input', e => { state.nombre = e.target.value.trim(); save(); renderSummary(); });
+  $('#fLug').addEventListener('input', e => { state.lugar = e.target.value.trim(); save(); renderSummary(); });
+  $('#btnCode').onclick = () => {
+    const v = $('#fCode').value.trim().toUpperCase(), msg = $('#codeMsg');
+    if (CONFIG.codigos[v]) { state.codigo = v; msg.textContent = 'Código aplicado.'; msg.style.color = '#7fe0a5'; }
+    else { state.codigo = ''; msg.textContent = v ? 'Ese código no es válido.' : ''; msg.style.color = '#ff9b93'; }
+    commit();
+  };
+  $('#btnSuggest').onclick = suggestFill;
+  $('#btnAddPack').onclick = () => addPack(false);
+  $('#btnAllSize').onclick = () => setAllSizes(state.tallaPref || 'M');
+  $('#btnClear').onclick = () => { snapshot(); state.slots = [emptySlot(state.tallaPref), emptySlot(state.tallaPref), emptySlot(state.tallaPref)]; state.codigo = ''; commit(); toast('Pack vacío.', [['Deshacer', undo]]); };
+  $('#btnCopy').onclick = async () => toast((await copyText(buildMessage())) ? 'Pedido copiado. Pégalo en WhatsApp o donde prefieras.' : 'No pudimos copiar el pedido.');
+  $('#btnLink').onclick = async () => {
+    const code = state.slots.filter(s => s.c).map(s => `${s.c}.${s.t}`).join(',');
+    if (!code) { toast('Primero elige al menos un polo.'); return; }
+    const url = location.href.split('#')[0] + '#pack=' + code;
+    toast((await copyText(url)) ? 'Enlace copiado. Quien lo abra verá tu pack armado.' : 'No pudimos copiar el enlace.');
+  };
+  $('#waOrder').addEventListener('click', e => { if (!totals().ready) { e.preventDefault(); suggestNext(); } });
+  $('#dlg9x').onclick = () => $('#dlg9').close();
+  $('#dlg9').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+  const menu = $('#menuBtn'), nav = $('#nav');
+  menu.onclick = () => { const o = !nav.classList.contains('open'); nav.classList.toggle('open', o); menu.setAttribute('aria-expanded', String(o)); };
+  nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
+
+  // Visibilidad de la barra flotante y sección activa en el menú
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(es => es.forEach(en => { packVisible = en.isIntersecting; updateFbarVisibility(); }), { threshold: .15 }).observe($('#pack'));
+    new IntersectionObserver(es => es.forEach(en => { heroVisible = en.isIntersecting; updateFbarVisibility(); }), { threshold: .3 }).observe($('.hero'));
+    const links = $$('nav.main a');
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+    $$('main section[id]').forEach(s => io.observe(s));
+  } else { heroVisible = false; }
+}
+function suggestNext() {
+  const i = state.slots.findIndex(s => !s.c);
+  const el = $(`.slot[data-i="${i}"]`);
+  if (el) { el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1100); }
+  toast('Elige el color que falta o usa "Completar con sugerencia".');
+}
+
+/* ============================== inicio ============================== */
+load();
+initStatic();
+initHero();
+renderCatalog();
+renderCombos();
+initSizes();
+initTry();
+bind();
+commit();
+document.fonts && document.fonts.ready.then(scheduleRender);
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Pack de 3 polos camiseros TIMO","brand":{"@type":"Brand","name":"TIMO"},"description":"Pack de 3 polos camiseros para hombre, colores a elección, tallas S a XL.","offers":{"@type":"Offer","priceCurrency":"PEN","price":"98.00"}}
+</script>
+</body>
+</html>
