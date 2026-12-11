@@ -1,64 +1,44 @@
 {
- "checked": "2026-12-11T01:33:32.176283+00:00",
+ "checked": "2026-12-11T17:58:55.399941+00:00",
  "changes": {
-  "checked": "2026-12-11T01:33:32.176283+00:00",
-  "baseline": "2026-12-11T01:26:48.062717+00:00",
+  "checked": "2026-12-11T17:58:55.399941+00:00",
+  "baseline": "2026-12-11T01:33:32.176283+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-11T01:26:48.062717+00:00",
-  "baseline": "2026-12-10T07:38:50.140899+00:00",
-  "comparable": true,
-  "added_count": 9,
-  "revised_count": 2,
+  "added_count": 3,
+  "revised_count": 4,
   "items": [
    {
-    "t": "El código sin supervisión humana y los ataques con modelos abiertos marcarán la ciberseguridad en 2027",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/el-codigo-sin-supervision-humana-y-los-ataques-con-modelos-abiertos-marcaran-la-ciberseguridad-en-2027-segun-kaspersky-noticia/",
-    "d": "2026-12-10T23:48:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La empresa de seguridad Kaspersky recordó que la IA ya ha protagonizado incidentes de seguridad, ya sea como herramienta al servicio de los ciberdelincuentes, como puerta de entrada para los ataques y como responsable involuntaria de incidentes",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "OpenAI aplica cambios a ChatGPT para interrumpir conversaciones con riesgo de violencia",
-    "u": "https://gestion.pe/tecnologia/openai-aplica-cambios-a-chatgpt-para-interrumpir-conversaciones-con-riesgo-de-violencia-noticia/",
-    "d": "2026-12-10T22:30:00+00:00",
+    "t": "Empleo femenino en riesgo: la IA amenaza revertir 50 años de igualdad laboral",
+    "u": "https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/",
+    "d": "2026-12-11T17:23:06+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "OpenAI divulgó este miércoles cambios en su popular agente de inteligencia artificial (IA) ChatGPT para interrumpir conversaciones con riesgo de violencia meses después de que trascendiera su uso por parte de la joven que perpetró una matanza en Tumbler Ridge (Canadá).",
+    "s": "Una nueva investigación advierte que la creciente implementación de la inteligencia artificial (IA) en las empresas implica que las mujeres corren mayor peligro de perder sus empleos que los hombres. La IA representa un mayor riesgo para los empleos relacionados con funciones administrativas y de apoyo, en las que…",
     "src": "gestion",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    },
    {
-    "t": "La Inteligencia Artificial (IA), la regulación y la geopolítica marcarán la agenda de los Corporate Affairs en 2027",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1E0TVdHTWNYbWtNYlFabGtSYml6bzQtWC04b1FCRFUtZzZ3amNCbjJ5NDRZQnhfX0xLR3Btd0NfU0R3WGVfb2g2amxEaURQbmVubkNJMkhmS3NGNXJvbURtalA4SVVaVlRGTS1qdVNUd29GMUhYQldQLW9QZ3BrUklwVXZ5dG1PNklfMDV2YUpGTXdsenY0RWJ6eDh2R1lhbHVGM3NlU0FzNG5ucmdoMWZKMmJZU1BCUmJQWUU2TVE0VmtIa3cwYUp2Ym1Qei1rYUxOVkdIaFpjXy1uNDF3Z2JxNWtwbkZNOEFtOXVfQ2RHZDFBQnA2b0JWYw?oc=5",
-    "d": "2026-12-10T19:03:02+00:00",
-    "f": "EspacioDircom",
-    "r": "Mundo",
+    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
+    "d": "2026-12-11T14:31:21+00:00",
+    "f": "altavoz.pe",
+    "r": "Latam",
     "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    },
    {
-    "t": "Empresas invierten en inteligencia artificial, pero ¿por qué no logran transformar sus negocios?",
-    "u": "https://gestion.pe/economia/empresas/empresas-invierten-en-inteligencia-artificial-pero-por-que-no-logran-transformar-sus-negocios-noticia/",
-    "d": "2026-12-10T18:42:00+00:00",
-    "f": "Gestión",
+    "t": "Concurso de la mejor foto del papa León XIV en su visita al Perú: Bases prohíben el uso de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajdJS2dWSzVRcEhwS2FtM0g1WFlPODNlMUlkLW5rb3JlcnVHM0ZJdHd1R2tfY0hmcUpnWHNxR0dzZ25CZnJmaF94RGRYRldtYzA0eEpjOHNvYlI2VGJPdlpPMTFyR1NBWHdZRzRzVERPRzZaYTFnUDZzeHhabFUzS0tsY0VLNEdmZWx3cVJXdVh6bjNkVHU1SE9seHpReHpFYlRyUGl3eS04Y0VrMDBlal9GR2lnZ2VDR1VmTnowOGJJTVRFdU5RZ0YtME1FNWtWaDJHS3pUMmxEX3lo0gH3AUFVX3lxTE9RVmJrQ1JYQWV6emZCTzNDR2RHSkN2MUktWHQtaHdMMW0weUJoWmM5aGxLUnQ1Rm80R1E3Ym01OGlVZkg5Njl6U1JkTURIb2NRczFRQ3pIUkhSYzlBNjZQOHgxU0JFQnpBYTJhWlRtUTYzUUtNZ19xUkd5Vl9CWDdZaEZBVlNhaEwzbVFHU0hqSEpoV1lSanVfcElEOEU4Sk4xQllnak4tcDNkam1vZHMtQ1VMa085NjRBNmY4UERmMmJoYUJRRlpOaVQzWmNrelA3T3JvMVhHMENMMXgzMDRleDczNTlSajNndXhSMnhGdmRaRWJ0eW8?oc=5",
+    "d": "2026-11-28T08:00:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "La inteligencia artificial (IA) gana espacio en las empresas, que buscan aprovecharla para elevar su productividad, reducir costos y mejorar su competitividad. Sin embargo, incorporar nuevas herramientas y capacitar a los trabajadores no garantiza que estas inversiones se traduzcan en mejores resultados para el…",
-    "src": "gestion",
+    "s": "",
+    "src": "infobae",
     "c": "uso",
     "topic": "uso",
     "change": "new"
@@ -66,21 +46,90 @@
    {
     "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
     "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
-    "d": "2026-12-10T14:30:00+00:00",
+    "d": "2026-12-11T16:06:00+00:00",
     "f": "El Comercio",
     "r": "Perú",
     "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
     "src": "elcomercio",
     "c": "etica",
     "topic": "seguridad",
+    "change": "revised"
+   },
+   {
+    "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+    "d": "2026-12-11T05:19:17+00:00",
+    "f": "Enfoque Digital TV",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+    "d": "2026-12-09T08:47:00+00:00",
+    "f": "Blogthinkbig.com",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
+    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
+    "d": "2026-12-08T18:30:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "last_changes": {
+  "checked": "2026-12-11T17:58:55.399941+00:00",
+  "baseline": "2026-12-11T01:33:32.176283+00:00",
+  "comparable": true,
+  "added_count": 3,
+  "revised_count": 4,
+  "items": [
+   {
+    "t": "Empleo femenino en riesgo: la IA amenaza revertir 50 años de igualdad laboral",
+    "u": "https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/",
+    "d": "2026-12-11T17:23:06+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Una nueva investigación advierte que la creciente implementación de la inteligencia artificial (IA) en las empresas implica que las mujeres corren mayor peligro de perder sus empleos que los hombres. La IA representa un mayor riesgo para los empleos relacionados con funciones administrativas y de apoyo, en las que…",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    },
    {
-    "t": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQnZ4SldWN3R2amVTZE42a1hSUDJKclhQQV9ZMUlDV05JSDhQZnJMZ2xlb1B5RjAtY2s2emwzRThSbnZWYTROYW9CNkJvcWk0TlA3bEJLUW02NFh0eGZLSG00aHRNNS1YSmZ3M2pEU3hmWkpLOTFVZ3ZTNjRvbUZLVWdTQURBcjZnem1DSW9ZS0ZUczRZSmExY1UyMy0zLUFILTA3dXN5OVlnQ1FSaTJrVWtqYVNkSk1oWWFyNmp4Z3QtNHRoSEhTTlpUeFlyY3owNURVT3AwZmNPZmZzQkY5LVdDeEE0N1E3MkZ3X1QxMHRNWTlWQTY2QkFBVGhkNWZ0WkJz0gGeAkFVX3lxTE91LTZEMDZjVkFoQUpjZmFRc0Y3blk3eExtblZSZ1NGSzdxWWM5a25UaTMzZHZ6b3NDcThYM1ZNa2pwTjhhUXZLUmJKV2FrSHhyX3dySXB5MV9sSjB2V3hxMGxRcmFacW9GQ2RyU0luYkl0eUUxRW52OVNWTE9ybWRmQ3lVZjJqMFJVR2d2dURzVWh6X3RYbXlubmR4MkFTazdQMFdUN01NbkZfTkYtNjAyRC1TV2JUbTlfU0JxcS1oU1I2ZGNwcGZEdlBoVHNEZ2pSaGtsdXpYYzBVamQyYjFjeExxN2xYaTRLLUFBeU5xMHZpUkF4WW82M2g2MGVuT052UmEwaFQzZmQ0cld3a2UwOWw1N3RSdHVHTjJ0bUE?oc=5",
-    "d": "2026-12-10T13:38:57+00:00",
-    "f": "Infobae",
+    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
+    "d": "2026-12-11T14:31:21+00:00",
+    "f": "altavoz.pe",
     "r": "Latam",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Concurso de la mejor foto del papa León XIV en su visita al Perú: Bases prohíben el uso de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajdJS2dWSzVRcEhwS2FtM0g1WFlPODNlMUlkLW5rb3JlcnVHM0ZJdHd1R2tfY0hmcUpnWHNxR0dzZ25CZnJmaF94RGRYRldtYzA0eEpjOHNvYlI2VGJPdlpPMTFyR1NBWHdZRzRzVERPRzZaYTFnUDZzeHhabFUzS0tsY0VLNEdmZWx3cVJXdVh6bjNkVHU1SE9seHpReHpFYlRyUGl3eS04Y0VrMDBlal9GR2lnZ2VDR1VmTnowOGJJTVRFdU5RZ0YtME1FNWtWaDJHS3pUMmxEX3lo0gH3AUFVX3lxTE9RVmJrQ1JYQWV6emZCTzNDR2RHSkN2MUktWHQtaHdMMW0weUJoWmM5aGxLUnQ1Rm80R1E3Ym01OGlVZkg5Njl6U1JkTURIb2NRczFRQ3pIUkhSYzlBNjZQOHgxU0JFQnpBYTJhWlRtUTYzUUtNZ19xUkd5Vl9CWDdZaEZBVlNhaEwzbVFHU0hqSEpoV1lSanVfcElEOEU4Sk4xQllnak4tcDNkam1vZHMtQ1VMa085NjRBNmY4UERmMmJoYUJRRlpOaVQzWmNrelA3T3JvMVhHMENMMXgzMDRleDczNTlSajNndXhSMnhGdmRaRWJ0eW8?oc=5",
+    "d": "2026-11-28T08:00:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
     "src": "infobae",
     "c": "uso",
@@ -88,69 +137,57 @@
     "change": "new"
    },
    {
-    "t": "Más riesgos de la IA para la ciberseguridad: desde ataques sin orden directa hasta la confianza en las criptomonedas",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRFdPYjNNLTQzRFZfWVVfS05kNVVxcWlKU1dPYmxtdzh5ZXV5cmpOQ3RJY3laNTFTQ3FKcVhtR2FpUmk2cGp4RnA5WC1yQ3pTcEQ0Z0pTMzctTC01Ym9YWGk3dzhld1VjUktVbzhhWmxJancySjhqSXFHNTB4NlBwdnpUY0Y2dHMtWEhRbGZUVXcxSW5QQTctTk9EbHY0WjVueDFMOG14eGQ3ZldPdHgyX0FkV2dWQ0JTd19rZ2Y5cnhpLXNDTHQyV3MzclBnUWNRTGM2dmhTaFhNM3l3eGdGZDZyOGNTTjktbFhyRWZmWERDbmM5RmfSAYoCQVVfeXFMUDNSX1llNk9YUEhld3FnSVZzUk9jaG5SVzB1LTkwR1l3ZUdZMmZkdVlLTE8xeW5EUndZYjJxUk14RVFsRFRHMkp2NmRONzRMT0xSRXFKLXl3cUdDdHJ2bXlVNDFrRUpXQjM0X2o3Q2NMVy1KTVFiM0UtOTdmM1hGWlJOTll4aXpIMEZCb0NiV0RYbXd2UTdkVnNGZHEzbTBrTEZHMXpTUmlaZUFCb3h1azZSVy1FcTdQajdpcmhqZExoUmpJUVh1TG15V1Q5TnppemxrcjJiN0JRY1VsSVd5dE42eFM0d0dxUElMb0U4NUlQSlNkUzkzNDVtYXFKOUZXbDlCdmFwSHRyWkE?oc=5",
-    "d": "2026-12-10T11:00:01+00:00",
-    "f": "El Comercio Perú",
+    "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
+    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
+    "d": "2026-12-11T16:06:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "privacidad-pe",
+    "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
+    "src": "elcomercio",
     "c": "etica",
     "topic": "seguridad",
-    "change": "new"
+    "change": "revised"
    },
    {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
-    "r": "Perú",
+    "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+    "d": "2026-12-11T05:19:17+00:00",
+    "f": "Enfoque Digital TV",
+    "r": "Mundo",
     "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Avanza a buen ritmo el uso de agentes de IA en México; costos y gobernanza, los retos",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlMyaWZVVllrTkxyMEpFd2RvOTZWUzhhZnExUW1wbGJhUGtlajJQZGhmWHllMzRWcmlRT3lhVkw3WXZoWndtN1JtbzR3R1NXcnBaRVlLYVdOblpBZm1jS21TNDRmR0dadGw4UGkzaF9pUXJURnhVMGRXdVZWYTRDVUs1MUJGa3RBVm1HQS1NR2xNSTBwY0lIc2RJYjFObjE2aE5EZ3FR0gGrAUFVX3lxTE9UaGthbzVjVlBleTRJdVRXRDF0ME1BUS15aERGcTk2TTQ1dWxtY0dLNzBBcDBRTUJGbWVxdEpqbHY5MmZBdFM4aXJab3NFLW9JNTN3ZHVkbzhtaDUwTDNBVUFxQWxpSDMyeVZfeGl5eUVBZ0hDb1NkVk15ZWxSTHk2bm5yclRncEN4Mk9lNmdQMThPT1JNX3g4cWRxVmhrXzNZX1BzYVFhdElxVQ?oc=5",
-    "d": "2026-11-26T16:30:47+00:00",
-    "f": "Imagen Radio",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   },
-   {
-    "t": "El CEO de Anthropic admite que no leyó el borrador de la ley de IA que su empresa presentó en el Congreso",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VdIBhwJBVV95cUxNcDJ2NjZlZkhoYkNCdTNPdGdaaVZKUVBIZm91TFdrMUV5UmdTbExyMTgxal93Mmt4MHl2Y3otV0V6U3lMX1M3M2UtdGJBRFh4d0MwNjd6VkRVejJQeFdiNWt6SmpCWHZRR0p5TTB3dFlJekd2M3Y2dHBxNE5NVWhCdmhmVDlJU2dQeEx5d2pzc3pQVDFEUTBGdmNSX0I4TEx2SlFYbkpEQjZGdUdodjc0TVowMV9HaGRpTkxTRVVsU2YxWHF1eWlocUdSbzEwU2ZoYlF4aUNUMGpneFVlb1hraGZwN01GejRoUFdtRFI2cEU2aDc5TUs5cU4xMlFyMDhIRHdyUTNHMA?oc=5",
-    "d": "2026-12-09T10:13:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
    },
    {
-    "t": "Sheinbaum anuncia foros de discusión sobre regulación de la IA",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHMwQy1LdmxfVWtoSlZ6OTNZWl94eXV5X1EtbHMtdmxFYnF4UkZ6Y0phZUpwSmFOanVvb1hQd3VXZ0cxZkU0cjlqVWE3T09RT0dOOTBnODExWkVWaVNqZXFxUXc5amdibXFtWUxqUEx1ZlBCZ3k1Tm5wTHBMM3RrWnBoa1JaUEZFRXpMMHl2ZU85aDNZbmNCYjR30gGaAUFVX3lxTE9EZ2NUU3pCZnM3aUNOYnlySllOa21oSzRXNE04YTdCUWRHVlJvTFFHSHBYdGVVY2IxZjhMVmNmVTN5aGs1ZlZMRVpaWFlHRXU4OU1jU2lJbk1SZDVzQUZ4UEJUaE9qWGk4X3Z6SEc0eUpReEUxY3JPYlR4bGY4czNtUUFWNm1LZDd0eXY4d3pwN3M0ZV9PcTgtdnc?oc=5",
-    "d": "2026-12-03T20:08:14+00:00",
-    "f": "Milenio",
-    "r": "Latam",
+    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+    "d": "2026-12-09T08:47:00+00:00",
+    "f": "Blogthinkbig.com",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
+    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
+    "d": "2026-12-08T18:30:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-11T01:33:32.176283+00:00",
- "updated_lima": "10/12/2026 20:33",
+ "updated": "2026-12-11T17:58:55.399941+00:00",
+ "updated_lima": "11/12/2026 12:58",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -196,7 +233,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -206,7 +243,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "andina",
@@ -216,7 +253,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -236,7 +273,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 22
+   "count": 26
   },
   {
    "id": "infobae",
@@ -246,7 +283,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "cepal",
@@ -276,7 +313,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 67
+   "count": 65
   },
   {
    "id": "uso-pe",
@@ -296,7 +333,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -306,7 +343,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "id": "normas-mundo",
@@ -320,6 +357,50 @@
   }
  ],
  "items": [
+  {
+   "t": "Empleo femenino en riesgo: la IA amenaza revertir 50 años de igualdad laboral",
+   "u": "https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/",
+   "d": "2026-12-11T17:23:06+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Una nueva investigación advierte que la creciente implementación de la inteligencia artificial (IA) en las empresas implica que las mujeres corren mayor peligro de perder sus empleos que los hombres. La IA representa un mayor riesgo para los empleos relacionados con funciones administrativas y de apoyo, en las que…",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
+   "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
+   "d": "2026-12-11T16:06:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
+   "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
+   "d": "2026-12-11T14:31:21+00:00",
+   "f": "altavoz.pe",
+   "r": "Latam",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+   "d": "2026-12-11T05:19:17+00:00",
+   "f": "Enfoque Digital TV",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "El código sin supervisión humana y los ataques con modelos abiertos marcarán la ciberseguridad en 2027",
    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/el-codigo-sin-supervision-humana-y-los-ataques-con-modelos-abiertos-marcaran-la-ciberseguridad-en-2027-segun-kaspersky-noticia/",
@@ -365,17 +446,6 @@
    "topic": "uso"
   },
   {
-   "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
-   "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
-   "d": "2026-12-10T14:30:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
-  },
-  {
    "t": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años",
    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQnZ4SldWN3R2amVTZE42a1hSUDJKclhQQV9ZMUlDV05JSDhQZnJMZ2xlb1B5RjAtY2s2emwzRThSbnZWYTROYW9CNkJvcWk0TlA3bEJLUW02NFh0eGZLSG00aHRNNS1YSmZ3M2pEU3hmWkpLOTFVZ3ZTNjRvbUZLVWdTQURBcjZnem1DSW9ZS0ZUczRZSmExY1UyMy0zLUFILTA3dXN5OVlnQ1FSaTJrVWtqYVNkSk1oWWFyNmp4Z3QtNHRoSEhTTlpUeFlyY3owNURVT3AwZmNPZmZzQkY5LVdDeEE0N1E3MkZ3X1QxMHRNWTlWQTY2QkFBVGhkNWZ0WkJz0gGeAkFVX3lxTE91LTZEMDZjVkFoQUpjZmFRc0Y3blk3eExtblZSZ1NGSzdxWWM5a25UaTMzZHZ6b3NDcThYM1ZNa2pwTjhhUXZLUmJKV2FrSHhyX3dySXB5MV9sSjB2V3hxMGxRcmFacW9GQ2RyU0luYkl0eUUxRW52OVNWTE9ybWRmQ3lVZjJqMFJVR2d2dURzVWh6X3RYbXlubmR4MkFTazdQMFdUN01NbkZfTkYtNjAyRC1TV2JUbTlfU0JxcS1oU1I2ZGNwcGZEdlBoVHNEZ2pSaGtsdXpYYzBVamQyYjFjeExxN2xYaTRLLUFBeU5xMHZpUkF4WW82M2g2MGVuT052UmEwaFQzZmQ0cld3a2UwOWw1N3RSdHVHTjJ0bUE?oc=5",
    "d": "2026-12-10T13:38:57+00:00",
@@ -405,17 +475,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Senadora Elizabeth Warren arremete contra la regulación global de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
-   "d": "2026-12-10T04:06:07+00:00",
-   "f": "Enfoque Digital TV",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -497,6 +556,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+   "d": "2026-12-09T08:47:00+00:00",
+   "f": "Blogthinkbig.com",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
    "d": "2026-12-09T08:08:00+00:00",
@@ -574,6 +644,17 @@
    "topic": "uso"
   },
   {
+   "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
+   "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
+   "d": "2026-12-08T18:30:00+00:00",
+   "f": "El Comercio Perú",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "BUAP avanza en regulación y aplicación de inteligencia artificial; capacita a 791 docentes",
    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXBrOUJoYUVfcTNqZnZiUnZTRFdSVWJCcDhqS2VSOFVLdGRwUU9tN2oxcURGR0JRZTRvUTUtWlI3a09UZmtYWU43WlNXSzV2RllIYWE0Y0llWWVYVTRPS2wwUWFmTEMxR2Q0NWZJLUNhaHpmOThGSXVudnRObkhiQlhadHBTRllOUHF0Qm9wWU5VREtHcTRiMG91QnpBamFNT29hRUdCWW10SU9DQ1B1Z2o1Uk9FQ09tSWRieFRQQVdEUi1zX3FOdlVYamdCQQ?oc=5",
    "d": "2026-12-08T18:12:00+00:00",
@@ -594,17 +675,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Aulas en riesgo de colapso, inteligencia artificial y más: estos son los desafíos que se abordaron en el primer día del CADE Educación 2026",
-   "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2thbUhVb0pLa3R5UGtIZEhqMkQ2d1VWZThNZEhtX3c3V0RLUWltaFViSzRNVHo3MG5FUVVvWWhOX0JzNi0weWlaMXIyWTEzaW9Pc2FVVmZrNlRJSEY0ZUI3cWdMbkVCanpkRGx2OHhjal9CYU5LQ3FNaWJjbXlwMVRtWVFMdk5nU2x3UlIzOWJsVmdaMlU0X3VIUmRLWkpTZTlGYUVzYkVyVVNPcUJvRTIzbXh3Yk1kTnA3dXRQMkNXVWNGd3hoc0JMQlpuX2hrajc4VXppMnZucjNUc1VodWhWVWEyd1REWnR4Zl9qUGdGZDRBSXRySEY2QzNBc05XSzVV0gGXAkFVX3lxTE9oQUZNeVowVmExNjAtWG83NVIzN0VjMWljdlVBY1pxcl9GaDZsa1dMUnRaRkNVQlV2M3NsYThPWjRQV0dPbENmbVJIYnVMNncwaVNHTEdmUHRxZk9vQUFoXzlwZjd3czNxWk1qM3NxQmx4bUhDZVc3RmY1X29iTl92UWNXdEJ3aUNjTGpmZi1rY0VtYTNLV2tOYzB4WFNORDdlUVVXZXpzX3UwaE03WktoOU1OcjVNQ2FhLTdTYnVPOG05WFl0LVYxcVBFaWhkSHVFcjc1SGZRekpxNnJCMXJqcVhGYVFfY3l4djJRQ0swVG5EYnBMLVFNLVhXeFRORFFQQ09RWmxWRklPaGN0QVZzTFZ6SnY0bw?oc=5",
-   "d": "2026-12-08T11:09:19+00:00",
-   "f": "El Comercio Perú",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Sistema aéreo con visión térmica e inteligencia artificial para la búsqueda de personas y la caracterización de infraestructura expuesta a huaicos",
@@ -635,7 +705,7 @@
    "f": "DPL News",
    "r": "Latam",
    "s": "",
-   "src": "regulacion-pe",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
   },
@@ -1377,17 +1447,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-   "d": "2026-12-02T12:04:56+00:00",
-   "f": "Blogthinkbig.com",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQy04bVhIRlg2b0xFUEh0dktBQUtmLWs1WWVGSWx6TUVWUjZYZHJ5TFk3eUNBbVlJVFZNU3VUUmVlNGF3NHRPd1NiX1ZFZzMyTVZmRlU0d1duTklZV3h3N0o0Qm15QUk0bDFpRVlyckEzR2pZNjdxeDM0MlZWLWR5Y1daTEM0RnJ0RXM1ZXV4MDVqN1J2NjFVbHhvNnJSWXpnN3lSWElyeGphdlNTWVJKUEJOODItTnpTa1dpZl95V0hmMHM?oc=5",
    "d": "2026-12-02T10:55:17+00:00",
@@ -1597,6 +1656,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "Concurso de la mejor foto del papa León XIV en su visita al Perú: Bases prohíben el uso de inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajdJS2dWSzVRcEhwS2FtM0g1WFlPODNlMUlkLW5rb3JlcnVHM0ZJdHd1R2tfY0hmcUpnWHNxR0dzZ25CZnJmaF94RGRYRldtYzA0eEpjOHNvYlI2VGJPdlpPMTFyR1NBWHdZRzRzVERPRzZaYTFnUDZzeHhabFUzS0tsY0VLNEdmZWx3cVJXdVh6bjNkVHU1SE9seHpReHpFYlRyUGl3eS04Y0VrMDBlal9GR2lnZ2VDR1VmTnowOGJJTVRFdU5RZ0YtME1FNWtWaDJHS3pUMmxEX3lo0gH3AUFVX3lxTE9RVmJrQ1JYQWV6emZCTzNDR2RHSkN2MUktWHQtaHdMMW0weUJoWmM5aGxLUnQ1Rm80R1E3Ym01OGlVZkg5Njl6U1JkTURIb2NRczFRQ3pIUkhSYzlBNjZQOHgxU0JFQnpBYTJhWlRtUTYzUUtNZ19xUkd5Vl9CWDdZaEZBVlNhaEwzbVFHU0hqSEpoV1lSanVfcElEOEU4Sk4xQllnak4tcDNkam1vZHMtQ1VMa085NjRBNmY4UERmMmJoYUJRRlpOaVQzWmNrelA3T3JvMVhHMENMMXgzMDRleDczNTlSajNndXhSMnhGdmRaRWJ0eW8?oc=5",
+   "d": "2026-11-28T08:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Adopción de la inteligencia artificial en empresas de América Latina: análisis comparativo regional e internacional",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE9id01hYXVtZDZxQ180V1YwQ0hQbkYycDhQWS1TM3VHSi1zSk1MNlpqWFJtLU93TEJWZXJNMl9NdUk4UWE0Sk1WU1oxS2ZMQjJOMmhfNlZYSDh6aERSaXJsb2VzRTdCTC1DREctb21hUTd1cC1TTFhvYzdEM1FHVWZJVXEwV0N0OHFyMUY4SXM4Wk95NVAwU3p1N0FRWU40QTVZNEtBV29FbUh1MWljSjRtU0J4MUFpSVFiODY2TVFxZWs?oc=5",
    "d": "2026-11-27T20:13:59+00:00",
@@ -1795,6 +1865,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1824,17 +1905,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1936,50 +2006,6 @@
    "src": "regulacion-pe",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Perú destaca a nivel mundial por legislación sobre IA responsable",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE10dUZVNUMtVnRiLWgyNWp6MTQzZmR2V3VkZzE1UWtyM1NBeDBRcFo0R0xKTllvU1QzUGRnV2ttZDN3VkpJMDVMZm9DS0dkV2EzTW9ZRVZybTZrdS1FTE8zQlg0N29GYkFrVWl3TDN3NlpmYlY2aVlnUXJmbUZyb0UtTHRULXNTNjZPTEZORnBldjI2NERVMWdDclQ2dmEzVWV0T1JQRTg3Ykd0UVE?oc=5",
-   "d": "2026-11-11T16:30:42+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "regulacion-pe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "América Latina avanza en la gobernanza de datos para una inteligencia artificial ética e inclusiva",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNW9KZWRxV01qSE9mRVQwQUozZExYLVpZMlRmdUJydVdhd0lwSHFTa0Z3UzBYSl9RbEQtTF9VOUpia1pIbV9sdjRBM1ZTM3QtdWt4T01YVE01ZlU2czdic0R1OEJtVzI4dTE2QWhXc3lMSkpGNzYwancyYVc5b19GRGRtTWN2bmxDRU9pQi1rSEdOZ09xVnlKYVVHcWVXMVRkR250NXB5N1pGcEVaeWUxMGZWSjZtVXQ2U25uU24tYmxPd1QxRFdEdlhHdWpwUQ?oc=5",
-   "d": "2026-11-11T08:00:00+00:00",
-   "f": "UNESCO",
-   "r": "Latam",
-   "s": "",
-   "src": "unesco",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
-   "t": "IA educativa busca reducir brechas de aprendizaje en escolares del Perú",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSFhwMVVjRDZkaktlWWFzTzBJMGFpQy1aV2hWZ01aYkN3RVAwVndpMDR2aktCaVpqRTNQN2UzTHQxUEJKbnpIS3V6em5RdXVjWklqa2JoMEszMzNUZ0VGU3ZPTnZoVllfVm5zVUNVcmhvbmZqbXBzSnZRVHFpbEZGdXdieFotN0FNN0FEdldQYzk0TjlMejZ3WEtfQVBLZVlESmp6OGdWSTA1cDJxSDd6Tl9uMG1QTXktRnZzQllJR05RdGxvck9yNzM4MFJQWEF2a2F6M19hb1g?oc=5",
-   "d": "2026-11-11T08:00:00+00:00",
-   "f": "La República",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Estudiantes del Doctorado en Educación de la Universidad de Chile presentaron investigaciones sobre inteligencia artificial y profesión docente en encuentro internacional en Perú",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZ1TTc2czN1MzBvZGpqMFptWWV1TmtyOXNSNWtsWHFOQ2Fsd2RHQ1Y1M3pnT09qT0k1NVNMVl9ZYXF1dUw5R2hIV2h4a29zN1ZDMXI5VktDY1ludEVwWEhqT2pDMWVWSlowZ3VGOElUTzY5cVVZdWFjWllVbkU1TE1MZG5aX1hLUDgwS1RPX1duSUlRLXdpbzM4RWFJNDR2cGI3aGJNN0RqcDNfaWNXTGdB?oc=5",
-   "d": "2026-11-11T08:00:00+00:00",
-   "f": "Facultad de Ciencias Sociales - Universidad de Chile",
-   "r": "Latam",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
