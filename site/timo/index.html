@@ -86,6 +86,8 @@ nav.main a:hover,nav.main a.on{border-color:var(--ink)}
 .trust svg{width:18px;height:18px;flex:none}
 .stage{position:relative;background:linear-gradient(160deg,#e9eae7,#dcdeda);border:3px solid var(--ink);border-radius:6px;aspect-ratio:1/1.02;display:grid;place-items:center;overflow:hidden}
 .stage::before{content:"";position:absolute;inset:auto 18% 9% 18%;height:22px;background:radial-gradient(closest-side,rgba(0,0,0,.25),transparent);filter:blur(2px)}
+.hero-pic{position:absolute;inset:0;transition:opacity .25s ease,transform .35s ease}
+.hero-pic.swap{opacity:0;transform:translateY(6px) scale(.985)}
 .stage .polo{width:78%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.18));transition:opacity .25s ease,transform .35s ease}
 .stage .polo.swap{opacity:0;transform:translateY(6px) scale(.985)}
 .stage .tag{position:absolute;left:14px;bottom:14px;background:var(--ink);color:#fff;font:700 12px/1 var(--body);letter-spacing:.14em;padding:10px 12px;text-transform:uppercase}
@@ -116,7 +118,11 @@ section.block{padding:72px 0;border-top:1px solid var(--line)}
 .media{position:relative;background:linear-gradient(170deg,#eeefec,#e0e2de);aspect-ratio:4/4.4;display:grid;place-items:center;overflow:hidden}
 .media .polo{width:84%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.16));transition:transform .35s ease}
 .card:hover .media .polo{transform:scale(1.035)}
-.media img{width:100%;height:100%;object-fit:cover}
+.pic{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.pic>img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:0;transition:opacity .35s ease}
+.pic.ok>img.ph{opacity:1}
+.pic.ok>.polo{visibility:hidden}
+.stage .pic.ok>img.ph{object-position:50% 25%}
 .in-pack{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font:700 11px/1 var(--body);letter-spacing:.1em;padding:7px 9px;text-transform:uppercase;border-radius:2px}
 .in-pack[hidden]{display:none}
 .card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
@@ -179,7 +185,9 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 .combo{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px;cursor:pointer;text-align:left;transition:border-color .15s,box-shadow .15s}
 .combo:hover{border-color:var(--ink);box-shadow:var(--shadow)}
 .combo .trio{display:flex;margin-bottom:10px}
-.combo .trio .polo{width:33.3%;margin-right:-6%}
+.combo .trio .pic{width:33.3%;aspect-ratio:4/4.4;margin-right:-6%}
+.combo .trio .pic .polo{width:100%}
+.combo .trio .pic.ok{margin-right:3px;border-radius:3px;overflow:hidden}
 .combo b{font:400 20px/1 var(--display);text-transform:uppercase;display:block}
 .combo span{font-size:13px;color:var(--muted)}
 .summary{position:sticky;top:88px;background:var(--ink);color:#fff;border-radius:6px;padding:20px}
@@ -397,7 +405,7 @@ dialog::backdrop{background:rgba(10,10,10,.6)}
       </div>
       <div>
         <div class="stage" id="heroStage">
-          <div class="polo" id="heroPolo"></div>
+          <div class="hero-pic" id="heroPolo"></div>
           <span class="name" id="heroName"></span>
           <span class="tag">Pack x3 · S/ 98</span>
         </div>
@@ -689,7 +697,11 @@ const CONFIG = {
     { t: 'L',  largo: 72, ancho: 54 },
     { t: 'XL', largo: 74, ancho: 56 }
   ],
-  // foto: URL opcional de la foto real del producto; si está vacía se usa la ilustración.
+  // Fotos reales: se cargan solas desde la carpeta fotos/ con el id del color (fotos/verde.jpg, fotos/azul-rey.jpg...).
+  // Se aceptan .jpg, .webp o .png. Si falta una foto, ese color muestra la ilustración.
+  // También puedes poner una URL completa en 'foto' para usar otra dirección.
+  carpetaFotos: 'fotos/',
+  extensionesFoto: ['jpg', 'webp', 'png'],
   colores: [
     { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
     { id: 'negro',      nombre: 'Negro',        hex: '#141414', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
@@ -698,7 +710,7 @@ const CONFIG = {
     { id: 'azul-acero', nombre: 'Azul acero',   hex: '#7d9bc1', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' },
     { id: 'vino',       nombre: 'Vino',         hex: '#5b1a20', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
     { id: 'beige',      nombre: 'Beige',        hex: '#cdb999', tono: 'claro',  grupos: ['claros', 'tierra'], foto: '' },
-    { id: 'blanco',     nombre: 'Blanco',       hex: '#f4f4f1', tono: 'claro',  grupos: ['claros'], foto: '', tip: '#151515' },
+    { id: 'blanco',     nombre: 'Blanco',       hex: '#f4f4f1', tono: 'claro',  grupos: ['claros'], tip: '#151515', foto: '' },
     { id: 'celeste',    nombre: 'Celeste',      hex: '#7db4e6', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' }
   ],
   combos: [
@@ -789,9 +801,20 @@ ${tryon ? '' : `<path d="M156,40 Q200,28 244,40 L200,68 Z" fill="${deep}"/>`}
 <g transform="translate(248 114)"><text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="${logoInk}">TIMO</text><rect x="1" y="4" width="8" height="3" fill="#1d3f9e"/><rect x="9" y="4" width="8" height="3" fill="#ffffff"/><rect x="17" y="4" width="8" height="3" fill="#c8102e"/></g>
 </svg>`;
 }
-function poloHTML(c, opts) {
-  if (c.foto) return `<img src="${esc(c.foto)}" alt="Polo camisero ${esc(c.nombre)}" loading="lazy">`;
-  return `<div class="polo">${poloSVG(c, opts)}</div>`;
+// Muestra la ilustración y, encima, la foto real si existe. Si la foto no carga, queda la ilustración.
+const fotoOk = {};
+function fotoSrc(c, k = 0) { return c.foto ? (k ? '' : c.foto) : (CONFIG.extensionesFoto[k] ? CONFIG.carpetaFotos + c.id + '.' + CONFIG.extensionesFoto[k] : ''); }
+function poloHTML(c, opts = {}) {
+  const alt = opts.label === false ? '' : `Polo camisero ${esc(c.nombre)}`;
+  const k = fotoOk[c.id] != null ? fotoOk[c.id] : 0;
+  const src = fotoOk[c.id] === -1 ? '' : fotoSrc(c, k);
+  const img = src ? `<img class="ph" src="${esc(src)}" alt="${alt}" data-c="${c.id}" data-k="${k}" loading="lazy" decoding="async" onload="fotoCargada(this)" onerror="fotoFallo(this)">` : '';
+  return `<div class="pic${fotoOk[c.id] >= 0 ? ' ok' : ''}"><div class="polo">${poloSVG(c, opts)}</div>${img}</div>`;
+}
+function fotoCargada(img) { fotoOk[img.dataset.c] = +img.dataset.k; img.parentNode.classList.add('ok'); }
+function fotoFallo(img) {
+  const c = byId[img.dataset.c], k = +img.dataset.k + 1, next = fotoSrc(c, k);
+  if (next) { img.dataset.k = k; img.src = next; } else { fotoOk[c.id] = -1; img.remove(); }
 }
 function swatch(c, pressed, cls = '') {
   return `<button type="button" class="sw ${cls}" data-c="${c.id}" style="background:${c.hex}" aria-pressed="${pressed}" title="${esc(c.nombre)}" aria-label="${esc(c.nombre)}"></button>`;
@@ -1025,7 +1048,7 @@ let heroIdx = 2, heroTimer = null;
 function setHero(i, user) {
   heroIdx = (i + CONFIG.colores.length) % CONFIG.colores.length;
   const c = CONFIG.colores[heroIdx], el = $('#heroPolo');
-  const apply = () => { el.innerHTML = poloSVG(c); el.classList.remove('swap'); $('#heroName').textContent = c.nombre; };
+  const apply = () => { el.innerHTML = poloHTML(c); el.classList.remove('swap'); $('#heroName').textContent = c.nombre; };
   if (reduced || !el.innerHTML) apply(); else { el.classList.add('swap'); setTimeout(apply, 180); }
   $$('#heroSw .sw').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.c === c.id)));
   if (user) { clearInterval(heroTimer); heroTimer = null; }
