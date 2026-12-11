@@ -439,7 +439,7 @@ dialog::backdrop{background:rgba(10,10,10,.6)}
         <div>
           <div class="canvas-wrap" id="canvasWrap">
             <canvas id="tryCanvas" width="600" height="800" tabindex="0" aria-label="Vista previa del probador. Usa las flechas para mover el polo, más y menos para el tamaño."></canvas>
-            <span class="canvas-badge" id="tryBadge">Foto de ejemplo</span>
+            <span class="canvas-badge" id="tryBadge">Modelo de ejemplo</span>
             <div class="canvas-tools">
               <button type="button" id="zIn" aria-label="Agrandar polo">+</button>
               <button type="button" id="zOut" aria-label="Achicar polo">−</button>
@@ -703,19 +703,22 @@ const CONFIG = {
   // Se aceptan .jpg, .webp o .png. Si falta una foto, ese color muestra la ilustración.
   // También puedes poner una URL completa en 'foto' para usar otra dirección.
   carpetaFotos: 'fotos/',
-  // Recortes sin fondo para el probador (fotos/recorte/<id>.webp): punto del cuello (ax, ay) y ancho del torso (tw) en px.
+  // Recortes sin fondo para el probador (fotos/recorte/<id>.webp): punto del cuello (ax, ay), ancho del torso (tw)
+  // y posición de la capa del modelo (mx, my), en px del recorte. Se generan con scripts/build_timo_recortes.py.
   carpetaRecortes: 'fotos/recorte/',
   recortes: {
-    'verde': { ax: 340.1, ay: 34.8, tw: 401.0 },
-    'negro': { ax: 343.0, ay: 32.8, tw: 419.0 },
-    'azul-rey': { ax: 343.5, ay: 32.3, tw: 401.0 },
-    'grafito': { ax: 333.1, ay: 28.8, tw: 394.0 },
-    'azul-acero': { ax: 330.2, ay: 32.9, tw: 415.0 },
-    'vino': { ax: 363.8, ay: 29.2, tw: 432.0 },
-    'beige': { ax: 345.5, ay: 34.6, tw: 390.0 },
-    'blanco': { ax: 339.2, ay: 34.8, tw: 409.0 },
-    'celeste': { ax: 353.6, ay: 33.9, tw: 409.0 }
+    'verde': { ax: 323.0, ay: 54.1, tw: 402.0, mx: -21.9, my: -76.3 },
+    'negro': { ax: 311.5, ay: 51.2, tw: 419.0, mx: -29.3, my: -109.4 },
+    'azul-rey': { ax: 317.0, ay: 50.5, tw: 402.0, mx: -31.1, my: -65.6 },
+    'grafito': { ax: 304.0, ay: 44.7, tw: 394.0, mx: -16.1, my: -59.5 },
+    'azul-acero': { ax: 278.0, ay: 51.5, tw: 415.0, mx: -62.2, my: -81.4 },
+    'vino': { ax: 320.5, ay: 45.3, tw: 432.0, mx: -29.8, my: -54.5 },
+    'beige': { ax: 322.0, ay: 52.1, tw: 393.0, mx: -26.6, my: -154.4 },
+    'blanco': { ax: 324.0, ay: 54.1, tw: 409.0, mx: -20.0, my: -79.2 },
+    'celeste': { ax: 318.5, ay: 53.2, tw: 409.0, mx: -25.3, my: -74.9 }
   },
+  // Modelo de ejemplo (persona sin fondo de cada foto), se dibuja bajo el polo con su misma posición y tamaño.
+  carpetaModelos: 'fotos/modelo/',
   extensionesFoto: ['jpg', 'webp', 'png'],
   colores: [
     { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
@@ -1081,9 +1084,9 @@ function initHero() {
 }
 
 /* ============================ probador ============================ */
-const TRY = { photo: null, a: 'celeste', b: 'negro', compare: false, split: .5, enh: true, shadow: true, x: 300, y: 282, s: 1.34, rot: 0, sh: 1 };
-const DEF_MANNEQUIN = { x: 300, y: 282, s: 1.34, rot: 0, sh: 1 };
-const DEF_PHOTO = { x: 300, y: 330, s: 1.05, rot: 0, sh: 1 };
+const TRY = { photo: null, a: 'celeste', b: 'negro', compare: false, split: .5, enh: true, shadow: true, x: 300, y: 196, s: 1.36, rot: 0, sh: 1 };
+const DEF_MANNEQUIN = { x: 300, y: 196, s: 1.36, rot: 0, sh: 1 };
+const DEF_PHOTO = { x: 300, y: 320, s: 1.2, rot: 0, sh: 1 };
 const cv = $('#tryCanvas'), ctx = cv.getContext('2d');
 const W = cv.width, H = cv.height;
 const FILTER_OK = typeof ctx.filter === 'string';
@@ -1102,7 +1105,7 @@ function poloImg(id) {
     const r = CONFIG.recortes && CONFIG.recortes[id];
     if (!r) { polImgs[id] = svgPoloImg(id); return polImgs[id]; }
     const img = new Image();
-    img.meta = { ax: r.ax, ay: r.ay, k: TORSO / r.tw };
+    img.meta = { ax: r.ax, ay: r.ay, k: TORSO / r.tw, mx: r.mx, my: r.my };
     img.onload = () => scheduleRender();
     img.onerror = () => { polImgs[id] = svgPoloImg(id); };
     img.src = CONFIG.carpetaRecortes + id + '.webp';
@@ -1117,15 +1120,38 @@ function drawCover(c, img) {
   const r = Math.max(W / img.width, H / img.height), w = img.width * r, h = img.height * r;
   c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
 }
-function drawBg(c) {
+const modelImgs = {};
+function modelImg(id) {
+  const r = CONFIG.recortes && CONFIG.recortes[id];
+  if (!r) return null;
+  if (!modelImgs[id]) {
+    const img = new Image();
+    img.onload = () => scheduleRender();
+    img.onerror = () => { img.failed = true; scheduleRender(); };
+    img.src = CONFIG.carpetaModelos + id + '.webp';
+    modelImgs[id] = img;
+  }
+  return modelImgs[id];
+}
+// El modelo usa la transformación del polo: se agranda, se mueve y gira junto con él.
+function drawModel(c, id) {
+  const pimg = poloImg(id), mimg = modelImg(id), m = pimg.meta;
+  if (!mimg || mimg.failed || m.mx == null || !(mimg.complete && mimg.naturalWidth) || !(pimg.complete && pimg.naturalWidth)) return false;
+  c.save(); c.translate(TRY.x, TRY.y); c.rotate(TRY.rot * Math.PI / 180); c.scale(TRY.s * TRY.sh * m.k, TRY.s * m.k);
+  c.drawImage(mimg, -m.ax + m.mx, -m.ay + m.my); c.restore();
+  return true;
+}
+function drawBg(c, id) {
   if (TRY.photo) {
     if (FILTER_OK && TRY.enh) c.filter = 'brightness(1.06) contrast(1.08) saturate(1.1)';
     drawCover(c, TRY.photo);
     c.filter = 'none';
     return;
   }
-  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#e6e8e4'); g.addColorStop(1, '#d4d7d2');
+  const g = c.createRadialGradient(W / 2, H * .38, 40, W / 2, H * .5, H * .75); g.addColorStop(0, '#eff0ed'); g.addColorStop(1, '#d3d6d1');
   c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const mi = modelImg(id);
+  if (mi && !mi.failed) return;
   c.fillStyle = '#a9adab';
   c.beginPath(); c.ellipse(300, 170, 62, 80, 0, 0, Math.PI * 2); c.fill();
   c.fillRect(268, 226, 64, 80);
@@ -1156,7 +1182,7 @@ function shadowPass(c, id) {
 }
 let shadowBroken = false;
 function composite(c, id) {
-  c.clearRect(0, 0, W, H); drawBg(c); drawPolo(c, id);
+  c.clearRect(0, 0, W, H); drawBg(c, id); if (!TRY.photo) drawModel(c, id); drawPolo(c, id);
   if (!shadowBroken) { try { shadowPass(c, id); } catch (e) { shadowBroken = true; } }
 }
 
@@ -1232,7 +1258,7 @@ function initTry() {
   $('#zReset').onclick = resetPos;
   $('#fileIn').onchange = e => { loadPhoto(e.target.files[0]); e.target.value = ''; };
   $('#camIn').onchange = e => { loadPhoto(e.target.files[0]); e.target.value = ''; };
-  $('#clearPhoto').onclick = () => { TRY.photo = null; $('#tryBadge').textContent = 'Foto de ejemplo'; $('#clearPhoto').hidden = true; resetPos(); };
+  $('#clearPhoto').onclick = () => { TRY.photo = null; $('#tryBadge').textContent = 'Modelo de ejemplo'; $('#clearPhoto').hidden = true; resetPos(); };
 
   // Arrastrar y pellizcar
   const ptrs = new Map(); let start = null;
@@ -1317,6 +1343,7 @@ function exportImage(share) {
 // Espera a que carguen todos los recortes (o su ilustración de respaldo).
 function loadAllPolos() {
   return Promise.all(CONFIG.colores.map(c => new Promise(res => {
+    modelImg(c.id);
     const img = poloImg(c.id);
     if (img.complete && img.naturalWidth) return res();
     const done = () => { const cur = polImgs[c.id]; if (cur !== img && !(cur.complete && cur.naturalWidth)) cur.addEventListener('load', res, { once: true }); else res(); };
