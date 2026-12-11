@@ -719,6 +719,7 @@ const CONFIG = {
   },
   // Modelo de ejemplo (persona sin fondo de cada foto), se dibuja bajo el polo con su misma posición y tamaño.
   carpetaModelos: 'fotos/modelo/',
+  versionFotos: '3', // súbelo cuando cambies recortes o modelos, para que el navegador no use copias viejas
   extensionesFoto: ['jpg', 'webp', 'png'],
   colores: [
     { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
@@ -1108,7 +1109,7 @@ function poloImg(id) {
     img.meta = { ax: r.ax, ay: r.ay, k: TORSO / r.tw, mx: r.mx, my: r.my };
     img.onload = () => scheduleRender();
     img.onerror = () => { polImgs[id] = svgPoloImg(id); };
-    img.src = CONFIG.carpetaRecortes + id + '.webp';
+    img.src = CONFIG.carpetaRecortes + id + '.webp?v=' + CONFIG.versionFotos;
     polImgs[id] = img;
   }
   return polImgs[id];
@@ -1128,7 +1129,7 @@ function modelImg(id) {
     const img = new Image();
     img.onload = () => scheduleRender();
     img.onerror = () => { img.failed = true; scheduleRender(); };
-    img.src = CONFIG.carpetaModelos + id + '.webp';
+    img.src = CONFIG.carpetaModelos + id + '.webp?v=' + CONFIG.versionFotos;
     modelImgs[id] = img;
   }
   return modelImgs[id];
@@ -1150,12 +1151,6 @@ function drawBg(c, id) {
   }
   const g = c.createRadialGradient(W / 2, H * .38, 40, W / 2, H * .5, H * .75); g.addColorStop(0, '#eff0ed'); g.addColorStop(1, '#d3d6d1');
   c.fillStyle = g; c.fillRect(0, 0, W, H);
-  const mi = modelImg(id);
-  if (mi && !mi.failed) return;
-  c.fillStyle = '#a9adab';
-  c.beginPath(); c.ellipse(300, 170, 62, 80, 0, 0, Math.PI * 2); c.fill();
-  c.fillRect(268, 226, 64, 80);
-  c.beginPath(); c.moveTo(300, 286); c.bezierCurveTo(220, 286, 150, 300, 118, 352); c.lineTo(100, 800); c.lineTo(500, 800); c.lineTo(482, 352); c.bezierCurveTo(450, 300, 380, 286, 300, 286); c.fill();
 }
 function drawPolo(c, id) {
   const img = poloImg(id); if (!img.complete || !img.naturalWidth) return;
@@ -1399,7 +1394,7 @@ function initSizes() {
     </svg>`;
   };
   g.onerror = guia;
-  g.src = CONFIG.carpetaRecortes + 'blanco.webp';
+  g.src = CONFIG.carpetaRecortes + 'blanco.webp?v=' + CONFIG.versionFotos;
   let rec = null;
   const calc = () => {
     const a = parseFloat($('#mA').value), l = parseFloat($('#mL').value), out = $('#recoOut');
