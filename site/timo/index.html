@@ -84,7 +84,7 @@ nav.main a:hover,nav.main a.on{border-color:var(--ink)}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:#2b2d2b}
 .trust li{display:flex;align-items:center;gap:8px}
 .trust svg{width:18px;height:18px;flex:none}
-.stage{position:relative;background:linear-gradient(160deg,#e9eae7,#dcdeda);border:3px solid var(--ink);border-radius:6px;aspect-ratio:1/1.02;display:grid;place-items:center;overflow:hidden}
+.stage{position:relative;background:linear-gradient(160deg,#e9eae7,#dcdeda);border:3px solid var(--ink);border-radius:6px;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden}
 .stage::before{content:"";position:absolute;inset:auto 18% 9% 18%;height:22px;background:radial-gradient(closest-side,rgba(0,0,0,.25),transparent);filter:blur(2px)}
 .hero-pic{position:absolute;inset:0;transition:opacity .25s ease,transform .35s ease}
 .hero-pic.swap{opacity:0;transform:translateY(6px) scale(.985)}
@@ -115,14 +115,15 @@ section.block{padding:72px 0;border-top:1px solid var(--line)}
 .card{background:var(--card);border:1px solid var(--line-2);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
 .card[hidden]{display:none}
-.media{position:relative;background:linear-gradient(170deg,#eeefec,#e0e2de);aspect-ratio:4/4.4;display:grid;place-items:center;overflow:hidden}
+.media{position:relative;background:linear-gradient(170deg,#eeefec,#e0e2de);aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden}
 .media .polo{width:84%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.16));transition:transform .35s ease}
 .card:hover .media .polo{transform:scale(1.035)}
 .pic{position:relative;width:100%;height:100%;display:grid;place-items:center}
-.pic>img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:0;transition:opacity .35s ease}
+.pic>img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .35s ease}
 .pic.ok>img.ph{opacity:1}
 .pic.ok>.polo{visibility:hidden}
-.stage .pic.ok>img.ph{object-position:50% 25%}
+.stage .pic.ok>img.ph{object-position:50% 35%}
+.slot .thumb .pic.ok>img.ph{object-position:50% 22%}
 .in-pack{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font:700 11px/1 var(--body);letter-spacing:.1em;padding:7px 9px;text-transform:uppercase;border-radius:2px}
 .in-pack[hidden]{display:none}
 .card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
@@ -185,7 +186,7 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 .combo{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px;cursor:pointer;text-align:left;transition:border-color .15s,box-shadow .15s}
 .combo:hover{border-color:var(--ink);box-shadow:var(--shadow)}
 .combo .trio{display:flex;margin-bottom:10px}
-.combo .trio .pic{width:33.3%;aspect-ratio:4/4.4;margin-right:-6%}
+.combo .trio .pic{width:33.3%;aspect-ratio:3/4;margin-right:-6%}
 .combo .trio .pic .polo{width:100%}
 .combo .trio .pic.ok{margin-right:3px;border-radius:3px;overflow:hidden}
 .combo b{font:400 20px/1 var(--display);text-transform:uppercase;display:block}
@@ -705,13 +706,13 @@ const CONFIG = {
   colores: [
     { id: 'verde',      nombre: 'Verde',        hex: '#1f4a2c', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
     { id: 'negro',      nombre: 'Negro',        hex: '#141414', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
-    { id: 'azul-rey',   nombre: 'Azul rey',     hex: '#1c3f9c', tono: 'oscuro', grupos: ['oscuros', 'azules'], foto: '' },
-    { id: 'grafito',    nombre: 'Negro grafito',hex: '#323436', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
-    { id: 'azul-acero', nombre: 'Azul acero',   hex: '#7d9bc1', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' },
+    { id: 'azul-rey',   nombre: 'Azul rey',     hex: '#163a96', tono: 'oscuro', grupos: ['oscuros', 'azules'], foto: '' },
+    { id: 'grafito',    nombre: 'Negro grafito',hex: '#2b2b2c', tono: 'oscuro', grupos: ['oscuros'], foto: '' },
+    { id: 'azul-acero', nombre: 'Azul acero',   hex: '#7189aa', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' },
     { id: 'vino',       nombre: 'Vino',         hex: '#5b1a20', tono: 'oscuro', grupos: ['oscuros', 'tierra'], foto: '' },
-    { id: 'beige',      nombre: 'Beige',        hex: '#cdb999', tono: 'claro',  grupos: ['claros', 'tierra'], foto: '' },
+    { id: 'beige',      nombre: 'Beige',        hex: '#c5b29b', tono: 'claro',  grupos: ['claros', 'tierra'], foto: '' },
     { id: 'blanco',     nombre: 'Blanco',       hex: '#f4f4f1', tono: 'claro',  grupos: ['claros'], tip: '#151515', foto: '' },
-    { id: 'celeste',    nombre: 'Celeste',      hex: '#7db4e6', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' }
+    { id: 'celeste',    nombre: 'Celeste',      hex: '#86b9ee', tono: 'claro',  grupos: ['claros', 'azules'], foto: '' }
   ],
   combos: [
     { nombre: 'Clásico',  desc: 'Va con todo, de lunes a domingo', colores: ['negro', 'blanco', 'azul-rey'] },
@@ -798,7 +799,7 @@ ${tryon ? '' : `<path d="M156,40 Q200,28 244,40 L200,68 Z" fill="${deep}"/>`}
 <path d="${RF}" fill="${base}" stroke="${edge}" stroke-width="1.5"/>
 <g clip-path="url(#${u}l)" stroke="${tip}" stroke-width="2.6" fill="none"><path d="M140,47.5 Q164,81.5 184,109.5"/><path d="M144,45 Q168,79 188,107"/></g>
 <g clip-path="url(#${u}r)" stroke="${tip}" stroke-width="2.6" fill="none"><path d="M260,47.5 Q236,81.5 216,109.5"/><path d="M256,45 Q232,79 212,107"/></g>
-<g transform="translate(248 114)"><text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="${logoInk}">TIMO</text><rect x="1" y="4" width="8" height="3" fill="#1d3f9e"/><rect x="9" y="4" width="8" height="3" fill="#ffffff"/><rect x="17" y="4" width="8" height="3" fill="#c8102e"/></g>
+<g transform="translate(248 114)"><text x="0" y="0" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".6" fill="${logoInk}">PARIS</text><rect x="1" y="4" width="8" height="3" fill="#1d3f9e"/><rect x="9" y="4" width="8" height="3" fill="#ffffff"/><rect x="17" y="4" width="8" height="3" fill="#c8102e"/></g>
 </svg>`;
 }
 // Muestra la ilustración y, encima, la foto real si existe. Si la foto no carga, queda la ilustración.
@@ -1059,6 +1060,8 @@ function initHero() {
   $('#heroStage').addEventListener('click', () => { const c = CONFIG.colores[heroIdx]; addColor(c.id); });
   $('#heroStage').title = 'Toca para agregar este color a tu pack';
   $('#heroCu').textContent = money(CONFIG.precioPack / 3);
+  // Precarga las fotos para que la portada cambie de color sin parpadeo.
+  CONFIG.colores.forEach(c => { const src = fotoSrc(c); if (src) { const i = new Image(); i.decoding = 'async'; i.src = src; } });
   setHero(heroIdx);
   if (!reduced) heroTimer = setInterval(() => setHero(heroIdx + 1), 3200);
 }
