@@ -1,145 +1,12 @@
 {
- "checked": "2026-12-11T01:26:48.062717+00:00",
+ "checked": "2026-12-11T01:33:32.176283+00:00",
  "changes": {
-  "checked": "2026-12-11T01:26:48.062717+00:00",
-  "baseline": "2026-12-10T07:38:50.140899+00:00",
+  "checked": "2026-12-11T01:33:32.176283+00:00",
+  "baseline": "2026-12-11T01:26:48.062717+00:00",
   "comparable": true,
-  "added_count": 9,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "El código sin supervisión humana y los ataques con modelos abiertos marcarán la ciberseguridad en 2027",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/el-codigo-sin-supervision-humana-y-los-ataques-con-modelos-abiertos-marcaran-la-ciberseguridad-en-2027-segun-kaspersky-noticia/",
-    "d": "2026-12-10T23:48:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La empresa de seguridad Kaspersky recordó que la IA ya ha protagonizado incidentes de seguridad, ya sea como herramienta al servicio de los ciberdelincuentes, como puerta de entrada para los ataques y como responsable involuntaria de incidentes",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "OpenAI aplica cambios a ChatGPT para interrumpir conversaciones con riesgo de violencia",
-    "u": "https://gestion.pe/tecnologia/openai-aplica-cambios-a-chatgpt-para-interrumpir-conversaciones-con-riesgo-de-violencia-noticia/",
-    "d": "2026-12-10T22:30:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "OpenAI divulgó este miércoles cambios en su popular agente de inteligencia artificial (IA) ChatGPT para interrumpir conversaciones con riesgo de violencia meses después de que trascendiera su uso por parte de la joven que perpetró una matanza en Tumbler Ridge (Canadá).",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "La Inteligencia Artificial (IA), la regulación y la geopolítica marcarán la agenda de los Corporate Affairs en 2027",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1E0TVdHTWNYbWtNYlFabGtSYml6bzQtWC04b1FCRFUtZzZ3amNCbjJ5NDRZQnhfX0xLR3Btd0NfU0R3WGVfb2g2amxEaURQbmVubkNJMkhmS3NGNXJvbURtalA4SVVaVlRGTS1qdVNUd29GMUhYQldQLW9QZ3BrUklwVXZ5dG1PNklfMDV2YUpGTXdsenY0RWJ6eDh2R1lhbHVGM3NlU0FzNG5ucmdoMWZKMmJZU1BCUmJQWUU2TVE0VmtIa3cwYUp2Ym1Qei1rYUxOVkdIaFpjXy1uNDF3Z2JxNWtwbkZNOEFtOXVfQ2RHZDFBQnA2b0JWYw?oc=5",
-    "d": "2026-12-10T19:03:02+00:00",
-    "f": "EspacioDircom",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Empresas invierten en inteligencia artificial, pero ¿por qué no logran transformar sus negocios?",
-    "u": "https://gestion.pe/economia/empresas/empresas-invierten-en-inteligencia-artificial-pero-por-que-no-logran-transformar-sus-negocios-noticia/",
-    "d": "2026-12-10T18:42:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "La inteligencia artificial (IA) gana espacio en las empresas, que buscan aprovecharla para elevar su productividad, reducir costos y mejorar su competitividad. Sin embargo, incorporar nuevas herramientas y capacitar a los trabajadores no garantiza que estas inversiones se traduzcan en mejores resultados para el…",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/las-amenazas-con-inteligencia-artificial-y-deepfakes-lideran-las-preocupaciones-para-2027-ciberseguridad-europa-espana-noticia/",
-    "d": "2026-12-10T14:30:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La IA ha adquirido una gran importancia y en Europa despierta preocupación de especialistas para el próximo año. Solo el 15 por ciento asegura que su organización está muy preparada para afrontar estos riesgos",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQnZ4SldWN3R2amVTZE42a1hSUDJKclhQQV9ZMUlDV05JSDhQZnJMZ2xlb1B5RjAtY2s2emwzRThSbnZWYTROYW9CNkJvcWk0TlA3bEJLUW02NFh0eGZLSG00aHRNNS1YSmZ3M2pEU3hmWkpLOTFVZ3ZTNjRvbUZLVWdTQURBcjZnem1DSW9ZS0ZUczRZSmExY1UyMy0zLUFILTA3dXN5OVlnQ1FSaTJrVWtqYVNkSk1oWWFyNmp4Z3QtNHRoSEhTTlpUeFlyY3owNURVT3AwZmNPZmZzQkY5LVdDeEE0N1E3MkZ3X1QxMHRNWTlWQTY2QkFBVGhkNWZ0WkJz0gGeAkFVX3lxTE91LTZEMDZjVkFoQUpjZmFRc0Y3blk3eExtblZSZ1NGSzdxWWM5a25UaTMzZHZ6b3NDcThYM1ZNa2pwTjhhUXZLUmJKV2FrSHhyX3dySXB5MV9sSjB2V3hxMGxRcmFacW9GQ2RyU0luYkl0eUUxRW52OVNWTE9ybWRmQ3lVZjJqMFJVR2d2dURzVWh6X3RYbXlubmR4MkFTazdQMFdUN01NbkZfTkYtNjAyRC1TV2JUbTlfU0JxcS1oU1I2ZGNwcGZEdlBoVHNEZ2pSaGtsdXpYYzBVamQyYjFjeExxN2xYaTRLLUFBeU5xMHZpUkF4WW82M2g2MGVuT052UmEwaFQzZmQ0cld3a2UwOWw1N3RSdHVHTjJ0bUE?oc=5",
-    "d": "2026-12-10T13:38:57+00:00",
-    "f": "Infobae",
-    "r": "Latam",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Más riesgos de la IA para la ciberseguridad: desde ataques sin orden directa hasta la confianza en las criptomonedas",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRFdPYjNNLTQzRFZfWVVfS05kNVVxcWlKU1dPYmxtdzh5ZXV5cmpOQ3RJY3laNTFTQ3FKcVhtR2FpUmk2cGp4RnA5WC1yQ3pTcEQ0Z0pTMzctTC01Ym9YWGk3dzhld1VjUktVbzhhWmxJancySjhqSXFHNTB4NlBwdnpUY0Y2dHMtWEhRbGZUVXcxSW5QQTctTk9EbHY0WjVueDFMOG14eGQ3ZldPdHgyX0FkV2dWQ0JTd19rZ2Y5cnhpLXNDTHQyV3MzclBnUWNRTGM2dmhTaFhNM3l3eGdGZDZyOGNTTjktbFhyRWZmWERDbmM5RmfSAYoCQVVfeXFMUDNSX1llNk9YUEhld3FnSVZzUk9jaG5SVzB1LTkwR1l3ZUdZMmZkdVlLTE8xeW5EUndZYjJxUk14RVFsRFRHMkp2NmRONzRMT0xSRXFKLXl3cUdDdHJ2bXlVNDFrRUpXQjM0X2o3Q2NMVy1KTVFiM0UtOTdmM1hGWlJOTll4aXpIMEZCb0NiV0RYbXd2UTdkVnNGZHEzbTBrTEZHMXpTUmlaZUFCb3h1azZSVy1FcTdQajdpcmhqZExoUmpJUVh1TG15V1Q5TnppemxrcjJiN0JRY1VsSVd5dE42eFM0d0dxUElMb0U4NUlQSlNkUzkzNDVtYXFKOUZXbDlCdmFwSHRyWkE?oc=5",
-    "d": "2026-12-10T11:00:01+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Avanza a buen ritmo el uso de agentes de IA en México; costos y gobernanza, los retos",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlMyaWZVVllrTkxyMEpFd2RvOTZWUzhhZnExUW1wbGJhUGtlajJQZGhmWHllMzRWcmlRT3lhVkw3WXZoWndtN1JtbzR3R1NXcnBaRVlLYVdOblpBZm1jS21TNDRmR0dadGw4UGkzaF9pUXJURnhVMGRXdVZWYTRDVUs1MUJGa3RBVm1HQS1NR2xNSTBwY0lIc2RJYjFObjE2aE5EZ3FR0gGrAUFVX3lxTE9UaGthbzVjVlBleTRJdVRXRDF0ME1BUS15aERGcTk2TTQ1dWxtY0dLNzBBcDBRTUJGbWVxdEpqbHY5MmZBdFM4aXJab3NFLW9JNTN3ZHVkbzhtaDUwTDNBVUFxQWxpSDMyeVZfeGl5eUVBZ0hDb1NkVk15ZWxSTHk2bm5yclRncEN4Mk9lNmdQMThPT1JNX3g4cWRxVmhrXzNZX1BzYVFhdElxVQ?oc=5",
-    "d": "2026-11-26T16:30:47+00:00",
-    "f": "Imagen Radio",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   },
-   {
-    "t": "El CEO de Anthropic admite que no leyó el borrador de la ley de IA que su empresa presentó en el Congreso",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VdIBhwJBVV95cUxNcDJ2NjZlZkhoYkNCdTNPdGdaaVZKUVBIZm91TFdrMUV5UmdTbExyMTgxal93Mmt4MHl2Y3otV0V6U3lMX1M3M2UtdGJBRFh4d0MwNjd6VkRVejJQeFdiNWt6SmpCWHZRR0p5TTB3dFlJekd2M3Y2dHBxNE5NVWhCdmhmVDlJU2dQeEx5d2pzc3pQVDFEUTBGdmNSX0I4TEx2SlFYbkpEQjZGdUdodjc0TVowMV9HaGRpTkxTRVVsU2YxWHF1eWlocUdSbzEwU2ZoYlF4aUNUMGpneFVlb1hraGZwN01GejRoUFdtRFI2cEU2aDc5TUs5cU4xMlFyMDhIRHdyUTNHMA?oc=5",
-    "d": "2026-12-09T10:13:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Sheinbaum anuncia foros de discusión sobre regulación de la IA",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHMwQy1LdmxfVWtoSlZ6OTNZWl94eXV5X1EtbHMtdmxFYnF4UkZ6Y0phZUpwSmFOanVvb1hQd3VXZ0cxZkU0cjlqVWE3T09RT0dOOTBnODExWkVWaVNqZXFxUXc5amdibXFtWUxqUEx1ZlBCZ3k1Tm5wTHBMM3RrWnBoa1JaUEZFRXpMMHl2ZU85aDNZbmNCYjR30gGaAUFVX3lxTE9EZ2NUU3pCZnM3aUNOYnlySllOa21oSzRXNE04YTdCUWRHVlJvTFFHSHBYdGVVY2IxZjhMVmNmVTN5aGs1ZlZMRVpaWFlHRXU4OU1jU2lJbk1SZDVzQUZ4UEJUaE9qWGk4X3Z6SEc0eUpReEUxY3JPYlR4bGY4czNtUUFWNm1LZDd0eXY4d3pwN3M0ZV9PcTgtdnc?oc=5",
-    "d": "2026-12-03T20:08:14+00:00",
-    "f": "Milenio",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-11T01:26:48.062717+00:00",
@@ -282,8 +149,8 @@
    }
   ]
  },
- "updated": "2026-12-11T01:26:48.062717+00:00",
- "updated_lima": "10/12/2026 20:26",
+ "updated": "2026-12-11T01:33:32.176283+00:00",
+ "updated_lima": "10/12/2026 20:33",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -449,7 +316,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
