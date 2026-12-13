@@ -1,73 +1,12 @@
 {
- "checked": "2026-12-13T01:57:13.539012+00:00",
+ "checked": "2026-12-13T02:01:29.090562+00:00",
  "changes": {
-  "checked": "2026-12-13T01:57:13.539012+00:00",
-  "baseline": "2026-12-12T09:31:35.061484+00:00",
+  "checked": "2026-12-13T02:01:29.090562+00:00",
+  "baseline": "2026-12-13T01:57:13.539012+00:00",
   "comparable": true,
-  "added_count": 4,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "El uso de la IA se dispara, pero su integración en el trabajo es baja, dice la OCDE",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/el-uso-de-la-ia-se-dispara-pero-su-integracion-en-el-trabajo-es-baja-dice-la-ocde-noticia/",
-    "d": "2026-12-12T12:23:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "El 75% de los adultos en economías avanzadas utiliza inteligencia artificial, pero apenas 6% lo emplea a diario en su trabajo",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Qué cambio impulsa la inteligencia artificial en el diseño de secuencias genéticas para la medicina de precisión",
-    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUlZRHJQdnc5OFBHNTkyZHFPWXJxUzRibkxtVnYyYnBmMFcwUmxOa2R0ejhtWkhWZmJEOVpLa3k1bE5oT1FvY3RTc3Y2dmZkRVpkTmU5NE1nNUE2OXBRWUNVQS1YdWVWbzNpcWxrN2g4VTRHR1NZVkJURUJTbnUtYm1vWTU1OE1YWUlRSjNNR1FsTGxXLXQ2LUxtb0hiSXprdWxUVUlibFNicW5oaVJjcndCbjVJUmNWQU1ua3l3U2pCWnNKZG5WYWkxU3lmQlhmMDRMaFJFU2ZpNkM1VnV6cVdSOVl3bGotX0hJRUNFUDdVazlLQ0ZzUC1R0gGUAkFVX3lxTE5LamxwOHdGaFA0RUkwZkwwS2F6LVgxVHVLT3ZRZ2N0dzhseTlEVTR4cjFON05rZmR5M1VqVS0wcUpDOW9kbkFmVnBCb0pxT1AzdC1nNHhkTk5fRlpKTXF3cUF0VXREY1ZxcEdqTU5BWUNZak5zQkEyc1FZWUFLN1RuT1lleHc2dnpNeHB1SlJPQ0pRNmZNMHpXODBpSU9RaVdTa1NENTR3ZllsbHFJQkxwNkpuQzdvYV93NkR4REVHdERMRnBNVkVSMUJmNDEwWXhUWFZBazk3QWlURW51N19MYTB1Zk1QUW10ZFJCV2FFMzdZelNRQ2doWVlrSW13dGlfZzQ1cjl5TlpBU2VITWdWS2VWdg?oc=5",
-    "d": "2026-12-12T03:07:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "Por qué acusan a Darío Amodei de Anthropic de autorizar la “descarga ilegal de obras protegidas por derechos de autor”",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN05MQW5WQXNMd3h2QkdXZG1oQ3BxY2JyS0Jfd1BVYk1WdmFEWEdWZUdpNEhDMnVzejNSRDlDWG1ad1B4U3l4RFZlbWJ4NlRaN3p1akRER0o5TWo3N05US0RhTDZwOTMzcmRkWkxKdUZWSFpJVC11YmhVbnd0Z2IzQUhrUGtoT1V0bDZCV3BBTEc1UkNyREFVR1ZXWVc4c1B3VTVtbm9jZVI4anNURHBXZE9YN0VJWUNiRzVMbjRpN1N3NlVaTDNaSmZnNXhQTFpIdTFMaW52SVpWaHJOQmJDRmhfZDJXVzk1ZnVEeU45Z9IBigJBVV95cUxQMllWRmRYSDNBeVFXUE5TOFJZUjdSemx2T1c0T09qdnMwN043RlNNd193RXh4SGQxMF9NN1ZIejZZa0dFU21xLWJWbm1zOGo5N1lTUGNmMVUtZnpmbGVFVnA5bmFzOGxfb1pJVjhxa193OGU0MkpuVTZqV0JsSkJZS3E0MmlOZ3FLSWxqQVFqVUV2aUN3Wl9qOXRNbkJUYl9NN1NSODRMdzVxU0Y2cVNHdjdsTk1yVjVZWkFaZjltYnctUjUtSndaaTRZaVlRaTFWN3l4bEw0Zi1FeFpfUEZ3Z2RjQlJVNTNpemRJcUdkU2N6Sm4weExwa1JRb3BTTWo0UXl3NkVWc2x6dw?oc=5",
-    "d": "2026-12-10T20:08:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Colombia | Regulación de IA y concesiones flexibles para atraer inversión a centros de datos: Indra",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0NNaTN6Z2g1LVdhRXBnMm5wZGgyUXVLT0RjVUxYSURFaG9xMkgwSGdkYnVkSkNBck5WenRIa3F0QWJSQ1VsWjFQVkhvZGE5MXh3WGZ3ZGFSRHVGei1ObEJRS1IzeERlN0stN181TGJ0UWxjYW9HLWVPVlEyXzNLckgxYVlLbWhvME11Mkg3dDlpU1RRX2ZGVnY1eUZRMk9YYmlGZlFLNHNSUjM3WGNlRWE2ZmVUekh0?oc=5",
-    "d": "2026-11-27T15:41:00+00:00",
-    "f": "DPL News",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "La Inteligencia Artificial (IA), la regulación y la geopolítica marcarán la agenda de los Corporate Affairs en 2027",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1E0TVdHTWNYbWtNYlFabGtSYml6bzQtWC04b1FCRFUtZzZ3amNCbjJ5NDRZQnhfX0xLR3Btd0NfU0R3WGVfb2g2amxEaURQbmVubkNJMkhmS3NGNXJvbURtalA4SVVaVlRGTS1qdVNUd29GMUhYQldQLW9QZ3BrUklwVXZ5dG1PNklfMDV2YUpGTXdsenY0RWJ6eDh2R1lhbHVGM3NlU0FzNG5ucmdoMWZKMmJZU1BCUmJQWUU2TVE0VmtIa3cwYUp2Ym1Qei1rYUxOVkdIaFpjXy1uNDF3Z2JxNWtwbkZNOEFtOXVfQ2RHZDFBQnA2b0JWYw?oc=5",
-    "d": "2026-12-10T19:03:02+00:00",
-    "f": "Espacio Dircom",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-13T01:57:13.539012+00:00",
@@ -138,8 +77,8 @@
    }
   ]
  },
- "updated": "2026-12-13T01:57:13.539012+00:00",
- "updated_lima": "12/12/2026 20:57",
+ "updated": "2026-12-13T02:01:29.090562+00:00",
+ "updated_lima": "12/12/2026 21:01",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -185,7 +124,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -205,7 +144,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "elperuano",
@@ -215,7 +154,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "gobpe",
@@ -224,8 +163,9 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "infobae",
@@ -245,7 +185,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "unesco",
@@ -265,7 +205,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 64
+   "count": 66
   },
   {
    "id": "uso-pe",
@@ -275,7 +215,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -295,7 +235,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 71
   },
   {
    "id": "normas-mundo",
@@ -305,7 +245,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
