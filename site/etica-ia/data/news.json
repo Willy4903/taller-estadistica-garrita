@@ -1,73 +1,12 @@
 {
- "checked": "2026-12-13T15:52:49.380027+00:00",
+ "checked": "2026-12-13T15:57:50.790758+00:00",
  "changes": {
-  "checked": "2026-12-13T15:52:49.380027+00:00",
-  "baseline": "2026-12-13T02:01:29.090562+00:00",
+  "checked": "2026-12-13T15:57:50.790758+00:00",
+  "baseline": "2026-12-13T15:52:49.380027+00:00",
   "comparable": true,
-  "added_count": 4,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "En el escenario fragmentado del G20, Milei apoyará a Trump en su posición sobre libre comercio, producción energética e inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRzNJYm43YUhPMGduQWpzLUwxVTlVVjhaZTM5Rmo4WDl0QnhpcU1GVkk2cXg0aUU3bVJQZURNS1A4cWVQb0w1dkR5YWV0UXRKbG42bC1DQmNBUU93b1F4NDQ4eVlZMVRDeUNpY2pxVDIySUtaYkYtTy1TYlI5b05NZ2VYX2lyZFVicWhWc0ltemdmeS1uTmdnQ0ZQU3VpWlphQU93ZTk5YmVkbWppZTBRLTFDQVNDQUtZSGxEQUdkVnVCMjRlSGJZbUZxQnRGR0lQVWdnRmpHRGpJcldXT2dfVWRnTkFLODVlN0dnVnA4Y2JWMjAyamNIVHRWM1dNTXZZbWxTMGJSYm9VQ2h3R0l3N25UN3fSAa8CQVVfeXFMTjVtQWI5YXhnekNxRXZPMWtTM0FwX3VBZGY4NHpFaDhMSEFueGY0SzRLeFFud1ZoNUJxWHlqeDhNbFhlakNGTFZab1Q5a1FzVDUtUWcxaVhObFF4cTEwTl9RT2Vvb0g4UldyVGFucVZjcE1JcGJ2NTlVTm1CWDhxWU1ON3lZOG9CWmdsRGotdWRYX19qTGI5MWtnSG93bm0tLWN3NUtEQl9SZkVqZ004eFliNXZhZy1qemVhUy1vV0w3VmNDNVFKM0VFNUwybXowV2F0QjVGbTJZdjM3b28xRjluOUJHU3Jkd1ZVUWNVWFlHVnUwbk5wLVA0ckRuem02TzJoVjNBZGl3Y2JkeDl5NFpwc1FpUGNBTFVzNVlRZXBUaXB3TGJRMWNPT09mNWg4?oc=5",
-    "d": "2026-12-13T12:37:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "Estafas con IA en Navidad: Sigue estas recomendaciones y evita ser una víctima",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaV9EWFJfT2lfSEw2cTNEc2Rhd0dCN200M0h3QmpnSl9UQmdDY194VktTU1lNbElDQTNDcUROWXdNZHJlY29zM2Y4djF6b21pOEEzcGtFYm0zS0c2bkRHNUdTakVranNLTjhsbi1RdHRxcVhvazNvV0xIeU13am1zY1hRSGtaRVlpeDNoLTA0ejVkZ2lBZkFSYi03SDJIZEJlYnlHNlV0U2otN1E4cnZIWW1GaXZxWlJM?oc=5",
-    "d": "2026-12-13T12:00:00+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "México, sin estrategia nacional y regulación específica para la Inteligencia Artificial: UNESCO",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXlTSWJnWnIyaEkyd01zRkVoVUx3Y1RrM2kzNXE5dkRrb2FTR0VJQ0g4bGtjRGNpU2J4Yl8yVWJRY1hBSDdaQlpueG0zOTFCR0k0UWwtTmN6M1hnQnRrckQ4WGpVNTRaT2hkT3hCSkR4eW1sWXhZbFM5dHd6NV9BeFctNUF1ekZRbnFWMGlUYmtjSVU3OVBZQ2RjOGlrMlRVZXB5bFVFQzQxRGZWdDZrWEpmclFlaVlCSmk4SjNzbTBFQ0pLdlpFSVR2SWpjTHBKLVFkczJQVGRuM2pMVmRfWHdR?oc=5",
-    "d": "2026-12-13T11:12:30+00:00",
-    "f": "El Sol de México",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeUx3bzFqZ2VIaWZMQWlRYUpyandQdWZ0LXVzNk9qLWY2MUplRzJwUlNoemhUc0ZmNHpqSHMxZVp4XzVrTHM3dl83S29IRlkyVE1URW1FTm5HcHZBZVR5TnZhMUJvUGhSOWFVMkVwUnB1b1QzbmhlXzBtZWswM00xZmFXQjdNQUFvUVZCMnhDenBWWmlrOXZyWHBIdEJBVzdaUE1KbTNmTDhTdU1LTW5GdGZLTXpHXzlhY2tKUDdlV0ppSHZ6dHFIZUNyZm9aZ28tNHdaYmNLaXNCc0pQLUE0ZWlwT0RLWU56RmpsYXk5Ui1Xcnp6bl9ubWVHSQ?oc=5",
-    "d": "2026-11-23T08:00:00+00:00",
-    "f": "Enfoque Derecho",
-    "r": "Perú",
-    "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Cuarta cátedra internacional aborda la educación universitaria, la autonomía institucional y la IA en el sistema educativo",
-    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTRJa2dGSGdGNWNMSmg0alZzVWZIakhhUUl4RmtwMXMxb1JKTy1LbUU5Q29PcUktdzVsazlzRndyQ3ppdUlQZkFSTHVNbkN5VzEycVRleTdZdWlQdVR5M0JabXhubXRhT2xXTlBhM2FEa1RtQ25KLWxLREMydWgyZGFqcFZqNDdxVFcwSmJab0NLeDZWcVd5U3JYeFVsbW5jMzBxMUZTSTJrS0FlVFlSYTFVVFRTcHo3MFI1WUU4NktMTTN2dFZydExXOFUyR2tQcGJSN2RLbXhILVZMcDBJZ3BYaDZBcDFYNGpKWWxYdkVLeW4wMG52TWxoMDRPUGtneGc?oc=5",
-    "d": "2026-12-11T21:14:59+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-13T15:52:49.380027+00:00",
@@ -138,8 +77,8 @@
    }
   ]
  },
- "updated": "2026-12-13T15:52:49.380027+00:00",
- "updated_lima": "13/12/2026 10:52",
+ "updated": "2026-12-13T15:57:50.790758+00:00",
+ "updated_lima": "13/12/2026 10:57",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -205,7 +144,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -215,7 +154,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "gobpe",
@@ -235,7 +174,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cepal",
@@ -285,7 +224,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -295,7 +234,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "id": "normas-mundo",
@@ -1916,6 +1855,17 @@
    "topic": "privacidad"
   },
   {
+   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Mi bolsillo",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump se opone a la regulación internacional de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlNfNExTd0NKUHdReWlSd1hTNUIwYlU4dGhIaFVfbVQ0enBHTWdzVXhCamZJNEExM0p0dlYyd0dmTTFkQi1vSGo5UDVZNFJ3RkQxV1hrdWFjYkY3M1RmZEdnNW54SmpnMVFrZG5LS2VjTFlRV0hXSmJMY3g1bmctdXE3RnBOQ2Z1dWdDVUdBV3Blc253YkRGT0dIX09rYWZxTXFwT0h5N2lQNEROSDZtd25DNnFsZkY3?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
@@ -1945,17 +1895,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "f": "Mi bolsillo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
