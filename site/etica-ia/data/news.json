@@ -1,145 +1,12 @@
 {
- "checked": "2026-12-14T06:20:40.500880+00:00",
+ "checked": "2026-12-14T06:27:11.373668+00:00",
  "changes": {
-  "checked": "2026-12-14T06:20:40.500880+00:00",
-  "baseline": "2026-12-13T15:57:50.790758+00:00",
+  "checked": "2026-12-14T06:27:11.373668+00:00",
+  "baseline": "2026-12-14T06:20:40.500880+00:00",
   "comparable": true,
-  "added_count": 4,
-  "revised_count": 7,
-  "items": [
-   {
-    "t": "Exempleados de OpenAI y Anthropic piden a California una ley para frenar el avance de la IA",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTZGQmVRdDdTWXRFdldCZmlWNEJhenVPVG01OFVYNm5Gd2tOMExTQXRRcnpzdEZET1Nma0JzTE5WTTZmX1FSU3RPd0FFRndHRnJFSmxSV2pxV3JrYVBuLTdXeG85el9SbWxaTk4zQVM5d1lrVDBnckYyQWt6anhTdGF0T0M4TmFpSFZvdG9uTmphRmY4VFRNdm9tVkk5ZnZOV0dDZFZrVnVIUnJ4OVI0TWE1RURJT25wblFhdzkweE16MkdLY0h4clhEcHI4bHJnWTB2c0xzVDRWd9IB9AFBVV95cUxQVDMybmpvS1hiWUs3XzVzcHdyTEx0ampGcTIwcG9aOVVPZ2xFZFhxblVsQnpGOU90NVdMWGtaODNhdUZueTRkTTZlVDR1aDZ0OEZYc0JMX1U3Q1htNUF2MlNKc21Eam5CY0huM1lwdVNJUkYzWXZ1LWVqbExBWGFMTm54MWJEQlZjakx4U0tpSzVTLXc2UExDQUJ2OGp5RnBGcnYwR0N6VWV0QU5zdHRnUHAtOU9uZ0tNYkNZa2ktQk84UGoxaHhCdUFsbm9SRDRZSWJmY09mVkNzbjZfSnpKajlmSHZIbG9rLVJvVXE5a2xfYm82?oc=5",
-    "d": "2026-12-13T12:15:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Milei llegó a EEUU: en el escenario fragmentado del G20, apoyará a Trump en su posición sobre libre comercio, producción energética e inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRzNJYm43YUhPMGduQWpzLUwxVTlVVjhaZTM5Rmo4WDl0QnhpcU1GVkk2cXg0aUU3bVJQZURNS1A4cWVQb0w1dkR5YWV0UXRKbG42bC1DQmNBUU93b1F4NDQ4eVlZMVRDeUNpY2pxVDIySUtaYkYtTy1TYlI5b05NZ2VYX2lyZFVicWhWc0ltemdmeS1uTmdnQ0ZQU3VpWlphQU93ZTk5YmVkbWppZTBRLTFDQVNDQUtZSGxEQUdkVnVCMjRlSGJZbUZxQnRGR0lQVWdnRmpHRGpJcldXT2dfVWRnTkFLODVlN0dnVnA4Y2JWMjAyamNIVHRWM1dNTXZZbWxTMGJSYm9VQ2h3R0l3N25UN3fSAa8CQVVfeXFMTjVtQWI5YXhnekNxRXZPMWtTM0FwX3VBZGY4NHpFaDhMSEFueGY0SzRLeFFud1ZoNUJxWHlqeDhNbFhlakNGTFZab1Q5a1FzVDUtUWcxaVhObFF4cTEwTl9RT2Vvb0g4UldyVGFucVZjcE1JcGJ2NTlVTm1CWDhxWU1ON3lZOG9CWmdsRGotdWRYX19qTGI5MWtnSG93bm0tLWN3NUtEQl9SZkVqZ004eFliNXZhZy1qemVhUy1vV0w3VmNDNVFKM0VFNUwybXowV2F0QjVGbTJZdjM3b28xRjluOUJHU3Jkd1ZVUWNVWFlHVnUwbk5wLVA0ckRuem02TzJoVjNBZGl3Y2JkeDl5NFpwc1FpUGNBTFVzNVlRZXBUaXB3TGJRMWNPT09mNWg4?oc=5",
-    "d": "2026-12-13T06:06:30+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "PODER JUDICIAL CAPACITA A PERIODISTAS PARA INFORMAR CON RIGOR SOBRE PROCESOS PENALES EN ERA DE LA IA",
-    "u": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQcjg1dVV5Wmo5UUNIT0xtelNYSTJKZUNGeHdrT3IwTXh1dnlqR0JXM29wSUtXTWpwNHBVRUNRanZnMlZ0WWYtX0ctbWZwbFZhNnBkMkdmbGUzNmMzZEh5eE5CTElpNi1yWnBMLW9JQWRmLWpyaW5lbkUtQmUzMjVsNVNtSno3V24xZEcwUXVsaERrRTh5X0tpckdrX3d0NmJsSkJ3N2hHWllRby1sdHBYNTVhRktROG9yNDZPN3JYaUpxRjRpS3hPVjB4NDY4bllvd1BmdFZETlNBZEN5YTZDODhpdGZpZkJRQ1VoVzdWU2tab05WQVpiYS1SXzVVb2tJeVdxTnpVWFE1b3YyWFVkaWM3SzZOaWdGSUlCWEd5dnVqdWJ3VGFIbDEtc1EyWTVHbzJmeUZnakNiYkxCU3NOcldVLUZBQ1ZETVd6ekZPeC1NOFhqM0k1bA?oc=5",
-    "d": "2026-11-19T08:00:00+00:00",
-    "f": "scc.pj.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Donald Trump lanza fuerte advertencia contra la regulación global de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelJrQVoxVkJEc2JTd0lQTGVOWG04c2dtT1g5aXZvR2U0c05pTEI0NGhKeWhqbWpCczBSbDZVWEladlY3VThlNXk3ZXZNdnBuMlU0Tk1EaDgxUldia2RrMWduX3JmSFJ6ZGdsM0VPNnozNXBpemV3S0NCXzRIRloxcFktaTRBRzVmT3VuVWR1R0hKNnNoa2xwVmRkRDFiUnFrS0ZONm54QXpNcERDTlBQbDRmcw?oc=5",
-    "d": "2026-11-19T08:00:00+00:00",
-    "f": "La Nación Costa Rica",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Estafas con IA en Navidad: Sigue estas recomendaciones y evita ser una víctima",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaV9EWFJfT2lfSEw2cTNEc2Rhd0dCN200M0h3QmpnSl9UQmdDY194VktTU1lNbElDQTNDcUROWXdNZHJlY29zM2Y4djF6b21pOEEzcGtFYm0zS0c2bkRHNUdTakVranNLTjhsbi1RdHRxcVhvazNvV0xIeU13am1zY1hRSGtaRVlpeDNoLTA0ejVkZ2lBZkFSYi03SDJIZEJlYnlHNlV0U2otN1E4cnZIWW1GaXZxWlJM?oc=5",
-    "d": "2026-12-14T00:05:10+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "Canva presenta Cora, su nuevo agente de IA que unifica la creación y edición de diseños en toda su plataforma",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/canva-presenta-cora-su-nuevo-agente-de-ia-que-unifica-la-creacion-y-edicion-de-disenos-en-toda-su-plataforma-diseno-redes-sociales-fotografia-video-noticia/",
-    "d": "2026-12-13T19:31:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "El asistente está disponible en el plan gratuito y en los planes de pago de forma global. Basa su uso en nuevas funciones que mejoran la experiencia de los ‘prompts’",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Empleo femenino en riesgo: la IA amenaza revertir 50 años de igualdad laboral",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXpuVllmY3lKcmFHUWRmbzlRT1k5endtcEJjejFyVHV2ZGlJV0RjZUowcmlRam5HVnpCdDV1YVhxWWo0WVN5azJNSXJHU0Fadkl2cmlRY28xYkhMdkFOanp0TFV1UDE0Y25JY3lwLTdsVnhFQ2lYMnE5X2NFV0Y2azlGWnFBN3lHTG1JWlFhRDlWOVp2TFg3b3NlS3dvbVVscndPMldocEUyT25m?oc=5",
-    "d": "2026-12-11T21:23:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Las amenazas con inteligencia artificial y deepfakes lideran las preocupaciones para 2027",
-    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUjNsVzVmaUhFbVhSNkt1MXdsaVlGVHktYmRBQThVcnpsLXlzczJUSWdZRHVJUUIwa2xGS3FodTJTTW8ycnFUbzVuVmh3eFZIaUJHN0FwUjRQeWE0UnVPeFFZUHJkY1plMWNVay10MHRndUdNdmpVa1NORkE4cUI5ZkR2aEt0VkI3R3BFSXBKcm9wUEpIc3pOc0VEaGRMZDJNT0Ryb2lMV3h3Q0F5MTFoeE9tdHdySGNCRFF4QmtKQ0E0QXVJMWVHZWkzQXRNUndZekNnVkFlWG93UER3dEVxVmNoY0QxSEowRmFURHN4Sk12RHBjTWZreTZvMmZyMVN4Z3B3U0VB0gGaAkFVX3lxTE1aRzUyV2pxVzJxRHJxdzdNLTNKWHRoN2M1TmJNSmx0b2JpdXhKYVJ3bllnRGJMemprem1GT3UydThINzZUbF9xakY0NldjSWx2anRaYTdmUUFkSW9rY0h3V2RHUUwyT3BSR1BkV2RYVTBuUmFuVnRoN0ZNaU9HNWpIZ25pdFk0d3FUb0wzWGFHalA4NFJRTXNsOEFxenI2VkwtaUJZLVVUTEJSd0dpSllGbkxWTTduSk5salB3YXREZDZqeWg1U3ZpeEpCRUEybGU3MlEtLUVRdnZyQ0Vvb3dfN2NmMDgtZFFocExkdkM2cWd1QmxtcXJpSkhJRzVwbi1sTk1wUGI3LXVQNm1zVEVRYnlJWU9aRW8wQQ?oc=5",
-    "d": "2026-12-11T16:06:00+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "Más riesgos de la IA para la ciberseguridad: desde ataques sin orden directa hasta la confianza en las criptomonedas",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRFdPYjNNLTQzRFZfWVVfS05kNVVxcWlKU1dPYmxtdzh5ZXV5cmpOQ3RJY3laNTFTQ3FKcVhtR2FpUmk2cGp4RnA5WC1yQ3pTcEQ0Z0pTMzctTC01Ym9YWGk3dzhld1VjUktVbzhhWmxJancySjhqSXFHNTB4NlBwdnpUY0Y2dHMtWEhRbGZUVXcxSW5QQTctTk9EbHY0WjVueDFMOG14eGQ3ZldPdHgyX0FkV2dWQ0JTd19rZ2Y5cnhpLXNDTHQyV3MzclBnUWNRTGM2dmhTaFhNM3l3eGdGZDZyOGNTTjktbFhyRWZmWERDbmM5RmfSAYoCQVVfeXFMUDNSX1llNk9YUEhld3FnSVZzUk9jaG5SVzB1LTkwR1l3ZUdZMmZkdVlLTE8xeW5EUndZYjJxUk14RVFsRFRHMkp2NmRONzRMT0xSRXFKLXl3cUdDdHJ2bXlVNDFrRUpXQjM0X2o3Q2NMVy1KTVFiM0UtOTdmM1hGWlJOTll4aXpIMEZCb0NiV0RYbXd2UTdkVnNGZHEzbTBrTEZHMXpTUmlaZUFCb3h1azZSVy1FcTdQajdpcmhqZExoUmpJUVh1TG15V1Q5TnppemxrcjJiN0JRY1VsSVd5dE42eFM0d0dxUElMb0U4NUlQSlNkUzkzNDVtYXFKOUZXbDlCdmFwSHRyWkE?oc=5",
-    "d": "2026-12-10T18:24:38+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "CONSULTORÍA EN POLÍTICAS, ESTRATEGIAS Y DIDÁCTICAS EN EDUCACIÓN, TECNOLOGÍAS DIGITALES E IA",
-    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaDFZSWhCc0loNEF0YlRqa3pKWmtGVXBTZThNUWF0SnZ2ZFR0MnpIUDJ6T0JkZ0FEamcwa0d4Ukhpc3VWaEFFOTcyVEtIN2h5WXVjTjVpVmNXY29jMDR4LV9QUGJsZ2M5OFJVNnNQa2RaU18wMF9rMFFvNlZMaV9VSGM1NTcxOVdxSTR4V1czeWhGb0VsRW5Pd19yS3JhMnR2Mm5lMUJaNVIzNzctb3NCQ1IxdGdZNW5ENHBJRXpCTXA2RzFyc3dvN1NBZldMYTZpUlEyRmlSZm4zZUVHSXhpQkFFdlFuTE40U2h2WmpkbEpubncxMnZLd0JPYjBEX0FUZTZoYURR?oc=5",
-    "d": "2026-11-30T21:06:46+00:00",
-    "f": "Careers UNESCO",
-    "r": "Mundo",
-    "s": "",
-    "src": "unesco",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
-    "d": "2026-11-19T08:00:00+00:00",
-    "f": "El Boletín",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-14T06:20:40.500880+00:00",
@@ -282,8 +149,8 @@
    }
   ]
  },
- "updated": "2026-12-14T06:20:40.500880+00:00",
- "updated_lima": "14/12/2026 01:20",
+ "updated": "2026-12-14T06:27:11.373668+00:00",
+ "updated_lima": "14/12/2026 01:27",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -368,8 +235,9 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "infobae",
@@ -379,7 +247,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "id": "cepal",
@@ -439,7 +307,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 71
+   "count": 68
   },
   {
    "id": "normas-mundo",
