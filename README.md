@@ -3,7 +3,11 @@ Taller de Estadística Aplicada para la Recolección e Interpretación de Datos 
 
 ## IA Radar
 
-Observatorio de inteligencia artificial en español (`site/`): qué pasó hoy, qué cambió, radar de modelos, uso real, aprendizaje (Academia, Prompt Lab, glosario, quiz), uso responsable, normativa (Perú, UE, estándares) y diagnóstico de nivel. Una automatización de GitHub Actions consulta las fuentes y publica el sitio cinco veces al día, a las 06:17, 10:17, 14:17, 18:17 y 22:17 de Lima (horas programadas, sujetas a retrasos de GitHub Actions). La fecha de cada fuente se conserva.
+Observatorio de inteligencia artificial en español (`site/`): qué pasó hoy, qué cambió, radar de modelos, uso real, aprendizaje (Academia, Prompt Lab, glosario, quiz), uso responsable, normativa (Perú, UE, estándares) y diagnóstico de nivel. Una automatización de GitHub Actions consulta las fuentes y publica el sitio cada dos horas, al minuto 17 de las horas impares de Lima (01:17, 03:17, ... 23:17). La fecha de cada fuente se conserva.
+
+### Programación
+
+GitHub limita los disparos `schedule` de esta cuenta (en diciembre de 2026 corrían una vez cada 15-20 horas, aunque el cron dijera cada 5 minutos). Por eso los horarios los mantiene `.github/workflows/reloj.yml`, que ejecuta `scripts/reloj.py`: un job que dispara cada workflow con `workflow_dispatch` en su horario y se encadena a sí mismo cada ~5 horas. Los cron de cada workflow quedan como respaldo. Para ver el plan sin disparar nada: `python scripts/reloj.py --simular 2026-12-15T16:00`.
 
 ### Estructura
 
@@ -30,7 +34,7 @@ OpenRouter (catálogo y actividad), Hugging Face, blogs de laboratorios y prensa
 
 1. Fusionar a `main` (los workflows programados solo corren en la rama por defecto).
 2. En Settings > Pages, elegir Source: GitHub Actions.
-3. Ejecutar manualmente "Actualización diaria y despliegue" la primera vez. Luego está programado cinco veces al día.
+3. Ejecutar manualmente "Actualización diaria y despliegue" la primera vez. Luego lo mantiene el reloj (ver Programación).
 
 ### Desarrollo local
 
@@ -48,7 +52,7 @@ Chart.js 4 está incluido en `site/vendor/` (licencia MIT), por lo que el sitio 
 
 Página independiente en `site/liga1/` (tema Universitario): tablas de Apertura, Clausura y acumulado con puntos de cada torneo, calculadora de resultados, evolución de puntos por fecha, pronósticos por simulación y una pestaña "La U hoy" con el próximo partido y las noticias del club.
 
-Los datos reales se actualizan dentro de `daily-update.yml` (06:17, 10:17, 14:17, 18:17 y 22:17, hora de Lima, sujetos a retrasos) con `scripts/fetch_liga1.py`, que escribe `site/liga1/data/live.json`. El flujo independiente `liga1-live.yml` continúa revisando resultados durante los partidos:
+Los datos reales se actualizan dentro de `daily-update.yml` (cada dos horas, al minuto 17 de las horas impares de Lima) con `scripts/fetch_liga1.py`, que escribe `site/liga1/data/live.json`. El flujo independiente `liga1-live.yml` continúa revisando resultados durante los partidos:
 
 - Partidos y marcadores del Apertura y del Clausura: futbolperuano.com.
 - Tablas oficiales para controlar los cálculos y detectar sanciones: liga1.pe, con futbolperuano.com y depor.com como controles cruzados.
@@ -60,4 +64,4 @@ Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muest
 
 ## IA Responsable (`site/etica-ia/`)
 
-Guía interactiva sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. La sección "Lo último" se alimenta de `site/etica-ia/data/news.json`, que genera `scripts/fetch_etica_news.py` desde Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO (feeds RSS y búsquedas de Google Noticias por sitio). El flujo `etica-ia-news.yml` lo ejecuta a las 06:00, 12:00, 16:00 y 20:00 de Lima y publica el sitio. Si una fuente falla, se conservan sus noticias anteriores y el error queda en `sources` dentro del JSON.
+Guía interactiva sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. La sección "Lo último" se alimenta de `site/etica-ia/data/news.json`, que genera `scripts/fetch_etica_news.py` desde Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO (feeds RSS y búsquedas de Google Noticias por sitio). El flujo `etica-ia-news.yml` lo ejecuta cada dos horas (minuto 7 de las horas impares de Lima) y publica el sitio. Si una fuente falla, se conservan sus noticias anteriores y el error queda en `sources` dentro del JSON.

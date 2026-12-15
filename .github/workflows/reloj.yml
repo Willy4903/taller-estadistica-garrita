@@ -1,0 +1,37 @@
+name: Reloj de workflows programados
+# GitHub limita los disparos "schedule" de esta cuenta: daily-update, etica-ia-news,
+# liga1-live y willy-stats-data corrían una vez cada 15-20 horas aunque su cron
+# diga cada 2 horas o cada 5 minutos. Este reloj (scripts/reloj.py) los dispara
+# con workflow_dispatch en sus horarios originales y se encadena a sí mismo cada
+# ~5 horas. Los cron de cada workflow quedan como respaldo.
+on:
+  workflow_dispatch:
+  push:
+    # Al fusionar en main se arranca (o reinicia) la cadena.
+    branches: [main]
+    paths: ['.github/workflows/reloj.yml', 'scripts/reloj.py']
+  schedule:
+    # Solo para reiniciar la cadena si alguna vez se corta.
+    - cron: '43 */6 * * *'
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  # Una sola cadena viva: un disparo nuevo espera en cola y, si la cadena sigue
+  # activa, el siguiente eslabón lo reemplaza.
+  group: reloj
+  cancel-in-progress: false
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Disparar workflows en sus horarios
+        run: python scripts/reloj.py
