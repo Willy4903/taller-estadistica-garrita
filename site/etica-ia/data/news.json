@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-16T08:07:20.812000+00:00",
+ "checked": "2026-12-16T08:19:26.742268+00:00",
  "changes": {
-  "checked": "2026-12-16T08:07:20.812000+00:00",
-  "baseline": "2026-12-16T06:19:32.380926+00:00",
+  "checked": "2026-12-16T08:19:26.742268+00:00",
+  "baseline": "2026-12-16T08:07:20.812000+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Xi Jinping alerta sobre los riesgos de la inteligencia artificial; Trump rechaza una regulación global",
-    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZmdmQmRwR2JwSkdXVlRHbXlXR1dBM283S3JrWnNfekgwcFM2UGxadjFlWkU5dGY4MWJZWnNoWU5aYnVyZklJZTRYaE9sOWZZYzU2YU1QWnZ5Rm5CLS1zRTJzVVhqdm1NVHFWNDZxa29SNEI4S1hYYU5LNTRfU2JBVUlrSUF0OGlkUHFXU0s0OEgyMEcwMnB6WW5nZU9KUThZQ2RaZWdoYlV1Mng3OXZGOWhydmo4WWVXcU0tRDFOU1VYd0dYQmVZSzhsWmxzYy16d0tlY05NRzh1V25uUnp6U2pPWmVQLTEw?oc=5",
-    "d": "2026-12-16T05:09:53+00:00",
-    "f": "Alcanzando el Conocimiento",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "La guerra en Ucrania y diferencias en torno a regulación de la IA dominan cumbre del G20",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFFwS1BmYWZ5ZTh0cVZPZDV2b3VzSmliUEowQmpaLWxVTFg2akc0RU8yLUEyc3F1UDdyODdRWEJidHVWYlhCRUZYOTltOVc3bWhqMUUwVGhyUEg1ZmtQU3cxVWhTLWR0LXFCMm9sbXBZdEZRZHRsdzM1Uko3VmtCNlc2cGhaQkRXUGhGTzJoOFJuQlNsU01sNGZHbUNacmlFc1BzOHluOXF4NW91M2FsZ0Q3R1pDTmFScy01R1loUGZFWGJs?oc=5",
-    "d": "2026-12-16T08:04:52+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-16T08:07:20.812000+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-16T08:07:20.812000+00:00",
- "updated_lima": "16/12/2026 03:07",
+ "updated": "2026-12-16T08:19:26.742268+00:00",
+ "updated_lima": "16/12/2026 03:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -173,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "unesco",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -706,7 +681,7 @@
    "f": "El Sol de México",
    "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2207,17 +2182,6 @@
    "topic": "gobernanza"
   },
   {
-   "t": "Ministros/as de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTy04QldBd2djOUJkbVhEXzdHM2ppeGluMkVzOFJfV0ZYaGc5WDA1Z2lNd0VuTWYxTnlDUTl0SGFBUHlrTG0wN2dFUF8yWnIxS3YtSDRBRnVuOHVIVW9qLUUyT2N0ckJUTTBWMmJJOTZqTGZmUEhVcWRMWUZFNDU0NXRGVWM3azA1MndjWUNPNzdzdnVWQVJrUzVXVnB1aTdiV3NteTVUMlJvRTZmMTQ5VmJnNEhtcW1fdTdXdGc3ZkpSdDNSWmF3QmNMOWFwcE5pOWlNQVRnQQ?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
    "t": "Colombia necesita regulación de IA y concesiones flexibles para atraer inversión a centros de datos: Indra",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdDdQSDNSSFktVTVscFV6QlRWN3UtVi1hT3pZOTNqQmJjREJWSkZNd1Fxbm9td3lESkRyaktfMGtKQnRhVFgybndJeUJ5amhYNW5uVEdlcFNiZlhUU1dQTWN3UzF0MGNneWkwSjFNR2RIYkVsY0dhM3F1c3k0emlJbnVwMV9oR3BZZFJsOHhfSURnU290UlhKZFdtaThmNFVaTDFjU0hIZ0VWNlhBUDdZSUlyZ19RR3hjdURqTVNabWhRY2JQTmp5Z3BQWXd5b3JzeUxWeG16bFFtS1pua2MwenhUTzhuYzlBTHZFS9IB8gFBVV95cUxNVnkzNFVWdkMtYTAxWHhwZjIxMEFBMkhCNmRfQnlWNTRNbXlsRW1YRWw1NHRjZ2lsd0c1R1M0VjN4V1JzYTN2bE9rZEZoVjlpOGwzNVZHS3ZTamdWaEpYbjlEQUdVVUZKM1NfQ0VFdk1BOVJ1RkhBYkJXanhjd0w1eFBuanQ5RFpuckJtZ2lWVVh1dERyS280cUVJR0FyUVZyNEtnWXZrOV81Q21NclU4UUlpSExJb0t2QlFPVXZFUFlycWg2eW9YeXEtdW9LS3pPTjdkbTl6V3VIYjlwTUVEbUhielhISjRscVJfSVZncWotdw?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2227,6 +2191,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Ministros/as de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTy04QldBd2djOUJkbVhEXzdHM2ppeGluMkVzOFJfV0ZYaGc5WDA1Z2lNd0VuTWYxTnlDUTl0SGFBUHlrTG0wN2dFUF8yWnIxS3YtSDRBRnVuOHVIVW9qLUUyT2N0ckJUTTBWMmJJOTZqTGZmUEhVcWRMWUZFNDU0NXRGVWM3azA1MndjWUNPNzdzdnVWQVJrUzVXVnB1aTdiV3NteTVUMlJvRTZmMTQ5VmJnNEhtcW1fdTdXdGc3ZkpSdDNSWmF3QmNMOWFwcE5pOWlNQVRnQQ?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "etica",
+   "topic": "gobernanza"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
