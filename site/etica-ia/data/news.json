@@ -1,97 +1,73 @@
 {
- "checked": "2026-12-16T20:07:21.438878+00:00",
+ "checked": "2026-12-16T20:19:21.713117+00:00",
  "changes": {
-  "checked": "2026-12-16T20:07:21.438878+00:00",
-  "baseline": "2026-12-16T18:19:14.725791+00:00",
+  "checked": "2026-12-16T20:19:21.713117+00:00",
+  "baseline": "2026-12-16T20:07:21.438878+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 3,
+  "added_count": 2,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
-    "d": "2026-12-16T17:12:14+00:00",
-    "f": "Ahora Tabasco Noticias",
+    "t": "Anthropic pidió una ley que obligue a empresas de IA a tener evaluadores externos dentro de la compañía",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUsyeUVqSnQtMms5ZGpvaUZ4dk9aSkJJSkhOeDFlSlNnMlBSR29Ob01TeDdwWVNEQWRjNVptUnQzVUwwSENvMmJHVkh6UjViLUNrN0NRbm5WemhCem9xQlVOMFRFOXNrZWNCSmpiWGc0VHpVNk91V0h3S3Nrd3FXbUVUVHBJZHZ0WGhISGQxd20tOXpMa1dVd3JLWXBlVkFJcWJRNGM2V1B3MnBNTHp4bWFXTk1YOEdzR0p6bFZEZTlFTGFFSnBmYXVCdWFmenRUTWpaYTB1cDI5QV9jOFHSAfgBQVVfeXFMT2h4Y2xYLWtITU9ESThPYWlXajhMTzBHZF9iU19rUkQ0d2MzNFE4aXZPdUtHbGt3Znd4LXlpbUc3VDJZZjc3emE0ZWVKdXFIMTJxVjNid2pxRkk4a1hZcEEwZEpaN2tEbW10WWZaVWJaRUdCRWR3XzVLSm91Nk90S0ZtUFhjOUNmMmxOWU9mbzJpUnRkNFBkNFVneHVVY29xRkJSMzNaeGI4bkpydG9MZDlyVkcycDhGVGZIbE90Qm01SGVHSENyMkRNWFpFUjIwZzhodGk1WTF4V1RzbVJsdXBPNEdMVkZ1OXE3dkVZQTVqekdFeWU2d0Y?oc=5",
+    "d": "2026-12-16T13:11:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Regulación de IA está en la agenda del Senado: Yeidckol Polevnsky",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEtkR2t2QmV0WnZRRGxRVnM2TThWSFpFNkhWMlJfMXRZbEQ1X0VoTk1yMW8yY2h2T1JScFdhd19vcDVSQXBjM0JpOU9ybEVPN0thRThTVUpmTEhpSXRFVE90UUQ0WGQ4dG1ldHU2azM3ZDdPc1ZlWDhTX1hoOHJjMWQwVklLd1g1eVp3dVR3WS1RYW5oNmF2anVsVEhlMTRQTGFiUEo0OUVfNURhdjVMeUlwZGnSAboBQVVfeXFMUEdxdHdwdE5WcUdhd1pjcUZIdTgxZHBrbE1TcWtBVWNqaHNIMDRxU0dXYlFKckU4Wmh6TlQySDJPRGtVYmh2V05Nemd2aXduY01IalQteE9Dc0tvUEFFMEEyRnpxWlo0VG45VzZuay1JR0xuUDRIU0xneVAzbUtGQkRSU0FnbUprY3VlRkFxNy1TSFpwZkk0bHRWdTVSNG9uSDJCdnZLSFd4ckxPWUkzQ1FUT3dSV2dJVTBn?oc=5",
+    "d": "2026-11-30T08:00:00+00:00",
+    "f": "El Economista",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   },
-   {
-    "t": "PCM ofrece 40 000 becas gratuitas para capacitar a jóvenes en inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3NUMHJxdGlBOG9hdnJxam0tNlNMUVcwMENXR3E5c0pUQ0xqb3dsS3ZRRlljZml1RVU1Wl8wSUxfVlRFcEdpT2FHUkhXdG9UYVlqNGNlb1l2OGRuZEJJZmZSZDEwdHAzNjFIVUh0SDVrMEtQUHJraVRvZk83LTIzd1NKWTBya1JNYmZjanNuUVdxRVdNaFNJa0FzdUpVc2FhSDFHZVpCMjJaRGxXaFFRMk0zdHdrTU0?oc=5",
-    "d": "2026-12-01T01:43:03+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-16T20:07:21.438878+00:00",
-  "baseline": "2026-12-16T18:19:14.725791+00:00",
+  "checked": "2026-12-16T20:19:21.713117+00:00",
+  "baseline": "2026-12-16T20:07:21.438878+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 3,
+  "added_count": 2,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
-    "d": "2026-12-16T17:12:14+00:00",
-    "f": "Ahora Tabasco Noticias",
+    "t": "Anthropic pidió una ley que obligue a empresas de IA a tener evaluadores externos dentro de la compañía",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUsyeUVqSnQtMms5ZGpvaUZ4dk9aSkJJSkhOeDFlSlNnMlBSR29Ob01TeDdwWVNEQWRjNVptUnQzVUwwSENvMmJHVkh6UjViLUNrN0NRbm5WemhCem9xQlVOMFRFOXNrZWNCSmpiWGc0VHpVNk91V0h3S3Nrd3FXbUVUVHBJZHZ0WGhISGQxd20tOXpMa1dVd3JLWXBlVkFJcWJRNGM2V1B3MnBNTHp4bWFXTk1YOEdzR0p6bFZEZTlFTGFFSnBmYXVCdWFmenRUTWpaYTB1cDI5QV9jOFHSAfgBQVVfeXFMT2h4Y2xYLWtITU9ESThPYWlXajhMTzBHZF9iU19rUkQ0d2MzNFE4aXZPdUtHbGt3Znd4LXlpbUc3VDJZZjc3emE0ZWVKdXFIMTJxVjNid2pxRkk4a1hZcEEwZEpaN2tEbW10WWZaVWJaRUdCRWR3XzVLSm91Nk90S0ZtUFhjOUNmMmxOWU9mbzJpUnRkNFBkNFVneHVVY29xRkJSMzNaeGI4bkpydG9MZDlyVkcycDhGVGZIbE90Qm01SGVHSENyMkRNWFpFUjIwZzhodGk1WTF4V1RzbVJsdXBPNEdMVkZ1OXE3dkVZQTVqekdFeWU2d0Y?oc=5",
+    "d": "2026-12-16T13:11:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Regulación de IA está en la agenda del Senado: Yeidckol Polevnsky",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEtkR2t2QmV0WnZRRGxRVnM2TThWSFpFNkhWMlJfMXRZbEQ1X0VoTk1yMW8yY2h2T1JScFdhd19vcDVSQXBjM0JpOU9ybEVPN0thRThTVUpmTEhpSXRFVE90UUQ0WGQ4dG1ldHU2azM3ZDdPc1ZlWDhTX1hoOHJjMWQwVklLd1g1eVp3dVR3WS1RYW5oNmF2anVsVEhlMTRQTGFiUEo0OUVfNURhdjVMeUlwZGnSAboBQVVfeXFMUEdxdHdwdE5WcUdhd1pjcUZIdTgxZHBrbE1TcWtBVWNqaHNIMDRxU0dXYlFKckU4Wmh6TlQySDJPRGtVYmh2V05Nemd2aXduY01IalQteE9Dc0tvUEFFMEEyRnpxWlo0VG45VzZuay1JR0xuUDRIU0xneVAzbUtGQkRSU0FnbUprY3VlRkFxNy1TSFpwZkk0bHRWdTVSNG9uSDJCdnZLSFd4ckxPWUkzQ1FUT3dSV2dJVTBn?oc=5",
+    "d": "2026-11-30T08:00:00+00:00",
+    "f": "El Economista",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   },
-   {
-    "t": "PCM ofrece 40 000 becas gratuitas para capacitar a jóvenes en inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3NUMHJxdGlBOG9hdnJxam0tNlNMUVcwMENXR3E5c0pUQ0xqb3dsS3ZRRlljZml1RVU1Wl8wSUxfVlRFcEdpT2FHUkhXdG9UYVlqNGNlb1l2OGRuZEJJZmZSZDEwdHAzNjFIVUh0SDVrMEtQUHJraVRvZk83LTIzd1NKWTBya1JNYmZjanNuUVdxRVdNaFNJa0FzdUpVc2FhSDFHZVpCMjJaRGxXaFFRMk0zdHdrTU0?oc=5",
-    "d": "2026-12-01T01:43:03+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-16T20:07:21.438878+00:00",
- "updated_lima": "16/12/2026 15:07",
+ "updated": "2026-12-16T20:19:21.713117+00:00",
+ "updated_lima": "16/12/2026 15:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -177,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "infobae",
@@ -187,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cepal",
@@ -237,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -247,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 76
   },
   {
    "id": "normas-mundo",
@@ -313,6 +289,17 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Anthropic pidió una ley que obligue a empresas de IA a tener evaluadores externos dentro de la compañía",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUsyeUVqSnQtMms5ZGpvaUZ4dk9aSkJJSkhOeDFlSlNnMlBSR29Ob01TeDdwWVNEQWRjNVptUnQzVUwwSENvMmJHVkh6UjViLUNrN0NRbm5WemhCem9xQlVOMFRFOXNrZWNCSmpiWGc0VHpVNk91V0h3S3Nrd3FXbUVUVHBJZHZ0WGhISGQxd20tOXpMa1dVd3JLWXBlVkFJcWJRNGM2V1B3MnBNTHp4bWFXTk1YOEdzR0p6bFZEZTlFTGFFSnBmYXVCdWFmenRUTWpaYTB1cDI5QV9jOFHSAfgBQVVfeXFMT2h4Y2xYLWtITU9ESThPYWlXajhMTzBHZF9iU19rUkQ0d2MzNFE4aXZPdUtHbGt3Znd4LXlpbUc3VDJZZjc3emE0ZWVKdXFIMTJxVjNid2pxRkk4a1hZcEEwZEpaN2tEbW10WWZaVWJaRUdCRWR3XzVLSm91Nk90S0ZtUFhjOUNmMmxOWU9mbzJpUnRkNFBkNFVneHVVY29xRkJSMzNaeGI4bkpydG9MZDlyVkcycDhGVGZIbE90Qm01SGVHSENyMkRNWFpFUjIwZzhodGk1WTF4V1RzbVJsdXBPNEdMVkZ1OXE3dkVZQTVqekdFeWU2d0Y?oc=5",
+   "d": "2026-12-16T13:11:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2152,6 +2139,17 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "Regulación de IA está en la agenda del Senado: Yeidckol Polevnsky",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEtkR2t2QmV0WnZRRGxRVnM2TThWSFpFNkhWMlJfMXRZbEQ1X0VoTk1yMW8yY2h2T1JScFdhd19vcDVSQXBjM0JpOU9ybEVPN0thRThTVUpmTEhpSXRFVE90UUQ0WGQ4dG1ldHU2azM3ZDdPc1ZlWDhTX1hoOHJjMWQwVklLd1g1eVp3dVR3WS1RYW5oNmF2anVsVEhlMTRQTGFiUEo0OUVfNURhdjVMeUlwZGnSAboBQVVfeXFMUEdxdHdwdE5WcUdhd1pjcUZIdTgxZHBrbE1TcWtBVWNqaHNIMDRxU0dXYlFKckU4Wmh6TlQySDJPRGtVYmh2V05Nemd2aXduY01IalQteE9Dc0tvUEFFMEEyRnpxWlo0VG45VzZuay1JR0xuUDRIU0xneVAzbUtGQkRSU0FnbUprY3VlRkFxNy1TSFpwZkk0bHRWdTVSNG9uSDJCdnZLSFd4ckxPWUkzQ1FUT3dSV2dJVTBn?oc=5",
+   "d": "2026-11-30T08:00:00+00:00",
+   "f": "El Economista",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
