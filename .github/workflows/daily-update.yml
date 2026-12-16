@@ -111,6 +111,10 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_liga1_players.py
 
+      - name: Actualizar mercado de pases de la Liga 1 (altas, bajas y renovaciones)
+        continue-on-error: true
+        run: python scripts/fetch_liga1_mercado.py
+
       - name: Completar escudos verificados de Willy Stats
         continue-on-error: true
         run: python scripts/update_cancha_crests.py

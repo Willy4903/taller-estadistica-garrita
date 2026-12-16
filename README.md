@@ -60,6 +60,8 @@ Los datos reales se actualizan dentro de `daily-update.yml` (cada dos horas, al 
 
 Si una fuente falla se conserva el último dato válido y el motivo queda en `sources` y `checks` dentro de `live.json`. Sin `live.json` la página muestra datos de demostración (`site/liga1/data.js`). Para correrlo a mano: `pip install beautifulsoup4 lxml && python scripts/fetch_liga1.py`.
 
+Mercado de pases 2027 (pestaña "Mercado 2027"): `scripts/fetch_liga1_mercado.py` escribe `site/liga1/data/mercado.json` con las altas, bajas y renovaciones de cada club de la Liga 1 2027. Parte de `site/liga1/data/mercado-base.json` (movimientos revisados a mano, cada uno con su nota de prensa y su estado: oficial o reportado) y cada día suma los titulares de Google Noticias (edición Perú, últimos 60 días) que anuncian un movimiento con verbo de hecho consumado en dos o más medios; los titulares con condicional o interés quedan como rumores. Para corregir un falso positivo se agrega el jugador a `exclude` en la base. Desde el 14/12/2026 (`SEASON_END` en `app.js`) la portada muestra el mercado y no la temporada 2026, que sigue disponible en sus pestañas.
+
 Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muestra en el pie si existe `site/liga1/img/garrita.png`.
 
 ## IA Responsable (`site/etica-ia/`)

@@ -274,7 +274,8 @@ window.LIGA1_CONTENT = {
       { name: "Análisis de equipos", url: "https://www.futbolperuano.com/liga-1/resultados", use: "Se calcula en la página con los resultados oficiales de los 306 partidos (goles, vallas invictas, local y visita, rachas); no usa otra fuente." },
       { name: "FutbolPeruano.com, Torneo Clausura", url: "https://www.futbolperuano.com/liga-1/clausura/", use: "Los 153 partidos del Clausura, jugados y por jugar, con fecha y hora. Su tabla de posiciones sirve de control." },
       { name: "Depor, tabla de posiciones del día", url: "https://depor.com/futbol-peruano/descentralizado/", use: "Tablas del Clausura y del Acumulado de la nota diaria, como segundo control. Se encuentra por el RSS de fútbol peruano." },
-      { name: "Universitario.pe", url: "https://universitario.pe/", use: "Noticias, calendario del primer equipo y próximo partido de la U, con sus resultados." }
+      { name: "Universitario.pe", url: "https://universitario.pe/", use: "Noticias, calendario del primer equipo y próximo partido de la U, con sus resultados." },
+      { name: "Mercado de pases 2027: lista verificada y Google Noticias", url: "https://news.google.com/?hl=es-419&gl=PE&ceid=PE:es-419", use: "Altas, bajas y renovaciones por club. La base son movimientos revisados a mano, cada uno con su nota de prensa (data/mercado-base.json); cada día se suman los que aparecen en titulares de dos o más medios con verbos de hecho consumado. Los titulares con condicional o interés se muestran aparte como rumores." }
     ],
     verification: [
       { name: "Wikipedia, Torneo Apertura 2026 (Perú)", url: "https://es.wikipedia.org/wiki/Torneo_Apertura_2026_(Per%C3%BA)", use: "Se consultó para verificar la tabla final del Apertura (Alianza Lima 40, Los Chankas 34, Cienciano 33, Universitario 29). No se lee automáticamente." },

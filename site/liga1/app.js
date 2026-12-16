@@ -391,6 +391,7 @@
   }
 
   function renderHero() {
+    if (OFFSEASON) { heroMercado(); scheduleCamino(); return; }
     var me = BY[FOCUS], nx = nextFixture(FOCUS), nu = UNI && UNI.next;
     if (nu && nu.homeId && nu.awayId && (nu.homeId === FOCUS || nu.awayId === FOCUS)) {
       var home = nu.homeId === FOCUS, rival = BY[home ? nu.awayId : nu.homeId];
@@ -959,6 +960,129 @@
       '<p class="note">Contenido de <a href="https://universitario.pe" target="_blank" rel="noopener noreferrer">universitario.pe</a>, sitio oficial del club. Se actualiza todos los días hacia las 8:00 a. m. (hora de Lima).</p>';
     $("#t-uni").hidden = false;
     tickCd();
+  }
+
+  /* ---------- mercado de pases de la temporada siguiente ---------- */
+  /* Desde el día siguiente a la final del campeonato nacional la portada deja de mostrar la temporada en curso
+     y pasa a mostrar el mercado de pases (data/mercado.json, que genera scripts/fetch_liga1_mercado.py). */
+  var SEASON_END = Date.parse("2026-12-14T00:00:00-05:00");
+  var OFFSEASON = Date.now() >= SEASON_END;
+  var MERC = null, mercClub = FOCUS, mercType = "all", mercOfficial = false;
+  var MERC_EXTRA = {
+    USM: { id: "USM", name: "Universidad San Martín", short: "San Martín", c1: "#3A3A3A", c2: "#FFFFFF" },
+    MAN: { id: "MAN", name: "Carlos A. Mannucci", short: "Mannucci", c1: "#3A3A3A", c2: "#FFFFFF" }
+  };
+  var MERC_TYPES = [["altas", "Altas", "llegan"], ["bajas", "Bajas", "se van"], ["renovaciones", "Renovaciones", "se quedan"]];
+  var MERC_STATUS = { oficial: ["Oficial", "Anunciado por el club"], reportado: ["Reportado", "Informado por la prensa; el club aún no lo anuncia"], prensa: ["Prensa", "Detectado en titulares de dos o más medios"] };
+  function mTeam(id) { return BY[id] || MERC_EXTRA[id] || { id: id, name: id, short: id, c1: "#3A3A3A", c2: "#FFFFFF" }; }
+  function fmtDMY(iso) { var p = (iso || "").slice(0, 10).split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : ""; }
+  function mClub(id) { return MERC && MERC.clubs.filter(function (c) { return c.id === id; })[0]; }
+  function mCount(c, k, onlyOfficial) { return (c[k] || []).filter(function (m) { return !onlyOfficial || m.status === "oficial"; }).length; }
+  function loadMercado() {
+    if (!window.fetch) return;
+    fetch("data/mercado.json?v=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (j) {
+        if (!j || !j.clubs || !j.clubs.length) return;
+        MERC = j;
+        $("#t-merc").hidden = false;
+        if (OFFSEASON) renderHero();
+        if (view === "merc") renderMerc();
+      });
+  }
+  function heroMercado() {
+    var me = mTeam(FOCUS), c = mClub(FOCUS);
+    $(".hero .eyebrow").textContent = "Pretemporada · Liga 1 " + ((MERC && MERC.season) || D.season + 1);
+    $(".hero h1").innerHTML = "<span>Liga 1</span> <em>" + ((MERC && MERC.season) || D.season + 1) + "</em>";
+    $(".hero .lead").textContent = "Mercado de pases: quién llega, quién se va y quién renueva en cada club de cara al próximo campeonato.";
+    var st = (MERC && MERC.start) || {};
+    $("#nextMatch").innerHTML = "<div>" + badge(me) + "</div><div><small>" + esc(st.label || "Inicio del Apertura") + "</small><b>" + esc(st.value || "Por confirmar") + "</b>" +
+      (st.note ? "<small>" + esc(st.note) + "</small>" : "") + "</div>";
+    if (!c) {
+      $("#kpis").innerHTML = ["Altas de la U", "Bajas de la U", "Renovaciones", "Movimientos en la liga"].map(function (t, i) {
+        return '<div class="kpi' + (i ? "" : " main") + '"><small>' + t + '</small><div class="v">…</div><div class="d">Cargando el mercado de pases</div></div>';
+      }).join("");
+      return;
+    }
+    function names(k) {
+      var l = c[k] || [];
+      return l.length ? l.slice(0, 3).map(function (m) { return esc(m.player); }).join(", ") + (l.length > 3 ? " y " + (l.length - 3) + " más" : "") : "Sin movimientos aún";
+    }
+    var tot = 0, clubs = 0;
+    MERC.clubs.forEach(function (x) { var n = mCount(x, "altas") + mCount(x, "bajas") + mCount(x, "renovaciones"); tot += n; if (n) clubs++; });
+    $("#kpis").innerHTML =
+      '<button type="button" class="kpi main kpi-merc" data-mt="altas"><small>Altas de la U</small><div class="v">' + mCount(c, "altas") + '<i> llegan</i></div><div class="d">' + names("altas") + "</div></button>" +
+      '<button type="button" class="kpi kpi-merc" data-mt="bajas"><small>Bajas de la U</small><div class="v">' + mCount(c, "bajas") + '<i> se van</i></div><div class="d">' + names("bajas") + "</div></button>" +
+      '<button type="button" class="kpi kpi-merc" data-mt="renovaciones"><small>Renovaciones de la U</small><div class="v">' + mCount(c, "renovaciones") + '<i> se quedan</i></div><div class="d">' + names("renovaciones") + "</div></button>" +
+      '<button type="button" class="kpi kpi-merc" data-mt="all" data-mc="__liga"><small>Movimientos en la liga</small><div class="v">' + tot + '<i> en ' + clubs + ' clubes</i></div><div class="d">Actualizado el ' + fmtDMY(MERC.updated_at) + "</div></button>";
+    $$(".kpi-merc", $("#kpis")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        mercType = b.dataset.mt; mercClub = b.dataset.mc ? mercClub : FOCUS;
+        show("merc");
+        var el = b.dataset.mc ? $("#mercLeague") : $("#mercBox");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+  function mercItem(m) {
+    var st = MERC_STATUS[m.status] || MERC_STATUS.prensa;
+    var src = (m.sources || []).slice(0, 3).map(function (s) {
+      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(s.title) + '">' + esc(s.outlet || "Fuente") + "</a>";
+    }).join(" · ");
+    return '<li class="mv"><div class="mv-top"><b>' + esc(m.player) + '</b><span class="mv-st mv-' + esc(m.status || "prensa") + '" title="' + esc(st[1]) + '">' + st[0] + "</span></div>" +
+      (m.detail ? '<p class="mv-d">' + esc(m.detail) + "</p>" : "") +
+      '<p class="mv-src">' + (m.date ? "<time>" + fmtDMY(m.date) + "</time> · " : "") + src + "</p></li>";
+  }
+  function renderMerc() {
+    var box = $("#mercBox");
+    if (!box) return;
+    if (!MERC) { box.innerHTML = '<p class="note">Cargando el mercado de pases…</p>'; return; }
+    var c = mClub(mercClub) || MERC.clubs[0], t = mTeam(c.id);
+    var order = MERC.clubs.slice().sort(function (a, b) { return a.id === FOCUS ? -1 : b.id === FOCUS ? 1 : mTeam(a.id).short.localeCompare(mTeam(b.id).short, "es"); });
+    var h = '<div class="merc-status"><p>' + esc(MERC.status_note) + "</p>" +
+      ((MERC.status_sources || []).length ? '<p class="note">Fuentes: ' + MERC.status_sources.map(function (s) {
+        return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.outlet) + "</a>";
+      }).join(" · ") + "</p>" : "") + "</div>";
+    h += '<div class="merc-clubs" role="group" aria-label="Elegir club">' + order.map(function (x) {
+      var tm = mTeam(x.id), n = mCount(x, "altas") + mCount(x, "bajas") + mCount(x, "renovaciones");
+      return '<button type="button" class="merc-club" data-c="' + x.id + '" aria-pressed="' + (x.id === c.id) + '" title="' + esc(tm.name) + '">' + badge(tm) +
+        "<span>" + esc(tm.short) + "</span><i>" + n + "</i></button>";
+    }).join("") + "</div>";
+    h += '<div class="merc-tools"><div class="seg merc-seg" role="group" aria-label="Tipo de movimiento">' + [["all", "Todo"]].concat(MERC_TYPES.map(function (x) { return [x[0], x[1]]; })).map(function (x) {
+      return '<button type="button" data-mt="' + x[0] + '" aria-pressed="' + (mercType === x[0]) + '">' + x[1] + "</button>";
+    }).join("") + '</div><label class="merc-off"><input type="checkbox" id="mercOff"' + (mercOfficial ? " checked" : "") + "> Solo lo oficial</label></div>";
+    h += '<div class="merc-head">' + badge(t) + "<div><h3>" + esc(t.name) + "</h3>" +
+      (c.status === "ascendido" ? '<span class="merc-flag up">Ascendido</span>' : c.status === "en_duda" ? '<span class="merc-flag doubt">Participación en duda</span>' : "") +
+      (c.note ? '<p class="note">' + esc(c.note) + "</p>" : "") + "</div></div>";
+    var cols = MERC_TYPES.filter(function (x) { return mercType === "all" || mercType === x[0]; }).map(function (x) {
+      var list = (c[x[0]] || []).filter(function (m) { return !mercOfficial || m.status === "oficial"; });
+      return '<section class="merc-col merc-' + x[0] + '"><h4>' + x[1] + " <span>" + list.length + "</span></h4>" +
+        (list.length ? '<ul class="mv-list">' + list.map(mercItem).join("") + "</ul>" : '<p class="note">' + (mercOfficial ? "Nada oficial todavía." : "Sin movimientos registrados todavía.") + "</p>") + "</section>";
+    }).join("");
+    h += '<div class="merc-cols' + (mercType === "all" ? "" : " one") + '">' + cols + "</div>";
+    if ((c.rumores || []).length) {
+      h += '<details class="merc-rum"><summary>Rumores y negociaciones en prensa (' + c.rumores.length + ")</summary><ul>" + c.rumores.map(function (r) {
+        return '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + "</a> <span class=\"note\">" + esc(r.outlet) + " · " + fmtDMY(r.date) + "</span></li>";
+      }).join("") + '</ul><p class="note">No son movimientos confirmados: titulares con condicional, interés o negociaciones en curso.</p></details>';
+    }
+    h += '<h3 class="mt" id="mercLeague">Resumen por club</h3><div class="table-card"><div class="scroll"><table class="std merc-tbl"><thead><tr><th>Club</th><th>Altas</th><th>Bajas</th><th>Renov.</th><th>Oficiales</th></tr></thead><tbody>' +
+      order.map(function (x) {
+        var tm = mTeam(x.id), off = mCount(x, "altas", 1) + mCount(x, "bajas", 1) + mCount(x, "renovaciones", 1);
+        return '<tr data-c="' + x.id + '"' + (x.id === FOCUS ? ' class="me"' : "") + '><td class="club"><span class="team">' + badge(tm) + "<span>" + esc(tm.short) +
+          (x.status === "ascendido" ? "<small>Ascendido</small>" : x.status === "en_duda" ? "<small>En duda (TAS)</small>" : "") + "</span></span></td><td>" + mCount(x, "altas") + "</td><td>" + mCount(x, "bajas") + "</td><td>" + mCount(x, "renovaciones") + "</td><td>" + off + "</td></tr>";
+      }).join("") + "</tbody></table></div></div>";
+    h += '<p class="note">Oficial: lo anunció el club. Reportado: lo informa la prensa con nombre propio, pero el club aún no lo comunica. Prensa: detectado automáticamente en titulares de dos o más medios (o del sitio del club) con verbos de hecho consumado. ' +
+      "Se revisan los titulares de Google Noticias (edición Perú) de los últimos " + (MERC.window_days || 60) + " días, todos los días junto con el resto de datos. Actualizado el " + fmtDMY(MERC.updated_at) + " a las " + esc((MERC.updated_at || "").slice(11, 16)) + " (hora de Lima). Solo jugadores del primer equipo; los cambios de entrenador no se cuentan.</p>";
+    box.innerHTML = h;
+    $$(".merc-club, .merc-tbl tr[data-c]", box).forEach(function (b) {
+      b.addEventListener("click", function () {
+        mercClub = b.dataset.c; renderMerc();
+        if (b.tagName === "TR") $("#mercBox").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    $$(".merc-seg button", box).forEach(function (b) { b.addEventListener("click", function () { mercType = b.dataset.mt; renderMerc(); }); });
+    $("#mercOff").addEventListener("change", function (e) { mercOfficial = e.target.checked; renderMerc(); });
   }
 
   /* ---------- resumen de la calculadora ---------- */
@@ -1686,6 +1810,7 @@
     if (v === "players") renderPlayers();
     if (v === "stats") renderStats();
     if (v === "squad") renderSquad();
+    if (v === "merc") renderMerc();
     if (v === "pro" && proStale) { renderPro(); proStale = false; }
     if (location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
     document.body.setAttribute("data-view", v);
@@ -1705,7 +1830,7 @@
   };
 
   /* ---------- navegación para celular ---------- */
-  var NAVGROUP = { camino: "more", acum: "tabla", A: "tabla", C: "tabla", cmp: "tabla", players: "more", stats: "more", squad: "more", calc: "calc", game: "game", uni: "uni", evo: "more", pro: "more", hist: "more", tit: "more", glos: "more", src: "more" };
+  var NAVGROUP = { merc: "merc", camino: "more", acum: "tabla", A: "tabla", C: "tabla", cmp: "tabla", players: "more", stats: "more", squad: "more", calc: "calc", game: "game", uni: "uni", evo: "more", pro: "more", hist: "more", tit: "more", glos: "more", src: "more" };
   var lastTabla = "acum";
   function svg(d, fill) { return '<svg viewBox="0 0 24 24" aria-hidden="true" class="ni"' + (fill ? ' fill="currentColor"' : ' fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"') + '><path d="' + d + '"/></svg>'; }
   function updateNav(v) {
@@ -1717,7 +1842,7 @@
   function renderNav() {
     var items = [
       ["tabla", "Tabla", svg("M3 4h18v16H3zM3 9h18M3 14h18M9 4v16")],
-      ["calc", "Calcular", svg("M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zM8 8h8M8 13h2M14 13h2M8 17h2M14 17h2")],
+      OFFSEASON ? ["merc", "Mercado", svg("M7 7h11l-3-3M17 17H6l3 3")] : ["calc", "Calcular", svg("M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zM8 8h8M8 13h2M14 13h2M8 17h2M14 17h2")],
       ["game", "Juego", svg("M8 4h8v5a4 4 0 01-8 0zM5 5h3M16 5h3M12 13v4M8 20h8M9 17h6")]
     ];
     if (UNI) items.push(["uni", "La U", '<svg viewBox="0 0 24 24" aria-hidden="true" class="ni"><use href="#paw"/></svg>']);
@@ -1730,7 +1855,7 @@
         show(g === "tabla" ? lastTabla : g); window.scrollTo(0, 0);
       });
     });
-    var more = [["camino", "Camino al título"], ["stats", "Análisis de equipos"], ["players", "Goleadores"], ["squad", "Plantel"], ["evo", "Evolución de puntos"], ["pro", "Pronósticos"], ["hist", "Historia del club"], ["tit", "Títulos y Libertadores"], ["glos", "Glosario"], ["src", "Fuentes"]];
+    var more = (OFFSEASON ? [["calc", "Calculadora"]] : [["merc", "Mercado de pases"]]).concat([["camino", "Camino al título"], ["stats", "Análisis de equipos"], ["players", "Goleadores"], ["squad", "Plantel"], ["evo", "Evolución de puntos"], ["pro", "Pronósticos"], ["hist", "Historia del club"], ["tit", "Títulos y Libertadores"], ["glos", "Glosario"], ["src", "Fuentes"]]);
     $("#moreList").innerHTML = more.map(function (m) { return '<button type="button" data-v="' + m[0] + '"' + (m[0] === "squad" || m[0] === "players" ? " hidden" : "") + ">" + m[1] + "</button>"; }).join("") + '<button type="button" id="moreTheme">Cambiar tema claro u oscuro</button>';
     $$("#moreList button[data-v]").forEach(function (b) { b.addEventListener("click", function () { closeSheet(); show(b.dataset.v); window.scrollTo(0, 0); }); });
     $("#moreTheme").addEventListener("click", function () { $("#themeBtn").click(); });
@@ -1832,8 +1957,10 @@
     initTooltips();
     loadPlayers();
     loadSquad();
+    loadMercado();
     var h = location.hash.replace("#", "");
-    if (["camino", "acum", "A", "C", "cmp", "stats", "squad", "players", "calc", "game", "evo", "pro", "uni", "hist", "tit", "glos", "src"].indexOf(h) >= 0 && (h !== "uni" || UNI)) show(h);
+    if (OFFSEASON && !h) show("merc");
+    if (["merc", "camino", "acum", "A", "C", "cmp", "stats", "squad", "players", "calc", "game", "evo", "pro", "uni", "hist", "tit", "glos", "src"].indexOf(h) >= 0 && (h !== "uni" || UNI)) show(h);
     updateNav(view);
     if (window.LIGA1_STATS_INIT) window.LIGA1_STATS_INIT(L1);
     if (window.LIGA1_GAME_INIT) window.LIGA1_GAME_INIT(L1);
