@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-16T06:07:09.626086+00:00",
+ "checked": "2026-12-16T06:19:32.380926+00:00",
  "changes": {
-  "checked": "2026-12-16T06:07:09.626086+00:00",
-  "baseline": "2026-12-16T04:19:48.875444+00:00",
+  "checked": "2026-12-16T06:19:32.380926+00:00",
+  "baseline": "2026-12-16T06:07:09.626086+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Trump rechaza una regulación global de la inteligencia artificial - Diario El Norte",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk0tWVJvanRONlVEdXRPNVRYRDA0clM1UDczRk01ellHM1NmMHNzSXR2Y1h5Z2VpNmJSeXBNWXZPT2l0MFlHTW5GN2E1c0hRc1BZcmhtaUZKa21kdEJoQlhrb1RGYnJpdTNfR2hKR25DbmEtQWJiaXN0OEc0LWVWcmsyQzRsRHhxWU5GYUhuYmozSW85WTUwUnRqZw?oc=5",
-    "d": "2026-12-16T05:02:48+00:00",
-    "f": "Diario El Norte - San Nicolás",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Donald Trump rechaza regulación global de la inteligencia artificial en cumbre del G20",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUluTWtxUkVsTlpsb3lHb3FzeEdCR0VVZkViSUo3NnhiU1FfQzlFZmVTZGozYl9pZEpKcnRFNXVHb2lhWVpsMmFhdlAySTBSLTFLblRmZTVzbWxZTmNmeHpkbmRzbmh5SEVpNlVKdmxlTlB5VFNOSF9YaUs3Q1RKTi16MWlMRGZDdEVsc2RPNWxyZzlTNTdnVFpITG1Cd0EzRDViREdpMEtVd0sydnlsbGhRbmVYeXdzYXpCbWtYNHlIdkREakRpMQ?oc=5",
-    "d": "2026-12-15T19:47:01+00:00",
-    "f": "Teleamazonas",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-16T06:07:09.626086+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-16T06:07:09.626086+00:00",
- "updated_lima": "16/12/2026 01:07",
+ "updated": "2026-12-16T06:19:32.380926+00:00",
+ "updated_lima": "16/12/2026 01:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 23
   },
   {
    "id": "infobae",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "cepal",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 92
   }
  ],
  "items": [
@@ -2169,7 +2144,7 @@
    "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
-   "src": "gobpe",
+   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   },
