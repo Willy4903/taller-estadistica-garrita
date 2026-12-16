@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-16T12:07:09.625158+00:00",
+ "checked": "2026-12-16T12:19:21.508247+00:00",
  "changes": {
-  "checked": "2026-12-16T12:07:09.625158+00:00",
-  "baseline": "2026-12-16T10:19:33.018503+00:00",
+  "checked": "2026-12-16T12:19:21.508247+00:00",
+  "baseline": "2026-12-16T12:07:09.625158+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
-    "d": "2026-12-16T07:32:13+00:00",
-    "f": "La Ecuación Digital",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-16T12:07:09.625158+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-16T12:07:09.625158+00:00",
- "updated_lima": "16/12/2026 07:07",
+ "updated": "2026-12-16T12:19:21.508247+00:00",
+ "updated_lima": "16/12/2026 07:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 72
   },
   {
    "id": "normas-mundo",
@@ -693,7 +680,7 @@
    "f": "El Sol de México",
    "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1474,7 +1461,7 @@
    "f": "MILENIO",
    "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
