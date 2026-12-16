@@ -1,36 +1,97 @@
 {
- "checked": "2026-12-16T14:19:07.035775+00:00",
+ "checked": "2026-12-16T15:17:40.058600+00:00",
  "changes": {
-  "checked": "2026-12-16T14:19:07.035775+00:00",
-  "baseline": "2026-12-16T14:07:10.644359+00:00",
+  "checked": "2026-12-16T15:17:40.058600+00:00",
+  "baseline": "2026-12-16T14:19:07.035775+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-16T12:07:09.625158+00:00",
-  "baseline": "2026-12-16T10:19:33.018503+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 2,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
-    "d": "2026-12-16T07:32:13+00:00",
-    "f": "La Ecuación Digital",
+    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
+    "d": "2026-12-16T14:34:02+00:00",
+    "f": "El Comercio",
+    "r": "Europa",
+    "s": "“Las decisiones sobre el empleo de las personas deben seguir en manos humanas”, afirmaron desde un comunicado. Habría 48 millones de trabajadores sujetos a “gestión algorítmica intensiva”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación mundial de la inteligencia artificial y propone negociar primero con China",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+    "d": "2026-12-16T14:12:41+00:00",
+    "f": "Revista Mercado",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-16T14:20:02+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-16T14:19:07.035775+00:00",
- "updated_lima": "16/12/2026 09:19",
+ "last_changes": {
+  "checked": "2026-12-16T15:17:40.058600+00:00",
+  "baseline": "2026-12-16T14:19:07.035775+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
+    "d": "2026-12-16T14:34:02+00:00",
+    "f": "El Comercio",
+    "r": "Europa",
+    "s": "“Las decisiones sobre el empleo de las personas deben seguir en manos humanas”, afirmaron desde un comunicado. Habría 48 millones de trabajadores sujetos a “gestión algorítmica intensiva”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación mundial de la inteligencia artificial y propone negociar primero con China",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+    "d": "2026-12-16T14:12:41+00:00",
+    "f": "Revista Mercado",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-16T14:20:02+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-16T15:17:40.058600+00:00",
+ "updated_lima": "16/12/2026 10:17",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,9 +136,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -87,7 +147,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -96,9 +156,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "elperuano",
@@ -108,7 +167,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -117,9 +176,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "infobae",
@@ -159,7 +217,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 61
+   "count": 62
   },
   {
    "id": "uso-pe",
@@ -178,9 +236,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -189,9 +246,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -205,6 +261,39 @@
   }
  ],
  "items": [
+  {
+   "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
+   "d": "2026-12-16T14:34:02+00:00",
+   "f": "El Comercio",
+   "r": "Europa",
+   "s": "“Las decisiones sobre el empleo de las personas deben seguir en manos humanas”, afirmaron desde un comunicado. Habría 48 millones de trabajadores sujetos a “gestión algorítmica intensiva”",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+   "d": "2026-12-16T14:20:02+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Trump rechaza una regulación mundial de la inteligencia artificial y propone negociar primero con China",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+   "d": "2026-12-16T14:12:41+00:00",
+   "f": "Revista Mercado",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "La guerra en Ucrania y diferencias en torno a regulación de la IA dominan cumbre del G20",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFFwS1BmYWZ5ZTh0cVZPZDV2b3VzSmliUEowQmpaLWxVTFg2akc0RU8yLUEyc3F1UDdyODdRWEJidHVWYlhCRUZYOTltOVc3bWhqMUUwVGhyUEg1ZmtQU3cxVWhTLWR0LXFCMm9sbXBZdEZRZHRsdzM1Uko3VmtCNlc2cGhaQkRXUGhGTzJoOFJuQlNsU01sNGZHbUNacmlFc1BzOHluOXF4NW91M2FsZ0Q3R1pDTmFScy01R1loUGZFWGJs?oc=5",
@@ -578,17 +667,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
-   "d": "2026-12-15T14:51:54+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
-   "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "El papa León XIV vuelve a advertir sobre el uso militar de la IA",
@@ -1240,17 +1318,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -1260,6 +1327,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
@@ -2384,10 +2462,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
+   "f": "El Boletín",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -2395,10 +2473,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "El Boletín",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
