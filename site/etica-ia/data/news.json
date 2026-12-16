@@ -1,49 +1,193 @@
 {
- "checked": "2026-12-16T02:20:25.976477+00:00",
+ "checked": "2026-12-16T04:07:07.883171+00:00",
  "changes": {
-  "checked": "2026-12-16T02:20:25.976477+00:00",
-  "baseline": "2026-12-16T02:12:19.744486+00:00",
+  "checked": "2026-12-16T04:07:07.883171+00:00",
+  "baseline": "2026-12-16T02:20:25.976477+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 6,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en cumbre del G20",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3J3emU4aHcxN2JjT1BPQUxISXNnbmJRX1kxcHNURXJaS1NfdW9kTVRYSkV3eWd1T18zdTFTYjRKamFJMTJGVVM0TmdkMW9ZSEJpaW5WOHdBR3F3NkE1NVZ4d05jWlZka2E0eW41ZXZ2MTlhNVAtR2FPOHROd0ZBMkt1UTJscG9seU9SRDhXdjNRNXVaQU8xV25fTDFVazVIdXRFN3MtRHlHbmR4UGlMcUx2S2lDTmtXbzE2VUpDb2JBZEZhdTZpNXlybkdVWHN5X0U2UkE2WDfSAd4BQVVfeXFMUG5CSGR2YVhfTS1OTjBsMGJsWE0xU2N3V2ZLbWtfVjU2SXFlSHZZb0hELXI4dV8tUWxxVzJ3QlFmcjY5RUt0NWs4WXFSWTRaeGJITkQ2SmZsZnBiQUlvT0dteTQ1TFRGbU9pUVNBQThwN3BSN2ZCRFdEb3Rpd3oyMnJZV25CR1ZxSEEtdkJ2MFI3SmhMbGZWSzJKdUJSbXZwNW10Q3BuWHhaeUZrQ3kyM3hHdFFjU3FPRUltaWZtRTRZMExYYWxJc2FfalFtc0ZyN3lFVXF5ekFzRmV1eC13?oc=5",
-    "d": "2026-12-16T02:09:12+00:00",
-    "f": "Cadena 3 Argentina",
+    "t": "Sheinbaum Respalda Regulación Internacional de la Inteligencia Artificial - Diario CAMBIO 22 - Península Libre",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjcxUGV5em5tbTdZQkJzNnhqdDdLVTVtVHBlZlpnWTNOUmwtOWNJVmxTNTdoT0FaWXlvbm96OHJTZ09idkJ0MzBPMG1KMkZmN1huZ1ZMek0zak5RajNWTDl2T2ZveGZ2cDFqOUtLRWtaTGhUb1VhX1RfdEcwUnBfbjU4REJncWd1N04yX25mU09uTWdmMVpMV1c4VEJodUhiZEE?oc=5",
+    "d": "2026-12-16T03:46:37+00:00",
+    "f": "Diario CAMBIO22",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "Trump rechaza regulación mundial de la inteligencia artificial durante el G20",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wbXk0ZGVNMm1wbVdfVV9MSHFheEllOVA3akFsWTFia291TVg1Rmt3Ui1CTGRKWkFTaDctX2RDR2M1UDRTcUZjS1A3bFRZTUU4LUdYNHRsT1RaSzlZYlE?oc=5",
+    "d": "2026-12-16T03:38:00+00:00",
+    "f": "www.elexpres.com",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR29JYVR5T1dIQkxhazNaQ3U3Snd1VzlKTmxUS0JhU3hrU21RRUdycWhzbzZlWnE1bVlRVEVEcElDSWFXckp5eExjS25wZHVWOHBMMmhUcHBaY1BQM05KYzd3RktjNGdta1ZRME1DYjlQcGhUOURUSzZyeWNXakNjRWtPZlNLMjE0ekFCeC16SHc5T0cz?oc=5",
+    "d": "2026-12-16T03:23:50+00:00",
+    "f": "24-horas",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Rechaza Donald Trump regulación mundial de la inteligencia artificial durante cumbre del G20",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1NDamo1VlhDZnlEOVpyLTYzaGcyLThTWE9HLVp1U29BYVNjX3FjaGxCLUEtVkJjY2l6TFNFQ2Z3VjJlYzJxTHhsd2ZlN2FGdVUwRFNtTFNLekgwdWRKanZrWWdCUDYyekhqbGRvUlJIOUlmSTRqeDhMVzdJWnRQZW5pYXBZRTFDS29BRlVobVhYQjhjY043eHlvSEFMenZKcjlmdTY2Z0lPeWw5Z0dsQlVDekhiVlJkdzJ6SA?oc=5",
+    "d": "2026-12-16T02:36:37+00:00",
+    "f": "El Clarinete",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Chile busca flexibilizar la regulación de inteligencia artificial para atraer mayor inversión",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGIyc1hyd1JZQkJEYlFYWkxmSVU2bG5lZ3BPRFlqLTJYOXQ0RmZvUnBrTHhQTk5QbXV6bHNDOElTT0hjOW5DUV9yWDJ6Z2wtSnJVZTdMczZaM0lGcVZlWVBGRGNNQTZkc1N5em9rUlZfZVRXVVdYY3hwN1Nmc0k1dWhfWjVvYVVtSGVUbkRDbVh2NWRjTklZYUVJN2lYck5IM29TTVFYQUdEVk1EeEJ2VGtoc3pkVTQ4WFRVa3J0dU9aM1RDWHBJb3RXSEZscmVaLVHSAdIBQVVfeXFMTU5nWDZxNFRJVXpJblptN2haWjU1Z21hZEZDbTg4Z05LU1l3WW92NkZJd0hhTUp5Tk1HbkF3V0hWREs0MXRfN3NqSnpUd0NidkZLalZaSzY2Mll0NDVTMm1BcVc4YUR4OFVNelV1ejhRb1locnZZS1M4MUM5V1c4Z29VMDAycHhFT1ZwTnJybEV2QUxqRTJ6X0JyZWZNcHFxaWZYRzBkd2w4ZlU3Y3EzZE8tRXE2Y0pUT3VXcmZ4NjFNUDA1TXRhY3BIMlE5R0R5ODJ3?oc=5",
+    "d": "2026-12-15T22:37:22+00:00",
+    "f": "LaRepublica.co",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en la cumbre del G20",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVERJMm1tWmgyRF9nRFZITnVKYmM5bElCQ3ZrMkFfZkdxOV9oYXUwU3VUdXVBaW9yRGtkVzlvUFU4VHpLUG12TmdNR0FYLXlkQXR2TlIxQnpxTjc0UVluX2M1V2pmMjhNVW5pV19YcEdLdkxNR3lXQ3NzRkQ2WnduWXpsNmN0aWZRajlRYlFndlVLZnQzSlI5bmtHeWxfNW9VRWRaazc0aGk1WXdPTTdMREtDanZUb0lMTmNza083WVhuTWF1dkpSZDZjUHFWVGRtU1FMOUZGQWNzOWNn0gHiAUFVX3lxTE5zSEFEVFgwNUpjbDNzc21MRFA5QVBHaE9mX01kWEJ6dDBOa0tmQV85Mm5jR3hPam5YZEpQS252aTdyUDJyV1hUVU5nM2pCdFJnUnI2R0hpRmJaUXRiZk45SEhaUHYwU1VwdVMtbmtlTGY1NHFxM25wOGd4NFdNQzVuVnE2cmp6Mjd4TldPM1hEWFdxQld1SHVzNEw5QjFUdkd2aElJc0FpYzB5VkRqOWhfZFA5ZWxKMjVDdE1mTEllRVJiZHYtRkl5RGZlUkdfTFViNzdsaVJwQU5xaVpmbUFBbHc?oc=5",
+    "d": "2026-12-16T02:34:39+00:00",
+    "f": "Cadena 3 Argentina",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-16T02:20:25.976477+00:00",
-  "baseline": "2026-12-16T02:12:19.744486+00:00",
+  "checked": "2026-12-16T04:07:07.883171+00:00",
+  "baseline": "2026-12-16T02:20:25.976477+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 6,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en cumbre del G20",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3J3emU4aHcxN2JjT1BPQUxISXNnbmJRX1kxcHNURXJaS1NfdW9kTVRYSkV3eWd1T18zdTFTYjRKamFJMTJGVVM0TmdkMW9ZSEJpaW5WOHdBR3F3NkE1NVZ4d05jWlZka2E0eW41ZXZ2MTlhNVAtR2FPOHROd0ZBMkt1UTJscG9seU9SRDhXdjNRNXVaQU8xV25fTDFVazVIdXRFN3MtRHlHbmR4UGlMcUx2S2lDTmtXbzE2VUpDb2JBZEZhdTZpNXlybkdVWHN5X0U2UkE2WDfSAd4BQVVfeXFMUG5CSGR2YVhfTS1OTjBsMGJsWE0xU2N3V2ZLbWtfVjU2SXFlSHZZb0hELXI4dV8tUWxxVzJ3QlFmcjY5RUt0NWs4WXFSWTRaeGJITkQ2SmZsZnBiQUlvT0dteTQ1TFRGbU9pUVNBQThwN3BSN2ZCRFdEb3Rpd3oyMnJZV25CR1ZxSEEtdkJ2MFI3SmhMbGZWSzJKdUJSbXZwNW10Q3BuWHhaeUZrQ3kyM3hHdFFjU3FPRUltaWZtRTRZMExYYWxJc2FfalFtc0ZyN3lFVXF5ekFzRmV1eC13?oc=5",
-    "d": "2026-12-16T02:09:12+00:00",
-    "f": "Cadena 3 Argentina",
+    "t": "Sheinbaum Respalda Regulación Internacional de la Inteligencia Artificial - Diario CAMBIO 22 - Península Libre",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjcxUGV5em5tbTdZQkJzNnhqdDdLVTVtVHBlZlpnWTNOUmwtOWNJVmxTNTdoT0FaWXlvbm96OHJTZ09idkJ0MzBPMG1KMkZmN1huZ1ZMek0zak5RajNWTDl2T2ZveGZ2cDFqOUtLRWtaTGhUb1VhX1RfdEcwUnBfbjU4REJncWd1N04yX25mU09uTWdmMVpMV1c4VEJodUhiZEE?oc=5",
+    "d": "2026-12-16T03:46:37+00:00",
+    "f": "Diario CAMBIO22",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "Trump rechaza regulación mundial de la inteligencia artificial durante el G20",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wbXk0ZGVNMm1wbVdfVV9MSHFheEllOVA3akFsWTFia291TVg1Rmt3Ui1CTGRKWkFTaDctX2RDR2M1UDRTcUZjS1A3bFRZTUU4LUdYNHRsT1RaSzlZYlE?oc=5",
+    "d": "2026-12-16T03:38:00+00:00",
+    "f": "www.elexpres.com",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR29JYVR5T1dIQkxhazNaQ3U3Snd1VzlKTmxUS0JhU3hrU21RRUdycWhzbzZlWnE1bVlRVEVEcElDSWFXckp5eExjS25wZHVWOHBMMmhUcHBaY1BQM05KYzd3RktjNGdta1ZRME1DYjlQcGhUOURUSzZyeWNXakNjRWtPZlNLMjE0ekFCeC16SHc5T0cz?oc=5",
+    "d": "2026-12-16T03:23:50+00:00",
+    "f": "24-horas",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Rechaza Donald Trump regulación mundial de la inteligencia artificial durante cumbre del G20",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1NDamo1VlhDZnlEOVpyLTYzaGcyLThTWE9HLVp1U29BYVNjX3FjaGxCLUEtVkJjY2l6TFNFQ2Z3VjJlYzJxTHhsd2ZlN2FGdVUwRFNtTFNLekgwdWRKanZrWWdCUDYyekhqbGRvUlJIOUlmSTRqeDhMVzdJWnRQZW5pYXBZRTFDS29BRlVobVhYQjhjY043eHlvSEFMenZKcjlmdTY2Z0lPeWw5Z0dsQlVDekhiVlJkdzJ6SA?oc=5",
+    "d": "2026-12-16T02:36:37+00:00",
+    "f": "El Clarinete",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Chile busca flexibilizar la regulación de inteligencia artificial para atraer mayor inversión",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGIyc1hyd1JZQkJEYlFYWkxmSVU2bG5lZ3BPRFlqLTJYOXQ0RmZvUnBrTHhQTk5QbXV6bHNDOElTT0hjOW5DUV9yWDJ6Z2wtSnJVZTdMczZaM0lGcVZlWVBGRGNNQTZkc1N5em9rUlZfZVRXVVdYY3hwN1Nmc0k1dWhfWjVvYVVtSGVUbkRDbVh2NWRjTklZYUVJN2lYck5IM29TTVFYQUdEVk1EeEJ2VGtoc3pkVTQ4WFRVa3J0dU9aM1RDWHBJb3RXSEZscmVaLVHSAdIBQVVfeXFMTU5nWDZxNFRJVXpJblptN2haWjU1Z21hZEZDbTg4Z05LU1l3WW92NkZJd0hhTUp5Tk1HbkF3V0hWREs0MXRfN3NqSnpUd0NidkZLalZaSzY2Mll0NDVTMm1BcVc4YUR4OFVNelV1ejhRb1locnZZS1M4MUM5V1c4Z29VMDAycHhFT1ZwTnJybEV2QUxqRTJ6X0JyZWZNcHFxaWZYRzBkd2w4ZlU3Y3EzZE8tRXE2Y0pUT3VXcmZ4NjFNUDA1TXRhY3BIMlE5R0R5ODJ3?oc=5",
+    "d": "2026-12-15T22:37:22+00:00",
+    "f": "LaRepublica.co",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en la cumbre del G20",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVERJMm1tWmgyRF9nRFZITnVKYmM5bElCQ3ZrMkFfZkdxOV9oYXUwU3VUdXVBaW9yRGtkVzlvUFU4VHpLUG12TmdNR0FYLXlkQXR2TlIxQnpxTjc0UVluX2M1V2pmMjhNVW5pV19YcEdLdkxNR3lXQ3NzRkQ2WnduWXpsNmN0aWZRajlRYlFndlVLZnQzSlI5bmtHeWxfNW9VRWRaazc0aGk1WXdPTTdMREtDanZUb0lMTmNza083WVhuTWF1dkpSZDZjUHFWVGRtU1FMOUZGQWNzOWNn0gHiAUFVX3lxTE5zSEFEVFgwNUpjbDNzc21MRFA5QVBHaE9mX01kWEJ6dDBOa0tmQV85Mm5jR3hPam5YZEpQS252aTdyUDJyV1hUVU5nM2pCdFJnUnI2R0hpRmJaUXRiZk45SEhaUHYwU1VwdVMtbmtlTGY1NHFxM25wOGd4NFdNQzVuVnE2cmp6Mjd4TldPM1hEWFdxQld1SHVzNEw5QjFUdkd2aElJc0FpYzB5VkRqOWhfZFA5ZWxKMjVDdE1mTEllRVJiZHYtRkl5RGZlUkdfTFViNzdsaVJwQU5xaVpmbUFBbHc?oc=5",
+    "d": "2026-12-16T02:34:39+00:00",
+    "f": "Cadena 3 Argentina",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-16T02:20:25.976477+00:00",
- "updated_lima": "15/12/2026 21:20",
+ "updated": "2026-12-16T04:07:07.883171+00:00",
+ "updated_lima": "15/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +263,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -129,7 +273,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 22
+   "count": 25
   },
   {
    "id": "infobae",
@@ -139,7 +283,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 11
   },
   {
    "id": "cepal",
@@ -169,7 +313,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 61
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -209,14 +353,69 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 94
   }
  ],
  "items": [
   {
-   "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en cumbre del G20",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3J3emU4aHcxN2JjT1BPQUxISXNnbmJRX1kxcHNURXJaS1NfdW9kTVRYSkV3eWd1T18zdTFTYjRKamFJMTJGVVM0TmdkMW9ZSEJpaW5WOHdBR3F3NkE1NVZ4d05jWlZka2E0eW41ZXZ2MTlhNVAtR2FPOHROd0ZBMkt1UTJscG9seU9SRDhXdjNRNXVaQU8xV25fTDFVazVIdXRFN3MtRHlHbmR4UGlMcUx2S2lDTmtXbzE2VUpDb2JBZEZhdTZpNXlybkdVWHN5X0U2UkE2WDfSAd4BQVVfeXFMUG5CSGR2YVhfTS1OTjBsMGJsWE0xU2N3V2ZLbWtfVjU2SXFlSHZZb0hELXI4dV8tUWxxVzJ3QlFmcjY5RUt0NWs4WXFSWTRaeGJITkQ2SmZsZnBiQUlvT0dteTQ1TFRGbU9pUVNBQThwN3BSN2ZCRFdEb3Rpd3oyMnJZV25CR1ZxSEEtdkJ2MFI3SmhMbGZWSzJKdUJSbXZwNW10Q3BuWHhaeUZrQ3kyM3hHdFFjU3FPRUltaWZtRTRZMExYYWxJc2FfalFtc0ZyN3lFVXF5ekFzRmV1eC13?oc=5",
-   "d": "2026-12-16T02:09:12+00:00",
+   "t": "Sheinbaum Respalda Regulación Internacional de la Inteligencia Artificial - Diario CAMBIO 22 - Península Libre",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjcxUGV5em5tbTdZQkJzNnhqdDdLVTVtVHBlZlpnWTNOUmwtOWNJVmxTNTdoT0FaWXlvbm96OHJTZ09idkJ0MzBPMG1KMkZmN1huZ1ZMek0zak5RajNWTDl2T2ZveGZ2cDFqOUtLRWtaTGhUb1VhX1RfdEcwUnBfbjU4REJncWd1N04yX25mU09uTWdmMVpMV1c4VEJodUhiZEE?oc=5",
+   "d": "2026-12-16T03:46:37+00:00",
+   "f": "Diario CAMBIO22",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump rechaza regulación mundial de la inteligencia artificial durante el G20",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wbXk0ZGVNMm1wbVdfVV9MSHFheEllOVA3akFsWTFia291TVg1Rmt3Ui1CTGRKWkFTaDctX2RDR2M1UDRTcUZjS1A3bFRZTUU4LUdYNHRsT1RaSzlZYlE?oc=5",
+   "d": "2026-12-16T03:38:00+00:00",
+   "f": "www.elexpres.com",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump rechaza una regulación global de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR29JYVR5T1dIQkxhazNaQ3U3Snd1VzlKTmxUS0JhU3hrU21RRUdycWhzbzZlWnE1bVlRVEVEcElDSWFXckp5eExjS25wZHVWOHBMMmhUcHBaY1BQM05KYzd3RktjNGdta1ZRME1DYjlQcGhUOURUSzZyeWNXakNjRWtPZlNLMjE0ekFCeC16SHc5T0cz?oc=5",
+   "d": "2026-12-16T03:23:50+00:00",
+   "f": "24-horas",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+   "d": "2026-12-16T02:47:17+00:00",
+   "f": "24-horas",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Rechaza Donald Trump regulación mundial de la inteligencia artificial durante cumbre del G20",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1NDamo1VlhDZnlEOVpyLTYzaGcyLThTWE9HLVp1U29BYVNjX3FjaGxCLUEtVkJjY2l6TFNFQ2Z3VjJlYzJxTHhsd2ZlN2FGdVUwRFNtTFNLekgwdWRKanZrWWdCUDYyekhqbGRvUlJIOUlmSTRqeDhMVzdJWnRQZW5pYXBZRTFDS29BRlVobVhYQjhjY043eHlvSEFMenZKcjlmdTY2Z0lPeWw5Z0dsQlVDekhiVlJkdzJ6SA?oc=5",
+   "d": "2026-12-16T02:36:37+00:00",
+   "f": "El Clarinete",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump se opone firmemente a la regulación global de la inteligencia artificial en la cumbre del G20",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVERJMm1tWmgyRF9nRFZITnVKYmM5bElCQ3ZrMkFfZkdxOV9oYXUwU3VUdXVBaW9yRGtkVzlvUFU4VHpLUG12TmdNR0FYLXlkQXR2TlIxQnpxTjc0UVluX2M1V2pmMjhNVW5pV19YcEdLdkxNR3lXQ3NzRkQ2WnduWXpsNmN0aWZRajlRYlFndlVLZnQzSlI5bmtHeWxfNW9VRWRaazc0aGk1WXdPTTdMREtDanZUb0lMTmNza083WVhuTWF1dkpSZDZjUHFWVGRtU1FMOUZGQWNzOWNn0gHiAUFVX3lxTE5zSEFEVFgwNUpjbDNzc21MRFA5QVBHaE9mX01kWEJ6dDBOa0tmQV85Mm5jR3hPam5YZEpQS252aTdyUDJyV1hUVU5nM2pCdFJnUnI2R0hpRmJaUXRiZk45SEhaUHYwU1VwdVMtbmtlTGY1NHFxM25wOGd4NFdNQzVuVnE2cmp6Mjd4TldPM1hEWFdxQld1SHVzNEw5QjFUdkd2aElJc0FpYzB5VkRqOWhfZFA5ZWxKMjVDdE1mTEllRVJiZHYtRkl5RGZlUkdfTFViNzdsaVJwQU5xaVpmbUFBbHc?oc=5",
+   "d": "2026-12-16T02:34:39+00:00",
    "f": "Cadena 3 Argentina",
    "r": "Mundo",
    "s": "",
@@ -284,6 +483,17 @@
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkhvdTRMSjNfWDNzelB4dk16UHViVE95Umc3TUFxMkhRZTdLNXhXY05TTzlZSzBRS3JndndLT1d0RVZWdlkwTWk1VGVBTm5pemJDMXNmN1Q3R2NJMVpkZDBoNWh1bGpTVEtaOC1qaDBBY0RHY1JoSmt0aFhvV0E0RGl1N0htV09L?oc=5",
    "d": "2026-12-15T22:40:36+00:00",
    "f": "Mobile Time Latinoamérica",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Chile busca flexibilizar la regulación de inteligencia artificial para atraer mayor inversión",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGIyc1hyd1JZQkJEYlFYWkxmSVU2bG5lZ3BPRFlqLTJYOXQ0RmZvUnBrTHhQTk5QbXV6bHNDOElTT0hjOW5DUV9yWDJ6Z2wtSnJVZTdMczZaM0lGcVZlWVBGRGNNQTZkc1N5em9rUlZfZVRXVVdYY3hwN1Nmc0k1dWhfWjVvYVVtSGVUbkRDbVh2NWRjTklZYUVJN2lYck5IM29TTVFYQUdEVk1EeEJ2VGtoc3pkVTQ4WFRVa3J0dU9aM1RDWHBJb3RXSEZscmVaLVHSAdIBQVVfeXFMTU5nWDZxNFRJVXpJblptN2haWjU1Z21hZEZDbTg4Z05LU1l3WW92NkZJd0hhTUp5Tk1HbkF3V0hWREs0MXRfN3NqSnpUd0NidkZLalZaSzY2Mll0NDVTMm1BcVc4YUR4OFVNelV1ejhRb1locnZZS1M4MUM5V1c4Z29VMDAycHhFT1ZwTnJybEV2QUxqRTJ6X0JyZWZNcHFxaWZYRzBkd2w4ZlU3Y3EzZE8tRXE2Y0pUT3VXcmZ4NjFNUDA1TXRhY3BIMlE5R0R5ODJ3?oc=5",
+   "d": "2026-12-15T22:37:22+00:00",
+   "f": "LaRepublica.co",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
@@ -2057,7 +2267,7 @@
    "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
-   "src": "uso-pe",
+   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   },
@@ -2282,10 +2492,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "El Boletín",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -2293,10 +2503,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
+   "f": "El Boletín",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
