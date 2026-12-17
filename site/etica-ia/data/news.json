@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-17T00:19:31.627354+00:00",
+ "checked": "2026-12-17T02:07:12.996621+00:00",
  "changes": {
-  "checked": "2026-12-17T00:19:31.627354+00:00",
-  "baseline": "2026-12-17T00:07:08.089460+00:00",
+  "checked": "2026-12-17T02:07:12.996621+00:00",
+  "baseline": "2026-12-17T00:19:31.627354+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-17T00:07:08.089460+00:00",
-  "baseline": "2026-12-16T23:00:08.902002+00:00",
-  "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
-    "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZUZRRFZHelNHUGZpRWJVNjI0bmtfZ3BMS09wZWJneng2NGFsMVVIWWZXcVZEcUF2UDctUTRBeC0wUUU2ck9rY3JyMWdzdl9ILTYyU3c4OUEwOEhybjJmMzVFTmVfMjUzYkxaVmU4bkp6akEtMDZUeXFvUFoyc0pvSXlyckhsWGtDbzFpeDFaaUhPM3l0dGlZc00xNU0zMDJHZXNaMnpSb2RmY0F5bTgxT3BDcFdHcWdwT1NKOTlQal9ZczBOY3pTeVM1RUxhbFNlR1NuRWdiYkF4RjFVVWE3cmZ3V0pBdUdSSnRwcHpIQ1UyM3FVWm5saC1aUVpWTTZ3b012bFJEaWFmTXNYQjhLYTExNGF6WVYzcmVncmhJVmFyeVdEM3BzWTBmemJKS0JwVllaVklLWWJzY3BTNTV1NFZiRi04S3JsVW5rVUduclc1REpka1ZRaFhGdW1jTE1kZ0J4UXZvQQ?oc=5",
-    "d": "2026-12-16T21:10:59+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
+    "t": "Trump condiciona la regulación de la IA a que China también adopte controles",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGxxWHc3YW9NcFFDek1SdEpFanp0eDRLNHE3NGVZSC1majVWTTRjeFpuaGhTaFRYR0ItbXNXdW5VaUF1Z3NxdWNMcUpKbHI0T2tmN2hhZEhPV0JaV3ZIa19weUpVdHJtTGNGR1BWcm5fQnBpYUtnVE5SXzNBaEZDTlZHS0paN1E1TFdnY3loVGRIbUxYWUUxOWhvdkFIQmNoMTdoNEVRUjZJV0ExOW9HR2ZsLVNxNlFUNUU3QW01QTQ5d9IBxwFBVV95cUxNRkdhZmVBNzZ3VURLUWY0dE5GMl9lZEl5S0ZDYXhOV0pvYlVuaWxPNlQweTJxeENvWEMzd0tHZGNTemVVTUswRTZDNDFuUEZjNUs5eHBqbEtNd1padElYSFR0RUFlYlNZd0Ric0NpaXJzVWR4RXIzTlEzaTIzQlJxOF9oRnB0R1pDRDBlc05raEdzS0JFSVVybGU0THVDSllLbFNoWXNIZExpdHNpRklmNWlESVU3OWZvSzVwTHplM3ZldHBobG5n?oc=5",
+    "d": "2026-12-16T11:49:00+00:00",
+    "f": "www.ecotvpanama.com",
+    "r": "Mundo",
     "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Google lanza Gemini Titanium, su nuevo modelo de IA para ciberdefensa",
+    "u": "https://gestion.pe/mundo/internacional/google-lanza-gemini-titanium-su-nuevo-modelo-de-ia-para-ciberdefensa-noticia/",
+    "d": "2026-12-17T00:45:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Google anunció este miércoles el lanzamiento de Gemini Titanium, un nuevo modelo de inteligencia artificial (IA) especializado en ciberseguridad con rendimiento de vanguardia para la defensa cibernética, cuyo acceso estará restringido inicialmente a socios aprobados.",
+    "src": "gestion",
+    "c": "etica",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-17T00:19:31.627354+00:00",
- "updated_lima": "16/12/2026 19:19",
+ "last_changes": {
+  "checked": "2026-12-17T02:07:12.996621+00:00",
+  "baseline": "2026-12-17T00:19:31.627354+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Trump condiciona la regulación de la IA a que China también adopte controles",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGxxWHc3YW9NcFFDek1SdEpFanp0eDRLNHE3NGVZSC1majVWTTRjeFpuaGhTaFRYR0ItbXNXdW5VaUF1Z3NxdWNMcUpKbHI0T2tmN2hhZEhPV0JaV3ZIa19weUpVdHJtTGNGR1BWcm5fQnBpYUtnVE5SXzNBaEZDTlZHS0paN1E1TFdnY3loVGRIbUxYWUUxOWhvdkFIQmNoMTdoNEVRUjZJV0ExOW9HR2ZsLVNxNlFUNUU3QW01QTQ5d9IBxwFBVV95cUxNRkdhZmVBNzZ3VURLUWY0dE5GMl9lZEl5S0ZDYXhOV0pvYlVuaWxPNlQweTJxeENvWEMzd0tHZGNTemVVTUswRTZDNDFuUEZjNUs5eHBqbEtNd1padElYSFR0RUFlYlNZd0Ric0NpaXJzVWR4RXIzTlEzaTIzQlJxOF9oRnB0R1pDRDBlc05raEdzS0JFSVVybGU0THVDSllLbFNoWXNIZExpdHNpRklmNWlESVU3OWZvSzVwTHplM3ZldHBobG5n?oc=5",
+    "d": "2026-12-16T11:49:00+00:00",
+    "f": "www.ecotvpanama.com",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Google lanza Gemini Titanium, su nuevo modelo de IA para ciberdefensa",
+    "u": "https://gestion.pe/mundo/internacional/google-lanza-gemini-titanium-su-nuevo-modelo-de-ia-para-ciberdefensa-noticia/",
+    "d": "2026-12-17T00:45:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Google anunció este miércoles el lanzamiento de Gemini Titanium, un nuevo modelo de inteligencia artificial (IA) especializado en ciberseguridad con rendimiento de vanguardia para la defensa cibernética, cuyo acceso estará restringido inicialmente a socios aprobados.",
+    "src": "gestion",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-17T02:07:12.996621+00:00",
+ "updated_lima": "16/12/2026 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -106,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 35
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -116,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "infobae",
@@ -136,7 +173,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "unesco",
@@ -146,7 +183,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +193,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -186,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 76
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -201,6 +238,17 @@
  ],
  "items": [
   {
+   "t": "Google lanza Gemini Titanium, su nuevo modelo de IA para ciberdefensa",
+   "u": "https://gestion.pe/mundo/internacional/google-lanza-gemini-titanium-su-nuevo-modelo-de-ia-para-ciberdefensa-noticia/",
+   "d": "2026-12-17T00:45:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Google anunció este miércoles el lanzamiento de Gemini Titanium, un nuevo modelo de inteligencia artificial (IA) especializado en ciberseguridad con rendimiento de vanguardia para la defensa cibernética, cuyo acceso estará restringido inicialmente a socios aprobados.",
+   "src": "gestion",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
    "d": "2026-12-16T22:29:51+00:00",
@@ -210,17 +258,6 @@
    "src": "andina",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Google lanza Gemini Titanium, su nuevo modelo de IA para ciberdefensa",
-   "u": "https://gestion.pe/mundo/internacional/google-lanza-gemini-titanium-su-nuevo-modelo-de-ia-para-ciberdefensa-noticia/",
-   "d": "2026-12-16T22:13:14+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "Google anunció este miércoles el lanzamiento de Gemini Titanium, un nuevo modelo de inteligencia artificial (IA) especializado en ciberseguridad con rendimiento de vanguardia para la defensa cibernética, cuyo acceso estará restringido inicialmente a socios aprobados.",
-   "src": "gestion",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
@@ -307,6 +344,17 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump condiciona la regulación de la IA a que China también adopte controles",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGxxWHc3YW9NcFFDek1SdEpFanp0eDRLNHE3NGVZSC1majVWTTRjeFpuaGhTaFRYR0ItbXNXdW5VaUF1Z3NxdWNMcUpKbHI0T2tmN2hhZEhPV0JaV3ZIa19weUpVdHJtTGNGR1BWcm5fQnBpYUtnVE5SXzNBaEZDTlZHS0paN1E1TFdnY3loVGRIbUxYWUUxOWhvdkFIQmNoMTdoNEVRUjZJV0ExOW9HR2ZsLVNxNlFUNUU3QW01QTQ5d9IBxwFBVV95cUxNRkdhZmVBNzZ3VURLUWY0dE5GMl9lZEl5S0ZDYXhOV0pvYlVuaWxPNlQweTJxeENvWEMzd0tHZGNTemVVTUswRTZDNDFuUEZjNUs5eHBqbEtNd1padElYSFR0RUFlYlNZd0Ric0NpaXJzVWR4RXIzTlEzaTIzQlJxOF9oRnB0R1pDRDBlc05raEdzS0JFSVVybGU0THVDSllLbFNoWXNIZExpdHNpRklmNWlESVU3OWZvSzVwTHplM3ZldHBobG5n?oc=5",
+   "d": "2026-12-16T11:49:00+00:00",
+   "f": "www.ecotvpanama.com",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
