@@ -1,49 +1,12 @@
 {
- "checked": "2026-12-17T22:04:54.604721+00:00",
+ "checked": "2026-12-17T22:07:32.481849+00:00",
  "changes": {
-  "checked": "2026-12-17T22:04:54.604721+00:00",
-  "baseline": "2026-12-17T20:19:56.982224+00:00",
+  "checked": "2026-12-17T22:07:32.481849+00:00",
+  "baseline": "2026-12-17T22:04:54.604721+00:00",
   "comparable": true,
-  "added_count": 3,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
-    "u": "https://gestion.pe/economia/estafas-en-peru-superarian-las-40-mil-denuncias-en-2026-como-opera-el-fraude-con-ia-noticia/",
-    "d": "2026-12-17T21:09:31+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Las denuncias por estafas en el Perú superarían las 40 mil este año, en un contexto en el que los ciberdelincuentes recurren a herramientas de inteligencia artificial (IA) para perfeccionar sus métodos de engaño y suplantar la identidad de personas y empresas, de acuerdo con Zerodays.",
-    "src": "gestion",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Trump rechaza regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGtYbWdNN3NnbE1ERFhmZjdySzNlRXMyb0QwZGZOOXlpSDF2aU9hVzdreHN0X1NKTHhfQ3lLVDZUbjBlVTc5ZlRpTG4xeHJjc1FCREg1TUpvR0MxMUQ0eUJVWTJIcGRwanpVanVxSEowcVZaMm1HQUNvVUlZS3kxOTBSZlE?oc=5",
-    "d": "2026-12-17T20:51:21+00:00",
-    "f": "El Mundo Bolivia",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14eFdoTi1ZNVAxU1dsSmpkTU1mdVFrTUlzUUJDUmttYXY3ZGhxaEdlQU9KemR3eVRMdUkwOU5JZ1RRQzAzcHZtWEd1NV8zMktRNnJvRk1mMUx3clJ1QUhpblBKQS1UcXNqM0ZqOGhYUE5QcXdzN09qWA?oc=5",
-    "d": "2026-11-26T08:00:00+00:00",
-    "f": "Portal ERP",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-17T22:04:54.604721+00:00",
@@ -90,8 +53,8 @@
    }
   ]
  },
- "updated": "2026-12-17T22:04:54.604721+00:00",
- "updated_lima": "17/12/2026 17:04",
+ "updated": "2026-12-17T22:07:32.481849+00:00",
+ "updated_lima": "17/12/2026 17:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -177,7 +140,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "infobae",
@@ -237,7 +200,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -257,7 +220,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
@@ -2484,6 +2447,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "RPP Noticias",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14eFdoTi1ZNVAxU1dsSmpkTU1mdVFrTUlzUUJDUmttYXY3ZGhxaEdlQU9KemR3eVRMdUkwOU5JZ1RRQzAzcHZtWEd1NV8zMktRNnJvRk1mMUx3clJ1QUhpblBKQS1UcXNqM0ZqOGhYUE5QcXdzN09qWA?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2504,17 +2478,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "RPP Noticias",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
