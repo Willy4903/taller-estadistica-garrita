@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-17T04:19:23.621492+00:00",
+ "checked": "2026-12-17T05:39:33.733909+00:00",
  "changes": {
-  "checked": "2026-12-17T04:19:23.621492+00:00",
-  "baseline": "2026-12-17T04:07:08.217714+00:00",
+  "checked": "2026-12-17T05:39:33.733909+00:00",
+  "baseline": "2026-12-17T04:19:23.621492+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-17T04:19:23.621492+00:00",
- "updated_lima": "16/12/2026 23:19",
+ "updated": "2026-12-17T05:39:33.733909+00:00",
+ "updated_lima": "17/12/2026 00:39",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +118,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -138,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 14
   },
   {
    "id": "cepal",
@@ -148,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -168,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 91
   }
  ],
  "items": [
@@ -1924,7 +1924,7 @@
    "f": "Revista Caretas",
    "r": "Perú",
    "s": "",
-   "src": "regulacion-pe",
+   "src": "privacidad-pe",
    "c": "etica",
    "topic": "normativa"
   },
