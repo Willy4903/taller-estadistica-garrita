@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-17T04:07:08.217714+00:00",
+ "checked": "2026-12-17T04:19:23.621492+00:00",
  "changes": {
-  "checked": "2026-12-17T04:07:08.217714+00:00",
-  "baseline": "2026-12-17T02:22:30.585217+00:00",
+  "checked": "2026-12-17T04:19:23.621492+00:00",
+  "baseline": "2026-12-17T04:07:08.217714+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Programa de Capacitación Especializada en Agricultura de Precisión con Inteligencia Artificial: Detección de Enfermedades Foliares en Cultivos de Exportación",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVhMaXJPZ2FFOTdGaFZfVTVMZXdJcW9RU0lFOElDaldGQkhfWVFXdUQwTW5PU1NkWUtuaG1fTktqUHBId1JMUEFBTVM0ejFvbF80WXV4WXZOUWFaXzlZcC1qeDFFaXF3cklKWDgxV3BST3p3M1VQUHhSbXRJQWJ6R2p0TDNPVHRrWm1F?oc=5",
-    "d": "2026-12-01T03:25:02+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
-    "d": "2026-12-17T03:26:29+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-17T04:07:08.217714+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-17T04:07:08.217714+00:00",
- "updated_lima": "16/12/2026 23:07",
+ "updated": "2026-12-17T04:19:23.621492+00:00",
+ "updated_lima": "16/12/2026 23:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "cepal",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 94
   }
  ],
  "items": [
