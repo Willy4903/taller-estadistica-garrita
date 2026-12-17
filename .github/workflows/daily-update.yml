@@ -107,6 +107,10 @@ jobs:
           pip install beautifulsoup4 lxml
           python scripts/fetch_liga1.py
 
+      - name: Novedades de cara a la temporada 2027 (mercado de la U, Liga 1 y Libertadores)
+        continue-on-error: true
+        run: python scripts/fetch_liga1_2027.py
+
       - name: Actualizar goleadores de la Liga 1
         continue-on-error: true
         run: python scripts/fetch_liga1_players.py

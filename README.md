@@ -60,6 +60,8 @@ Los datos reales se actualizan dentro de `daily-update.yml` (cada dos horas, al 
 
 Si una fuente falla se conserva el último dato válido y el motivo queda en `sources` y `checks` dentro de `live.json`. Sin `live.json` la página muestra datos de demostración (`site/liga1/data.js`). Para correrlo a mano: `pip install beautifulsoup4 lxml && python scripts/fetch_liga1.py`.
 
+Fuera de temporada (jugada la vuelta de la final nacional) la página mira a la temporada siguiente: la pestaña "Rumbo a 2027" pasa a ser la portada y las tarjetas del encabezado resumen el mercado de la U. Sus datos están en `site/liga1/data/rumbo2027.json`, que genera `scripts/fetch_liga1_2027.py` (dentro de `daily-update.yml`) con los anuncios oficiales de universitario.pe, que se acumulan entre ejecuciones, y titulares de Google Noticias (Perú) sobre el mercado de la U, la Liga 1 2027 y la Copa Libertadores 2027. Se descartan las notas que solo hablan de la temporada 2026, y los titulares en condicional o que hablan de interés se marcan como rumor.
+
 Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muestra en el pie si existe `site/liga1/img/garrita.png`.
 
 ## IA Responsable (`site/etica-ia/`)

@@ -1030,3 +1030,17 @@ table.nopend .pendh,table.nopend td.pend{display:none}
   .hero + .wrap .banner{margin-top:8px}
   main > .view{padding-top:12px}
 }
+
+/* Rumbo a la próxima temporada */
+.rb-grid{grid-template-columns:repeat(2,1fr)}
+.rb-list li{padding-bottom:8px;border-bottom:1px solid var(--line)}
+.rb-list li:last-child{border-bottom:0;padding-bottom:0}
+.rb-list b a{color:inherit;text-decoration:none}
+.rb-list b a:hover{text-decoration:underline}
+.rb-tag{display:inline-block;padding:1px 8px;margin-right:4px;border-radius:99px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--line);color:var(--muted)}
+.rb-alta{background:rgba(74,222,128,.15);color:var(--ok)}
+.rb-renovacion,.rb-pretemporada{background:rgba(232,201,106,.18);color:var(--gold)}
+.rb-salida{background:rgba(255,77,94,.14);color:var(--bad)}
+.rb-of{background:#C21229;color:#fff}
+.rb-rumor{background:transparent;border:1px dashed var(--muted)}
+@media (max-width:900px){.rb-grid{grid-template-columns:1fr}}
