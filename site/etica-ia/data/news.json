@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-17T00:07:08.089460+00:00",
+ "checked": "2026-12-17T00:19:31.627354+00:00",
  "changes": {
-  "checked": "2026-12-17T00:07:08.089460+00:00",
-  "baseline": "2026-12-16T23:00:08.902002+00:00",
+  "checked": "2026-12-17T00:19:31.627354+00:00",
+  "baseline": "2026-12-17T00:07:08.089460+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
-    "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZUZRRFZHelNHUGZpRWJVNjI0bmtfZ3BMS09wZWJneng2NGFsMVVIWWZXcVZEcUF2UDctUTRBeC0wUUU2ck9rY3JyMWdzdl9ILTYyU3c4OUEwOEhybjJmMzVFTmVfMjUzYkxaVmU4bkp6akEtMDZUeXFvUFoyc0pvSXlyckhsWGtDbzFpeDFaaUhPM3l0dGlZc00xNU0zMDJHZXNaMnpSb2RmY0F5bTgxT3BDcFdHcWdwT1NKOTlQal9ZczBOY3pTeVM1RUxhbFNlR1NuRWdiYkF4RjFVVWE3cmZ3V0pBdUdSSnRwcHpIQ1UyM3FVWm5saC1aUVpWTTZ3b012bFJEaWFmTXNYQjhLYTExNGF6WVYzcmVncmhJVmFyeVdEM3BzWTBmemJKS0JwVllaVklLWWJzY3BTNTV1NFZiRi04S3JsVW5rVUduclc1REpka1ZRaFhGdW1jTE1kZ0J4UXZvQQ?oc=5",
-    "d": "2026-12-16T21:10:59+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-17T00:07:08.089460+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-17T00:07:08.089460+00:00",
- "updated_lima": "16/12/2026 19:07",
+ "updated": "2026-12-17T00:19:31.627354+00:00",
+ "updated_lima": "16/12/2026 19:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "infobae",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "id": "privacidad-pe",
