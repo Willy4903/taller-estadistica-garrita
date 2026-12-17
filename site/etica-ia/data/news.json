@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-17T12:51:12.156460+00:00",
+ "checked": "2026-12-17T14:07:20.725531+00:00",
  "changes": {
-  "checked": "2026-12-17T12:51:12.156460+00:00",
-  "baseline": "2026-12-17T12:19:09.556128+00:00",
+  "checked": "2026-12-17T14:07:20.725531+00:00",
+  "baseline": "2026-12-17T12:51:12.156460+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-17T12:51:12.156460+00:00",
- "updated_lima": "17/12/2026 07:51",
+ "updated": "2026-12-17T14:07:20.725531+00:00",
+ "updated_lima": "17/12/2026 09:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "infobae",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 46
+   "count": 45
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -185,9 +185,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -197,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 92
   }
  ],
  "items": [
@@ -2369,17 +2368,6 @@
    "topic": "gobernanza"
   },
   {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "RPP Noticias",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
    "t": "Colombia necesita regulación de IA y concesiones flexibles para atraer inversión a centros de datos: Indra",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdDdQSDNSSFktVTVscFV6QlRWN3UtVi1hT3pZOTNqQmJjREJWSkZNd1Fxbm9td3lESkRyaktfMGtKQnRhVFgybndJeUJ5amhYNW5uVEdlcFNiZlhUU1dQTWN3UzF0MGNneWkwSjFNR2RIYkVsY0dhM3F1c3k0emlJbnVwMV9oR3BZZFJsOHhfSURnU290UlhKZFdtaThmNFVaTDFjU0hIZ0VWNlhBUDdZSUlyZ19RR3hjdURqTVNabWhRY2JQTmp5Z3BQWXd5b3JzeUxWeG16bFFtS1pua2MwenhUTzhuYzlBTHZFS9IB8gFBVV95cUxNVnkzNFVWdkMtYTAxWHhwZjIxMEFBMkhCNmRfQnlWNTRNbXlsRW1YRWw1NHRjZ2lsd0c1R1M0VjN4V1JzYTN2bE9rZEZoVjlpOGwzNVZHS3ZTamdWaEpYbjlEQUdVVUZKM1NfQ0VFdk1BOVJ1RkhBYkJXanhjd0w1eFBuanQ5RFpuckJtZ2lWVVh1dERyS280cUVJR0FyUVZyNEtnWXZrOV81Q21NclU4UUlpSExJb0t2QlFPVXZFUFlycWg2eW9YeXEtdW9LS3pPTjdkbTl6V3VIYjlwTUVEbUhielhISjRscVJfSVZncWotdw?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2389,6 +2377,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "RPP Noticias",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
@@ -2605,17 +2604,6 @@
    "d": "2026-11-19T07:49:36+00:00",
    "f": "Diario Neuquino",
    "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "El AI Act refuerza la importancia de formar al profesorado en el uso responsable de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek5zUFRQOXhoMDBZVGFsY01lZ21aX253RzQ5bTV4OEo1ZU9yMl9vRXlhbUhJR2xiWng0NFplY25MdmRac0pfcE8zTzBtMzNjVUYwamlIdC1JZ2NHVkFZXzh2cW9IbWMyaHpNcl93bzdOcE83SEFBWDAzOEQ1bVlGY1NCVWxKVUF3bTZQNVVUNA?oc=5",
-   "d": "2026-11-17T13:02:17+00:00",
-   "f": "Educación 3.0",
-   "r": "Europa",
    "s": "",
    "src": "normas-mundo",
    "c": "etica",
