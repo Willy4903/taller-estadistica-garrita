@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-17T18:56:32.327460+00:00",
+ "checked": "2026-12-17T19:44:21.593698+00:00",
  "changes": {
-  "checked": "2026-12-17T18:56:32.327460+00:00",
-  "baseline": "2026-12-17T18:19:45.237958+00:00",
+  "checked": "2026-12-17T19:44:21.593698+00:00",
+  "baseline": "2026-12-17T18:56:32.327460+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Advierten que la falta de regulación de la inteligencia artificial podría generar problemas en la Argentina",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXZCSUJ1cjFYdmFKTUJNaHphQ1RvdjJzaGpKaTNGbDdRRGhHeG5VWDN3T2JtY1kxeFIyZ3hsdThOeThnNzVUaFowUkFCMGIxUWdoTkE0cHhEa3BzVjhPQjY1VzZJOWZYOWNwbGh1MDg0OVYzNGFQRHBvLWJmcmE2ZUE3VlVOZHlUSWhORmxkeU1kZEVINGptVlpIR0J5cVBQVm5DNUdTdWZKU2JaWllKOTY2MHZDdDZ2bUk4Q0haXzBvUHVaRmRRNFBOaVpTMW_SAdQBQVVfeXFMUEdodC1xRE9wenAxZXpvY2xySllIQ2NtT0l2LW1TSm8zS3lpZElpSTFyemFoa0VUZGRMOTBZTkpVOXdTdnF1aDFBRkEyaFJoalFILTY4a0RKQUJUQU5sMTc4X2JDUmg4MExKeVZwbGxYZ3VnWU9qbFZDVXJFWE04NkFocFl6ZVJ5NHFjZUxTTVY5WV9yeUFqTmRtZU1aOXA4bi1FT3YyWEJfOV9kc3lGUzBsZjJrYWF1bFlDaGFfLTZnbjhOOHk4M0FZeUlydkZ1aG5taWY?oc=5",
-    "d": "2026-12-17T11:56:52+00:00",
-    "f": "Radio 10",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-17T18:56:32.327460+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-17T18:56:32.327460+00:00",
- "updated_lima": "17/12/2026 13:56",
+ "updated": "2026-12-17T19:44:21.593698+00:00",
+ "updated_lima": "17/12/2026 14:44",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "infobae",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   {
    "id": "privacidad-pe",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 76
   },
   {
    "id": "normas-mundo",
