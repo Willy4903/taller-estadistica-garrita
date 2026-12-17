@@ -1,32 +1,20 @@
 {
- "checked": "2026-12-16T23:00:08.902002+00:00",
+ "checked": "2026-12-17T00:07:08.089460+00:00",
  "changes": {
-  "checked": "2026-12-16T23:00:08.902002+00:00",
-  "baseline": "2026-12-16T22:19:09.280201+00:00",
+  "checked": "2026-12-17T00:07:08.089460+00:00",
+  "baseline": "2026-12-16T23:00:08.902002+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Trump dice al G20 que EE. UU. «rechaza» regulación de la IA",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMF9DV0NWNGxXY1JBa2ZXLWMwMGEwTHZIWHVYcDBzSVVyWXZPR3VreUJmaDR5U0tJZkVYWU5UWUp5MHpNZkhVbDUtUExYR1ZFWW1rcFRUZWdoMHA5WDc2M2xZX1hreWs1c1FOWWRpSmsyeE52RURhVDVYbHh1eThpM0pzdHFRMjlNQkVLUXFqYlh3R19aSTZKdDE2cjBZTXFqc2lj?oc=5",
-    "d": "2026-12-16T15:06:42+00:00",
-    "f": "Diario El Salvador",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
-    "d": "2026-12-16T22:29:51+00:00",
-    "f": "Agencia Andina",
+    "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
+    "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZUZRRFZHelNHUGZpRWJVNjI0bmtfZ3BMS09wZWJneng2NGFsMVVIWWZXcVZEcUF2UDctUTRBeC0wUUU2ck9rY3JyMWdzdl9ILTYyU3c4OUEwOEhybjJmMzVFTmVfMjUzYkxaVmU4bkp6akEtMDZUeXFvUFoyc0pvSXlyckhsWGtDbzFpeDFaaUhPM3l0dGlZc00xNU0zMDJHZXNaMnpSb2RmY0F5bTgxT3BDcFdHcWdwT1NKOTlQal9ZczBOY3pTeVM1RUxhbFNlR1NuRWdiYkF4RjFVVWE3cmZ3V0pBdUdSSnRwcHpIQ1UyM3FVWm5saC1aUVpWTTZ3b012bFJEaWFmTXNYQjhLYTExNGF6WVYzcmVncmhJVmFyeVdEM3BzWTBmemJKS0JwVllaVklLWWJzY3BTNTV1NFZiRi04S3JsVW5rVUduclc1REpka1ZRaFhGdW1jTE1kZ0J4UXZvQQ?oc=5",
+    "d": "2026-12-16T21:10:59+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
     "r": "Perú",
     "s": "",
-    "src": "andina",
+    "src": "gobpe",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
@@ -34,40 +22,28 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-16T23:00:08.902002+00:00",
-  "baseline": "2026-12-16T22:19:09.280201+00:00",
+  "checked": "2026-12-17T00:07:08.089460+00:00",
+  "baseline": "2026-12-16T23:00:08.902002+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Trump dice al G20 que EE. UU. «rechaza» regulación de la IA",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMF9DV0NWNGxXY1JBa2ZXLWMwMGEwTHZIWHVYcDBzSVVyWXZPR3VreUJmaDR5U0tJZkVYWU5UWUp5MHpNZkhVbDUtUExYR1ZFWW1rcFRUZWdoMHA5WDc2M2xZX1hreWs1c1FOWWRpSmsyeE52RURhVDVYbHh1eThpM0pzdHFRMjlNQkVLUXFqYlh3R19aSTZKdDE2cjBZTXFqc2lj?oc=5",
-    "d": "2026-12-16T15:06:42+00:00",
-    "f": "Diario El Salvador",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
-    "d": "2026-12-16T22:29:51+00:00",
-    "f": "Agencia Andina",
+    "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
+    "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZUZRRFZHelNHUGZpRWJVNjI0bmtfZ3BMS09wZWJneng2NGFsMVVIWWZXcVZEcUF2UDctUTRBeC0wUUU2ck9rY3JyMWdzdl9ILTYyU3c4OUEwOEhybjJmMzVFTmVfMjUzYkxaVmU4bkp6akEtMDZUeXFvUFoyc0pvSXlyckhsWGtDbzFpeDFaaUhPM3l0dGlZc00xNU0zMDJHZXNaMnpSb2RmY0F5bTgxT3BDcFdHcWdwT1NKOTlQal9ZczBOY3pTeVM1RUxhbFNlR1NuRWdiYkF4RjFVVWE3cmZ3V0pBdUdSSnRwcHpIQ1UyM3FVWm5saC1aUVpWTTZ3b012bFJEaWFmTXNYQjhLYTExNGF6WVYzcmVncmhJVmFyeVdEM3BzWTBmemJKS0JwVllaVklLWWJzY3BTNTV1NFZiRi04S3JsVW5rVUduclc1REpka1ZRaFhGdW1jTE1kZ0J4UXZvQQ?oc=5",
+    "d": "2026-12-16T21:10:59+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
     "r": "Perú",
     "s": "",
-    "src": "andina",
+    "src": "gobpe",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-16T23:00:08.902002+00:00",
- "updated_lima": "16/12/2026 18:00",
+ "updated": "2026-12-17T00:07:08.089460+00:00",
+ "updated_lima": "16/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -133,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "elperuano",
@@ -153,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 21
   },
   {
    "id": "infobae",
@@ -203,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -223,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 76
   },
   {
    "id": "normas-mundo",
@@ -260,6 +236,17 @@
    "topic": "seguridad"
   },
   {
+   "t": "JUEZAS Y JUECES DEL PAÍS RATIFICAN COMPROMISO DE USO DE IA PARA FORTALECER JUSTICIA SIN QUE SUSTITUYA SUS DECISIONES",
+   "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZUZRRFZHelNHUGZpRWJVNjI0bmtfZ3BMS09wZWJneng2NGFsMVVIWWZXcVZEcUF2UDctUTRBeC0wUUU2ck9rY3JyMWdzdl9ILTYyU3c4OUEwOEhybjJmMzVFTmVfMjUzYkxaVmU4bkp6akEtMDZUeXFvUFoyc0pvSXlyckhsWGtDbzFpeDFaaUhPM3l0dGlZc00xNU0zMDJHZXNaMnpSb2RmY0F5bTgxT3BDcFdHcWdwT1NKOTlQal9ZczBOY3pTeVM1RUxhbFNlR1NuRWdiYkF4RjFVVWE3cmZ3V0pBdUdSSnRwcHpIQ1UyM3FVWm5saC1aUVpWTTZ3b012bFJEaWFmTXNYQjhLYTExNGF6WVYzcmVncmhJVmFyeVdEM3BzWTBmemJKS0JwVllaVklLWWJzY3BTNTV1NFZiRi04S3JsVW5rVUduclc1REpka1ZRaFhGdW1jTE1kZ0J4UXZvQQ?oc=5",
+   "d": "2026-12-16T21:10:59+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
    "d": "2026-12-16T20:45:00+00:00",
@@ -267,17 +254,6 @@
    "r": "Perú",
    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
    "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Juezas y jueces del país ratifican compromiso de uso de IA para fortalecer justicia sin que sustituya sus decisiones",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYlNhY0s4dkhHXzlFZDhIcUw0MnFpMlpqVW9HU1QtSS1kM0VSQ3FNaHlydm00VFo0ZnBNUmk2cnNZV29UNm9TdW5GYXhxNTFTdDdZZXo4TThxcGJHWDJaOXdMcDYwMF9sRW5aS1o2UXZRak9xc1FXYUd6cldFQy1GVGx2SUlYUS1OTHdUTld1ZUJHQ2FCWkt3Z3FuaGtaUlNENmp1NnhYWmFkTllBdEtFSmlPV2h1N2RTMGZmMWNLM0k4RjByaGhEWXo4S1FCbFZLT0tqS1hNdU9uTENFWDRXa0NRX09LR0RtMGhLSzZmeVRhMGkteEg2RnVrcw?oc=5",
-   "d": "2026-12-16T20:41:22+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   },
