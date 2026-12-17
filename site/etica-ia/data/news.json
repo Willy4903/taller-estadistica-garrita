@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-17T19:44:21.593698+00:00",
+ "checked": "2026-12-17T20:07:10.788776+00:00",
  "changes": {
-  "checked": "2026-12-17T19:44:21.593698+00:00",
-  "baseline": "2026-12-17T18:56:32.327460+00:00",
+  "checked": "2026-12-17T20:07:10.788776+00:00",
+  "baseline": "2026-12-17T19:44:21.593698+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-17T19:44:21.593698+00:00",
- "updated_lima": "17/12/2026 14:44",
+ "updated": "2026-12-17T20:07:10.788776+00:00",
+ "updated_lima": "17/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cepal",
@@ -999,7 +999,7 @@
    "f": "Comisión Económica para América Latina y el Caribe",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "cepal",
    "c": "etica",
    "topic": "gobernanza"
   },
