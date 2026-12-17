@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-17T18:19:45.237958+00:00",
+ "checked": "2026-12-17T18:56:32.327460+00:00",
  "changes": {
-  "checked": "2026-12-17T18:19:45.237958+00:00",
-  "baseline": "2026-12-17T18:07:16.485647+00:00",
+  "checked": "2026-12-17T18:56:32.327460+00:00",
+  "baseline": "2026-12-17T18:19:45.237958+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-17T18:07:16.485647+00:00",
-  "baseline": "2026-12-17T17:56:18.815160+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-    "d": "2026-12-17T18:01:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
-    "src": "elcomercio",
+    "t": "Advierten que la falta de regulación de la inteligencia artificial podría generar problemas en la Argentina",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXZCSUJ1cjFYdmFKTUJNaHphQ1RvdjJzaGpKaTNGbDdRRGhHeG5VWDN3T2JtY1kxeFIyZ3hsdThOeThnNzVUaFowUkFCMGIxUWdoTkE0cHhEa3BzVjhPQjY1VzZJOWZYOWNwbGh1MDg0OVYzNGFQRHBvLWJmcmE2ZUE3VlVOZHlUSWhORmxkeU1kZEVINGptVlpIR0J5cVBQVm5DNUdTdWZKU2JaWllKOTY2MHZDdDZ2bUk4Q0haXzBvUHVaRmRRNFBOaVpTMW_SAdQBQVVfeXFMUEdodC1xRE9wenAxZXpvY2xySllIQ2NtT0l2LW1TSm8zS3lpZElpSTFyemFoa0VUZGRMOTBZTkpVOXdTdnF1aDFBRkEyaFJoalFILTY4a0RKQUJUQU5sMTc4X2JDUmg4MExKeVZwbGxYZ3VnWU9qbFZDVXJFWE04NkFocFl6ZVJ5NHFjZUxTTVY5WV9yeUFqTmRtZU1aOXA4bi1FT3YyWEJfOV9kc3lGUzBsZjJrYWF1bFlDaGFfLTZnbjhOOHk4M0FZeUlydkZ1aG5taWY?oc=5",
+    "d": "2026-12-17T11:56:52+00:00",
+    "f": "Radio 10",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-17T18:19:45.237958+00:00",
- "updated_lima": "17/12/2026 13:19",
+ "last_changes": {
+  "checked": "2026-12-17T18:56:32.327460+00:00",
+  "baseline": "2026-12-17T18:19:45.237958+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Advierten que la falta de regulación de la inteligencia artificial podría generar problemas en la Argentina",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXZCSUJ1cjFYdmFKTUJNaHphQ1RvdjJzaGpKaTNGbDdRRGhHeG5VWDN3T2JtY1kxeFIyZ3hsdThOeThnNzVUaFowUkFCMGIxUWdoTkE0cHhEa3BzVjhPQjY1VzZJOWZYOWNwbGh1MDg0OVYzNGFQRHBvLWJmcmE2ZUE3VlVOZHlUSWhORmxkeU1kZEVINGptVlpIR0J5cVBQVm5DNUdTdWZKU2JaWllKOTY2MHZDdDZ2bUk4Q0haXzBvUHVaRmRRNFBOaVpTMW_SAdQBQVVfeXFMUEdodC1xRE9wenAxZXpvY2xySllIQ2NtT0l2LW1TSm8zS3lpZElpSTFyemFoa0VUZGRMOTBZTkpVOXdTdnF1aDFBRkEyaFJoalFILTY4a0RKQUJUQU5sMTc4X2JDUmg4MExKeVZwbGxYZ3VnWU9qbFZDVXJFWE04NkFocFl6ZVJ5NHFjZUxTTVY5WV9yeUFqTmRtZU1aOXA4bi1FT3YyWEJfOV9kc3lGUzBsZjJrYWF1bFlDaGFfLTZnbjhOOHk4M0FZeUlydkZ1aG5taWY?oc=5",
+    "d": "2026-12-17T11:56:52+00:00",
+    "f": "Radio 10",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-17T18:56:32.327460+00:00",
+ "updated_lima": "17/12/2026 13:56",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "id": "cepal",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 62
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -196,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
@@ -232,6 +245,17 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Advierten que la falta de regulación de la inteligencia artificial podría generar problemas en la Argentina",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXZCSUJ1cjFYdmFKTUJNaHphQ1RvdjJzaGpKaTNGbDdRRGhHeG5VWDN3T2JtY1kxeFIyZ3hsdThOeThnNzVUaFowUkFCMGIxUWdoTkE0cHhEa3BzVjhPQjY1VzZJOWZYOWNwbGh1MDg0OVYzNGFQRHBvLWJmcmE2ZUE3VlVOZHlUSWhORmxkeU1kZEVINGptVlpIR0J5cVBQVm5DNUdTdWZKU2JaWllKOTY2MHZDdDZ2bUk4Q0haXzBvUHVaRmRRNFBOaVpTMW_SAdQBQVVfeXFMUEdodC1xRE9wenAxZXpvY2xySllIQ2NtT0l2LW1TSm8zS3lpZElpSTFyemFoa0VUZGRMOTBZTkpVOXdTdnF1aDFBRkEyaFJoalFILTY4a0RKQUJUQU5sMTc4X2JDUmg4MExKeVZwbGxYZ3VnWU9qbFZDVXJFWE04NkFocFl6ZVJ5NHFjZUxTTVY5WV9yeUFqTmRtZU1aOXA4bi1FT3YyWEJfOV9kc3lGUzBsZjJrYWF1bFlDaGFfLTZnbjhOOHk4M0FZeUlydkZ1aG5taWY?oc=5",
+   "d": "2026-12-17T11:56:52+00:00",
+   "f": "Radio 10",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
@@ -2588,10 +2612,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
+   "f": "El Boletín",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -2599,10 +2623,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "El Boletín",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
