@@ -1,0 +1,529 @@
+{
+ "temporada": 2027,
+ "generado": "2026-12-17T18:19:39Z",
+ "oficial": [
+  {
+   "title": "Jerarquía internacional para el mediocampo: Carlos Gruezo es nuevo refuerzo de Universitario",
+   "url": "https://universitario.pe/noticias/jerarquia-internacional-para-el-mediocampo-carlos-gruezo-es-nuevo-refuerzo-de-universitario",
+   "date": "2026-12-15",
+   "type": "alta",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FJND09177.jpg&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
+  {
+   "title": "Horacio Calcaterra continuará defendiendo la camiseta de Universitario por todo el 2027",
+   "url": "https://universitario.pe/noticias/horacio-calcaterra-continuara-defendiendo-la-camiseta-de-universitario-por-todo-el-2027",
+   "date": "2026-12-14",
+   "type": "renovacion",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FIMG_3644.png&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
+  {
+   "title": "Gracias, capitán: Aldo Corzo anunció su retiro del fútbol profesional",
+   "url": "https://universitario.pe/noticias/gracias-capitan-aldo-corzo-anuncio-su-retiro-del-futbol-profesional",
+   "date": "2026-12-05",
+   "type": "salida",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FJND02653.JPG.jpg&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  }
+ ],
+ "prensa": [
+  {
+   "title": "Fabián Bustos se proyecta en Universitario: para el 2027 busca un equipo \"más competitivo\"",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOVZvNUJTWERMN1NrUlI1YUVtU2tKalVKTVVUUkNLSkpoRjNKX3F2Wl9vNzVudkxXbTFDV2tlYndsTXM0b2tkclVHV2lJU0d0aG9jTmUwcDRUVWtwU09TV0d2M2lpYmt1bDAtekU2TWFhQ3dRbXVXQS01bVFOeXZLS09wVEUxOVZCV2dGeEVvUC1oZWctZjd5Z2k3cUJTcDFJR1NMc0F1dnhQOE45R2twRE0xWk1JUVl2OENmdXkzQkdycFZLMm5NcThZWTZsbHJkQVJZOHhSYVBqWDNvVHFTX25CSndjSHpHWkhxeWxQcXBIWjU3SUFjb3BialE5dUxLR2tLU093?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-17T18:13:18Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario tomó severa medida con el contrato de Gustavo Dulanto para el 2027: \"Profesionalismo\"",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNDdSYy1qSFNHTGQ1S3p6Qll3NVNIZXZhODdXTGc0ZWF4dzJnaUw3ZERjcWxOX3hmVEZxeXdpVTVUWWJRUldFMkx6TUtIZ2VOb1M5QlZlZG5XSzVJNlpfd3Q3NGtuaGQ2WjBLZ2p6R3JlbExmbjBHUlFmM1p6MmF6MWhPQ25qMDJ1QS1iS25Rck5xX2w0MnpHd1ZYOGRzWGVIOF80cFdsU2tqbDBPUDhXUFloMEFwOVhhSEM3V0REN1RpckRWdjczRzhPcWpiUzREZ210c015RlpqazVYMGk2TkljZ0xTZEJBTmQ4V9IB8gFBVV95cUxNOU1MQjcyOTNPQzB6VUl4SDdaV2kxNnNzVVowd1pYR0tPVjhzOVdGMGtpWTJGcUk2RVRUd29TTmxNSzNub0hqdHFQZEhpdEw5M0VBZGN1c0otS2NoSFR4cTF1REtRTmp3WUR2RGktQ09lSFJURjF4ckRNQmIwcjdhVG5NS0hIZGgtVExfR09tbDMzaDBIOUdLaC1WU1JKMUNRZnlXbDJnVWVQdm82UUFVMUZPTkdfMnU2Wjc4VVlKMnk4MXg2M0JrMXd5OTBYT0R0enZNSjdFbTdWMUoyN0xyc202VkcycmZPYmFJUmR1cE5Fdw?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T17:38:54Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Sport Huancayo vs Atlético Nacional en la Fase 2 de la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3E2X3lacHQtZk1PUGFRZmtWUTJUcTRiWTRIeHdheUlrc3gxM0VLVFpRNWlHTGFZVXhQQWhxYVRtREV2Wmhra0gxOUdhOGxjRm04VEpVczl5OERjc2NhM0FHVXk0bmQ2SERLOXNPNUpBUFg3QlZGWG5DbG50UUhGN1MzbmdBRXJrWmRuTA?oc=5",
+   "source": "Diario Ahora",
+   "source_url": "https://ahora.com.pe",
+   "date": "2026-12-17T17:30:26Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Sport Huancayo y Melgar ya conocen a sus rivales para la fase previa de la Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWV9sNGEtM3lVWW5BUGFiQzdCcVBxZ2wxNVVDUmRFcW1rb1Q2WU9Lbk9qQVZsbGFwQkZ1eTQ3MFJSdWdNdF9NUWVWLWZKOWZ5S3ltN0Q1NHBXMUR4VXdIZEd4NnBiUGdQU3BOcTYwcWkzbVlfYXFlb1dvcERHUkhxUHEyNmVDVHlCNy1zZ2Z3ZEplY1lmUHN1c3B1M3EtbGU0SWdiV0IwdW5KZFRMMHNoSENWZWpGcUhqemxEVHluaHVaWVg3Z0NjMVdOSXZQbmE5dzloMEtSakhJdEprcjNnVGlJb2dzM1habVRHZ25IVFHSAYQCQVVfeXFMTkFwMGxydmV3OWU1WGwwM3pwR3pmSHV2czNZMTJrSlN4VmVmR0NkNnBOMll3T3RfSVFCcnlDaGY0RVlrRS1GYmVOb21faXJZdnlFbE1ZbG1ZSWltV3ktbVRYWUZzejNSR2FjUHZpMnFUVDZfRlRNSGp2VFhTYUJGYy1Hb2lGRFJYcnpuQ2lWMTljeFNqTWd6RnlOcnJhYlo3WDZ4SjNPcDJYaW5XcjlMblJ1WGdST0hsR0lMa2pOd3pDRm1yTjhDSHQtTnJQay1JSDJKVEo1ZnBCTDVrdTR4WnFxTWFEanJwbzVidERVTXdWeldjX2tvbk5paDNXVkRLYnRxMDc?oc=5",
+   "source": "El Comercio Perú",
+   "source_url": "https://elcomercio.pe",
+   "date": "2026-12-17T17:14:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Universitario de Deportes: ¿Qué rival podría enfrentar el plantel en la 'Noche Crema 2027'?",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRlhzZVl6dkkxQWJWTXRsQkZjMzNHVjNHSVFoN2NlRnYwZUpEWXctNUYwWnk5OUpPdUpwTVZTWDJDck92cVpFbERjVUZ0bjVOSWZBeGowTXN2N19fTDJCRXhzaDhYS0MxcFRCZFExdWV0OUVhQ1E4WGMzSG83VUNlNFVNeDZTODdvMHFseFFFR2drMUloU1B0N1JyNGhnQU1wRHotcGhGem5kbjdWR0dpZk8ycC1oTElnZXd0WXM3OWo?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-17T17:00:25Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Duro panorama para Melgar y Huancayo: revisa aquí los cruces en las Fases 1 y 2 de la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ1hRQ2FZZHd4dEtRQTZ0ZGpwcXNSSURGbVc5a2xjcWVqalgtSGtTT1VsdHAxN0RxcXY3dG80WE9SMHBwQ2tNYjY0Q1VMVzRraG8zSE5lUm04ZzdaNzJjZEdHNnY0R2Q5dXlkcW9qdlgwN1NQWjd6Z3ZDRVVlbDROOGF0Zi15VXBkaHZ1SThpLWhEVWZQR0p2TmtIeGRmMmJmUFQ3aVFDd1Z4SVV3R2ZNc0FGWkVmQ2U3VFB5TFFOajBLOS1FcFF5VWhzRzktNnBtTmQ4ZmNmQ2NBQzVqS19VWnRVTVNiNm1iTk5MU3FXSVM5eFo5cUFTblVXM0lya2JfZzNZ?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-17T16:41:03Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Libertadores 2027: Melgar y Sport Huancayo ya saben cuáles son sus rivales en las fases preliminares",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMF84ang3M2ctc181amlhZTlBeW93aFNRbmlSNU1ZZER3cjlXejZUS01QMm9XX3d2VklVb3hlUGJZTDdmMklPcW9ZMTI4S1FmR3dwa0FvcnZkT1dBUXhNOGJOSU1NbXZQNTVKQkdER21QWk42Rmk3bEZZU3JTMHZ2SG05UUJsb0F0R3l2ci1fN3pXaEhQR2pfQTdYSl9zUUFIT1V2X3E3OThZd2xoOTFvMnFxQ09kQQ?oc=5",
+   "source": "ESPN México",
+   "source_url": "https://www.espn.com.mx",
+   "date": "2026-12-17T16:37:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Sport Huancayo ya conoce a su rival para Fase 2 de la Libertadores 2027: cuándo y dónde juega",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNME9FSTR5SUZjS09JRW0tMjgzcEhnU09mUEsxOTFtY1Z0VjZxcUh1aFR5dWF1QTRnOVppNXV1LUxacjU3N3A1VFNFVENvX0tDc1ZrSDZnUzFtUmZ6WWJIUGE1NkRDdkhsbV9wWE5MaHo3YWNPTUZiajRGRlljaGlBOVhUbTdpRWIzbHJTODRQZzFfMGJDNnpHSjRHOEpxS3dnTzhib2JuQUNIc21BTWYxd2pLNA?oc=5",
+   "source": "ESPN Argentina",
+   "source_url": "https://www.espn.com.ar",
+   "date": "2026-12-17T16:33:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Melgar conoció su rival para Fase 1 de la Libertadores 2027: cuándo y dónde juega",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0dhZG9KNVBMTGdwSmRkOUxRM3JXYWdLM3NxSmhCdjJONzhXdVZZc1JnbndGWGdiOG9pRC1FbmZwczVzdl8tcXJTc0VuSERWdWhxMGlxU2xpM3Q0aGtqTVFydmRVSzNrdXJiZDlnU2d2aFVuSk4xTjBRY0hMUzZWTmxGV3JmdURNeTdndU1ITmI4NW53Njl6a2JxQm5sbjgzaW1FcC1LeGI4blFYU0VDTw?oc=5",
+   "source": "ESPN Deportes",
+   "source_url": "https://espndeportes.espn.com",
+   "date": "2026-12-17T16:24:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Copa Libertadores y Sudamericana 2027: Melgar, Sport Huancayo, Cristal y Cienciano ya conocen sus rivales",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX18yWG1YWl9sZWM4VjNCdWQtQW1LUVlaYVVrbXFtQXVYbnlYUmVETzNvZGRUTjk5cEZMZi10ZGxNRFAtV0toYzlwVGdOSXEweHJwNW4yaVFrOFpRejF1MUFJc3RXZk1NXzBhR1Z2VTFqc1p3bkJ3VEdnUzF1eThVV1Y3Sk9WSXZZLUtDaHBQcUN0cHNweFNubjFJaUhXQ3d6dTN0X0lEQ1VIWlUzZjhqcFVNdjI3a3V0TEVWMllOLXN3djJrN2otQXlzdEN6a1dCMzBNR1hteDhmUmZrNnBj?oc=5",
+   "source": "Exitosa Noticias",
+   "source_url": "https://www.exitosanoticias.pe",
+   "date": "2026-12-17T16:16:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Antonio García Pye confirmó su continuidad en Universitario, pese a altercado con Franco Velazco, y deslizó fichaje ‘bomba’ para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNWhzR0VKcGJEMEVKZ0I2TVo2Vm5OX21kWkFGZXB4cDF2OUFsXzFJV3BGRk14Z3NQNWJydHJoXzBWQXRHTGlsdjZTdkVtZnp0aDlDZGh1dEUzYlZaMnB6WEpEUXVhWDJjNmlhZlc3aEE4czFMaDJKTG1sVW9nYnZCcDN1NWlGQV92ZUFyMG56eEMxYTFUUnlqTUZGamNjVE1jRWRoSm12cTg2VmRjdzRUZUxVWnVWVWhCZ0ZfTERpU2ZTOTJPU1FYVzBMV2pYcXoyRFpQNHVkU3lNd0l1M3lKZDRlVXFnaDQ2N3dLMDRmRUN1MDhwc2NQRERVSnExYlFSN29MMVJoMU1FaUt0eUFF0gGqAkFVX3lxTFBRMTR4N29DUnZiWlVsbnl1S1dveks0TFdwTW1NSktEdVd1bmI4UF9mcW5PSHdxUUxzNkMzcXgySVE2WURtV1BrZm43LTVUZEZHMFZZTG9wa3BPdkw3cGxZY1ZVdU1UZjVzaHpMSFNNTFBjWUZRUUphd0Q1eEc5aGN5TUMyWm1Sa0d6NjBRV243VjNsV3liMTR6aFg5ckY0dDBJQ3plbG1taGxOMl9Tc3Rxa0kxb2tTbGYyQzlOR3ltbzlqMW5iY090YkpReFI2RzVPR2FvQVNlbDFYQ0czZHRsTUktMTJIU1JoUTZmLUtEdnNwR3p3Uks3RUsyenNHV0kxM1Qyb0UwdEVJRGpvVDB1ZVhFMEt2REM2WWxTV3A3MWxpUERJNUFKUXc?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-17T16:04:00Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Melgar vs Real Potosí: cuándo juegan por la primera fase de la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFMtVE5objh6V1gxRk9YNXFqYWxSamlrNm55MUtTTDFxeHctTXVLZk03UURTVnpBREVnNU93a25xTmxvWjVnNlE5aGpMeGJpZ05zb0ktVnZ2UUdvYkl4eHExLTRGUEV5YkNscjVNYnlZZ0xlM2FHLVo3ZUU3RHJ4TGI0cnRROWczSjl0RzFKaHZiQzZhSEtqcGc1VVBfbFN2eXMxYWdfcTRoUU0zWjlXNnFzLUUwY0pURWw3eHFLZk0xMUF5aVc1TzlTWENQVEHSAdQBQVVfeXFMTTM3dVd6WmhBbXZ0Nlh2SldXbEx2b29Hc0pYZkwwUG5acENfOHg2eW1ZSWphckU2TkgwQmpHTE1neUVvZm5idnJScHIwSG9tVC1hd1R3QUtQbFJCNEVibTFMOVpJbUdOYUl0OGl3SmkzQ1dRNlM1dGtKTlBZaFZPREg1dVRvYUg0X09ES1Y0V1phUXRTZjZDNWFFSDNrS2ZMcVFZcjB1SGYxNFdzUlJ6U0ktSlBZblh2cjFDSEF6SEx1Q1BiZExMODN1YmMzTjhyaEw2Vmg?oc=5",
+   "source": "La República",
+   "source_url": "https://larepublica.pe",
+   "date": "2026-12-17T15:56:42Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Melgar se enfrentará a Real Potosí en la Fase 1 de la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkJkakN5akxmaENmVUNNZG1GNlNUTF84SFZVM1JLZThCMjFqT0xfZm5kaFR4dmpvdjRCRDR5SWZaNGZJVll5WUltV3plUTdLVUxHSTBFNGl5TmxTNWliV2t2ajNQTWp6S2V2aWNiYUtzZEktRFBreHh1U3g3R01HQ0FWNDhUNXhZb2J6bGRHbkQ2X1BTZVkxUmhjQmVfeW9xbGZpNUJuTHlRWVBjUUc3YngwOHVPU0gtZVNXSkZGdFc?oc=5",
+   "source": "América TV",
+   "source_url": "https://www.americatv.com.pe",
+   "date": "2026-12-17T15:49:49Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Rodrigo Ureña y lo que se sabe de su posible regreso a Universitario para el 2027, ¿qué dicen en Colombia?",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPckd4emlZZV80bDFJb215bnM4RThzNi16dFFKSFdkamVwSjkwR0JXSS02dGwzWXhjc3JlTHlxMllUQ1pOSVIxdjNkcDJxNFRkek8tbW1vZ0RocmdocWZmRzNMX1N6ZXNkaThTUl9Ia3BVMEt3QXk0NWFNNVhpVDdnXzJjZkVObEtSTUdqNy1fMnNVX3pQWlBQbmJPaElzV0otX2JvZVpEN1hVdU16bEJEMWR5VXNaRzllYV8zRDg4akRhZEZybzZfOGxxZEdrYzVxY2ktNEY1dXpLaHVMdWRCbEs4clZSUzFhbno4Q0IwZHhhS25zS3c?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-17T15:47:34Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Rivales de Melgar y Sport Huancayo en Copa Libertadores 2027: fechas confirmadas de los partidos en la fase previa",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc0I0dUFEQms5RzNIcFdkeDNNUmNBRnpUYm96dUtvVC1JODNiUV9sVjZROS1HMS03MUdydDFzczBrSzJFcVVOelZaa2ZRT3RaNWNSenVmVEo4Y3NxbU1jbG12TTZoREQ5blhmS3BoRjdhRU1tWTdFOS1KZ1p0QTBsZGdIV016d0ViUm42TE5LVUFVNTUzSjItRHhfR1VlSnNzT21ib1UyZ1JyUUFiOEVIajR5WWFoZmx4bGZ0cnpIYTlTaXhVSzR6T3pMWUJCTWFYTlF3QkE5dW1UZkh1elJBX2NBbXplTVJialHSAYQCQVVfeXFMT2k4U3ZVa0VuQ0tJZjdZTEl0SVVGOUluenVSTnZqb2x0cGZldEt3bkJ5OXdIN1JPT3d1SnVIbVUxeEMzckJPVnNiZmVEaUVjZnh0amxva1dTZ0NqcXB2RWtHSXpERXFiTUU4dWFvcTRpRy1NdWp3dkI3SjJHUlB1OGZXMFgwWExYYUUwWWxyOThrcmJnazN6VWExNHI2RmVabkdnejh3SGN0MHRIZzRoX3A2ZWxXREFGVzdMTmNYYjZrc281VFVLYUVRSDFiNmRPSHk4UXhlNmZUUUsyeU9rb1JhS09UN2xiUTUyQ1FIZFpBWGxSVnV6b2RXbkVMRHZDVkFkUEE?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-17T15:45:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Copa Libertadores 2027: rivales de los equipos peruanos",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QSzIxT1dHdkpHb28wRVNlOXg0Si1ZNmJsRHU0Z3ZGelA0UjBaWUstUTljZk5xMzVCQ0JpNzVTTllfQ3g4eWVjS1RfUW1MaTloTkZnUjM1d3dXVUNNek1OaEdBTG5VeFdEN09RVUlodXdGaVpkUThfNA?oc=5",
+   "source": "365Scores",
+   "source_url": "https://www.365scores.com",
+   "date": "2026-12-17T15:33:05Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Sport Boys y Binacional buscan sus licencias para jugar la Liga 1 2027 con 19 equipos",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXJRYzJaSkNkRW40WTFLMkVrUmhoaXhUTjFpZklzS3dBOE5IcmthVXBaTW4wODZ3Nzgyd2dkZmpZQXRNamhWOUdUU2QySVFiLUZQOHNIVGtOTVQzVm9BSkE3b2Q0VldwZi1PVS1MMG9QV1c0WDZGc0JNYkVGX0lJbw?oc=5",
+   "source": "Crónica Viva",
+   "source_url": "https://www.cronicaviva.com.pe",
+   "date": "2026-12-17T15:31:42Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "¡No se mueve de Ate! Diego Romero confirma su continuidad en Universitario para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjd6Q3pKZy1TLU5zSHJVQ1BCSEdtZTNaNVdjOWxrN296R0ZqQ0NFNlVaYVpiWnItR2h3ZEF6TGZxRW9JcU1VN2s3cUEycUVMVExjQllCc0ltTE8wZS1sOWRGUHp2M1VWaGFMcXdiSFh5YUZoRkxyVFJRc1lkVm1wWUtvSlh5cWprc21GYnB4RlNYVWlvd2l0VTVtWFdYRWdvTFFhQnVNTUU?oc=5",
+   "source": "Perú 21",
+   "source_url": "https://peru21.pe",
+   "date": "2026-12-17T15:21:08Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Noticias de Universitario hoy: la renovación de Jairo Concha, el futuro de Bryan Reyna y el arco con Diego ...",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOckUzcUdIM0kwcHAybHRyLUJEOVEwaGo3ZVduQTdmUU9XblQzMlRYNUlJSTRaVWVPZmdOdENIU1Y5TU81cnpZbVdweE5CcnRuQU4teVdYNjhoX1JzXzNwcWFHUDZGM18tS3dab0laY1Q4UXJNWktkUjRFNnVuX29nWnV1cnVRY2lqNWVFQzlpMTBYc2ZiN2JWdUlBNmRDVjAtb2pRc3ZxQzMzUF9USlczNzBsbzVqbE1vak9ycEh5WUowdDRCVk9EM0pmWHJURjIyWGd1S3Y4aG9IWk1xX3RkUnNB0gHnAUFVX3lxTE91YjRYUHhUOWNJNFFtajJMdnJJdFZ5bXRMNXFFcG10ZFRTRVNWYVV0Zzh4cFRGTVRrWk41RzhvbkJ4VzJVTlZSVENoUTJEZ3Zld0xCVDM5TFVVVFFCTUFHTlIzZTdSVHFaalNSVWhkZUVMLTVUQVZRM0tTTWlLYUk4RU9oVjFyNlhobHJXelBSM2hVSlFobjk3dTA1a1p3SkV6NFhhelZoLTJsVjFwT1oyeFJKM29JcjFmdXJXb28yd2NkTmNoUGxhZ0lmV1dIR05uLW1qcTYzRmtkVE9UanU4TGUtWmVHUQ?oc=5",
+   "source": "Bolavip Perú",
+   "source_url": "https://bolavip.com",
+   "date": "2026-12-17T15:01:59Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Liga 1 2027: 18 clubes figuran para la próxima temporada, con Binacional y Sport Boys en duda",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmdVM0djcXJubGNnRFFEOE1UT1I5enNOUEZfYjZ5OTluLWxWMExQYkk3VTJteENFQVlMcHptTG9ic09hLWZPbUJRSE5LYkZGOUh0TXl2YWVvZnozczJBbjFyWlQ1RGd4Si03NzZrSHhUTDBkV3pmOXhwZnloeXU0WHlET3RyQkZRS2hWRmVBYzY1RTJxRE1iMFNSbFdiVHU5X2RfOFdlbmlndGRaUkp1cVNIXzIzYURoU1N0YzQ1dw?oc=5",
+   "source": "Exitosa Noticias",
+   "source_url": "https://www.exitosanoticias.pe",
+   "date": "2026-12-17T14:56:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Noche Crema 2027: Universitario y los dos equipos que evalúa para su presentación en el Monumental",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMVlrNldxa2dpOFVZZkxFdEhiRFZtdm1mM250bVVIWG05ZGplbDFBOFZ3OFJaZFV5YlpKR25vNXJlZW5QODQ3T01GbkY3aF9wX2tDUURDODFXUDZWY2NlTjlzOFY0R3lDbmtmU1NUd3VfaGkteXA1U1dLYTBMbnk1RnV5WnpnamdzM3ZPV18xTVhVZ2luci0zUlI5aUJNR25UelN3STdwaFVtZjJzYWtFWm1WdTFqLUFPSEJtaUNaTTc4c3FjUTBmLVRienpsTHJGLUpicEV6UUJ3ZlBY0gHiAUFVX3lxTE5UZThsMDNfUkR4QXRfODlESF9IamRvNEYwLTFHNnQyaFczUmoxSGw4TGdXRGVnR29UQ0ZrRG1rS2JKSUNBNTVMc1I1OVlONzltTzlaM2o0NmNfRmtpcUp0VEMycXBFMWVtX1pxWF9XZkdSYzJLVl9iOVhPZVJ0ejViY0VmNkdtUDk5a2RCMEFBdWdfbmtWMVRDamkxMGZNVlNpUV91S2NRNmtxZ2NUUmZYeW9WdHVGR0hWdkcyd1plcDZMcmRpdjMwRFlaVWdVTFRWcEhyUUVVaGRGelBZbmxqWHc?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T14:28:57Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Liga 1 2027: ¿Cuántos y qué clubes jugarán la próxima temporada en la máxima división?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWDQ1dmRiSkFaXy1uUzJ2dDlqRFl1dk9od1VON1Yxb1ltUFRRMW9FR3d4aER1SG9HQ2Q2SHRsdVhDTm4yWm9mTXNtR1J5RmRsWGpRSHM2Um5JMDlGcWVxSDg4R3VFVFFGbWRURTA5b1Q5YXk0ei1GQ2pjZ2RzZ3RHeGhJRXBVanMyakVramJBbVRRR3cwNFEwMXFuRTRRWk5aUVI2WVFDN1pEdXVWU01CYkQxVERrMDRiVm5uLQ?oc=5",
+   "source": "Agencia Andina",
+   "source_url": "https://andina.pe",
+   "date": "2026-12-17T14:13:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Universitario evalúa dos rivales para la Noche Crema",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmlWMFljRWVtM1NrUVhPOXMxOWJmTkZXUG5uVk8tTDlJNkpKWFlnenVwZzRxN3lTNUMybkVScHFzbjlTOEctdUsyUFNkcjY3WC1mVXNhajRDQ2pSRjB5aERKYVVLaDMzWmxNNnhvN0FBQ29OSHJTUE1Kd1g1OC01STJxTkt5a0pFVVE?oc=5",
+   "source": "Diario Ahora",
+   "source_url": "https://ahora.com.pe",
+   "date": "2026-12-17T13:35:06Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Caín Fara seguiría en la Liga 1 2027 tras inminente salida de Universitario: lo acercaron a club histórico de Lima",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUU16V2U1OWxETks5OGdjX3h1bjl4UFlPQlNJRzBiR01nQW1nMWhJZGI3cW5IYVg4ZlExWXVKM3VGTTB5RTl5eWdZRTFZdXgwcXRWOUNTNGVBLXQ5Nl9ZNWhweGh6M3FsZmRnejg1cE50OHBqRFhlRXZrZnoxS2s4QVE5YVZKczFMY29XNUU5bmI2UDgwS1ppYXN1Z1k4eE0wSkRRYktONFk4SVNxV1BPZGJxOGhhcVBpUFN1ZTJXUkRfWFRNZ1FoUjYtY2RLV1dXRzVoQU1lRWJSOHVieENkc19ySWE2R2lPM2RxQ0RZZEszZE93cnfSAZACQVVfeXFMT1JNYXc5ckJneTc2cWZGTlE3LXhtVmFSMWQzMHVyMDZYWllnb3dzTGJGa25XSzF5SFpCZnZWQ09MSFVjU0xWWWZzQjBqZkxiMC1CeS12SW5qLUxJeC1taHdMVUY4NHdnYkY4QW5uM3ZObU91Sy00Zk1EMkV3eDA1RkVTT1pvbmZDOVpza2h2QjZsTjR0ZzQ2Yzc4VnV6OV9WWHZLUExCUVZlRzZXOE4yWHFYUF9DM3VtRGpHcXRpcF91R0hMOS1hdnJqQWEyMjRLVUlURTVTbUUtclhjR2JYczVyd19vNGdPSmtKc3ZyclV2Y0NPSXFMNlNvYlhWOG5GVzVMdUp6WXhRWjI4bXM5YXQ?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-17T13:17:00Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Caín Fara dejará Universitario y se perfila a firmar por club campeón de Liga 1: “Jugador libre”",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZXRwbmNpeWFJNzJkbk5sb1ZfazBHTWtLU1dHbnh6OUhvRUJsY3I5MkoxaFNMSEl5anpQS1JKcVlUVlRvUDBMZWYzTU90b04zMzhmOWpxREJIVmdMcUw0LUNxdGpUWHZFUHgzZXR2RFJxSGV5TWZqWkxac0lfMEtsNEMwUFFVc0MyNzF0Z1JoZXhGb1pzWEs4VWJVZ1ctSHNiVm1mZUQ3WFNyOVlwM2dYLW0xZE1FU2QzOW5vaE1WSlBlVkpoeEZGa09yYV9GLXVTSjk2UUMwS2JLZENXZGEtYldXVnp6V09uVjgtZ1U5NXJIZ9IB9wFBVV95cUxPcFVHdTRNN1VmZGpseGUyWEtBUGhBR3ZPU1N4a05TMWV3Q3JNOTVoTFR5MEp4TTdieXpSS3RYbTNuUVhjTDJBTUV6SGtWdVZGZ2JqMWl1LXpwWnNxdnBlNmotcU5MMTJJREtlbzNTbTRwcXRzODFJYk9xczA4ZkNpVHlLa0pGdXpnUnpDdUZxVE84WnpJVVJMNDlQbE15dnk4cVYtVkpiR2Z4N192MXBEeVZsVTlDY0JCV1lPNVhiYS1yeGRsdjVvUHZwQVNfQUQ3RXJzYVRhTkFmQWJJS3g3bkZxa3hIOWJLZ2c2UXJFVXc2eGMtMGdn?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T12:58:24Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario definió el futuro de Bryan Reyna tras finalizar su préstamo: \"Negociaciones\"",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV1VSeldPeHBSSUtKNHo4NEhBd1h2WVVOdlprWm04ZnduVTNncm5wR2RxM3ptUW5STFRSOE1fazU2NzV0R1VZeFI5bE02ODd6UG9iYnN2WThPQnlTVTZrUkdXTGo0M3BibmJZdVRfejR6NkxLN09EUFZxVlNGX3pIVUlJNU96SlZFUzhwNjFmSDhmSWV1QXl2SGNhMlZPR2ZvanUtTnZnTnZVY0NpM3N0QmR0NjhqNENWYlZmT3Qyd01qWEg0MzR4NWZaS3dFOFlVSUQyYWJfdXpoZ1dR0gHiAUFVX3lxTE94NXZxTWhPWGZiWU5CNUZiSVdqMWd2NHZHeUZkR09PNEtmVThKaXBhNGVDV19sVjBHWDNTYmg2anU2MTBJRGlFMll1QXgzZTdyblZnRjVfbjBWb25tOExYMGJ6azZVR0ZhTGlOMjhUdWJmWEZNTW8zTXFwZTNBb0hJOVY5M0xMUVdRWlFoNkVEQzZ3RjVjbHpBY21BdkFaNHlTVHRIb3NpNnBhTm50SkhJVUJ6VHAwQUk0ZTZxZUVGeXBHNU9LbmVPWjl0MUQ1dlBaRk1aUDZ2TUFpUWJJLW1BQkE?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T12:21:26Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Universitario retumba el mercado y firmó a campeón con Sporting Cristal para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWFl1Z0JYS1Vmdk9pQ2pGNkJjdlY1VlYyQkFvc0RvS3d0YmRlR1dXbjRncWt3d1g3R0VNLVJjbGJRcGYydklkejZJVU1vQWh1azlfOVk5WkcxN052aFJvazZUUXNHUGdpQVl0ajhwX0RMR1JPa05RSWF6azZCLVB2Z2I4N3VvSnVyeHlUeUtZM2plMEd4ME1aVlN4RmJ0clROX3prLTV2bmJyNVVUc0J4bFNaTTdQYVR4TnJfZVg2Q0FLdDlEYTdJOGRsT3dWbllIQ2ZSaUpuTUdtWEF3WkZUSGVIdmZaZEIwcEpwUW4xSkxXS0ViLUc1UNIB_gFBVV95cUxQNVlCSnlUZHplTElJZV93aHVOYjA0WEdFakpmdThsamNjOUZFS3YtTXM5akpfMlphQmtLUl8yemZubUJGdnBVT3JScXdac2RfMW1DM0VRM1ZGM2tlN1BhQnUxVjNlN3F2eFg5cS0wMFBmei1oTnJCVGVwMHlaTnk3ZkFZMjA5MEstNmYwM3ZzaDFjUDFNdjVncTlGbTlVRHZsdkU4amtjS19fbTlzMk5VMS0xbUl1SlpPQmNjYmRySUhFWlRpZjRxZVNNdGxyeVFrTVZmdG1FbWNld21iOE9EdTZ5SDkxX19KUXMyRWl0U1RhdG5tOFRJWFdLZGYtQQ?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T12:16:30Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Sorteo de Copa Libertadores y Sudamericana 2027: horarios, canales TV y bolilleros para conocer a los rivales de clubes peruanos en fases previas",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkZORGYzRzdwZE1rRmE0NThud0xvYXVuZ0dPNlQwZU92LTlzaTlFSDNHanNNVW15cDRWVzgyMkszUHBKaXdHTE40aENZbl9xaXl2d25ua05kbWpQTzIxZnljUnMtQ21NcFdiQWVYN1lLQVFWZjJHaDZwRW8xOWFzZGdCWEJseXRmbGRjckxyY3FpWm50WEJFTGNJb3BnN2FzN0NnLUFNRHJJWDEzLTdMQzA3VjdwOXh0c2pzbHVGUFREVVZZUU1CS3VrMVRVcW5DMDdZUzBieV9zckhDY1RsdlBILVNkbWlWbGtwSUVLQ1AzMWtVWUtIQjBrYjBpUU8tZjZLTnp0Uk1rU3IxcmpfRVRhblFqU1g2NVB4WTNrZGRWQUE?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-17T12:09:10Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Universitario define seis salidas para 2027: no compras de pase, cesiones y fin de préstamos",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzBYS3hycXZMTGF6d1BzWlA5SlE1NTlwMGZxejVkckw2TTBOY19hM2ktUVZxUUVhREVFWG4wcUNnR2FKcDkyY252TVlqSkpubVRDaGJyNm5MZHZNVDg1MjdBWi1VdktCTWRDZjlacndvUkExbTBta1BvWkY5T0JJMTRIMXVVZlAyQ0RYNV9DaEdydE9KZEY1Y0JlcGlCQTVJMHBoRGhfc3BDdzNRRXo1MHU2N3RHWW1Pb2tHN0pQRjM3Zw?oc=5",
+   "source": "Exitosa Noticias",
+   "source_url": "https://www.exitosanoticias.pe",
+   "date": "2026-12-17T11:56:00Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEZBV01UdDZiakdVYS05OFFSWkZ4N0ZaS3JfMGtteHpyeFVuNUk3ZWhwNVlrcGp6MG52OXhDOWVvcVN2Sl9ZdVQ5YmRUWjBJZlB2a0s3a0dJc1ZCUHFMSkY4c3NhM0pKYzEwY2JSaXlPV0lhNl9ScjJjWm8yRV9CTEE4VERPTFRNWjY0dG5MNDU1VzlBQ2hIeTM0b095N0pBeTRPYlRKVWg3bzZsRVF4RXN3SFc4T3NkRjlaR1JTNWxTZXJ1TWRXeE1XMEhrUXhKYUE1bzBicXRGTDh0NWF2ZlRJUnltNlUwOXVFSWRtVHVmbGhObFE4LV9CZzJsSm9CYWY2NnpxY2jSAZwCQVVfeXFMTUFFUnhfTG5HRVhOVHZyTFlmQkw4RjdMMDdod1VSRXprQ3cwWXhDanlSRmtES1EtUVhSTk9aWkVNTlIxWFFzYmZITDdNVUNRaUVqMndZV25VMFBRVVhmLThHUGNqUzVoaTE0N0EtdV9ERmw2WS1YZGpic3NDQlZuZGZTdU5WU2RRY253RXBYYk95T3N1V1ZaREFLdU5kTlZmVWhkWFFya0xTSVI5RzJVQkM1ZDVwRVVDUEJPZnd0TW9tS3ZyLUpIdU1ERXFablR6azRyanpiQnlFVHM3WUpPSEw5YXlxd0dsRlNTXzlILVNQNVdpMEdSNnNtOW1NcGpaUU4tOUxPMUhDNXFaenNyVUlpaFpBNHBMSHRsLW0?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-17T11:06:21Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Dónde ver sorteo de Copa Libertadores y Copa Sudamericana 2027 HOY en Perú: canal tv online del evento en Conmebol",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNmhIWUI1dVpta3R0U1k3elpBQTZGbzg5VmV1NVJ6VGs5R2VxV3dHYk84cEpfRjNyaGNJQWJSX3VjekNLWF9xaXhiWV9GZV83S1VlTXNSeHY2bVpkWkw5eE8xQU9lWjFoRjh5Q1ROdWsxeHFJTnhjXzB2V0VXXzhzT3U1X2RsZEVScl9kM2E0aWRfY21CR2t5Rk1xdW51Vk9VeGtKdlQwSTlNZHB0M0ozdV80WjJtYV85UHd5UHgtbzZQdG5TTzhjQkdCMHZxYXlmcUc5WXlmQWc2cGtLVmx6akxfdXNjSXPSAYICQVVfeXFMUC14Z3YtazFEbDAwN1dPUUZLQ0xlU2taZTRrYVZXNm9MRDJhQlp2d2JJcDBnZ0k2WkJ1aDhoTzVrOFNtOGJtd3FCVDdHYUNaakdpaHlPbnRSSGlqZFhpT0lrS1RvZW1XOFlaODBiRnBHTUVJb3BuejZXZnIyRW44MExjWFZNbmpHWDFwdi12ejJtRzFvRnEweUpqY2dUM1o3X0ZlSTlxRkwyRjVoRFpHWVpuTWcwX1oyYkd6aTBubnhFaVpTcWliZVpYQTFuZ3dxRFV3TktZNVNBQkhwQmo1bzhyem1Vbmh4QmtUeUdVNWpLbkVkRXBCenhrbzZMMFVjMWtn?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-17T11:00:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Alianza Lima vs. Sporting Cristal: ¿Cuándo y dónde se jugaría la Recopa de la Liga 1 2027?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWI4YzlUVEV0TGRFRmZMQTVpTm50UDJNWDBnWnZZd2w2V081bFg1SXRPY3NUNms3VktQWnhzVjFpVG4xa3dTU0FCSUpTN3J2dmpCaFMweXdzQWtxZVluaGRoQjhNTF91SjdqZDA2bEJ4dUtaS2RkVUJmY1ZFV2h2RkFhSldlbDU5dWI2ci1RMWs?oc=5",
+   "source": "ATV.pe",
+   "source_url": "https://www.atv.pe",
+   "date": "2026-12-15T16:27:19Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Liga 1 2027 podría tener inesperado formato por el Fenómeno de El Niño: esto es lo último que se sabe",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYkZCS2dvQW53U0RuQXRXT25YVVJjSENPR2VYZzNlck1yRlY2OVlBUnZfZnpYM2ptTkxxLUtMeTZ4TDV5YmJtbGZOckhhN2tVRUE3ZGI4cXljNUI5T2lqbjdYUFJzUlBmWXJTX0c1UkI0V0JjX2ppRU10c2FwTGxKaVlnYTgzR3lsQmNHOVBsbUtVZUNGbUNwdUsxcERUdllnU1EyS3pNcEhYbUgwQTlHeGVLUW5uS29oV1lMTTk2bkYyTTNyeUZvUlp2MFJmX0dEX01Td19FakLSAd4BQVVfeXFMT3pFVkJCZDJ1YUZLZTAwd012OF9NaUtYX2E3dy1KSW9iVm1rMElMcU0yczFIWVZISEZSRmhOckF1THpjOW53NDQtak9aQXc4R1dtbGoyUUFwQVdkNno1ZXEteFY1WWozTUkxZVhDNERiZTA3N0JvQTVVQjYxc2dsSW83UFk2c0ZMVFd3WU9kQ3F6Q3lGenJkaGRYV0wyc1QtSTZhXzZXQTdkTUN4Rk43S0FWT3Z3NDBaTlBCek5MektWZG9pYlB2ak5IVGRRUkRXMDgydWU0aUdhZkR3VFR3?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-14T03:17:03Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "¡Se sumó Mannucci! Los clubes que participarán en la Liga 1 durante la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWWFQNFNEN19zc2dXZHQwbDFnRlVUZ2h0dXhKNWYtVVlnV2NVY3JTMWFrc1psUGppWkxLWXpsazA3bjR1OTlGWG8zc29jU0tFWWM0RDVqMVlOYl9pQ1FsZTNMbTFqc1VDT0U5RDNQSzdPN0lpYUpPdXF5RHJYRWxQcjVmUmcyQkdyQ2Y4RExlRUw4ZXdYQ0gzQlEzUHd1eHdTZ1FSME9NZFBkdUxTNEFIZVJuN2JQUjEzMC1Qa2ZCQm5TOGplSk1aMHJiSjRPQ0xSdjU5QXpFTmlQeWsxaDllTHgyZnBVQ3kwMWNz0gH_AUFVX3lxTE03VUJLX2h2UDluMmMyRFAwYXVzb0JWZGxoX0hzRXpqZmd1a0xzSWtwaUF6RkpXRG96bENKMWNCQUNlNWFKOW93R0k0emZERmYzb0FuMTN0SE1iTkdYdmsxQ1FEbExjVTk5dVZOZVRpSC1LYVFQUWJqWVhwVVM3c1l6aGZTWWItcnVaQzVReXZtbzJWODVSY0IxVXR3eFJ2RUVJeVpXY0NHM1ZKdlNCWV95dkZRV1Y0UnJsR20wTmI2Mi1pOG4yalFXTTI0bEYyRkFrUnRYTVV4RnpKT2N4U2tVcWs0MVl1aEVrejFHcUx6WS1lczNyRTg3emwwX0lERQ?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-13T23:38:32Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Liga 1 2027: conoce a los 19 equipos participantes",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb1pGRTg4SjhVbGtGWjBYTUpkdHlOUHpQVVVzVEk0aTlIUk55NkwwcVEzSUpNN08xZVdGQm15eWhmRzFIMmdxMGV0cWNJOGlLZkVfQ2diNXIydDI1LVg2R1RYU3hSZ3FCekdyb0VYQl9QQmZfMUk0T0FJSHctQm1Kb0VrSllZV3c0b29ON2w3bG1GbzJVajA1QzVxS0Y4N3dSemIzRDVvbkhKTzhOWFpzZ2VQbjBBOFE5T01XcklXWG9HYkpQTlNhNDQ5eGt4ME1VbExvSUtKVEZlTTdlWjlmNldjQWd3d0ZRbVlxcmg4bjdsUEk?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-13T22:51:42Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Los inesperados cambios que podría sufrir la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWDIxSDgwZV80WGRTZElMblZNWUxMT2toNFVoemp3U05SSV8tM2NMRGRWVzNJQkh3VzRoajE2cFRsM2tIUXdoWDRKNUFPRHl6MHFTYUpSb1Rabm5RYVpqbXpJMUV6Q1U5cmtLOGdqVWQxMW9BdV8xdGR2SlJCank1aU92ME40VEVrLWFBR1VRN1Z4TTB3MENTYW9ZelJ3RWFXWnhCN1dsU0hTS19ZOE5yaXp4VXYyT3JGbnlLSkw4UENVT2pRSldWVkRJeEJWcFBFX2RfSElpUE96VEVvRWN4c0pmOFdBeGc?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-13T21:54:57Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "FPF contempla cambios en la Liga 1 2027 ante el fenómeno de El Niño: “Se podrían jugar torneos zonales, en dos grupos”",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVHJHY2xsXzVKT2pqN3ZpWVlJTXNaT1R2NHJXWnE0U3ozd3Z5Yi1KekNLOVpMOGlpcXFnM3lYeG5uZ3pjX2tnWVF0Wk5GWG5vV2VCOHJXdUJ4ZGJFSmtCa3NWOFlxTWNZTG1PTW1tRW8tSzRsdGVyS3ZLTjhCc3hPbXVKMVlYR3Y0Z1VkSEZaN3FiMmdTVDRvSGNMSVNQM2RRQzdMQW91c3hqQnQxMUhWeDZGNENUc0pORno0Y2cxdGNHWmZOZjNwd0hYd0lzODc5bmJZRzA4ODl5SkRWcm85SXJlZWxjQlo3NXM4NnItUlc3cmFpQVlj0gGSAkFVX3lxTFA4OXZFYmhJcHRkVU51cFR1MjlGMU93ZkdydG9sZy05ZEFFeFE0eTVrRTc2RFlWOGdsSGwtQU5uUTRXNXNSdFpYdWdMa1BCMk5sal83VkFsRUN3cnh2SVpzdzBoOFptdWVLd1BfeHZZWGFKNm4wMS1uUGR3SWwzQkFVVnFnVGdHM1IwTFZTVEI5b1FnQW5BMDVRMWlSelUxdE5kamhCeVp6R2VoUmF3cEphb0F6VzBQN2pqNTZBRF9EZFJnd2pWS0NHd0lzZkd4RkhuMGxWVjU5MkJ6eUdWQ2xfbk90VE5sZU9CVG0za0xERVNuMENIQl9IcTFCUXY5SUNzdFR4Q3FDOU9CWkZSWWxxRWc?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-13T20:10:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Fecha confirmada para el ADA Jaén vs Carlos Mannucci por un lugar en la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjZoV0otdUJZRnpNTUlkU1VpZXZ2UUpsWG5vSVRHNkNYbVRMbHNWU1ZwZ1d0a3U3N0paS3czN1ZwaGdZRWx1SU1hOXJuV19yRzJFLXVzSzdEemxUdlpHRXF5ZXlxLUhwMU9mb3BETWZDclRHV01WM2JiYk5CeFZ5Q3RlbTZJYThiRmxKdlF2Vi10WlpQVzhnSVhBbDBsOFk2SlhMWTIxM1JqWDJHblFHaTJzV3IwRE85ZC1HTDlqTWpfRUFFY1RfZkZuY2oyUTFUVVpOR0stamgzdDA?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-08T08:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Fichajes 2027 Liga 1: altas, bajas, rumores y renovaciones en los clubes peruanos",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnhqZWdzWDJSNmlXcXdfaUVWZTFyNkZHWnFEUVFfdE9rM2QxYmRINlhVTW9fbjJPdU5yOXRXWU91bjhkM1hDUXpvaVNjalVFc2lOeTFJTy1pVmlYRXlRT2ZpSDJMdWltUEZKdExfak5sNFlJMS05Skh4TFkydWI0VjVwNzZwcDZJaGNIWWNNd2dIQnMtLUtreERUQnozVGZueE83YVdUSEpKZXRMV1hxYlk3NWFLYWJYblhreVlRcGI4QkpyUE5YclBR0gHPAUFVX3lxTFB5NEo2d0lRcUt6Umg5aXFHVzJ6U3BWQURjVU1JNmpwbGhpeGFocXphLVUyWmtTM1hQeGEyZVViUkVSSHZBUHgxOVkxaC1qdnpNZm1ZSGEyRkVrZHRTcFlEMHBVUWRoUFpoWWVVZk5COUNLcHJMSjZzckttdk81ejFXMDl3VWMya3A1bmQydmxyRnRtX2kxTUxFbFFBbU5qckpwT2VqTzVSWFhndjg0YzduRlJXTGFGZzBiVzB3NmhJZnRTeXZrQkpNMzM2OEducw?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-07T08:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Con San Martín: los equipos confirmados que disputarán la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckxJTGxQZHBCQVEyOE4yVFR5OTJtcmpiX2dzbThKVEdueVhVdXVRa0xHQXFFbHRSU1BUejRycmhtVGxQM3U5eVpCaTFmOXZxMDd2em9mY2h5MUlfU0hGVnNObS1XNG1mLWxDclBJVWFtVENmSXRwRldLUG9GOVhRQzlxeENBODQ4Q3UwX2FudDhNblgwYThaM3ZVaXBwNkpsdDlkZldLc9IBrAFBVV95cUxNaGdtVERyUzRUeU1OeGdZMjFiZDVrUGlDb2FaQ1ZSZXQ5ZjZkNldyTTF4ZmxGc0s5T1ZEc2ZPVEs4NkZQYlQ3RWNtVnpRd29ZWGxnZ0ZWUTVzSzctTmk4cEVMWU1tcF94cW5XTTQtR3o2UkRyRzNuUkFCVmdsem8tU09UbjVEUWpYbGhtNkZGbl9jc2hxenZ0VkVZMWcybExiRlRiSElUakhkQnVp?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-07T08:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Nuevo presidente de la CONAR para el 2027: Agustín Lozano y los cambios para la próxima temporada de la Liga 1",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQW5WYVIweGpTSUxnUk9SYTRiUGR4WlRtOFJrVWUtc2ZfMkE3Nmh5ZnpLd21RTU9fMGZ4cWtweXNXS0cyS0xOcmhpbDlKc3NJYVdWQWJtRGh2T0U4X2F2M05ESXd6ZXU4bFJ2S2FVUnJOTG1CSDFoV1p3akVFdFU4QkY4TFpCODVnanVpal9kWWJ5a2dXdmZWQnFHMFhEYzNWNlJZbGlKMVRueWFBcGNwUTUyUWNVU0ZhN1QwS09HMmNyV3lCbU1oaUR1UkpKNmV5X2xBSnFVMnYxb20wajR4OG82SXlyb3JydXNWV0tqOFFvb0tHLVlqQTdXQzNYNEE2Q1ZnMV9fbEE1RkJ1T05Ia3haWjY5TTJJenlQQtIBsAJBVV95cUxQRHhKT1Q2XzVYN1NuV0cta3JGWTcxTUliR1RDTU5rY1NkNXdIUkZpYkR0M0FfNlBNYzBNOWFCcnRnQnhnMlpvMVVYcko4YkZLczRzVzFJWXA5MlMwRC1DekR1RjVGQlc5dVNRYWdTOXExc3QwUndCcjdyVS1ta3I2dVlDZXgzdWpCTExXWmEwUTEtRVRtWUpzSnVyQVBoelRqcjlJU0p4RW9OenFJRDgzTjNHUUVNSF9aM0VhWm0yWnREZEtTcWFOcUVlRjVMcjQyZ1BVSlRyc056bWFYc1NqbG04aEp4VTNVSHBVUmxrTjVNOWxFNUhxX2kwaElERTV2VTFJVVFnSHZlbkRWRExOcTFmbVJrbkIzam1iYXp0VkswZ1U3WjRyUEJKQ29wMFM3?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-07T08:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Liga 1 2027: equipos confirmados y los dos cupos que siguen abiertos",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HVlBNdFkyY2ZFY3N1R2hMT0hsYkJJVEhIN0sxMlRkakFoVTY2SkgyRWtkUl90R3AzNi1ob3FmTDJESUdNeHFfNUJqNGQzR292dTRpbDBMdw?oc=5",
+   "source": "Balón Latino",
+   "source_url": "https://balonlatino.net",
+   "date": "2026-12-07T08:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  }
+ ],
+ "estado": {
+  "universitario.pe": {
+   "ok": true,
+   "detalle": "33 notas leídas, 0 anuncios nuevos"
+  },
+  "Google Noticias · Universitario 2027": {
+   "ok": true,
+   "detalle": "79 titulares 2027"
+  },
+  "Google Noticias · Universitario fichajes": {
+   "ok": true,
+   "detalle": "25 titulares 2027"
+  },
+  "Google Noticias · Universitario renovó OR refuerzo OR salida": {
+   "ok": true,
+   "detalle": "61 titulares 2027"
+  },
+  "Google Noticias · \"Liga 1 2027\"": {
+   "ok": true,
+   "detalle": "5 titulares 2027"
+  },
+  "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
+   "ok": true,
+   "detalle": "4 titulares 2027"
+  },
+  "Google Noticias · Copa Libertadores 2027 Universitario": {
+   "ok": true,
+   "detalle": "27 titulares 2027"
+  },
+  "Google Noticias · Libertadores 2027 equipos peruanos": {
+   "ok": true,
+   "detalle": "14 titulares 2027"
+  }
+ },
+ "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
+}

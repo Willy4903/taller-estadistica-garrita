@@ -7,6 +7,10 @@
   if (LIVE_OK) D = Object.assign({}, D, { fixtures: live.fixtures, demo: false, live: live });
   var ADJ = (LIVE_OK && live.adjust) || {};
   var UNI = (LIVE_OK && live.uni) || null;
+  /* Fuera de temporada: jugada la vuelta de la final nacional (o ya en el año siguiente), la página mira a 2027. */
+  var OFF = LIVE_OK && ((UNI && UNI.last || []).some(function (m) { return m.finished && /final/i.test(m.stage || "") && /vuelta/i.test(m.stage || ""); }) ||
+    new Date().getFullYear() > D.season);
+  var NEXT_SEASON = D.season + 1, RUMBO = null, RUMBO_ERR = false;
   var TEAMS = D.teams;
   var BY = {};
   TEAMS.forEach(function (t) { BY[t.id] = t; });
@@ -402,7 +406,14 @@
     $("#nextMatch").innerHTML = nx
       ? '<div>' + badge(me) + '</div><div><small>Próximo partido · ' + LABEL[nx.t] + " fecha " + nx.f + "</small><b>" +
         (nx.h === FOCUS ? me.short + " vs " + BY[nx.a].short + " (local)" : BY[nx.h].short + " vs " + me.short + " (visita)") + "</b></div>"
+      : OFF ? "<div>" + badge(me) + "</div><div><small>Temporada " + NEXT_SEASON + "</small><b>Mercado de pases abierto</b><small>Fecha de inicio de la Liga 1 " + NEXT_SEASON + " aún sin confirmar</small></div>"
       : "<div><small>Temporada</small><b>Sin partidos pendientes</b></div>";
+    if (OFF) {
+      $("#kpis").innerHTML = kpisRumbo();
+      $$(".kpi-fin", $("#kpis")).forEach(function (b) { b.addEventListener("click", function () { show("camino"); window.scrollTo(0, 0); }); });
+      scheduleCamino();
+      return;
+    }
     var cr = S.C, cpos = S.pos.C[FOCUS], mine = cr.filter(function (r) { return r.id === FOCUS; })[0];
     var other = cpos === 1 ? cr[1] : cr[0];
     var G = guarantee(mine, cr);
@@ -635,11 +646,73 @@
     box.innerHTML = '<div class="cam-head"><h2>Camino al título nacional</h2><p class="sub">El Clausura ya terminó. Esto es lo que falta para definir al campeón de la Liga 1 2026, con resultados oficiales.</p></div>' +
       '<div class="cam-grid">' + c1 + c2 + c3 + "</div>" + hinchas + fin + camNote();
   }
+
+  /* ---------- rumbo a la próxima temporada (data/rumbo2027.json) ---------- */
+  var RB_TIPO = { alta: "Alta", renovacion: "Renovación", salida: "Salida", pretemporada: "Pretemporada", resumen: "Resumen",
+    general: "Novedad", liga1: "Liga 1", libertadores: "Libertadores" };
+  function rbDay(s) { return !s ? "" : s.length > 10 ? fmtWhen(s).replace(/\s+\d{1,2}:\d{2}$/, "") : fmtDay(s); }
+  function rbTags(it, oficial) {
+    return '<span class="rb-tag rb-' + esc(it.type || "general") + '">' + esc(RB_TIPO[it.type] || "Novedad") + "</span>" +
+      (oficial ? '<span class="rb-tag rb-of">Oficial</span>' : it.rumor && it.section === "mercado" ? '<span class="rb-tag rb-rumor">Rumor</span>' : "");
+  }
+  function rbList(items, max, oficial, vacio) {
+    if (!items.length) return '<p class="note">' + vacio + "</p>";
+    return '<ul class="cam-list rb-list">' + items.slice(0, max).map(function (it) {
+      return '<li><b><a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + "</a></b><span>" +
+        rbTags(it, oficial) + " " + esc(oficial ? "universitario.pe" : it.source || "") + " · " + esc(rbDay(it.date)) + "</span></li>";
+    }).join("") + "</ul>";
+  }
+  function rbPrensa(sec) {
+    var l = (RUMBO && RUMBO.prensa || []).filter(function (p) { return p.section === sec; });
+    /* En Libertadores primero lo que menciona a la U; dentro de cada grupo, lo más reciente. */
+    if (sec === "libertadores") l = l.filter(function (p) { return p.u; }).concat(l.filter(function (p) { return !p.u; }));
+    return l;
+  }
+  function rbCount(type) { return (RUMBO && RUMBO.oficial || []).filter(function (n) { return n.type === type; }).length; }
+  function kpisRumbo() {
+    function k(cls, label, v, d, btn) {
+      return "<" + (btn ? 'button type="button"' : "div") + ' class="kpi' + cls + '"><small>' + label + '</small><div class="v">' + v + '</div><div class="d">' + d + "</div></" + (btn ? "button" : "div") + ">";
+    }
+    if (!RUMBO) return k(" main", "Mercado " + NEXT_SEASON, "…", RUMBO_ERR ? "No se pudieron cargar las novedades" : "Cargando novedades") +
+      k(" kpi-fin", "Rumbo a " + NEXT_SEASON, "Ver<i> todo</i>", "Mercado, Liga 1 y Libertadores", true);
+    var of = RUMBO.oficial || [], last = of[0], semana = Date.now() - 7 * 864e5;
+    var prensa = rbPrensa("mercado").filter(function (p) { return Date.parse(p.date) >= semana; });
+    var rumores = prensa.filter(function (p) { return p.rumor; }).length;
+    return k(" main", "Mercado " + NEXT_SEASON, rbCount("alta") + "<i> " + (rbCount("alta") === 1 ? "alta" : "altas") + "</i>",
+        rbCount("renovacion") + (rbCount("renovacion") === 1 ? " renovación" : " renovaciones") + " · " + rbCount("salida") + (rbCount("salida") === 1 ? " salida" : " salidas") + " · anuncios oficiales") +
+      k("", "Último anuncio oficial", last ? rbDay(last.date).replace(/^\S+\s/, "").replace(/ (\S+)$/, "<i> $1</i>") : "—", last ? esc(shortTxt(last.title, 70)) : "Sin anuncios todavía") +
+      k("", "En la prensa", prensa.length + "<i> notas</i>", "Mercado de la U en los últimos 7 días · " + rumores + (rumores === 1 ? " rumor" : " rumores")) +
+      k(" kpi-fin", "Rumbo a " + NEXT_SEASON, "Ver<i> todo</i>", "Mercado, Liga 1 y Copa Libertadores " + NEXT_SEASON, true);
+  }
+  function renderRumbo(box) {
+    var head = '<div class="cam-head"><h2>Rumbo a ' + NEXT_SEASON + '</h2><p class="sub">Altas, renovaciones y salidas de la U, y lo que se sabe de la Liga 1 y la Copa Libertadores ' + NEXT_SEASON +
+      ". Se actualiza cada dos horas.</p></div>";
+    if (!RUMBO) { box.innerHTML = head + '<p class="note">' + (RUMBO_ERR ? "No se pudieron cargar las novedades. Vuelve a intentarlo en unos minutos." : "Cargando novedades…") + "</p>"; return; }
+    var of = RUMBO.oficial || [];
+    var c1 = '<article class="cam-card"><h3>Anuncios oficiales de la U</h3>' + rbList(of, 12, true, "El club todavía no anunció movimientos para " + NEXT_SEASON + ".") +
+      '<p class="note">Solo lo publicado por el club en universitario.pe.</p></article>';
+    var c2 = '<article class="cam-card"><h3>Mercado de la U en la prensa</h3>' + rbList(rbPrensa("mercado"), 12, false, "Sin notas recientes sobre el mercado de la U.") +
+      '<p class="note">"Rumor" marca titulares en condicional o que hablan de interés, no de contratos firmados.</p></article>';
+    var c3 = '<article class="cam-card"><h3>Copa Libertadores ' + NEXT_SEASON + "</h3>" + rbList(rbPrensa("libertadores"), 8, false, "Sin novedades recientes de la Copa Libertadores.") + "</article>";
+    var c4 = '<article class="cam-card"><h3>Liga 1 ' + NEXT_SEASON + "</h3>" + rbList(rbPrensa("liga1"), 8, false, "Sin novedades recientes del torneo.") + "</article>";
+    var caidas = Object.keys(RUMBO.estado || {}).filter(function (k) { return !RUMBO.estado[k].ok; });
+    box.innerHTML = head + '<div class="cam-grid rb-grid">' + c1 + c2 + c3 + c4 + "</div>" +
+      '<p class="note">' + esc(RUMBO.nota || "") + " Actualizado: " + esc(fmtStamp(RUMBO.generado)) + "." +
+      (caidas.length ? " Sin respuesta en esta actualización (se conservan sus notas anteriores): " + esc(caidas.join(", ")) + "." : "") + "</p>";
+  }
+  function loadRumbo() {
+    if (!window.fetch) { RUMBO_ERR = true; return; }
+    fetch("data/rumbo" + NEXT_SEASON + ".json?v=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); })
+      .then(function (j) { RUMBO = j; }, function () { RUMBO_ERR = true; })
+      .then(function () { renderHero(); renderCamino(); });
+  }
   var campTimer = null;
   function scheduleCamino() { clearTimeout(campTimer); campTimer = setTimeout(renderCamino, 120); }
   function simPct(v) { var p = v / SIMS * 100; return p === 0 ? "0%" : p < 1 ? "<1%" : p > 99 ? ">99%" : Math.round(p) + "%"; }
   function renderCamino() {
     var box = $("#camino"); if (!box) return;
+    if (OFF) { renderRumbo(box); return; }
     var N = nacional(); if (N) { renderCaminoNacional(box, N); return; }
     var R = simCamino(), me = BY[FOCUS], mine = S.C.filter(function (r) { return r.id === FOCUS; })[0];
     var kp = $("#kProb"); if (kp) kp.innerHTML = (R.champ === 0 ? "0" : R.champ / SIMS * 100 < 1 ? "<1" : Math.round(R.champ / SIMS * 100)) + "<i>%</i>";
@@ -966,7 +1039,7 @@
   /* Desde el día siguiente a la final del campeonato nacional la portada deja de mostrar la temporada en curso
      y pasa a mostrar el mercado de pases (data/mercado.json, que genera scripts/fetch_liga1_mercado.py). */
   var SEASON_END = Date.parse("2026-12-14T00:00:00-05:00");
-  var OFFSEASON = Date.now() >= SEASON_END;
+  var OFFSEASON = OFF || Date.now() >= SEASON_END;
   var MERC = null, mercClub = FOCUS, mercType = "all", mercOfficial = false;
   var MERC_EXTRA = {
     USM: { id: "USM", name: "Universidad San Martín", short: "San Martín", c1: "#3A3A3A", c2: "#FFFFFF" },
@@ -1855,7 +1928,7 @@
         show(g === "tabla" ? lastTabla : g); window.scrollTo(0, 0);
       });
     });
-    var more = (OFFSEASON ? [["calc", "Calculadora"]] : [["merc", "Mercado de pases"]]).concat([["camino", "Camino al título"], ["stats", "Análisis de equipos"], ["players", "Goleadores"], ["squad", "Plantel"], ["evo", "Evolución de puntos"], ["pro", "Pronósticos"], ["hist", "Historia del club"], ["tit", "Títulos y Libertadores"], ["glos", "Glosario"], ["src", "Fuentes"]]);
+    var more = (OFFSEASON ? [["calc", "Calculadora"]] : [["merc", "Mercado de pases"]]).concat([["camino", OFF ? "Rumbo a " + NEXT_SEASON : "Camino al título"], ["stats", "Análisis de equipos"], ["players", "Goleadores"], ["squad", "Plantel"], ["evo", "Evolución de puntos"], ["pro", "Pronósticos"], ["hist", "Historia del club"], ["tit", "Títulos y Libertadores"], ["glos", "Glosario"], ["src", "Fuentes"]]);
     $("#moreList").innerHTML = more.map(function (m) { return '<button type="button" data-v="' + m[0] + '"' + (m[0] === "squad" || m[0] === "players" ? " hidden" : "") + ">" + m[1] + "</button>"; }).join("") + '<button type="button" id="moreTheme">Cambiar tema claro u oscuro</button>';
     $$("#moreList button[data-v]").forEach(function (b) { b.addEventListener("click", function () { closeSheet(); show(b.dataset.v); window.scrollTo(0, 0); }); });
     $("#moreTheme").addEventListener("click", function () { $("#themeBtn").click(); });
@@ -1954,13 +2027,17 @@
       if (view === "evo") renderChart();
     });
 
+    if (OFF) {
+      var tc = $("#t-camino"); if (tc) tc.textContent = "Rumbo a " + NEXT_SEASON;
+      loadRumbo();
+    }
     initTooltips();
     loadPlayers();
     loadSquad();
     loadMercado();
     var h = location.hash.replace("#", "");
-    if (OFFSEASON && !h) show("merc");
     if (["merc", "camino", "acum", "A", "C", "cmp", "stats", "squad", "players", "calc", "game", "evo", "pro", "uni", "hist", "tit", "glos", "src"].indexOf(h) >= 0 && (h !== "uni" || UNI)) show(h);
+    else if (OFFSEASON) show("merc");
     updateNav(view);
     if (window.LIGA1_STATS_INIT) window.LIGA1_STATS_INIT(L1);
     if (window.LIGA1_GAME_INIT) window.LIGA1_GAME_INIT(L1);
