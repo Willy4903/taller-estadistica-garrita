@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-17T18:07:16.485647+00:00",
+ "checked": "2026-12-17T18:19:45.237958+00:00",
  "changes": {
-  "checked": "2026-12-17T18:07:16.485647+00:00",
-  "baseline": "2026-12-17T17:56:18.815160+00:00",
+  "checked": "2026-12-17T18:19:45.237958+00:00",
+  "baseline": "2026-12-17T18:07:16.485647+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-    "d": "2026-12-17T18:01:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-17T18:07:16.485647+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-17T18:07:16.485647+00:00",
- "updated_lima": "17/12/2026 13:07",
+ "updated": "2026-12-17T18:19:45.237958+00:00",
+ "updated_lima": "17/12/2026 13:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
