@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-17T14:07:20.725531+00:00",
+ "checked": "2026-12-17T14:19:31.003919+00:00",
  "changes": {
-  "checked": "2026-12-17T14:07:20.725531+00:00",
-  "baseline": "2026-12-17T12:51:12.156460+00:00",
+  "checked": "2026-12-17T14:19:31.003919+00:00",
+  "baseline": "2026-12-17T14:07:20.725531+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-17T10:19:23.028283+00:00",
-  "baseline": "2026-12-17T10:07:12.946312+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "El gobierno abierto ante las trampas del desarrollo: liderazgos, capacidades estatales e inteligencia artificial para una gobernanza efectiva",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmtkTHpvbHNJSkZKUXlkOHdudEpHdjJENmc0SHp2eUxFV2pvQlhCVDZnMXc3VFVUdjRhR3R2blVnenJ2TnVPQ2NnOWM5SFNUVGNpcHc2Z3NURTN3WkxDMEozdFVXZ1N2b2YxNFY3UGRwMk9DUWxMdVVuX29xVzRvNnh2YlZ4d1FPVkpUNVdTNXBITEU4MnZrN1Z1WVZKbXI1a3R4UWVMTHBtbDVjX2ZRdDl0RDhMdEowdTlzVGw1M3NXT3c?oc=5",
-    "d": "2026-12-11T08:50:00+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
+    "t": "Jóvenes armaron su candidato ideal con IA: una mujer de 52 años que priorice el empleo, la educación y a la clase media",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUF9rcWZFNnFuMGZaQV9xVHpBT1FKRDBzcTE0UnFIR3lGakhFcW04LVN2MDNCMm41alNHalNUWkdRWENhaWtEXzZMeUFrQTZEX2RUSGFvWXBDdzRGVnEtN2t6Ymh0b1hoRVRNWFQyQ1lCWUtSVHBBdmtPYi1aYTZGNFYzS2lGcVhqZjRFWGRBdzU0S01wUnoyZmNkOVd2TDNQWktBQzRqSEUyTndFalV5b0xKTXNaWURpM011N1BrNU9BX0FaNVVpVzQ5TmZBd2s4dVJQczYtZVAtVzJKM1VVb0tRQnpwTlZjVndDS0VDd3lyQmJj0gGPAkFVX3lxTE9fVjZMc0dfMzM2U2RQLVk0MU5jQUVNUzRaUm0tcWsyYlNnWF9xYXUtdkszQ1BzYW5LOXEtSjhjdFBzVUNxX2k2QzdUV3h1UzljLTFOalFxUnU1Q1ppc0JfRzJWei1BZTlzMW5Tcl9LSmU2T3llVzlVMXBzUW5UR1YwRVlIMUlCcmNwZ3dzZzVidnZXTmtFTkU2d0k5dkE2LXRSeE1ickgxbXRMSGN1MXFieW1TSzdXazA3WG4xMjEyNENwN010SEt0aGw5T0ViZldmTUdZTGpZRWFxa1AzSnBpTkR2X1o0d0dFUFlTeVZhYkxCbC1oWi1wbnUzdlBKNmlhcWh5U1huWWNicHVHaXM?oc=5",
+    "d": "2026-12-17T12:18:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-17T14:07:20.725531+00:00",
- "updated_lima": "17/12/2026 09:07",
+ "last_changes": {
+  "checked": "2026-12-17T14:19:31.003919+00:00",
+  "baseline": "2026-12-17T14:07:20.725531+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Jóvenes armaron su candidato ideal con IA: una mujer de 52 años que priorice el empleo, la educación y a la clase media",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUF9rcWZFNnFuMGZaQV9xVHpBT1FKRDBzcTE0UnFIR3lGakhFcW04LVN2MDNCMm41alNHalNUWkdRWENhaWtEXzZMeUFrQTZEX2RUSGFvWXBDdzRGVnEtN2t6Ymh0b1hoRVRNWFQyQ1lCWUtSVHBBdmtPYi1aYTZGNFYzS2lGcVhqZjRFWGRBdzU0S01wUnoyZmNkOVd2TDNQWktBQzRqSEUyTndFalV5b0xKTXNaWURpM011N1BrNU9BX0FaNVVpVzQ5TmZBd2s4dVJQczYtZVAtVzJKM1VVb0tRQnpwTlZjVndDS0VDd3lyQmJj0gGPAkFVX3lxTE9fVjZMc0dfMzM2U2RQLVk0MU5jQUVNUzRaUm0tcWsyYlNnWF9xYXUtdkszQ1BzYW5LOXEtSjhjdFBzVUNxX2k2QzdUV3h1UzljLTFOalFxUnU1Q1ppc0JfRzJWei1BZTlzMW5Tcl9LSmU2T3llVzlVMXBzUW5UR1YwRVlIMUlCcmNwZ3dzZzVidnZXTmtFTkU2d0k5dkE2LXRSeE1ickgxbXRMSGN1MXFieW1TSzdXazA3WG4xMjEyNENwN010SEt0aGw5T0ViZldmTUdZTGpZRWFxa1AzSnBpTkR2X1o0d0dFUFlTeVZhYkxCbC1oWi1wbnUzdlBKNmlhcWh5U1huWWNicHVHaXM?oc=5",
+    "d": "2026-12-17T12:18:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-17T14:19:31.003919+00:00",
+ "updated_lima": "17/12/2026 09:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "cepal",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -196,10 +209,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
+  {
+   "t": "Jóvenes armaron su candidato ideal con IA: una mujer de 52 años que priorice el empleo, la educación y a la clase media",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUF9rcWZFNnFuMGZaQV9xVHpBT1FKRDBzcTE0UnFIR3lGakhFcW04LVN2MDNCMm41alNHalNUWkdRWENhaWtEXzZMeUFrQTZEX2RUSGFvWXBDdzRGVnEtN2t6Ymh0b1hoRVRNWFQyQ1lCWUtSVHBBdmtPYi1aYTZGNFYzS2lGcVhqZjRFWGRBdzU0S01wUnoyZmNkOVd2TDNQWktBQzRqSEUyTndFalV5b0xKTXNaWURpM011N1BrNU9BX0FaNVVpVzQ5TmZBd2s4dVJQczYtZVAtVzJKM1VVb0tRQnpwTlZjVndDS0VDd3lyQmJj0gGPAkFVX3lxTE9fVjZMc0dfMzM2U2RQLVk0MU5jQUVNUzRaUm0tcWsyYlNnWF9xYXUtdkszQ1BzYW5LOXEtSjhjdFBzVUNxX2k2QzdUV3h1UzljLTFOalFxUnU1Q1ppc0JfRzJWei1BZTlzMW5Tcl9LSmU2T3llVzlVMXBzUW5UR1YwRVlIMUlCcmNwZ3dzZzVidnZXTmtFTkU2d0k5dkE2LXRSeE1ickgxbXRMSGN1MXFieW1TSzdXazA3WG4xMjEyNENwN010SEt0aGw5T0ViZldmTUdZTGpZRWFxa1AzSnBpTkR2X1o0d0dFUFlTeVZhYkxCbC1oWi1wbnUzdlBKNmlhcWh5U1huWWNicHVHaXM?oc=5",
+   "d": "2026-12-17T12:18:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
