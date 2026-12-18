@@ -1,36 +1,97 @@
 {
- "checked": "2026-12-18T15:01:50.687466+00:00",
+ "checked": "2026-12-18T16:07:12.150367+00:00",
  "changes": {
-  "checked": "2026-12-18T15:01:50.687466+00:00",
-  "baseline": "2026-12-18T14:20:23.787700+00:00",
+  "checked": "2026-12-18T16:07:12.150367+00:00",
+  "baseline": "2026-12-18T15:01:50.687466+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 3,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T14:20:23.787700+00:00",
-  "baseline": "2026-12-18T14:07:13.279314+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-    "d": "2026-12-16T02:47:17+00:00",
-    "f": "24-horas",
-    "r": "Latam",
+    "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
+    "u": "https://gestion.pe/empresasg/robothink-peru-franquicia-de-robotica-educativa-y-programacion-para-ninos-anuncia-su-expansion-en-lima-noticia/",
+    "d": "2026-12-18T15:15:39+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "RoboThink Perú amplía su presencia en Lima con nuevos espacios de formación en robótica, programación e inteligencia artificial para niños.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechazó en el G20 una regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1lvRDVoeXlqakZqdkxOdnhUaW5DZEk0dWVuQUpQblVVOEdvaW8zcnhCTThwMU91b2ZJamE5OGVXSnp0S0wzLUVYSVk3Z0Mtcy0wY2VRUHJNUk02TkJBLWhUQ295OHZPZzg5d29wS0lIRjAyXzI0eDQ5QmdabGp4ZkFQcDZWbjEzTEFyOE1GbWFTVHY0djVfWTA4QmZyblByOWxUdzlUbVI5S1BWU3pQRVhQR3VyNTdDalIxZnVreENLZlBhT09zSFlyTE0?oc=5",
+    "d": "2026-12-16T12:37:51+00:00",
+    "f": "El Argentino Diario",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
+   },
+   {
+    "t": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2RGeGtUU2h5VThIR082emRhVFNKVGtBaWpPNU1RLUo2Ry1WMWRBallkdFpnclZFNy1PNlh4TkhYRm5TUU0yRXJvSUNJeEozLWdubGtYNmtERDNEclNYVlp3S0hMTkJBS2Q4REVoaG1hWS0zVEs4V2xFWkRiYzdaMVFUQ1ZFN2JYN3ZwODkza1AtX29PNDdLakE2MHBmZWFrNUstT05yS3U5ZzZMeEFKalNRZkNCbWVfVWdLa0VOb0c2bWZ50gHKAUFVX3lxTE9RX1Y2aTZBbWZVQXFqMzl0ZlV5ajRmckVCd243VnVTdUliVW9Qdk9MelZPWUdXRGxxRklwenU5WE9aaUd6OWtaTTJheERjd1RRUkZQcmtscWlzbFVOdTB6b1dlRFl0S2YwVGgxYWNIMWltaXBnYWVHWmtFeFktTHNtM1VuYThXRVIwQVZpQWhGa19FTWZTbTZRbE9WbVc0anZXVl92d1VaX0FyVDR2MUhBcnRKdGZjQzdrdTdHRFNYZE9leFpHdWdJWWc?oc=5",
+    "d": "2026-12-12T15:47:22+00:00",
+    "f": "La Vanguardia",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T15:01:50.687466+00:00",
- "updated_lima": "18/12/2026 10:01",
+ "last_changes": {
+  "checked": "2026-12-18T16:07:12.150367+00:00",
+  "baseline": "2026-12-18T15:01:50.687466+00:00",
+  "comparable": true,
+  "added_count": 3,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
+    "u": "https://gestion.pe/empresasg/robothink-peru-franquicia-de-robotica-educativa-y-programacion-para-ninos-anuncia-su-expansion-en-lima-noticia/",
+    "d": "2026-12-18T15:15:39+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "RoboThink Perú amplía su presencia en Lima con nuevos espacios de formación en robótica, programación e inteligencia artificial para niños.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechazó en el G20 una regulación global de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1lvRDVoeXlqakZqdkxOdnhUaW5DZEk0dWVuQUpQblVVOEdvaW8zcnhCTThwMU91b2ZJamE5OGVXSnp0S0wzLUVYSVk3Z0Mtcy0wY2VRUHJNUk02TkJBLWhUQ295OHZPZzg5d29wS0lIRjAyXzI0eDQ5QmdabGp4ZkFQcDZWbjEzTEFyOE1GbWFTVHY0djVfWTA4QmZyblByOWxUdzlUbVI5S1BWU3pQRVhQR3VyNTdDalIxZnVreENLZlBhT09zSFlyTE0?oc=5",
+    "d": "2026-12-16T12:37:51+00:00",
+    "f": "El Argentino Diario",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2RGeGtUU2h5VThIR082emRhVFNKVGtBaWpPNU1RLUo2Ry1WMWRBallkdFpnclZFNy1PNlh4TkhYRm5TUU0yRXJvSUNJeEozLWdubGtYNmtERDNEclNYVlp3S0hMTkJBS2Q4REVoaG1hWS0zVEs4V2xFWkRiYzdaMVFUQ1ZFN2JYN3ZwODkza1AtX29PNDdLakE2MHBmZWFrNUstT05yS3U5ZzZMeEFKalNRZkNCbWVfVWdLa0VOb0c2bWZ50gHKAUFVX3lxTE9RX1Y2aTZBbWZVQXFqMzl0ZlV5ajRmckVCd243VnVTdUliVW9Qdk9MelZPWUdXRGxxRklwenU5WE9aaUd6OWtaTTJheERjd1RRUkZQcmtscWlzbFVOdTB6b1dlRFl0S2YwVGgxYWNIMWltaXBnYWVHWmtFeFktTHNtM1VuYThXRVIwQVZpQWhGa19FTWZTbTZRbE9WbVc0anZXVl92d1VaX0FyVDR2MUhBcnRKdGZjQzdrdTdHRFNYZE9leFpHdWdJWWc?oc=5",
+    "d": "2026-12-12T15:47:22+00:00",
+    "f": "La Vanguardia",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-18T16:07:12.150367+00:00",
+ "updated_lima": "18/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +117,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "gestion-tec",
@@ -145,8 +206,9 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 62
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "regulacion-pe",
@@ -155,9 +217,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -167,7 +228,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 46
   },
   {
    "id": "privacidad-pe",
@@ -177,7 +238,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -187,7 +248,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 73
   },
   {
    "id": "normas-mundo",
@@ -196,12 +257,22 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
+   "u": "https://gestion.pe/empresasg/robothink-peru-franquicia-de-robotica-educativa-y-programacion-para-ninos-anuncia-su-expansion-en-lima-noticia/",
+   "d": "2026-12-18T15:15:39+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "RoboThink Perú amplía su presencia en Lima con nuevos espacios de formación en robótica, programación e inteligencia artificial para niños.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
@@ -430,6 +501,17 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump rechazó en el G20 una regulación global de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1lvRDVoeXlqakZqdkxOdnhUaW5DZEk0dWVuQUpQblVVOEdvaW8zcnhCTThwMU91b2ZJamE5OGVXSnp0S0wzLUVYSVk3Z0Mtcy0wY2VRUHJNUk02TkJBLWhUQ295OHZPZzg5d29wS0lIRjAyXzI0eDQ5QmdabGp4ZkFQcDZWbjEzTEFyOE1GbWFTVHY0djVfWTA4QmZyblByOWxUdzlUbVI5S1BWU3pQRVhQR3VyNTdDalIxZnVreENLZlBhT09zSFlyTE0?oc=5",
+   "d": "2026-12-16T12:37:51+00:00",
+   "f": "El Argentino Diario",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -991,6 +1073,17 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2RGeGtUU2h5VThIR082emRhVFNKVGtBaWpPNU1RLUo2Ry1WMWRBallkdFpnclZFNy1PNlh4TkhYRm5TUU0yRXJvSUNJeEozLWdubGtYNmtERDNEclNYVlp3S0hMTkJBS2Q4REVoaG1hWS0zVEs4V2xFWkRiYzdaMVFUQ1ZFN2JYN3ZwODkza1AtX29PNDdLakE2MHBmZWFrNUstT05yS3U5ZzZMeEFKalNRZkNCbWVfVWdLa0VOb0c2bWZ50gHKAUFVX3lxTE9RX1Y2aTZBbWZVQXFqMzl0ZlV5ajRmckVCd243VnVTdUliVW9Qdk9MelZPWUdXRGxxRklwenU5WE9aaUd6OWtaTTJheERjd1RRUkZQcmtscWlzbFVOdTB6b1dlRFl0S2YwVGgxYWNIMWltaXBnYWVHWmtFeFktTHNtM1VuYThXRVIwQVZpQWhGa19FTWZTbTZRbE9WbVc0anZXVl92d1VaX0FyVDR2MUhBcnRKdGZjQzdrdTdHRFNYZE9leFpHdWdJWWc?oc=5",
+   "d": "2026-12-12T15:47:22+00:00",
+   "f": "La Vanguardia",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2667,10 +2760,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
+   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "El Boletín",
+   "f": "Libertad Digital",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -2678,10 +2771,10 @@
    "topic": "normativa"
   },
   {
-   "t": "Trump defiende la inteligencia artificial: \"Nos oponemos a todo tipo de regulación globalista\"",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaFBfQmRkMzZPRDVwd2JHNkE4bmdsMExiWmREZXFTN2pGQTNrWkIyemt4Z0otUl9nNW0yMjR6dDR6dVp2SVhtVnktRjZYcndyMG9tdzJGQnhrTElBc0ppSUJDRV9DLXZfQzVOQ29QYWNRNU95WnpTV3dReldjU0hXWUI2LTZ3Y3hsd1loaHd1dEN0S2ZtdXpHalBGcDFrVFplYWh2Tk9XcVBMOFZXUnBmQTZlM0VWd1lPMGhyZGxBU0M4eVJEd2Y5d0Y4R1VvcWNPRFZGNUNlOXF2NTNDckpYa3FyLS1uMnFsYnZITXNWUzFTVWtpcHVvakFxbUpjc1Rs0gGLAkFVX3lxTFB0MUVUVng2Sk9QLXY1eVdFNVdRVE0xSkxSSDBacDdFSklSQkxSS3Mwek42RTRCVEtOSURESDFjcUdVU21CVERXOFNaUTRWWmxQVjAwLTlIckRpa3hpZ3BBXzVRc3E4WWV0RDlnWU9tZURFSDBCNEh4SktLdW80S2VfaDV5UGp6ZURuWW0xd2NQNTJnVjA2NUpycmRXN1JPb0dZbndxbm5yRWg5Ukh2YWtqT0VBSFVsUUVwN00tYUlSS0pyUXQydlhVWnlPempEY2R0T0lRdE9LcS1SZW5ic2JTa282N2dJVnRBYnQyeTRvakhFRmpWbDViYTI3Y096N1lHbWJHWl9sMXRBUQ?oc=5",
+   "t": "Trump rechaza una regulación global que limite la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnViU1BGV05LMXdsTlJqQmxwbWtXS2x3VVd2NjhYVnEzYWctektiRnlKTjBHQ0h1VVNCUXhXYXlwNlVUQmVlOXgzT3NOenRaVGVaMkE4bkFSUkk0MFdWbXV4c2ZHSHR1ODJpSkhwX2dEUHBpNkNTcHlGNjZXa1lLSGRKbFlpWEtyMnZYSEJMTmxSZXBjc0tGdU41ZERRQ1RERFHSAacBQVVfeXFMTXFyTjBvenF5MEtsVzJYbzBUZThmUnBTWG1Kbi1iMXFJVVc2QnFxM3JDaG9CM0NiTGRrSU54eVBmRTZtSDNhMUNfaHJZM2ZhdDhCdkdNeGhOc3ZaVi1oUGNSX3hHeEpBS2xpWUY1dGxWN2dITjhNQXhlMXRqMW5BT2tINEVHeEdqUEF5QkZHZGtaNWRyNmN3aGtOVHRxV3ROQ29GTWFFVEk?oc=5",
    "d": "2026-11-19T08:00:00+00:00",
-   "f": "Libertad Digital",
+   "f": "El Boletín",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
