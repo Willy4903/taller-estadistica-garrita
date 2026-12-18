@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-18T00:20:42.353662+00:00",
+ "checked": "2026-12-18T01:32:08.315077+00:00",
  "changes": {
-  "checked": "2026-12-18T00:20:42.353662+00:00",
-  "baseline": "2026-12-18T00:07:14.891687+00:00",
+  "checked": "2026-12-18T01:32:08.315077+00:00",
+  "baseline": "2026-12-18T00:20:42.353662+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T00:20:42.353662+00:00",
- "updated_lima": "17/12/2026 19:20",
+ "updated": "2026-12-18T01:32:08.315077+00:00",
+ "updated_lima": "17/12/2026 20:32",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "elcomercio",
@@ -95,8 +95,9 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elperuano",
@@ -106,7 +107,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -156,7 +157,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -176,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -2423,6 +2424,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "RPP Noticias",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14eFdoTi1ZNVAxU1dsSmpkTU1mdVFrTUlzUUJDUmttYXY3ZGhxaEdlQU9KemR3eVRMdUkwOU5JZ1RRQzAzcHZtWEd1NV8zMktRNnJvRk1mMUx3clJ1QUhpblBKQS1UcXNqM0ZqOGhYUE5QcXdzN09qWA?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2443,17 +2455,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "RPP Noticias",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
