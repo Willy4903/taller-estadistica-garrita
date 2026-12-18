@@ -1,49 +1,49 @@
 {
- "checked": "2026-12-18T20:32:19.703489+00:00",
+ "checked": "2026-12-18T22:07:24.959145+00:00",
  "changes": {
-  "checked": "2026-12-18T20:32:19.703489+00:00",
-  "baseline": "2026-12-18T20:20:13.001184+00:00",
+  "checked": "2026-12-18T22:07:24.959145+00:00",
+  "baseline": "2026-12-18T20:32:19.703489+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "ILPES-CEPAL y OGP fortalecen capacidades de gobierno abierto en América Latina con foco en la inteligencia artificial y la gobernanza efectiva",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXhhX1pFSTJ2MVZieXFjcnpCbDNPYm4ta0tvOFJURXhDSlhKVXliTFl2ZUQxTE96LVhITVdUek83Yy1EWnBmMFpkWFFRaHJ5WHlTOGgzSnFEa29zVmYtUEpaMmZQZ1NUUVV6eFpQTnVhUzVDQkJQcVFJUjFpRmJBTFNROG5fZk82Nm1UTHJfZUktUFhZU2ppU000V09fS2xZanZEMDZGM1kxSWllREdCemVUMHlzOUl3OUFWeGZBUQ?oc=5",
-    "d": "2026-12-18T17:17:05+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON09sNUFqaEgteklpTTEwRnNkcDZsTEEzdG03OHZRMmI3REJMdlhZVUdwSElXeVh2cEFUYUdNVFk4dzMxZXVET25pZTNXNDBySXNxWmxQOEVPWktRUGlIdHlzNE5DelpEam1ucDF0ZjlERXE0d1p0ejY4MGVWOWNyYktfMDJCWXd1bmlyazZVWlB1U2JUNkQ1emlfR3U0b3o2Q2hfZ2JDOUNUMk1Oak14enVFaEl2TVVaQWNnTEMtX256NTg1NGpRa00yRHgxdE95TzBPMjNNWVBWNV9yMDhsSTEyQUFNQkQ5Z2JJ0gH_AUFVX3lxTE9fbnFFQXZVeXVyN3BCb2twaHJ0X2ZXUWFuMzBvOTkwMDBYR3lGZnllTkxFZG5DTVlRY0t0bmZLa0VYSmxtNlVuZ1RBSDVKZlJwbnNtVWpuNFlXanZ4R2VYQ3FJMjFUSDVNY0VJUkcxd0ZVNkp3a25FX0d0V0ZrWkhyM21pakdIZGRnbndJVXdYSHFaNkEyQXNFTXdsQUlZSE1mbktqQk9EUjI0SnAyV1E3aTlsZFNsMnJIeWkwaTh5bXUtRzN3ZXZFSWQ4YjFiUDd4VHJvMl9EZUpmRGk4MGI2a2tQU3d3MFV3NmhJZVRCeUZjZlJXbnFhT05scUVRaw?oc=5",
+    "d": "2026-12-16T20:45:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
     "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-18T20:32:19.703489+00:00",
-  "baseline": "2026-12-18T20:20:13.001184+00:00",
+  "checked": "2026-12-18T22:07:24.959145+00:00",
+  "baseline": "2026-12-18T20:32:19.703489+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "ILPES-CEPAL y OGP fortalecen capacidades de gobierno abierto en América Latina con foco en la inteligencia artificial y la gobernanza efectiva",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXhhX1pFSTJ2MVZieXFjcnpCbDNPYm4ta0tvOFJURXhDSlhKVXliTFl2ZUQxTE96LVhITVdUek83Yy1EWnBmMFpkWFFRaHJ5WHlTOGgzSnFEa29zVmYtUEpaMmZQZ1NUUVV6eFpQTnVhUzVDQkJQcVFJUjFpRmJBTFNROG5fZk82Nm1UTHJfZUktUFhZU2ppU000V09fS2xZanZEMDZGM1kxSWllREdCemVUMHlzOUl3OUFWeGZBUQ?oc=5",
-    "d": "2026-12-18T17:17:05+00:00",
-    "f": "Comisión Económica para América Latina y el Caribe",
-    "r": "Latam",
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON09sNUFqaEgteklpTTEwRnNkcDZsTEEzdG03OHZRMmI3REJMdlhZVUdwSElXeVh2cEFUYUdNVFk4dzMxZXVET25pZTNXNDBySXNxWmxQOEVPWktRUGlIdHlzNE5DelpEam1ucDF0ZjlERXE0d1p0ejY4MGVWOWNyYktfMDJCWXd1bmlyazZVWlB1U2JUNkQ1emlfR3U0b3o2Q2hfZ2JDOUNUMk1Oak14enVFaEl2TVVaQWNnTEMtX256NTg1NGpRa00yRHgxdE95TzBPMjNNWVBWNV9yMDhsSTEyQUFNQkQ5Z2JJ0gH_AUFVX3lxTE9fbnFFQXZVeXVyN3BCb2twaHJ0X2ZXUWFuMzBvOTkwMDBYR3lGZnllTkxFZG5DTVlRY0t0bmZLa0VYSmxtNlVuZ1RBSDVKZlJwbnNtVWpuNFlXanZ4R2VYQ3FJMjFUSDVNY0VJUkcxd0ZVNkp3a25FX0d0V0ZrWkhyM21pakdIZGRnbndJVXdYSHFaNkEyQXNFTXdsQUlZSE1mbktqQk9EUjI0SnAyV1E3aTlsZFNsMnJIeWkwaTh5bXUtRzN3ZXZFSWQ4YjFiUDd4VHJvMl9EZUpmRGk4MGI2a2tQU3d3MFV3NmhJZVRCeUZjZlJXbnFhT05scUVRaw?oc=5",
+    "d": "2026-12-16T20:45:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
     "s": "",
-    "src": "cepal",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "new"
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-18T20:32:19.703489+00:00",
- "updated_lima": "18/12/2026 15:32",
+ "updated": "2026-12-18T22:07:24.959145+00:00",
+ "updated_lima": "18/12/2026 17:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -99,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "andina",
@@ -108,9 +108,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -119,9 +118,8 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -131,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "id": "infobae",
@@ -171,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 61
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -180,9 +178,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 45
   },
   {
    "id": "privacidad-pe",
@@ -202,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 71
+   "count": 73
   },
   {
    "id": "normas-mundo",
@@ -212,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
@@ -427,12 +424,12 @@
   },
   {
    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON09sNUFqaEgteklpTTEwRnNkcDZsTEEzdG03OHZRMmI3REJMdlhZVUdwSElXeVh2cEFUYUdNVFk4dzMxZXVET25pZTNXNDBySXNxWmxQOEVPWktRUGlIdHlzNE5DelpEam1ucDF0ZjlERXE0d1p0ejY4MGVWOWNyYktfMDJCWXd1bmlyazZVWlB1U2JUNkQ1emlfR3U0b3o2Q2hfZ2JDOUNUMk1Oak14enVFaEl2TVVaQWNnTEMtX256NTg1NGpRa00yRHgxdE95TzBPMjNNWVBWNV9yMDhsSTEyQUFNQkQ5Z2JJ0gH_AUFVX3lxTE9fbnFFQXZVeXVyN3BCb2twaHJ0X2ZXUWFuMzBvOTkwMDBYR3lGZnllTkxFZG5DTVlRY0t0bmZLa0VYSmxtNlVuZ1RBSDVKZlJwbnNtVWpuNFlXanZ4R2VYQ3FJMjFUSDVNY0VJUkcxd0ZVNkp3a25FX0d0V0ZrWkhyM21pakdIZGRnbndJVXdYSHFaNkEyQXNFTXdsQUlZSE1mbktqQk9EUjI0SnAyV1E3aTlsZFNsMnJIeWkwaTh5bXUtRzN3ZXZFSWQ4YjFiUDd4VHJvMl9EZUpmRGk4MGI2a2tQU3d3MFV3NmhJZVRCeUZjZlJXbnFhT05scUVRaw?oc=5",
    "d": "2026-12-16T20:45:00+00:00",
-   "f": "El Comercio",
+   "f": "El Comercio Perú",
    "r": "Perú",
-   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
-   "src": "elcomercio",
+   "s": "",
+   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   },
