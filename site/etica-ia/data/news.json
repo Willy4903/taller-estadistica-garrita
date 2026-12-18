@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-18T02:07:36.433652+00:00",
+ "checked": "2026-12-18T02:19:50.473884+00:00",
  "changes": {
-  "checked": "2026-12-18T02:07:36.433652+00:00",
-  "baseline": "2026-12-18T01:32:08.315077+00:00",
+  "checked": "2026-12-18T02:19:50.473884+00:00",
+  "baseline": "2026-12-18T02:07:36.433652+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T02:07:36.433652+00:00",
- "updated_lima": "17/12/2026 21:07",
+ "updated": "2026-12-18T02:19:50.473884+00:00",
+ "updated_lima": "17/12/2026 21:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 46
+   "count": 45
   },
   {
    "id": "privacidad-pe",
