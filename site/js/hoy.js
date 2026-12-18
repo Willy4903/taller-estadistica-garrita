@@ -35,13 +35,17 @@
   const text = (n) => (n.title + " " + (n.summary || "") + " " + (n.title_es || "") + " " + (n.summary_es || "")).toLowerCase();
   const catsOf = (t) => Object.keys(CATS).filter((c) => CATS[c].test(t));
   const ageDays = (iso) => (Date.now() - new Date(iso)) / 864e5;
+  // Solo se muestran noticias ya traducidas; el original en inglés queda en el enlace a la fuente.
+  const inSpanish = (n) => !!n.title_es && !!(n.summary_es || !n.summary);
 
   function pick(D) {
     const days = PERIODS[st.period];
     const okCat = (cats) => st.cat === "Todas" || cats.includes(st.cat);
     const pinned = ((D.frontier && D.frontier.hoy) || []).filter((p) => ageDays(p.date + "T12:00:00") <= days && okCat(p.cats)).map((p) => ({
       title: p.title, what: p.what, why: p.why, affects: p.affects, date: p.date, source: p.source, url: p.url, level: p.level, topic: "Modelos", editorial: true, score: 99 + new Date(p.date).getTime() / 1e13 }));
-    const pool = ((D.news && D.news.items) || []).filter((n) => ageDays(n.published) <= days).map((n) => {
+    const all = (D.news && D.news.items) || [];
+    const anyEs = all.some(inSpanish);
+    const pool = all.filter((n) => ageDays(n.published) <= days && (!anyEs || inSpanish(n))).map((n) => {
       const t = text(n), cats = catsOf(t);
       const topic = n.topic && WHY[n.topic] ? n.topic : "modelos";
       const score = (n.kind === "lab" ? 3 : 1.5) + (TW[n.topic] || 1) + Math.max(0, 3 - ageDays(n.published) / 10) + (BOOST.test(n.title) ? 2 : 0) + Math.min(1, (n.summary || "").length / 200);
@@ -53,7 +57,8 @@
       if (bySrc[x.n.source] > 2) continue;
       if (pinned.length + auto.length >= 5) break;
       const w = WHY[x.topic] || WHY.modelos;
-      auto.push({ title: x.n.title_es || x.n.title, what: x.n.summary_es || x.n.summary || "", why: w[0], affects: w[1], date: x.n.published.slice(0, 10), source: x.n.source, url: x.n.link, level: x.n.kind === "lab" ? 1 : 4, topic: TOPIC_NAME[x.topic], editorial: false });
+      const ia = x.n.ia || null;
+      auto.push({ title: x.n.title_es || x.n.title, what: x.n.summary_es || x.n.summary || "", why: ia ? ia.why : w[0], affects: ia ? ia.affects : w[1], watch: ia ? ia.watch : "", analyzed: !!ia, date: x.n.published.slice(0, 10), source: x.n.source, url: x.n.link, level: x.n.kind === "lab" ? 1 : 4, topic: TOPIC_NAME[x.topic], editorial: false });
     }
     const rest = pool.map((x) => x.n).filter((n) => !auto.some((a) => a.url === n.link)).slice(0, 12);
     return { items: pinned.concat(auto).slice(0, 5), rest };
@@ -70,8 +75,9 @@
           <h3>${esc(x.title)}</h3>
           <dl class="hoy-q">
             <div><dt>Qué pasó</dt><dd>${esc(x.what)}</dd></div>
-            <div><dt>Por qué importa</dt><dd>${esc(x.why)}${x.editorial ? "" : ' <span class="muted">(lectura por tema)</span>'}</dd></div>
-            <div><dt>A quién afecta</dt><dd>${esc(x.affects)}</dd></div>
+            <div><dt>Por qué importa</dt><dd>${esc(x.why)}${x.editorial || x.analyzed ? "" : ' <span class="muted">(lectura por tema)</span>'}</dd></div>
+            <div><dt>A quién afecta</dt><dd>${esc(x.affects)}</dd></div>${x.watch ? `
+            <div><dt>Qué vigilar</dt><dd>${esc(x.watch)}</dd></div>` : ""}
           </dl>
           <p class="hoy-src">Fuente: <a href="${esc(x.url)}" target="_blank" rel="noopener" data-track="clic_fuente_hoy">${esc(x.source)}</a></p>
         </div>
@@ -96,7 +102,7 @@
       </div>
       <div id="hoy-list" aria-live="polite"></div>
       <details id="hoy-more" class="hoy-more"><summary>Otras noticias del periodo</summary><ul></ul></details>
-      <p class="muted hoy-note">${ico("info")} Los puntos con etiqueta editorial tienen lectura propia. En los demás, "por qué importa" y "a quién afecta" son una lectura general según el tema de la noticia, no un análisis específico. Las noticias se traducen automáticamente; el original está en la fuente.</p>`;
+      <p class="muted hoy-note">${ico("info")} Cada noticia trae una lectura propia: por qué importa, a quién afecta y qué vigilar, redactada con IA a partir del título y el resumen de la fuente y revisable en el enlace original. Si una noticia aún no tiene lectura propia, se indica "(lectura por tema)". Los textos se traducen al español; el original está en la fuente.</p>`;
     root.addEventListener("click", (e) => {
       const p = e.target.closest("[data-p]"), c = e.target.closest("[data-c]");
       if (p) st.period = p.dataset.p;

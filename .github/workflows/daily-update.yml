@@ -67,18 +67,27 @@ jobs:
           path: |
             ~/.cache/pip
             ~/.local/share/argos-translate
-          key: argos-${{ runner.os }}-v1
+          key: argos-${{ runner.os }}-torch251-v2
 
+      # torch se fija en 2.5.1: desde 2.6 torch.load usa weights_only=True y el tokenizador de stanza
+      # (que usa argostranslate) no carga, por lo que las noticias quedaban sin traducir.
       - name: Instalar traductor al español (versión CPU)
         continue-on-error: true
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
           pip install argostranslate
           pip install pytrends
+          python -c "import sys; sys.path.insert(0, 'scripts'); from translate import get_translator; t = get_translator(); assert t, 'traductor no disponible'; print(t('New model released today'))"
+
+      - name: Instalar cliente de Claude (traducción y lectura de cada noticia)
+        continue-on-error: true
+        run: pip install "anthropic>=2.22,<3"
 
       - name: Descargar datos y generar JSON
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
+          # Opcional: sin este secreto se usa solo la traducción local y la lectura general por tema.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/update_data.py
 
       - name: Verificar datos recientes para Hoy en IA
