@@ -28,7 +28,7 @@ scripts/
 Cada cifra publicada en `data/current/facts.json` conserva valor, unidad, tipo de métrica, fuente, URL, fechas, proveedor, confianza y nota de metodología. Si una fuente falla se conserva el último dato válido y el estado queda en `data/current/status.json`.
 
 ### Fuentes
-OpenRouter (catálogo y actividad), Hugging Face, blogs de laboratorios y prensa (RSS/Atom), arXiv cs.AI, LMArena (dataset público), Google Trends, y comprobación de fuentes oficiales de normativa. Artificial Analysis usa su API si existe el secreto `AA_API_KEY`; si no, se conserva una instantánea curada con fecha. El estado legal de cada norma se mantiene a mano en `site/content/regulation.json`.
+OpenRouter (catálogo y actividad), Hugging Face, blogs de laboratorios y prensa (RSS/Atom), arXiv cs.AI, LMArena (dataset público), Google Trends, y comprobación de fuentes oficiales de normativa. Artificial Analysis usa su API si existe el secreto `AA_API_KEY`; si no, se conserva una instantánea curada con fecha. Las noticias se traducen al español con argostranslate (torch fijado en 2.5.1; desde 2.6 el tokenizador de stanza no carga). Si existe el secreto `ANTHROPIC_API_KEY`, `scripts/insights.py` traduce cada noticia con Claude y redacta su lectura propia (por qué importa, a quién afecta, qué vigilar); cada noticia se procesa una sola vez. El modelo se cambia con la variable `IA_RADAR_MODEL` y el tope por ejecución con `IA_RADAR_MAX_ANALISIS`. El estado legal de cada norma se mantiene a mano en `site/content/regulation.json`.
 
 ### Puesta en marcha
 

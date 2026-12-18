@@ -163,9 +163,10 @@ def main():
             nstatus.update(r[1])
         items, nstatus = merge_news(found, nstatus, prev_news.get("items", []), datetime.now(timezone.utc))
         trad = nstatus.pop("_traducidas")["count"]
-        print(f"  noticias: {len(items)} ítems, traducidas ahora: {trad}")
+        analisis = nstatus.pop("_analisis")
+        print(f"  noticias: {len(items)} ítems, traducidas ahora: {trad}, con lectura de Claude: {analisis['count']}")
         if items or not prev_news.get("items"):
-            write_json(DATA / "news.json", {"updated_at": now.isoformat(timespec="minutes"), "feeds": nstatus, "items": items})
+            write_json(DATA / "news.json", {"updated_at": now.isoformat(timespec="minutes"), "feeds": nstatus, "analisis": analisis, "items": items})
 
         # ---- investigación y preferencia ----
         papers = step(status, "arxiv", fetch_research.collect_papers, None)

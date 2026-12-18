@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 from common import clean, fetch_text, parse_date
+from insights import enrich
 from translate import fix_es, translate_items
 
 NEWS_KEEP_DAYS = 30
@@ -113,6 +114,8 @@ def merge_news(found, status, previous_items, now_utc):
         old = prev.get(i["link"])
         if old and old.get("title") == i["title"]:
             i["title_es"], i["summary_es"] = old.get("title_es", ""), old.get("summary_es", "")
+            if old.get("ia"):  # lectura editorial ya generada: no se vuelve a pagar
+                i["ia"] = old["ia"]
         merged[i["link"]] = i
     for i in merged.values():
         i.setdefault("topic", classify(i["title"] + " " + i.get("summary", "")))
@@ -125,6 +128,8 @@ def merge_news(found, status, previous_items, now_utc):
             seen.add(k)
             kept.append(i)
     kept = kept[:NEWS_MAX_ITEMS]
+    # Primero la traducción y lectura con Claude (si hay clave); lo que quede, con el traductor local.
+    status["_analisis"] = enrich(kept, now_utc)
     status["_traducidas"] = {"ok": True, "count": translate_items(kept)}
     for i in kept:
         for k in ("title_es", "summary_es"):
