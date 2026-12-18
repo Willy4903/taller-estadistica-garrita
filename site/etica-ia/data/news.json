@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-18T20:07:31.799271+00:00",
+ "checked": "2026-12-18T20:20:13.001184+00:00",
  "changes": {
-  "checked": "2026-12-18T20:07:31.799271+00:00",
-  "baseline": "2026-12-18T18:47:25.773323+00:00",
+  "checked": "2026-12-18T20:20:13.001184+00:00",
+  "baseline": "2026-12-18T20:07:31.799271+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
-    "d": "2026-12-18T19:19:51+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-18T20:07:31.799271+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T20:07:31.799271+00:00",
- "updated_lima": "18/12/2026 15:07",
+ "updated": "2026-12-18T20:20:13.001184+00:00",
+ "updated_lima": "18/12/2026 15:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",

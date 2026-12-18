@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-18T13:19-05:00",
+ "updated_at": "2026-12-18T15:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -249,6 +249,28 @@
     }
    ],
    "renovaciones": [
+    {
+     "player": "Alex Valera",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-17",
+     "sources": [
+      {
+       "title": "¡Rumbo a los 100 goles! Alex Valera renueva con Universitario hasta 2029",
+       "outlet": "Perú 21",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkRSb1RDZFpTdDNHTFlUcG95d0l2aGhOZEs0RUQxZ3Bia2ZsM1JsNUpmbTA4SmQ1SWppTi1HdDhuS0ZZYjJEOExUeTNTOFJjMi1MRGNkU0l5YlYycHZTRC1Hb2x0Y1EzU3NrZWxlZ0ExWWktczM2OHNTRlI3SFVTdXNhZGVvU01KczNWUE5vVEEwM09YN2JVeV8zN0FlUExJckExQ1RheThCTWtKTkE?oc=5",
+       "date": "2026-12-17T17:42-05:00"
+      },
+      {
+       "title": "Se queda en Liga 1: Alex Valera renovó con Universitario de Deportes hasta 2029",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU29BNFpMeUw4NDVmLW1UM0dHbkdKZHAzcnJmZURjMTJPV3QwQ0VXUkFLcVdMQkNtRkxBaW0tNUl2RzZSVDZSR0lKN2ZFYjdva1dSdjlDMXpJYmZ1cmItNUt3Yjd0bTZOWk82TXg4dFYxMnF6NDRseDF2SVlFWWE2OTZNb2lCTks5dS01bVVzYWNfRXl4YlAwbjlRSThsRHREN3VGSUp4aVBRcWs?oc=5",
+       "date": "2026-12-17T19:20-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "type": "renovacion",
      "player": "Horacio Calcaterra",
@@ -2113,6 +2135,12 @@
    ],
    "rumores": [
     {
+     "title": "¿Se queda en el Callao? Juan Pablo II revela si Christian Cueva continuará en Sport Boys para el 2027",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkIyNm1pTTdSQ2Q3dFpRS3dsYjg1MVl3ZkJReUp5VlJ1WnJyUmJEcW9IZC1YSmczTGYxakNpUy02Uml0VDlnSlVGdnZmYlhUU1h3ZGhaOXJZaVZDWHpfREY5aUJYNFJEWVBsVXNyR2QteEgyeE0wWEY4NVpNcWx2dkhhQWhlZTQ3bUJlNGx0Ymdjek56emNGYWc2cjFmZS1vWlNHeC01SUVmcjJKbVpDQTFTRzNYdGJadkxnZzBiUG95eVBrWUctdFdR?oc=5",
+     "date": "2026-11-15T03:00-05:00"
+    },
+    {
      "title": "Sport Huancayo cayó 0-2 ante Juan Pablo II y podría perder la punta del Clausura: resumen y goles | Erinson Ramírez | Jack Durán",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMzliM1NHd0dTMk5SQkFMQmRuVHB1MHR3LXlMTlpIM3FWOE1KT0VVZnFrS3B0NndYOFRON0RCVGRLcGtEaWlDTHN0ZFBfOGVDWVJXRy1tNzJBSUo4QmRpMVZLT2Y1dlh3Z3ZRcUltdnlZRUZZdXNrbWdpSEVuUWZHdzlDWEJmUnNJdVFpWFhiaU1UcHZ4WnZJVFZkLXZkUFpIMThselFxeEZRSmdMbEk4dE43MVBoRFAxT0x2YkxVSWpmcUpwN3ZtY2lMTUFxbmdfWVFmZkVXR29Kbk54dk4xUk1wWGNIRC15aEMwZDltLWJENTFJMWo2c25NaFlrVHZwZ3BFYmRWOUXSAY4CQVVfeXFMTjZ2ZVZaSGllZ2lJbXFNb1RmeWRCdnVGc0NDU3BhNE5yR1dtdExkbUdGTHhTOWg3eTdhRm5JdnRUVE8wb3BlTk1CMkR4Qy1UOWF2RVRtdFk4M2ViOUkwUTIzWEYwdE9PZEZJdHJXRnRIdFZYV3RuM1kwanIwU3oyUXZZSGpFRFpxczY0aUdwLVZIdExUbzBNcE1EZUtBQjZ5MDc0SnprR2NCZHdPcUtqeTZMdHRoc2hhTFkzaGxuT2VOUmk4LW51QjJ2NFptOGRiMUhGNnB2LXlPQ3VHbDhZY19lU1FGZDUxa0pRWG4zc19vTXl1RE40NFZoWGJvdXFkNllMNmxlM0tKNHJPdHlR?oc=5",
@@ -2384,6 +2412,12 @@
      "date": "2026-11-07T03:00-05:00"
     },
     {
+     "title": "Se salvó Sporting Cristal: ADT estuvo cerca de anotar tras error en salida de Diego Enríquez [VIDEO]",
+     "outlet": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVVCODk1Mk0xQ2dWemhTUjRrQXNZNFNoMmozdlkwOEJNenNReWJCbFI5RG5EZW5hd0pEV1pkTUo5a1g5b01FLW95T3hxeW1MalBQTllhb2xoLVhJZUh3SkRldjM4RG1JVFpBWjUwQ0FxZTJ0ZHJMV19JcDBzYjBvQ19ORmxwLUhiUjlXbm5xZXFhQi1MVURHRDVpVTJiRkd6T2R3bVVEMC1VM3pBaFF6ZFVTazkxVGVldWZOaUFkMXNKZGh2OFdWTnIzVkVsRkhRQmc?oc=5",
+     "date": "2026-11-07T03:00-05:00"
+    },
+    {
      "title": "¿A qué hora juegan ADT vs. Sporting Cristal? El duelo que define la punta del Clausura",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWxvQ1I4dVMzSU9rMXlYVWR0d3JxYjdQY2lOeDY1TkU4Z0VUM0VrY2x4TzBEeW5ESGpCdHJaSVRxaWltRk04WTVacVk4eGtSNGF6QndNc0lEblpLaTF4X2JNUEMyUWtWSk9qSlN1M2FuamxQS3NrQzdYUF9TbXRzd2I0NVdxZHNhX2tLYWFOU1hWZmJlNlRjVUlmODU4X2VkTjBiRHFmNHFxZ3B0aVR6el9n?oc=5",
@@ -2404,7 +2438,7 @@
      "title": "San Martín quiere dar la sorpresa del mercado de pases fichando a jugador del Barcelona",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa01WOGo5QWlTaUFtUW1zaUhSTVR0VTlUZHJTdmFDZ25LbERNcU44bThGWjVIX25scTA5RlZsLVZfYjdKWG5kb2ZKU3lsZm1URzgyU29ZNDZDNzNHdnMwNFdTc1pZbzBlXzdZQVhaZGxLYXpuZmFWUVBvbEFqYTFDNnZSLTFzX0Rxd1hOZXg3N0cyc1d2U2FKclU0WThZQ3AwNlNHakQ0TzRmS0JKSzZQNFRObjR6NkZpX3BnQUdzMA?oc=5",
-     "date": "2026-12-18T10:54-05:00"
+     "date": "2026-12-18T10:52-05:00"
     },
     {
      "title": "Liga 2 2026: ¿cuándo se jugará la final entre San Martín y ADA Jaén?",
@@ -2573,92 +2607,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 57,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 62,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 64,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 63,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 45,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 47,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 61,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "items": 62,
+   "retrieved_at": "2026-12-18T15:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T13:19-05:00"
+   "retrieved_at": "2026-12-18T15:19-05:00"
   }
  }
 }
