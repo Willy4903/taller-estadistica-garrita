@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-18T06:07:26.596954+00:00",
+ "checked": "2026-12-18T06:20:24.079178+00:00",
  "changes": {
-  "checked": "2026-12-18T06:07:26.596954+00:00",
-  "baseline": "2026-12-18T05:04:48.356212+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T04:20:21.529203+00:00",
-  "baseline": "2026-12-18T04:07:35.174620+00:00",
+  "checked": "2026-12-18T06:20:24.079178+00:00",
+  "baseline": "2026-12-18T06:07:26.596954+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "La ausencia de habilitación para el uso de inteligencia artificial (IA) para la generación y valoración de pruebas en el procedimiento administrativo sancionador",
-    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tMElUX0I5cjRSZzlPUkJxb1lYUHoxYXBsX3p0NEYtWGhGT2hMMDMwZk9VZ3Z0MlRFcGo3YUFKYTVXX25FVjVNZ0VkYjNhU1ZVY21iMC1SY0NTYWFRZjA4V1BuNkhBTkZmNDFTdUttSnZXZw?oc=5",
-    "d": "2026-12-17T22:07:07+00:00",
-    "f": "Revista Peruana de Derecho Constitucional",
+    "t": "Google lanzó Gemini Titanium, una IA de ciberseguridad que solo podrán usar socios aprobados",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVNUmgzQXYyX0dGVGNwbm9DX1FRamJ5ZUprV3hHbnJYQ0JoazF5MnFCdjVkeWxJVVd1c0pLby1WUllhclFNTVdWdlRPUzNCWjhkZC1CbExUZWVJTkIwM2NQQmxXUHlVczRrN3hMd2VaaWVwaXVsci05dFZNOTRRc01KejM0LXpTaEtGbFdweHExdUlCUWMydEoySVBWTXJ2REtqOU5mRmk2dzBRS3M4N1Z1VUJvb1JWeXJ5WFhSZVJpQmJPZUFxLWZTaUxMUdIB6AFBVV95cUxPdkQyT2xKNU91RVJZakp5QTVHSW5zMlRBTFl3N3E4QkdUbHR1NUhwTmlhdEJJTFg3cEFaVjFFYW56bDBBRVp2OFR6UUs5MkNZWVBJRnNSQmRyWVY4UWpFUmhoX0F3RGFiM2V1MTFsdUsxdVllaEctakRleUh6czFtLTNJUHRtSEdiMXg1VUx4QWtka2Q1aHNPYWdTNExBN2FnN2dyQVhzTUllTEJnZ2E2OHlack5FeG5CM2JTekEzWFZDR1JwQlc0aUtyNTh3WGw0bzlRNWJseklFbWgyellxb3JzY0pwWVpR?oc=5",
+    "d": "2026-12-16T20:35:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "infobae",
     "c": "etica",
-    "topic": "normativa",
+    "topic": "seguridad",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T06:07:26.596954+00:00",
- "updated_lima": "18/12/2026 01:07",
+ "last_changes": {
+  "checked": "2026-12-18T06:20:24.079178+00:00",
+  "baseline": "2026-12-18T06:07:26.596954+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Google lanzó Gemini Titanium, una IA de ciberseguridad que solo podrán usar socios aprobados",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVNUmgzQXYyX0dGVGNwbm9DX1FRamJ5ZUprV3hHbnJYQ0JoazF5MnFCdjVkeWxJVVd1c0pLby1WUllhclFNTVdWdlRPUzNCWjhkZC1CbExUZWVJTkIwM2NQQmxXUHlVczRrN3hMd2VaaWVwaXVsci05dFZNOTRRc01KejM0LXpTaEtGbFdweHExdUlCUWMydEoySVBWTXJ2REtqOU5mRmk2dzBRS3M4N1Z1VUJvb1JWeXJ5WFhSZVJpQmJPZUFxLWZTaUxMUdIB6AFBVV95cUxPdkQyT2xKNU91RVJZakp5QTVHSW5zMlRBTFl3N3E4QkdUbHR1NUhwTmlhdEJJTFg3cEFaVjFFYW56bDBBRVp2OFR6UUs5MkNZWVBJRnNSQmRyWVY4UWpFUmhoX0F3RGFiM2V1MTFsdUsxdVllaEctakRleUh6czFtLTNJUHRtSEdiMXg1VUx4QWtka2Q1aHNPYWdTNExBN2FnN2dyQVhzTUllTEJnZ2E2OHlack5FeG5CM2JTekEzWFZDR1JwQlc0aUtyNTh3WGw0bzlRNWJseklFbWgyellxb3JzY0pwWVpR?oc=5",
+    "d": "2026-12-16T20:35:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-18T06:20:24.079178+00:00",
+ "updated_lima": "18/12/2026 01:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,9 +88,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "elcomercio",
@@ -96,9 +108,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -107,9 +118,8 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -118,9 +128,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "infobae",
@@ -129,9 +138,8 @@
    "site": "https://www.infobae.com/peru/",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "cepal",
@@ -140,9 +148,8 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "unesco",
@@ -151,9 +158,8 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 63
   },
   {
    "id": "regulacion-pe",
@@ -162,9 +168,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -173,9 +178,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 47
   },
   {
    "id": "privacidad-pe",
@@ -184,9 +188,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -195,9 +198,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 73
   },
   {
    "id": "normas-mundo",
@@ -206,9 +208,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 92
   }
  ],
  "items": [
@@ -365,6 +366,17 @@
    "src": "elcomercio",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Google lanzó Gemini Titanium, una IA de ciberseguridad que solo podrán usar socios aprobados",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVNUmgzQXYyX0dGVGNwbm9DX1FRamJ5ZUprV3hHbnJYQ0JoazF5MnFCdjVkeWxJVVd1c0pLby1WUllhclFNTVdWdlRPUzNCWjhkZC1CbExUZWVJTkIwM2NQQmxXUHlVczRrN3hMd2VaaWVwaXVsci05dFZNOTRRc01KejM0LXpTaEtGbFdweHExdUlCUWMydEoySVBWTXJ2REtqOU5mRmk2dzBRS3M4N1Z1VUJvb1JWeXJ5WFhSZVJpQmJPZUFxLWZTaUxMUdIB6AFBVV95cUxPdkQyT2xKNU91RVJZakp5QTVHSW5zMlRBTFl3N3E4QkdUbHR1NUhwTmlhdEJJTFg3cEFaVjFFYW56bDBBRVp2OFR6UUs5MkNZWVBJRnNSQmRyWVY4UWpFUmhoX0F3RGFiM2V1MTFsdUsxdVllaEctakRleUh6czFtLTNJUHRtSEdiMXg1VUx4QWtka2Q1aHNPYWdTNExBN2FnN2dyQVhzTUllTEJnZ2E2OHlack5FeG5CM2JTekEzWFZDR1JwQlc0aUtyNTh3WGw0bzlRNWJseklFbWgyellxb3JzY0pwWVpR?oc=5",
+   "d": "2026-12-16T20:35:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "seguridad"
   },
   {
    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
@@ -1467,17 +1479,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -1487,6 +1488,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
