@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-18T12:30:17.058963+00:00",
+ "checked": "2026-12-18T14:07:13.279314+00:00",
  "changes": {
-  "checked": "2026-12-18T12:30:17.058963+00:00",
-  "baseline": "2026-12-18T12:22:29.326008+00:00",
+  "checked": "2026-12-18T14:07:13.279314+00:00",
+  "baseline": "2026-12-18T12:30:17.058963+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T12:07:13.359731+00:00",
-  "baseline": "2026-12-18T10:20:13.415297+00:00",
-  "comparable": true,
-  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Programación, inteligencia artificial y educación financiera: los cursos gratuitos que ofrece CABA para el verano",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzBseHBwd0ZIeHRRZWhOLUZHbF9ZeEtBUDlzcTloMEdDZjBfM1M1Rkp1ajlLU1pwX2lXTUhaMWNodC0yUkFROVRWZGJyanpRMHJGOU9aMGlMS2drcnRYdkgzd2lycnhSeTBUaUZMWTAxRndpRXNfRlRCUFltYW1xc3JuUkozbHk1cm9qMUFHTFdPQzBqYUxhbUNfd2lkODJRTVN4eHRfaXJnLVpIRHItSDkzbkl0MEZEa0xQZ0JBbldCSlllMjY4eUJXc3VBWE5hcEF3Rm93NjZ5SWdLMkUyQ1M3U0l1eGFEUFg5S9IBhwJBVV95cUxOalNOMlhQOTVpUHhFZXRiN2dHQ0hPT1d2WXg5amQxcWZxT2hsMmZYXzRyYWNlczMyV1p4bGFfSWJqQzZ4cHk5YWpfRTFmeFphX05waFhSSkR6cnpvVF9FSDlsOEc3ajlLR1drYlQzcU9fdmRhM21xWnExVFUxYzFGbGUzd2lmd2FsaFdVLUc5YVN5bEhGZUlTalpTRjJWaDFpVVNYMGRFYU5rLVpnS2ZnN29rckdpZTF4RFZ2bl9rczRhN3lOeVVVZTZJaEJIc2tVMTctbG1wdUw0dDY2Smh3LVlfcV9ISElkaWZoMVBDRVpfU2VyY295SE1XcEpyYTVwb0FSbEVhVQ?oc=5",
-    "d": "2026-12-17T21:15:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro México",
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas.mx",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
     "c": "etica",
-    "topic": "gobernanza",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-18T12:30:17.058963+00:00",
- "updated_lima": "18/12/2026 07:30",
+ "last_changes": {
+  "checked": "2026-12-18T14:07:13.279314+00:00",
+  "baseline": "2026-12-18T12:30:17.058963+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas.mx",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-18T14:07:13.279314+00:00",
+ "updated_lima": "18/12/2026 09:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "gobpe",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cepal",
@@ -168,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -546,7 +547,7 @@
    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
    "d": "2026-12-16T02:47:17+00:00",
-   "f": "24-horas",
+   "f": "24-horas.mx",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
