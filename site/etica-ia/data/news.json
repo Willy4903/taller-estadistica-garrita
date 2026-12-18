@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-18T04:20:21.529203+00:00",
+ "checked": "2026-12-18T05:04:48.356212+00:00",
  "changes": {
-  "checked": "2026-12-18T04:20:21.529203+00:00",
-  "baseline": "2026-12-18T04:07:35.174620+00:00",
+  "checked": "2026-12-18T05:04:48.356212+00:00",
+  "baseline": "2026-12-18T04:20:21.529203+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "La ausencia de habilitación para el uso de inteligencia artificial (IA) para la generación y valoración de pruebas en el procedimiento administrativo sancionador",
-    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tMElUX0I5cjRSZzlPUkJxb1lYUHoxYXBsX3p0NEYtWGhGT2hMMDMwZk9VZ3Z0MlRFcGo3YUFKYTVXX25FVjVNZ0VkYjNhU1ZVY21iMC1SY0NTYWFRZjA4V1BuNkhBTkZmNDFTdUttSnZXZw?oc=5",
-    "d": "2026-12-17T22:07:07+00:00",
-    "f": "Revista Peruana de Derecho Constitucional",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-18T04:20:21.529203+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T04:20:21.529203+00:00",
- "updated_lima": "17/12/2026 23:20",
+ "updated": "2026-12-18T05:04:48.356212+00:00",
+ "updated_lima": "18/12/2026 00:04",
  "schedule_lima": [
   "01:07",
   "03:07",
