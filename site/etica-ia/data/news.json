@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-18T14:07:13.279314+00:00",
+ "checked": "2026-12-18T14:20:23.787700+00:00",
  "changes": {
-  "checked": "2026-12-18T14:07:13.279314+00:00",
-  "baseline": "2026-12-18T12:30:17.058963+00:00",
+  "checked": "2026-12-18T14:20:23.787700+00:00",
+  "baseline": "2026-12-18T14:07:13.279314+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -11,7 +11,7 @@
     "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
     "d": "2026-12-16T02:47:17+00:00",
-    "f": "24-horas.mx",
+    "f": "24-horas",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
@@ -22,8 +22,8 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-18T14:07:13.279314+00:00",
-  "baseline": "2026-12-18T12:30:17.058963+00:00",
+  "checked": "2026-12-18T14:20:23.787700+00:00",
+  "baseline": "2026-12-18T14:07:13.279314+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -32,7 +32,7 @@
     "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
     "d": "2026-12-16T02:47:17+00:00",
-    "f": "24-horas.mx",
+    "f": "24-horas",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
@@ -42,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-18T14:07:13.279314+00:00",
- "updated_lima": "18/12/2026 09:07",
+ "updated": "2026-12-18T14:20:23.787700+00:00",
+ "updated_lima": "18/12/2026 09:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -179,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 46
   },
   {
    "id": "privacidad-pe",
@@ -547,7 +547,7 @@
    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
    "d": "2026-12-16T02:47:17+00:00",
-   "f": "24-horas.mx",
+   "f": "24-horas",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
