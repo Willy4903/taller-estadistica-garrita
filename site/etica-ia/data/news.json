@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-18T06:20:24.079178+00:00",
+ "checked": "2026-12-18T08:07:14.692224+00:00",
  "changes": {
-  "checked": "2026-12-18T06:20:24.079178+00:00",
-  "baseline": "2026-12-18T06:07:26.596954+00:00",
+  "checked": "2026-12-18T08:07:14.692224+00:00",
+  "baseline": "2026-12-18T06:20:24.079178+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Google lanzó Gemini Titanium, una IA de ciberseguridad que solo podrán usar socios aprobados",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVNUmgzQXYyX0dGVGNwbm9DX1FRamJ5ZUprV3hHbnJYQ0JoazF5MnFCdjVkeWxJVVd1c0pLby1WUllhclFNTVdWdlRPUzNCWjhkZC1CbExUZWVJTkIwM2NQQmxXUHlVczRrN3hMd2VaaWVwaXVsci05dFZNOTRRc01KejM0LXpTaEtGbFdweHExdUlCUWMydEoySVBWTXJ2REtqOU5mRmk2dzBRS3M4N1Z1VUJvb1JWeXJ5WFhSZVJpQmJPZUFxLWZTaUxMUdIB6AFBVV95cUxPdkQyT2xKNU91RVJZakp5QTVHSW5zMlRBTFl3N3E4QkdUbHR1NUhwTmlhdEJJTFg3cEFaVjFFYW56bDBBRVp2OFR6UUs5MkNZWVBJRnNSQmRyWVY4UWpFUmhoX0F3RGFiM2V1MTFsdUsxdVllaEctakRleUh6czFtLTNJUHRtSEdiMXg1VUx4QWtka2Q1aHNPYWdTNExBN2FnN2dyQVhzTUllTEJnZ2E2OHlack5FeG5CM2JTekEzWFZDR1JwQlc0aUtyNTh3WGw0bzlRNWJseklFbWgyellxb3JzY0pwWVpR?oc=5",
-    "d": "2026-12-16T20:35:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-18T06:20:24.079178+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T06:20:24.079178+00:00",
- "updated_lima": "18/12/2026 01:20",
+ "updated": "2026-12-18T08:07:14.692224+00:00",
+ "updated_lima": "18/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cepal",
@@ -159,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 63
+   "count": 61
   },
   {
    "id": "regulacion-pe",
