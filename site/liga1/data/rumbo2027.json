@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-18T14:19:40Z",
+ "generado": "2026-12-18T15:00:47Z",
  "oficial": [
   {
    "title": "Goleador para rato: Alex Valera renovó con Universitario hasta el 2029",
@@ -42,6 +42,17 @@
    "source": "Futbolperuano.com",
    "source_url": "https://www.futbolperuano.com",
    "date": "2026-12-18T13:50:20Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¡Con rival de peso! Universitario ya tiene invitado de lujo para la Noche Crema 2027",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWYtbVl3S2pBajZmVnNiRm11Wnd1NnBiZzVEREpsNW1sUFo5aHVOQzlsQ1ZCVGdYdjdqV1pYSjZJcm1PaV93Z2JYQkx4eVdlLXpSUjY2dW1nTU1Pd1Rxcmd3cHVyTUY4dTM0cUZBOXRiczFKcW5RNnFzamo4dTFuMWV1M3VCanBoTkdqR19xMWlOYWV6TWF2UFIzeS1DenhxTHpmZG5MMW5DbmFrMEhpaHFKTmxwMTA?oc=5",
+   "source": "Exitosa Noticias",
+   "source_url": "https://www.exitosanoticias.pe",
+   "date": "2026-12-18T13:48:00Z",
    "section": "mercado",
    "type": "pretemporada",
    "rumor": false,
@@ -198,17 +209,6 @@
    "date": "2026-12-18T00:36:24Z",
    "section": "mercado",
    "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¡Se queda en casa! Álex Valera renovó contrato con Universitario de Deportes hasta el 2029",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGdDWWh2b29QQXpqdFFWRjVSc3lMajNTbG54QU9Ta1hWRnl0bVk5Tl82SVNBMzdDU2QydXJxRzMzRndodndmaVdlRms2MDlFd3Y1WjJfNDhqZzZFclFjQVpIcnBnaXFZOXhERU1rdGVYbHd2QmJab3pGYUYzMFo4NHJVTmZiMFprblFMajM3dHN2djNsSDVzTUpsVDE3VGREUlhWNGpIVnJocHhWNE1UdkFGbkE2cTVvRVdCQ18zOUptVzdrZXU0VUpwbllnbFJmY1JYUnJsbm94X1hlLVNSUTEtU1IyejQ0a1lpN24xV0c0MGgwMXfSAfYBQVVfeXFMTmhnQ1lodm9vUEF6anRRVkY1UnN5TGozU2xueEFPU2tYVkZ5dG1ZOU5fNklTQTM3Q1NkMnVycUczM0Z3aHZ3ZmlXZUZrNjA5RXd2NVoyXzQ4amc2RXJRY0FaSHJwZ2lxWTl4REVNa3RlWGx3dkJiWm96RmFGMzBaODRyVU5mYjBaa25RTGozN3RzdnYzbEg1c01KbFQxN1RkRFJYVjRqSFZyaHB4VjRNVHZBRm5BNnE1b0VXQkNfMzlKbVc3a2V1NFVKcG5ZZ2xSZmNSWFJybG5veF9YZS1TUlExLVNSMno0NGtZaTduMVdHNDBoMDF3?oc=5",
-   "source": "El Comercio Perú",
-   "source_url": "https://elcomercio.pe",
-   "date": "2026-12-18T00:25:34Z",
-   "section": "mercado",
-   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -510,7 +510,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "34 titulares 2027"
+   "detalle": "32 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -522,7 +522,7 @@
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
