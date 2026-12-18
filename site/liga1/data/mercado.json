@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-18T10:00-05:00",
+ "updated_at": "2026-12-18T11:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -2401,6 +2401,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "San Martín quiere dar la sorpresa del mercado de pases fichando a jugador del Barcelona",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa01WOGo5QWlTaUFtUW1zaUhSTVR0VTlUZHJTdmFDZ25LbERNcU44bThGWjVIX25scTA5RlZsLVZfYjdKWG5kb2ZKU3lsZm1URzgyU29ZNDZDNzNHdnMwNFdTc1pZbzBlXzdZQVhaZGxLYXpuZmFWUVBvbEFqYTFDNnZSLTFzX0Rxd1hOZXg3N0cyc1d2U2FKclU0WThZQ3AwNlNHakQ0TzRmS0JKSzZQNFRObjR6NkZpX3BnQUdzMA?oc=5",
+     "date": "2026-12-18T10:54-05:00"
+    },
+    {
      "title": "Liga 2 2026: ¿cuándo se jugará la final entre San Martín y ADA Jaén?",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGh6U19jRjBiUXFzaG9teXE0VzFhRURDZHptNE1FUVBkSUt1TlhURHgtRTAzWmNXX2dnR0lqNFZlNExQTGtUSE12TWl4RVdVYmJ5SWIzUHZoZWVTdWRuek1OS1JBU0l0a2IySEFhNEhPaEpqTm8zMUItd1RRUDhyOGZnVWFVXzNYLUJjV0JLemF2YVl2djIwZWFZRVkyT1ZvVVZILUxKQmVpRndVT1E?oc=5",
@@ -2573,92 +2579,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 56,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 62,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "items": 64,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "items": 68,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "items": 68,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 62,
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "retrieved_at": "2026-12-18T11:19-05:00"
   },
   "SBO": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Sport+Boys%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+sali",
-   "retrieved_at": "2026-12-18T10:00-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-18T11:19-05:00"
   }
  }
 }
