@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-18T08:19:28Z",
+ "generado": "2026-12-18T10:19:27Z",
  "oficial": [
   {
    "title": "Goleador para rato: Alex Valera renovó con Universitario hasta el 2029",
@@ -66,6 +66,17 @@
    "date": "2026-12-18T03:10:52Z",
    "section": "mercado",
    "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "🔴🔵 #ElInformativoDeExitosa📺📺 | A través de sus canales oficiales, Universitario de Deportes informó que el delantero Álex Valera renovó con el equipo hasta el 2029.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlZuSXFCRnJGZVJqU1RqZEhpSm1FQ01UUE5fQVNCSEFvRmFsdzlObnBiNC1jdHQ5eWFPcTlPSm1lMWQyaFVvRVRGNVcxSFlpQV9jYkh5ZnJPOXdwb05ESDZRYmR4RUtrS25tYzNjN3hnVTlObHNIS0l6STkyMzQ1UGtyblBLaXdNWEZwVUQ1b1Vlc2R6dDBpSDVzcGxZcHN3UnNVcHY4LW5iRk8yM3J1RldiSVJqb2Jydm8zSkhKdkJCOXJ6WXFzNmZ5cXc0LVlDTnc2VzVwOVV3QlFNMzd0bDUxNDFIUQ?oc=5",
+   "source": "Facebook",
+   "source_url": "https://www.facebook.com",
+   "date": "2026-12-18T03:01:39Z",
+   "section": "mercado",
+   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -187,17 +198,6 @@
    "date": "2026-12-18T00:23:32Z",
    "section": "mercado",
    "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Se queda en Liga 1: Alex Valera renovó con Universitario de Deportes hasta 2029",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU29BNFpMeUw4NDVmLW1UM0dHbkdKZHAzcnJmZURjMTJPV3QwQ0VXUkFLcVdMQkNtRkxBaW0tNUl2RzZSVDZSR0lKN2ZFYjdva1dSdjlDMXpJYmZ1cmItNUt3Yjd0bTZOWk82TXg4dFYxMnF6NDRseDF2SVlFWWE2OTZNb2lCTks5dS01bVVzYWNfRXl4YlAwbjlRSThsRHREN3VGSUp4aVBRcWs?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-18T00:20:51Z",
-   "section": "mercado",
-   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -506,11 +506,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "78 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "34 titulares 2027"
+   "detalle": "33 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -526,11 +526,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "28 titulares 2027"
+   "detalle": "27 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "17 titulares 2027"
+   "detalle": "18 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
