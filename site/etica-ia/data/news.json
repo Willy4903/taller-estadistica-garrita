@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-18T18:47:25.773323+00:00",
+ "checked": "2026-12-18T20:07:31.799271+00:00",
  "changes": {
-  "checked": "2026-12-18T18:47:25.773323+00:00",
-  "baseline": "2026-12-18T18:19:49.453690+00:00",
+  "checked": "2026-12-18T20:07:31.799271+00:00",
+  "baseline": "2026-12-18T18:47:25.773323+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T18:07:12.852844+00:00",
-  "baseline": "2026-12-18T16:20:19.560277+00:00",
-  "comparable": true,
-  "added_count": 2,
+  "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Adultos mayores de Pueblo Libre aprenden a identificar estafas con inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk5QYlFIcm1ueExZY0twMHhmYUlwSWdlUFR5Ni1oR0l0X18xMEJJQXM0c1ctRUlqQkxHWnk0WnZQb2RwOHExbnlZenJsYVZuLS01dHIxQmkzX2cydE50R3R4Rzd6QmRvMDFhY2ZuRVJfTDFRZTBycjdMTWZ3ckdoOW5IaGVFaXAtd3VFaWR5RDRWU28wNGM1ZTAtaVVCRVJUWFhfcF9lUGhqTzYzdnlhMmlqcDFUaVZIc0tpcmJUbw?oc=5",
-    "d": "2026-12-18T17:00:03+00:00",
-    "f": "Serperuano",
+    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+    "d": "2026-12-18T19:19:51+00:00",
+    "f": "El Comercio Perú",
     "r": "Perú",
     "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "La batalla global por la regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFU4U2pva1NmSmMtS0p0VV9QVmdJa2JmVzllYVU1dFBRS2pkdHFuUUg5bEFuTS1rdV9BcUVHVWpCUjdORDRNc2E3Y1ZJaDFRbnJ5MUdaeDJNUXUzcWZjdkJhbDRtek5OQUNzazdQcEdqWGhuWllOcnJHZGhKZXJ1OFI0bE9MUHNDTkJYdjdRWk1qR0hOXzFGQUl4S2NRR0l2bVBaaENjUGhmVWotRi1VN2hhd1VjM21HZ19r?oc=5",
-    "d": "2026-12-18T13:29:21+00:00",
-    "f": "El Siglo de Durango",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T18:47:25.773323+00:00",
- "updated_lima": "18/12/2026 13:47",
+ "last_changes": {
+  "checked": "2026-12-18T20:07:31.799271+00:00",
+  "baseline": "2026-12-18T18:47:25.773323+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+    "d": "2026-12-18T19:19:51+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-18T20:07:31.799271+00:00",
+ "updated_lima": "18/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 21
   },
   {
    "id": "infobae",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 14
   },
   {
    "id": "cepal",
@@ -212,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+   "d": "2026-12-18T19:19:51+00:00",
+   "f": "El Comercio Perú",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Adultos mayores de Pueblo Libre aprenden a identificar estafas con inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk5QYlFIcm1ueExZY0twMHhmYUlwSWdlUFR5Ni1oR0l0X18xMEJJQXM0c1ctRUlqQkxHWnk0WnZQb2RwOHExbnlZenJsYVZuLS01dHIxQmkzX2cydE50R3R4Rzd6QmRvMDFhY2ZuRVJfTDFRZTBycjdMTWZ3ckdoOW5IaGVFaXAtd3VFaWR5RDRWU28wNGM1ZTAtaVVCRVJUWFhfcF9lUGhqTzYzdnlhMmlqcDFUaVZIc0tpcmJUbw?oc=5",
