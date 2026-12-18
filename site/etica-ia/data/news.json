@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-18T00:07:14.891687+00:00",
+ "checked": "2026-12-18T00:20:42.353662+00:00",
  "changes": {
-  "checked": "2026-12-18T00:07:14.891687+00:00",
-  "baseline": "2026-12-17T23:32:14.038811+00:00",
+  "checked": "2026-12-18T00:20:42.353662+00:00",
+  "baseline": "2026-12-18T00:07:14.891687+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-18T00:07:14.891687+00:00",
- "updated_lima": "17/12/2026 19:07",
+ "updated": "2026-12-18T00:20:42.353662+00:00",
+ "updated_lima": "17/12/2026 19:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,9 +75,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -127,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cepal",

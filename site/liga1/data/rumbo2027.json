@@ -1,7 +1,15 @@
 {
  "temporada": 2027,
- "generado": "2026-12-17T22:19:45Z",
+ "generado": "2026-12-18T00:20:00Z",
  "oficial": [
+  {
+   "title": "Goleador para rato: Alex Valera renovó con Universitario hasta el 2029",
+   "url": "https://universitario.pe/noticias/goleador-para-rato-alex-valera-renovo-con-universitario-hasta-el-2029",
+   "date": "2026-12-17",
+   "type": "renovacion",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FCOVER-WEB-RENOVACION-VALERA.png&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
   {
    "title": "Jerarquía internacional para el mediocampo: Carlos Gruezo es nuevo refuerzo de Universitario",
    "url": "https://universitario.pe/noticias/jerarquia-internacional-para-el-mediocampo-carlos-gruezo-es-nuevo-refuerzo-de-universitario",
@@ -28,6 +36,39 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Sofía Oxandabarat renovó con Universitario para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX1c5T3NzN0JoX1E1YmtUTU8ycUxUMUtSWVdDQ0dnU01GaTJ6WHJ4RUZJYVlRczlwWi1PbWk2TnpSUl83R1BOQUYxUXdnTW1yR2NVN3oxVHlpcEgxYmRwMU5KbHFDczFMT0k3dUQ0X1A2Y2EwdjQycGY2ZHMxZzIwUVZWdVo1WnRqZjhXRHM3WXVqVHhMWkl1bW1WdTVqaFR4Ml9hZmNzc3JBUUxydWpXdg?oc=5",
+   "source": "ovacion.pe",
+   "source_url": "https://ovacion.pe",
+   "date": "2026-12-18T00:10:31Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Caín Fara dejará Universitario y se perfila a firmar por club campeón de Liga 1: “Jugador libre”",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZXRwbmNpeWFJNzJkbk5sb1ZfazBHTWtLU1dHbnh6OUhvRUJsY3I5MkoxaFNMSEl5anpQS1JKcVlUVlRvUDBMZWYzTU90b04zMzhmOWpxREJIVmdMcUw0LUNxdGpUWHZFUHgzZXR2RFJxSGV5TWZqWkxac0lfMEtsNEMwUFFVc0MyNzF0Z1JoZXhGb1pzWEs4VWJVZ1ctSHNiVm1mZUQ3WFNyOVlwM2dYLW0xZE1FU2QzOW5vaE1WSlBlVkpoeEZGa09yYV9GLXVTSjk2UUMwS2JLZENXZGEtYldXVnp6V09uVjgtZ1U5NXJIZ9IB9wFBVV95cUxPcFVHdTRNN1VmZGpseGUyWEtBUGhBR3ZPU1N4a05TMWV3Q3JNOTVoTFR5MEp4TTdieXpSS3RYbTNuUVhjTDJBTUV6SGtWdVZGZ2JqMWl1LXpwWnNxdnBlNmotcU5MMTJJREtlbzNTbTRwcXRzODFJYk9xczA4ZkNpVHlLa0pGdXpnUnpDdUZxVE84WnpJVVJMNDlQbE15dnk4cVYtVkpiR2Z4N192MXBEeVZsVTlDY0JCV1lPNVhiYS1yeGRsdjVvUHZwQVNfQUQ3RXJzYVRhTkFmQWJJS3g3bkZxa3hIOWJLZ2c2UXJFVXc2eGMtMGdn?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-17T22:40:37Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario pone la mira en dos arqueros de jerarquía para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPakpTaE5Sd3ExaTN3OVF2SDJCZVJTanFrcVduNUdwQ3FpLTJqWVUzNWdkZ2VoVFN6LXB1bUNucThsYmtHeXN5ZU9xdmcyZzVJeGMzSGlnSVFBR0dqWDRmRC1FcVlFTExCN3daLWxxd0F2Q0hfSlZjbDhqbnhQNjRib015azQ4OVBFSlpaWC1XdWpwOElIaG5HZ1FTby1NczBQaUk1X0ZwbkliVHNzTzJsbHBUeFhNbDdmVWFjTXljazhUS0hUd242eGVPUXFlOGtxbFR2T1J3Q2FCOTlyaF9ZNnFHcUVUUXM?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-17T22:10:59Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Liga 1 2027: Deportivo Binacional y otros 18 clubes figuran en una…",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFN1OTdXdzREYkRUVkZtcTlCbXlPbS05SVBka3RrVktCbUQ5dkVQVmRlQ0FrVXdPRVI3UUdWaFpSZVE4OVh0MXdQT0laaDhNU01sSHhVYzF6Q01USU1KMHNRelNKLTF6TmJHMlQ5bVhvOVRMaUVsaGxzT21fNl8tM2FYWi1nbHlTbVVRRkFDc3RUY1VvQjF5eUJyUHUtcnJ1cFJPZzhHc3RiT2ZBaWo2U29lVF9ub3NMcXdwNWtEX1VBSjJzRGRSMXRseElsWlJOc3N0cmVnZkk3aUZOTzZteExWTzd4T0RZUmFabFZBSkFOQ0hGY1E?oc=5",
@@ -337,17 +378,6 @@
    "u": false
   },
   {
-   "title": "Noche Crema 2027: Universitario y los dos equipos que evalúa para su presentación en el Monumental",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMVlrNldxa2dpOFVZZkxFdEhiRFZtdm1mM250bVVIWG05ZGplbDFBOFZ3OFJaZFV5YlpKR25vNXJlZW5QODQ3T01GbkY3aF9wX2tDUURDODFXUDZWY2NlTjlzOFY0R3lDbmtmU1NUd3VfaGkteXA1U1dLYTBMbnk1RnV5WnpnamdzM3ZPV18xTVhVZ2luci0zUlI5aUJNR25UelN3STdwaFVtZjJzYWtFWm1WdTFqLUFPSEJtaUNaTTc4c3FjUTBmLVRienpsTHJGLUpicEV6UUJ3ZlBY0gHiAUFVX3lxTE5UZThsMDNfUkR4QXRfODlESF9IamRvNEYwLTFHNnQyaFczUmoxSGw4TGdXRGVnR29UQ0ZrRG1rS2JKSUNBNTVMc1I1OVlONzltTzlaM2o0NmNfRmtpcUp0VEMycXBFMWVtX1pxWF9XZkdSYzJLVl9iOVhPZVJ0ejViY0VmNkdtUDk5a2RCMEFBdWdfbmtWMVRDamkxMGZNVlNpUV91S2NRNmtxZ2NUUmZYeW9WdHVGR0hWdkcyd1plcDZMcmRpdjMwRFlaVWdVTFRWcEhyUUVVaGRGelBZbmxqWHc?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-17T14:28:57Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Liga 1 2027: ¿Cuántos y qué clubes jugarán la próxima temporada en la máxima división?",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWDQ1dmRiSkFaXy1uUzJ2dDlqRFl1dk9od1VON1Yxb1ltUFRRMW9FR3d4aER1SG9HQ2Q2SHRsdVhDTm4yWm9mTXNtR1J5RmRsWGpRSHM2Um5JMDlGcWVxSDg4R3VFVFFGbWRURTA5b1Q5YXk0ei1GQ2pjZ2RzZ3RHeGhJRXBVanMyakVramJBbVRRR3cwNFEwMXFuRTRRWk5aUVI2WVFDN1pEdXVWU01CYkQxVERrMDRiVm5uLQ?oc=5",
    "source": "Agencia Andina",
@@ -357,28 +387,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Universitario evalúa dos rivales para la Noche Crema",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmlWMFljRWVtM1NrUVhPOXMxOWJmTkZXUG5uVk8tTDlJNkpKWFlnenVwZzRxN3lTNUMybkVScHFzbjlTOEctdUsyUFNkcjY3WC1mVXNhajRDQ2pSRjB5aERKYVVLaDMzWmxNNnhvN0FBQ29OSHJTUE1Kd1g1OC01STJxTkt5a0pFVVE?oc=5",
-   "source": "Diario Ahora",
-   "source_url": "https://ahora.com.pe",
-   "date": "2026-12-17T13:35:06Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Caín Fara seguiría en la Liga 1 2027 tras inminente salida de Universitario: lo acercaron a club histórico de Lima",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUU16V2U1OWxETks5OGdjX3h1bjl4UFlPQlNJRzBiR01nQW1nMWhJZGI3cW5IYVg4ZlExWXVKM3VGTTB5RTl5eWdZRTFZdXgwcXRWOUNTNGVBLXQ5Nl9ZNWhweGh6M3FsZmRnejg1cE50OHBqRFhlRXZrZnoxS2s4QVE5YVZKczFMY29XNUU5bmI2UDgwS1ppYXN1Z1k4eE0wSkRRYktONFk4SVNxV1BPZGJxOGhhcVBpUFN1ZTJXUkRfWFRNZ1FoUjYtY2RLV1dXRzVoQU1lRWJSOHVieENkc19ySWE2R2lPM2RxQ0RZZEszZE93cnfSAZACQVVfeXFMT1JNYXc5ckJneTc2cWZGTlE3LXhtVmFSMWQzMHVyMDZYWllnb3dzTGJGa25XSzF5SFpCZnZWQ09MSFVjU0xWWWZzQjBqZkxiMC1CeS12SW5qLUxJeC1taHdMVUY4NHdnYkY4QW5uM3ZObU91Sy00Zk1EMkV3eDA1RkVTT1pvbmZDOVpza2h2QjZsTjR0ZzQ2Yzc4VnV6OV9WWHZLUExCUVZlRzZXOE4yWHFYUF9DM3VtRGpHcXRpcF91R0hMOS1hdnJqQWEyMjRLVUlURTVTbUUtclhjR2JYczVyd19vNGdPSmtKc3ZyclV2Y0NPSXFMNlNvYlhWOG5GVzVMdUp6WXhRWjI4bXM5YXQ?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-17T13:17:00Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": true,
-   "u": true
   },
   {
    "title": "Alianza Lima vs. Sporting Cristal: ¿Cuándo y dónde se jugaría la Recopa de la Liga 1 2027?",
@@ -494,11 +502,11 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 0 anuncios nuevos"
+   "detalle": "33 notas leídas, 1 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "80 titulares 2027"
+   "detalle": "76 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -506,11 +514,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "66 titulares 2027"
+   "detalle": "65 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -518,11 +526,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "23 titulares 2027"
+   "detalle": "25 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "15 titulares 2027"
+   "detalle": "17 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
