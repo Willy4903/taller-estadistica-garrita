@@ -1,116 +1,124 @@
-/* Vigía Dengue: tablero demostrativo. Todos los datos son sintéticos y deterministas. */
+/* Vigía Dengue: tablero con datos reales.
+ * Perú: CDC-MINSA (sala situacional, casos confirmados y probables por semana y departamento).
+ * Mundo: OMS (vigilancia mundial validada). Clima: NOAA (Niño 1+2) y ENFEN (estado oficial).
+ * Los cálculos propios (índice de riesgo, pronóstico, alertas, simulador) se indican como tales en la página. */
 (() => {
 'use strict';
 
 // ---------- utilidades ----------
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
-const fmt = n => Math.round(n).toLocaleString('es-PE');
-const fmt1 = n => n.toLocaleString('es-PE', {minimumFractionDigits: 1, maximumFractionDigits: 1});
-const pct = n => (n >= 0 ? '+' : '') + fmt1(n * 100) + ' %';
+const ok = n => n != null && isFinite(n);
+const fmt = n => !ok(n) ? 's. d.' : Math.round(n).toLocaleString('es-PE');
+const fmt1 = n => !ok(n) ? 's. d.' : n.toLocaleString('es-PE', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const fmt2 = n => !ok(n) ? 's. d.' : n.toLocaleString('es-PE', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const pct = n => !ok(n) ? 's. d.' : (n >= 0 ? '+' : '') + fmt1(n * 100) + ' %';
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-function rng(seed) { // mulberry32
-  let a = seed >>> 0;
-  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-}
-function gauss(r) { const u = r() || 1e-9, v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+const sum = a => a.reduce((s, v) => s + v, 0);
+const dmy = iso => { if (!iso) return 's. d.'; const [y, m, d] = iso.slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().trim();
 
-// ---------- datos base ----------
-// lon, lat aproximados del centro de cada departamento; pop en miles (redondeado); base = vulnerabilidad ilustrativa 0-1
-const DEPS = [
-  ['TUM','Tumbes',-80.45,-3.75,260,.86],['PIU','Piura',-80.3,-5.2,2100,.9],['LAM','Lambayeque',-79.8,-6.4,1340,.72],
-  ['LAL','La Libertad',-78.6,-7.9,2050,.55],['CAJ','Cajamarca',-78.6,-6.4,1460,.44],['AMA','Amazonas',-78.0,-5.3,430,.66],
-  ['LOR','Loreto',-74.6,-4.2,1060,.88],['SAM','San Martín',-76.7,-7.0,920,.82],['UCA','Ucayali',-73.9,-9.4,600,.8],
-  ['HUC','Huánuco',-75.9,-9.5,780,.5],['ANC','Áncash',-77.6,-9.4,1200,.36],['PAS','Pasco',-75.4,-10.5,280,.28],
-  ['LIM','Lima',-76.7,-11.9,10900,.35],['CAL','Callao',-77.4,-12.1,1150,.25],['JUN','Junín',-74.9,-11.6,1380,.52],
-  ['HUV','Huancavelica',-75.1,-13.0,370,.06],['ICA','Ica',-75.6,-14.4,990,.46],['AYA','Ayacucho',-74.1,-13.6,670,.3],
-  ['APU','Apurímac',-73.0,-14.0,430,.1],['CUS','Cusco',-72.2,-13.0,1360,.42],['MDD','Madre de Dios',-70.5,-12.0,180,.74],
-  ['PUN','Puno',-70.0,-15.2,1240,.15],['ARE','Arequipa',-72.4,-15.9,1520,.04],['MOQ','Moquegua',-70.9,-16.9,200,.03],
-  ['TAC','Tacna',-70.3,-17.6,380,.02]
-].map(([id, name, lon, lat, pop, base], i) => ({id, name, lon, lat, pop, base, i}));
-
-// contorno aproximado del Perú (lon, lat)
+// Coordenadas aproximadas del centro de cada departamento para el mapa esquemático
+const GEO = [
+  ['TUM','Tumbes',-80.45,-3.75],['PIU','Piura',-80.3,-5.2],['LAM','Lambayeque',-79.8,-6.4],['LAL','La Libertad',-78.6,-7.9],
+  ['CAJ','Cajamarca',-78.6,-6.4],['AMA','Amazonas',-78.0,-5.3],['LOR','Loreto',-74.6,-4.2],['SAM','San Martín',-76.7,-7.0],
+  ['UCA','Ucayali',-73.9,-9.4],['HUC','Huánuco',-75.9,-9.5],['ANC','Áncash',-77.6,-9.4],['PAS','Pasco',-75.4,-10.5],
+  ['LIM','Lima',-76.7,-11.9],['CAL','Callao',-77.4,-12.1],['JUN','Junín',-74.9,-11.6],['HUV','Huancavelica',-75.1,-13.0],
+  ['ICA','Ica',-75.6,-14.4],['AYA','Ayacucho',-74.1,-13.6],['APU','Apurímac',-73.0,-14.0],['CUS','Cusco',-72.2,-13.0],
+  ['MDD','Madre de Dios',-70.5,-12.0],['PUN','Puno',-70.0,-15.2],['ARE','Arequipa',-72.4,-15.9],['MOQ','Moquegua',-70.9,-16.9],
+  ['TAC','Tacna',-70.3,-17.6]
+];
 const PERU = [[-80.3,-3.4],[-79.9,-4.4],[-79.3,-4.9],[-78.7,-4.6],[-78.4,-3.5],[-77.9,-2.9],[-76.6,-2.6],[-75.6,-1.6],[-75.3,-.9],[-75.2,-.1],
   [-74.4,-.9],[-73.5,-1.4],[-72.9,-2.4],[-71.8,-2.2],[-70.9,-2.3],[-70.1,-2.7],[-70.0,-4.2],[-71.2,-4.5],[-72.9,-5.2],[-73.9,-7.3],[-73.7,-7.9],
   [-74.0,-8.0],[-73.4,-9.0],[-72.4,-9.5],[-72.2,-10.0],[-70.6,-9.5],[-70.6,-11.0],[-69.6,-10.95],[-68.7,-12.5],[-68.9,-13.0],[-68.9,-14.2],
   [-69.4,-15.2],[-69.0,-15.7],[-69.5,-17.5],[-70.4,-18.35],[-71.4,-17.7],[-72.5,-16.7],[-74.0,-15.8],[-75.2,-15.3],[-76.0,-14.0],[-76.3,-13.3],
   [-77.0,-12.2],[-77.7,-11.0],[-78.5,-9.5],[-79.0,-8.3],[-79.6,-7.2],[-80.0,-6.6],[-81.1,-6.0],[-81.3,-4.7],[-80.8,-3.9]];
 
+// Índice propio: 70 % incidencia de 4 semanas (escala logarítmica, 300 x 100 mil = máximo) + 30 % tendencia
 const LEVELS = [
-  {k:4, name:'Muy alto', color:'#ef4444', min:70},
-  {k:3, name:'Alto', color:'#f97316', min:50},
-  {k:2, name:'Moderado', color:'#eab308', min:30},
-  {k:1, name:'Bajo', color:'#22c55e', min:0}
+  {k: 4, name: 'Muy alto', color: '#ef4444', min: 70},
+  {k: 3, name: 'Alto', color: '#f97316', min: 50},
+  {k: 2, name: 'Moderado', color: '#eab308', min: 30},
+  {k: 1, name: 'Bajo', color: '#22c55e', min: 0}
 ];
 const levelOf = s => LEVELS.find(l => s >= l.min);
+const PROVISIONAL = 2; // semanas finales con notificación incompleta
 
-// semanas: t = 0..99 => SE 1-2025 .. SE 48-2026
-const NW = 100;
-const weekInfo = t => t < 52 ? {wk: t + 1, yr: 2025} : {wk: t - 51, yr: 2026};
-const weekLabel = t => { const w = weekInfo(t); return `SE ${w.wk}-${w.yr}`; };
-const weekShort = t => { const w = weekInfo(t); return `${w.wk}/${String(w.yr).slice(2)}`; };
-function seasonal(t) {
-  const {wk, yr} = weekInfo(t);
-  const amp = yr === 2025 ? 1 : .72;
-  const peak = yr === 2025 ? 13 : 15;
-  return .1 + amp * Math.exp(-((wk - peak) ** 2) / (2 * 6.5 ** 2)) + .17 * Math.exp(-((wk - 52) ** 2) / (2 * 5 ** 2)) + .12 * Math.exp(-((wk + 1) ** 2) / 50);
+let C, G, L, NW, DEPS, NAT, YEARS;
+const weekLabel = t => { const [y, w] = L[t].split('-'); return `SE ${+w}-${y}`; };
+const weekShort = t => { const [y, w] = L[t].split('-'); return `${+w}/${y.slice(2)}`; };
+const weekOf = t => +L[t].split('-')[1];
+const yearOf = t => +L[t].split('-')[0];
+const isProv = t => t >= NW - PROVISIONAL;
+// Inicio de la semana epidemiológica (domingo); la SE 1 es la semana que contiene el 4 de enero.
+function weekStart(y, w) { const j4 = new Date(Date.UTC(y, 0, 4)); const s = new Date(+j4 - j4.getUTCDay() * 864e5); return new Date(+s + (w - 1) * 7 * 864e5); }
+function futureLabel(t0, k) {
+  const d = new Date(+weekStart(yearOf(t0), weekOf(t0)) + k * 7 * 864e5 + 3 * 864e5);
+  let y = d.getUTCFullYear();
+  if (d < weekStart(y, 1)) y--;
+  else if (d >= weekStart(y + 1, 1)) y++;
+  const w = Math.floor((d - weekStart(y, 1)) / (7 * 864e5)) + 1;
+  return {short: `${w}/${String(y).slice(2)}`, long: `SE ${w}-${y}`};
 }
-const expected = (d, t) => (d.pop / 100) * 55 * d.base ** 2 * seasonal(t);
-
-// series observadas por departamento
-const OBS = DEPS.map(d => {
-  const r = rng(1000 + d.i * 97);
-  const shift = .85 + r() * .3;
-  let e = 0;
-  return Array.from({length: NW}, (_, t) => { e = .6 * e + .18 * gauss(r); return Math.max(0, Math.round(expected(d, t) * shift * Math.exp(e))); });
-});
-const NAT = Array.from({length: NW}, (_, t) => OBS.reduce((s, o) => s + o[t], 0));
 
 // ---------- métricas por semana ----------
 function metrics(t) {
   const rows = DEPS.map(d => {
-    const o = OBS[d.i];
-    const last4 = o.slice(t - 3, t + 1).reduce((a, b) => a + b, 0);
-    const prev4 = o.slice(t - 7, t - 3).reduce((a, b) => a + b, 0);
-    const inc4 = last4 / (d.pop / 100);
-    const trend = prev4 > 0 ? last4 / prev4 - 1 : 0;
-    const score = Math.round(100 * (.45 * d.base + .35 * clamp(inc4 / 80, 0, 1) + .2 * clamp((trend + .5), 0, 1)));
-    return {d, name: d.name, score, level: levelOf(score), cases: o[t], inc4, trend, pop: d.pop};
+    const o = d.semanas;
+    const last4 = sum(o.slice(t - 3, t + 1)), prev4 = sum(o.slice(t - 7, t - 3));
+    const inc4 = d.pop ? last4 / d.pop * 1e5 : 0;
+    const trend = prev4 > 0 ? last4 / prev4 - 1 : (last4 > 0 ? 1 : 0);
+    // La tendencia del índice se amortigua con 10 casos en cada periodo para que 1 a 3 casos no la disparen
+    const trendAdj = (last4 + 10) / (prev4 + 10) - 1;
+    const I = clamp(Math.log10(1 + inc4) / Math.log10(301), 0, 1), T = clamp((trendAdj + .5) / 1.5, 0, 1);
+    const score = Math.round(100 * (.7 * I + .3 * T));
+    return {d, name: d.name, score, I, T, level: levelOf(score), cases: o[t], last4, prev4, inc4, trend, trendAdj, pop: d.pop};
   });
-  const w = rows.map(r => Math.sqrt(r.pop) * (.5 + r.d.base));
-  const nat = Math.round(rows.reduce((s, r, i) => s + r.score * w[i], 0) / w.reduce((a, b) => a + b, 0));
-  return {rows, nat};
+  const pop = sum(DEPS.map(d => d.pop || 0));
+  const nat4 = sum(NAT.slice(t - 3, t + 1)), natp = sum(NAT.slice(t - 7, t - 3));
+  return {rows, inc4: nat4 / pop * 1e5, last4: nat4, trend: natp > 0 ? nat4 / natp - 1 : 0};
 }
 
-// ---------- pronóstico ----------
-function forecast(series, expFn, t, h) {
-  // factor de nivel: observado / esperado en las últimas 6 semanas
-  let so = 0, se = 0;
-  for (let k = t - 5; k <= t; k++) { so += series[k]; se += expFn(k); }
-  const lvl = se > 0 ? so / se : 1;
-  const out = [];
-  for (let k = 1; k <= h; k++) {
-    const tt = t + k;
-    const s = expFn(tt) * lvl;
-    const sd = .1 * Math.sqrt(k) + .04 * k;
-    out.push({t: tt, mean: s, lo: s * Math.exp(-1.2816 * sd), hi: s * Math.exp(1.2816 * sd)});
+// ---------- pronóstico (crecimiento estacional histórico + error empírico) ----------
+// g[w]: promedio, en los años completos anteriores, del crecimiento logarítmico de la semana w a la siguiente
+// (incluye el paso de la última semana del año a la SE 1). Se suaviza con una ventana de 3 semanas.
+function profile(series) {
+  const cur = C.meta.anio, acc = Array(54).fill(0), n = Array(54).fill(0);
+  for (let t = 0; t + 1 < NW; t++) {
+    if (yearOf(t + 1) >= cur) break;
+    const w = Math.min(weekOf(t), 52);
+    acc[w] += Math.log((series[t + 1] + 1) / (series[t] + 1)); n[w]++;
   }
-  return out;
+  const g = acc.map((v, w) => n[w] ? v / n[w] : 0);
+  return g.map((v, w) => w === 0 ? 0 : (g[w === 1 ? 52 : w - 1] + v + g[w === 52 ? 1 : Math.min(52, w + 1)]) / 3);
 }
-const expDep = d => k => expected(d, k);
-const expNat = k => DEPS.reduce((s, d) => s + expected(d, k), 0);
-const labelAny = t => {
-  if (t < NW) return weekShort(t);
-  const n = t - 52 + 1; return n <= 52 ? `${n}/26` : `${n - 52}/27`;
-};
-const labelLong = t => {
-  if (t < NW) return weekLabel(t);
-  const n = t - 52 + 1; return n <= 52 ? `SE ${n}-2026` : `SE ${n - 52}-2027`;
-};
+const wkAt = (t, k) => { let w = Math.min(weekOf(t), 52) + k; while (w > 52) w -= 52; while (w < 1) w += 52; return w; };
+// Nivel: media de las 3 últimas semanas (centrada en t-1), llevada a t con el crecimiento típico y proyectada k semanas.
+function point(series, prof, t, k) {
+  let lg = prof[wkAt(t, -1)];
+  for (let j = 0; j < k; j++) lg += prof[wkAt(t, j)];
+  return (sum(series.slice(t - 2, t + 1)) / 3) * Math.exp(lg);
+}
+// Errores logarítmicos del mismo método aplicado en el pasado (cuantiles 10, 50 y 90 por horizonte)
+function errorBands(series, prof, h, tEnd) {
+  return Array.from({length: h}, (_, i) => {
+    const k = i + 1, e = [];
+    for (let t = 56; t + k < tEnd; t++) { const f = point(series, prof, t, k), o = series[t + k]; if (f > 5 && o > 0) e.push(Math.log(o / f)); }
+    e.sort((a, b) => a - b);
+    const at = p => e.length ? e[Math.floor(p * (e.length - 1))] : 0;
+    return {lo: at(.1), mid: at(.5), hi: at(.9)};
+  });
+}
+function forecast(series, t, h) {
+  const prof = profile(series), bands = errorBands(series, prof, h, NW - PROVISIONAL);
+  return bands.map((b, i) => { const k = i + 1, f = point(series, prof, t, k);
+    return {k, mean: f * Math.exp(b.mid), lo: f * Math.exp(b.lo), hi: f * Math.exp(b.hi), label: futureLabel(t, k)}; });
+}
 
 // ---------- estado ----------
-const state = {t: NW - 1, h: 4, view: 'resumen', dep: 'PIU', shapDep: 'PIU', sort: {k: 'score', dir: -1}, q: ''};
-let M = metrics(state.t), Mprev = metrics(state.t - 1);
+const state = {t: 0, h: 4, view: 'resumen', dep: 'PIU', shapDep: 'PIU', sort: {k: 'score', dir: -1}, q: ''};
+let M, Mprev;
 
 // ---------- Chart.js ----------
 Chart.defaults.color = '#8fa0bb';
@@ -126,30 +134,31 @@ Chart.defaults.maintainAspectRatio = false;
 const charts = {};
 function draw(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
 const PAL = ['#ef4444', '#f97316', '#38bdf8', '#a78bfa', '#22c55e', '#eab308'];
+const REGCOL = {'Américas': '#ef4444', 'Asia Sudoriental': '#f97316', 'Pacífico Occidental': '#eab308', 'África': '#a78bfa', 'Mediterráneo Oriental': '#38bdf8', 'Europa': '#22c55e'};
 
-// ---------- KPIs ----------
 function kpi(title, value, note, cls, badgeColor) {
   return `<div class="kpi"><span class="badge" style="color:${badgeColor || '#38bdf8'};background:${(badgeColor || '#38bdf8')}22"><i></i></span><h3>${title}</h3><div class="v">${value}</div><p class="${cls || ''}">${note}</p></div>`;
 }
 const arrow = v => v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+const shortState = s => esc(String(s || 's. d.').replace(/ de El Niño Costero/i, ''));
 
+// ---------- KPIs ----------
 function renderKpis() {
-  const t = state.t;
-  const lv = levelOf(M.nat), dNat = M.nat - Mprev.nat;
-  const c4 = M.rows.filter(r => r.level.k === 4).length, c4p = Mprev.rows.filter(r => r.level.k === 4).length;
-  const c3 = M.rows.filter(r => r.level.k === 3).length, c3p = Mprev.rows.filter(r => r.level.k === 3).length;
-  const cw = NAT[t], cwp = NAT[t - 1];
-  const l4 = NAT.slice(t - 3, t + 1).reduce((a, b) => a + b, 0), p4 = NAT.slice(t - 7, t - 3).reduce((a, b) => a + b, 0);
-  const tr = l4 / p4 - 1;
-  const sgn = n => (n > 0 ? '+' : '') + n;
+  const I = C.nacional.indicadores, y = C.meta.anio, t = state.t;
+  const cy = I.casos_periodo[y], cp = I.casos_periodo[y - 1], dy = I.defunciones_periodo[y], dp = I.defunciones_periodo[y - 1];
+  const c4 = M.rows.filter(r => r.level.k === 4).length, c3 = M.rows.filter(r => r.level.k === 3).length;
+  const c4p = Mprev.rows.filter(r => r.level.k === 4).length;
+  const e = G && G.enfen;
   $('#kpis').innerHTML =
-    kpi('Riesgo nacional', `${M.nat}<small> /100</small>`, `Nivel ${lv.name.toUpperCase()} · ${sgn(dNat)} vs. semana anterior`, arrow(dNat), lv.color) +
-    kpi('Departamentos riesgo muy alto', c4, `De 25 departamentos · ${sgn(c4 - c4p)} vs. SE anterior`, arrow(c4 - c4p), '#ef4444') +
-    kpi('Departamentos riesgo alto', c3, `De 25 departamentos · ${sgn(c3 - c3p)} vs. SE anterior`, arrow(c3 - c3p), '#f97316') +
-    kpi('Casos de la semana', fmt(cw), `${pct(cw / cwp - 1)} frente a la SE anterior`, arrow(cw - cwp), '#38bdf8') +
-    kpi('Tendencia agregada', `${tr >= 0 ? '↑' : '↓'} ${fmt1(Math.abs(tr * 100))} %`, 'Últimas 4 semanas frente a las 4 previas', arrow(tr), tr >= 0 ? '#ef4444' : '#22c55e') +
-    kpi('Estado El Niño costero', 'Alerta', 'Escenario ilustrativo, no oficial', 'flat', '#f59e0b');
-  $('#resSub').textContent = `Escenario sintético de vigilancia · ${weekLabel(t)}`;
+    kpi(`Casos acumulados ${y}`, fmt(cy), `${pct(cy / cp - 1)} frente a ${y - 1} al mismo corte (${fmt(cp)})`, arrow(cy - cp), '#38bdf8') +
+    kpi(`Defunciones ${y}`, fmt(dy), `Letalidad ${fmt2(cy ? dy / cy * 100 : null)} % · ${fmt(dp)} en ${y - 1}`, arrow(dy - dp), '#ef4444') +
+    kpi('Incidencia acumulada', `${fmt1(I.tasa_periodo[y])}<small> x100 mil</small>`, `${fmt1(I.tasa_periodo[y - 1])} en ${y - 1} al mismo corte`, arrow(I.tasa_periodo[y] - I.tasa_periodo[y - 1]), '#f97316') +
+    kpi('Casos últimas 4 semanas', fmt(M.last4), `${pct(M.trend)} frente a las 4 previas · hasta ${weekLabel(t)}`, arrow(M.trend), M.trend >= 0 ? '#ef4444' : '#22c55e') +
+    kpi('Departamentos muy alto / alto', `${c4} / ${c3}`, `Índice propio · ${c4 - c4p >= 0 ? '+' : ''}${c4 - c4p} en muy alto vs. semana anterior`, arrow(c4 - c4p), '#ef4444') +
+    kpi('El Niño costero (ENFEN)', e ? shortState(e.estado) : 's. d.', e ? `${esc(e.comunicado)} · ${dmy(e.fecha)}` : 'Sin dato', 'flat', '#f59e0b');
+  $('#resSub').textContent = `Datos del CDC-MINSA con corte al ${dmy(C.meta.fecha_corte)} (SE ${C.meta.semana}) · semana de análisis ${weekLabel(t)}${isProv(t) ? ' (preliminar)' : ''}`;
+  $('#enfenTxt').innerHTML = e ? `<span class="hl">${esc(e.estado)}.</span> ${esc(e.comunicado)} del ${dmy(e.fecha)}. <a href="${esc(e.documento)}" target="_blank" rel="noopener">Ver comunicado oficial</a> <button type="button" class="link" data-go="nino">Ver detalle</button>` : 'No se pudo leer el último comunicado del ENFEN.';
+  $$('#enfenTxt [data-go]').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
 }
 
 // ---------- mapa ----------
@@ -158,18 +167,17 @@ const px = lon => MAP.ox + (lon - MAP.x0) * MAP.k;
 const py = lat => MAP.oy + (MAP.y0 - lat) * MAP.k;
 function renderMap() {
   const svg = $('#map');
-  const maxC = Math.max(...M.rows.map(r => r.cases), 1);
+  const maxC = Math.max(...M.rows.map(r => r.last4), 1);
   let g = '';
   for (let lat = 0; lat >= -18; lat -= 3) g += `<line class="grat" x1="0" x2="400" y1="${py(lat)}" y2="${py(lat)}"/>`;
   for (let lon = -81; lon <= -69; lon += 3) g += `<line class="grat" y1="0" y2="570" x1="${px(lon)}" x2="${px(lon)}"/>`;
   g += `<polygon class="outline" points="${PERU.map(([a, b]) => `${px(a).toFixed(1)},${py(b).toFixed(1)}`).join(' ')}"/>`;
   g += `<text class="sea" x="${px(-81.3)}" y="${py(-16.8)}">OCÉANO</text><text class="sea" x="${px(-81.3)}" y="${py(-17.4)}">PACÍFICO</text>`;
-  const rows = [...M.rows].sort((a, b) => b.cases - a.cases);
-  for (const r of rows) {
-    const R = 4 + 20 * Math.sqrt(r.cases / maxC);
+  for (const r of [...M.rows].sort((a, b) => b.last4 - a.last4)) {
+    const R = r.last4 ? 4 + 20 * Math.sqrt(r.last4 / maxC) : 2.5;
     g += `<circle data-id="${r.d.id}" cx="${px(r.d.lon)}" cy="${py(r.d.lat)}" r="${R.toFixed(1)}" fill="${r.level.color}" fill-opacity=".82" class="${r.d.id === state.dep ? 'sel' : ''}"/>`;
   }
-  for (const r of M.rows) if (r.level.k >= 3 || r.d.pop > 2000) g += `<text x="${px(r.d.lon) + 6}" y="${py(r.d.lat) - 7}">${r.name}</text>`;
+  for (const r of M.rows) if (r.level.k >= 3 || r.last4 > maxC * .15) g += `<text x="${px(r.d.lon) + 6}" y="${py(r.d.lat) - 7}">${r.name}</text>`;
   svg.innerHTML = g;
   svg.querySelectorAll('circle').forEach(c => {
     c.addEventListener('mousemove', e => showTip(e, c.dataset.id));
@@ -178,32 +186,32 @@ function renderMap() {
   });
 }
 function showTip(e, id) {
-  const r = M.rows.find(x => x.d.id === id), tip = $('#tip'), box = $('.map-wrap').getBoundingClientRect();
+  const r = M.rows.find(x => x.d.id === id), tip = $('#tip'), box = $('.map-wrap').getBoundingClientRect(), y = C.meta.anio;
   tip.innerHTML = `<h4>${r.name}</h4><span class="lv" style="background:${r.level.color}">${r.level.name.toUpperCase()}</span>
-    <dl><dt>Puntaje de riesgo</dt><dd>${r.score}</dd><dt>Casos semana</dt><dd>${fmt(r.cases)}</dd>
-    <dt>Incidencia 4s</dt><dd>${fmt1(r.inc4)}</dd><dt>Población (miles)</dt><dd>${fmt(r.pop)}</dd><dt>Tendencia</dt><dd class="${arrow(r.trend)}">${pct(r.trend)}</dd></dl>`;
+    <dl><dt>Casos 4 semanas</dt><dd>${fmt(r.last4)}</dd><dt>Incidencia 4s</dt><dd>${fmt1(r.inc4)}</dd>
+    <dt>Tendencia</dt><dd class="${arrow(r.trend)}">${pct(r.trend)}</dd><dt>Casos ${y}</dt><dd>${fmt(r.d.ind.casos_total[y])}</dd>
+    <dt>Defunciones ${y}</dt><dd>${fmt(r.d.ind.defunciones_total[y])}</dd></dl>`;
   tip.hidden = false;
-  let x = e.clientX - box.left + 14, y = e.clientY - box.top + 10;
+  let x = e.clientX - box.left + 14; const yy = e.clientY - box.top + 10;
   if (x + 210 > box.width) x -= 230;
-  tip.style.left = x + 'px'; tip.style.top = Math.min(y, box.height - 170) + 'px';
+  tip.style.left = x + 'px'; tip.style.top = Math.min(yy, box.height - 170) + 'px';
 }
 
 // ---------- curvas ----------
 function renderCurves() {
   const t = state.t, from = t - 25;
-  const top = [...M.rows].sort((a, b) => b.score - a.score).slice(0, 4);
+  const top = [...M.rows].sort((a, b) => b.last4 - a.last4).slice(0, 4);
   const labels = Array.from({length: 26}, (_, i) => weekShort(from + i));
   draw('cCurves', {type: 'line', data: {labels, datasets: top.map((r, i) => ({
-    label: r.name, data: OBS[r.d.i].slice(from, t + 1), borderColor: PAL[i], backgroundColor: PAL[i], borderWidth: 2, pointRadius: 0, tension: .35}))},
-    options: {interaction: {mode: 'index', intersect: false}, plugins: {legend: {position: 'bottom'}}, scales: {x: {ticks: {maxTicksLimit: 9}, grid: {display: false}}, y: {beginAtZero: true}}}});
-  const ytd = NAT.slice(52, t + 1).reduce((a, b) => a + b, 0);
-  const peakIdx = NAT.slice(52, t + 1).reduce((bi, v, i, a) => v > a[bi] ? i : bi, 0);
-  const inc = ytd / (DEPS.reduce((s, d) => s + d.pop, 0) / 100);
-  $('#miniStats').innerHTML = `<div><span>Acumulado ${weekInfo(t).yr}</span><b>${fmt(ytd)}</b></div>
-    <div><span>Incidencia x100 mil</span><b>${fmt1(inc)}</b></div><div><span>Pico del año</span><b>SE ${peakIdx + 1}</b></div>`;
+    label: r.name, data: r.d.semanas.slice(from, t + 1), borderColor: PAL[i], backgroundColor: PAL[i], borderWidth: 2, pointRadius: 0, tension: .3}))},
+    options: {interaction: {mode: 'index', intersect: false}, plugins: {legend: {position: 'bottom'}}, scales: {x: {ticks: {maxTicksLimit: 9}, grid: {display: false}}, y: {beginAtZero: true, ticks: {callback: v => fmt(v)}}}}});
+  const y = C.meta.anio, idx = L.map((l, i) => l.startsWith(y + '-') ? i : -1).filter(i => i >= 0);
+  const peak = idx.reduce((b, i) => NAT[i] > NAT[b] ? i : b, idx[0]);
+  $('#miniStats').innerHTML = `<div><span>Acumulado ${y}</span><b>${fmt(C.nacional.indicadores.casos_total[y])}</b></div>
+    <div><span>Incidencia x100 mil</span><b>${fmt1(C.nacional.indicadores.tasa_total[y])}</b></div><div><span>Pico del año</span><b>SE ${weekOf(peak)} (${fmt(NAT[peak])})</b></div>`;
 }
 
-// ---------- alertas ----------
+// ---------- alertas (reglas propias sobre datos reales) ----------
 function alertsData() {
   return M.rows.filter(r => r.level.k >= 2).sort((a, b) => b.score - a.score).map(r => {
     let act, k;
@@ -216,39 +224,37 @@ function alertsData() {
   });
 }
 const ACTIONS = {
-  'Respuesta inmediata': 'Activar control vectorial focalizado, búsqueda activa de febriles y comunicación de riesgo en los distritos con mayor incidencia.',
-  'Revisión de campo': 'Verificar con levantamiento de índice aédico y revisión de la notificación; mantener la capacidad de atención.',
-  'Seguimiento crítico': 'Seguimiento semanal de la curva y preparación de insumos para una respuesta escalonada.',
-  'Vigilancia reforzada': 'Mantener la vigilancia y la eliminación de criaderos en viviendas y espacios públicos.',
-  'Vigilancia': 'Vigilancia de rutina.'
+  'Respuesta inmediata': 'Incidencia muy alta y en aumento: corresponde priorizar control vectorial focalizado, búsqueda de febriles y comunicación de riesgo.',
+  'Revisión de campo': 'Incidencia muy alta pero sin aumento: conviene verificar la notificación y el índice aédico, y sostener la capacidad de atención.',
+  'Seguimiento crítico': 'Incidencia alta y en aumento: seguimiento semanal y preparación de una respuesta escalonada.',
+  'Vigilancia reforzada': 'Incidencia alta, estable o en descenso: mantener la eliminación de criaderos y la vigilancia.',
+  'Vigilancia': 'Transmisión moderada: vigilancia de rutina.'
 };
 function renderAlerts() {
-  const a = alertsData();
-  const urgent = a.filter(x => x.k >= 3).length;
+  const a = alertsData(), urgent = a.filter(x => x.k >= 3).length;
   $('#bellCount').textContent = urgent; $('#sideCount').textContent = urgent;
   const li = (x, full) => `<li><span class="d" style="background:${x.level.color}"></span><div class="t"><b>${x.name}</b>
     <span>${full ? 'Nivel ' : ''}${x.level.name.toUpperCase()} · ${x.score} pts · ${pct(x.trend)}${full ? ' en 4 semanas' : ''}</span>
-    ${full ? `<p>${fmt(x.cases)} casos en la semana, incidencia de 4 semanas de ${fmt1(x.inc4)} por 100 mil. ${ACTIONS[x.act]}</p>` : `<em class="act act-${x.k}">${x.act}</em>`}</div>
+    ${full ? `<p>${fmt(x.last4)} casos en 4 semanas, incidencia de ${fmt1(x.inc4)} por 100 mil. ${ACTIONS[x.act]}</p>` : `<em class="act act-${x.k}">${x.act}</em>`}</div>
     ${full ? `<span class="act act-${x.k}">${x.act}</span>` : ''}</li>`;
-  $('#alertsShort').innerHTML = a.slice(0, 6).map(x => li(x, false)).join('') || '<li>Sin alertas</li>';
-  $('#alertsFull').innerHTML = a.map(x => li(x, true)).join('') || '<li>Sin alertas</li>';
+  $('#alertsShort').innerHTML = a.slice(0, 6).map(x => li(x, false)).join('') || '<li>Sin departamentos en nivel moderado o superior</li>';
+  $('#alertsFull').innerHTML = a.map(x => li(x, true)).join('') || '<li>Sin departamentos en nivel moderado o superior</li>';
 }
 
-// ---------- pronóstico nacional (resumen) ----------
-function fcChart(id, series, expFn, h, title) {
-  const t = state.t, from = t - 25;
-  const fc = forecast(series, expFn, t, h);
-  const labels = [...Array.from({length: 26}, (_, i) => labelAny(from + i)), ...fc.map(f => labelAny(f.t))];
+// ---------- gráfico de pronóstico ----------
+function fcChart(id, series, h) {
+  const t = state.t, from = t - 25, fc = forecast(series, t, h);
+  const labels = [...Array.from({length: 26}, (_, i) => weekShort(from + i)), ...fc.map(f => f.label.short)];
   const pad = Array(25).fill(null), last = series[t];
   const obs = [...series.slice(from, t + 1), ...Array(h).fill(null)];
-  const mean = [...pad, last, ...fc.map(f => f.mean)];
-  const lo = [...pad, last, ...fc.map(f => f.lo)];
-  const hi = [...pad, last, ...fc.map(f => f.hi)];
+  const after = series.slice(t + 1, t + 1 + h);
+  const real = [...Array(26).fill(null), ...after, ...Array(h - after.length).fill(null)];
   draw(id, {type: 'line', data: {labels, datasets: [
     {label: 'Observado', data: obs, borderColor: '#38bdf8', backgroundColor: '#38bdf8', borderWidth: 2, pointRadius: 0, tension: .3},
-    {label: 'Intervalo 80 %', data: hi, borderColor: 'transparent', backgroundColor: '#22c55e22', pointRadius: 0, fill: '+1', tension: .3},
-    {label: 'Límite inferior 80 %', data: lo, borderColor: 'transparent', pointRadius: 0, fill: false, tension: .3},
-    {label: 'Pronóstico', data: mean, borderColor: '#22c55e', backgroundColor: '#22c55e', borderDash: [6, 4], borderWidth: 2, pointRadius: 0, tension: .3}
+    ...(after.length ? [{label: 'Observado después (preliminar)', data: real, borderColor: '#94a3b8', backgroundColor: '#94a3b8', borderWidth: 1.5, pointRadius: 2, tension: .3}] : []),
+    {label: 'Intervalo 80 %', data: [...pad, last, ...fc.map(f => f.hi)], borderColor: 'transparent', backgroundColor: '#22c55e22', pointRadius: 0, fill: '+1', tension: .3},
+    {label: 'Límite inferior 80 %', data: [...pad, last, ...fc.map(f => f.lo)], borderColor: 'transparent', pointRadius: 0, fill: false, tension: .3},
+    {label: 'Pronóstico', data: [...pad, last, ...fc.map(f => f.mean)], borderColor: '#22c55e', backgroundColor: '#22c55e', borderDash: [6, 4], borderWidth: 2, pointRadius: 0, tension: .3}
   ]}, options: {interaction: {mode: 'index', intersect: false},
     plugins: {legend: {position: 'bottom', labels: {filter: i => !i.text.startsWith('Límite inferior')}},
       tooltip: {callbacks: {label: c => c.raw == null ? null : `${c.dataset.label}: ${fmt(c.raw)}`}}},
@@ -256,53 +262,46 @@ function fcChart(id, series, expFn, h, title) {
   return fc;
 }
 
-// ---------- mundo ----------
-const REGIONS = [['Américas', 5.2, '#ef4444'], ['Asia Sudoriental', 1.9, '#f97316'], ['Pacífico Occidental', .95, '#eab308'],
-  ['África', .24, '#a78bfa'], ['Mediterráneo Oriental', .17, '#38bdf8'], ['Europa (autóctonos)', .002, '#22c55e']];
-const COUNTRIES = [
-  ['Brasil','Américas',3150000,213e6,1850,'DENV-1, 2, 3'],['México','Américas',410000,131e6,310,'DENV-2, 3'],
-  ['Colombia','Américas',265000,53e6,190,'DENV-1, 2, 3'],['Argentina','Américas',230000,46e6,120,'DENV-1, 2'],
-  ['Perú','Américas',0,34.3e6,0,'DENV-1, 2, 3'],['Bangladés','Asia Sudoriental',320000,174e6,560,'DENV-2, 3'],
-  ['Indonesia','Asia Sudoriental',280000,281e6,1200,'DENV-1, 2, 3, 4'],['India','Asia Sudoriental',260000,1440e6,380,'DENV-1, 2, 3, 4'],
-  ['Vietnam','Pacífico Occidental',240000,101e6,60,'DENV-1, 2'],['Filipinas','Pacífico Occidental',300000,115e6,820,'DENV-1, 2, 3'],
-  ['Malasia','Pacífico Occidental',110000,35e6,90,'DENV-1, 2, 3'],['Burkina Faso','África',90000,23e6,430,'DENV-1, 3']
-];
-function ytdFactor(t) { // fracción del año acumulada según la curva estacional
-  const {yr} = weekInfo(t), s0 = yr === 2025 ? 0 : 52;
-  let a = 0, b = 0; for (let k = s0; k < s0 + 52; k++) { const v = seasonal(k); b += v; if (k <= t) a += v; } return a / b;
+// ---------- perfil de casos ----------
+function renderProfile() {
+  const cv = C.nacional.curso_vida;
+  $('#perfilTbl tbody').innerHTML = cv.map(r => `<tr><td>${esc(r.grupo)}</td><td class="num">${fmt(r.casos)}</td><td class="num">${fmt1(r.pct)} %</td>
+    <td class="num">${fmt1(r.tasa)}</td><td class="num">${fmt(r.defunciones)}</td><td class="num">${fmt2(r.letalidad)} %</td></tr>`).join('');
+  const f = C.nacional.formas, get = n => f.find(x => x.tipo === n) || {};
+  const name = {'CONFIRMADO': 'Confirmados', 'PROBABLE': 'Probables', 'DENGUE CON SIGNOS DE ALARMA': 'Con signos de alarma', 'DENGUE GRAVE': 'Dengue grave'};
+  $('#formas').innerHTML = Object.keys(name).map(n => { const x = get(n);
+    return `<div><span>${name[n]}</span><b>${fmt(x.casos_2026)}</b><small>${fmt1(x.pct_2026)} % del total · ${fmt1(x.pct_2025)} % en 2025</small></div>`; }).join('');
 }
+
+// ---------- mundo (OMS) ----------
 function renderWorld() {
-  const t = state.t, f = ytdFactor(t);
-  const peruYtd = NAT.slice(t < 52 ? 0 : 52, t + 1).reduce((a, b) => a + b, 0);
-  const rows = COUNTRIES.map(([n, reg, c, pop, d, sero]) => {
-    const cases = n === 'Perú' ? peruYtd : c * f, deaths = n === 'Perú' ? peruYtd * .0009 : d * f;
-    return {n, reg, cases, inc: cases / pop * 1e5, deaths, cfr: deaths / cases, sero};
-  }).sort((a, b) => b.cases - a.cases);
-  const tot = REGIONS.reduce((s, r) => s + r[1], 0) * f * 1e6;
-  const deathsTot = tot * .00085;
+  const o = G && G.oms;
+  if (!o) { $('#worldKpis').innerHTML = '<p class="text">No se pudo cargar la información de la OMS.</p>'; return; }
+  const am = o.regiones.find(r => r.region === 'Américas');
   $('#worldKpis').innerHTML =
-    kpi('Casos en el mundo', `${fmt1(tot / 1e6)}<small> M</small>`, `Acumulado ${weekInfo(t).yr} a ${weekLabel(t)}`, 'flat', '#38bdf8') +
-    kpi('Muertes', fmt(deathsTot), `Letalidad ${fmt1(deathsTot / tot * 1000)} por mil casos`, 'flat', '#ef4444') +
-    kpi('Países con transmisión', '100+', 'Endemia en zonas tropicales y subtropicales', 'flat', '#f97316') +
-    kpi('Peso de las Américas', `${fmt1(REGIONS[0][1] / REGIONS.reduce((s, r) => s + r[1], 0) * 100)} %`, 'Del total mundial notificado', 'flat', '#eab308') +
-    kpi('Perú en el ranking', `#${rows.findIndex(r => r.n === 'Perú') + 1}`, `De ${rows.length} países listados`, 'flat', '#22c55e') +
-    kpi('Serotipos circulando', '4', 'DENV-1 a DENV-4', 'flat', '#a78bfa');
-  draw('cRegions', {type: 'bar', data: {labels: REGIONS.map(r => r[0]), datasets: [{label: 'Millones de casos', data: REGIONS.map(r => +(r[1] * f).toFixed(3)), backgroundColor: REGIONS.map(r => r[2]), borderRadius: 4}]},
-    options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${fmt1(c.raw)} M de casos`}}}, scales: {x: {grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
-  const wk = Array.from({length: 52}, (_, i) => i);
-  const scale = 7.5e6 / 52 / 0.4; // miles de casos por semana
-  const glob = k => seasonal(k) * scale / 1000;
-  const cur = weekInfo(t).yr === 2026 ? wk.map(i => 52 + i <= t ? +(glob(52 + i) * (1 + .05 * Math.sin(i))).toFixed(1) : null) : wk.map(i => i <= t ? +glob(i).toFixed(1) : null);
-  const prev = weekInfo(t).yr === 2026 ? wk.map(i => +(glob(i) * (1 + .05 * Math.cos(i))).toFixed(1)) : null;
-  draw('cGlobal', {type: 'line', data: {labels: wk.map(i => `SE ${i + 1}`), datasets: [
-    {label: `${weekInfo(t).yr}`, data: cur, borderColor: '#22c55e', backgroundColor: '#22c55e', borderWidth: 2, pointRadius: 0, tension: .35},
-    ...(prev ? [{label: '2025', data: prev, borderColor: '#64748b', backgroundColor: '#64748b', borderDash: [4, 4], borderWidth: 1.5, pointRadius: 0, tension: .35}] : [])
-  ]}, options: {interaction: {mode: 'index', intersect: false}, plugins: {legend: {position: 'bottom'}}, scales: {x: {ticks: {maxTicksLimit: 13}, grid: {display: false}}, y: {beginAtZero: true}}}});
-  $('#countryTbl tbody').innerHTML = rows.map((r, i) => `<tr${r.n === 'Perú' ? ' style="background:#0f2a1c"' : ''}><td>${i + 1}</td><td>${r.n}</td><td>${r.reg}</td>
-    <td class="num">${fmt(r.cases)}</td><td class="num">${fmt1(r.inc)}</td><td class="num">${fmt(r.deaths)}</td><td class="num">${(r.cfr * 100).toFixed(3)} %</td><td>${r.sero}</td></tr>`).join('');
-  // mini mundo en resumen
-  draw('cWorldMini', {type: 'bar', data: {labels: REGIONS.slice(0, 5).map(r => r[0]), datasets: [{data: REGIONS.slice(0, 5).map(r => +(r[1] * f).toFixed(3)), backgroundColor: REGIONS.slice(0, 5).map(r => r[2]), borderRadius: 4}]},
-    options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${fmt1(c.raw)} M de casos`}}}, scales: {x: {grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
+    kpi(`Casos notificados a la OMS ${o.anio}`, `${fmt2(o.total / 1e6)}<small> M</small>`, `${fmt2(o.total_anterior / 1e6)} M en ${o.anio - 1} (año completo)`, 'flat', '#38bdf8') +
+    kpi('Muertes notificadas', fmt(o.muertes), `Letalidad ${fmt2(o.muertes / o.total * 100)} %`, 'flat', '#ef4444') +
+    kpi('Países con casos', fmt(o.paises_con_casos), `Con registros en ${o.anio}`, 'flat', '#f97316') +
+    kpi('Peso de las Américas', am ? `${fmt1(am.casos / o.total * 100)} %` : 's. d.', 'Del total notificado en el año', 'flat', '#eab308') +
+    kpi('Perú en el ranking OMS', o.peru ? `#${o.peru.puesto}` : 's. d.', o.peru ? `${fmt(o.peru.casos)} casos validados hasta el ${dmy(o.peru.hasta)}` : '', 'flat', '#22c55e') +
+    kpi('Perú según el CDC', fmt(C.nacional.indicadores.casos_total[C.meta.anio]), `Confirmados y probables al ${dmy(C.meta.fecha_corte)}`, 'flat', '#a78bfa');
+  $('#mundoSub').textContent = `Vigilancia mundial de la OMS (datos validados), consultada el ${dmy(o.obtenido)}. ${o.nota}`;
+  const prevOf = r => ((o.regiones_anterior.find(x => x.region === r.region) || {}).casos || 0) / 1e6;
+  draw('cRegions', {type: 'bar', data: {labels: o.regiones.map(r => r.region), datasets: [
+    {label: String(o.anio), data: o.regiones.map(r => r.casos / 1e6), backgroundColor: o.regiones.map(r => REGCOL[r.region] || '#64748b'), borderRadius: 4},
+    {label: `${o.anio - 1}`, data: o.regiones.map(prevOf), backgroundColor: '#334155', borderRadius: 4}]},
+    options: {indexAxis: 'y', plugins: {legend: {position: 'bottom'}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${fmt2(c.raw)} M de casos`}}}, scales: {x: {grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
+  const meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+  const cur = o.mensual[String(o.anio)] || [], prev = o.mensual[String(o.anio - 1)] || [];
+  draw('cGlobal', {type: 'bar', data: {labels: meses, datasets: [
+    {label: String(o.anio), data: cur.map(v => v / 1000), backgroundColor: '#22c55e', borderRadius: 3},
+    {label: String(o.anio - 1), data: prev.map(v => v / 1000), backgroundColor: '#475569', borderRadius: 3}]},
+    options: {plugins: {legend: {position: 'bottom'}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${fmt(c.raw)} mil`}}}, scales: {x: {grid: {display: false}}, y: {beginAtZero: true}}}});
+  $('#countryTbl tbody').innerHTML = o.paises.map((r, i) => `<tr${r.iso3 === 'PER' ? ' style="background:#0f2a1c"' : ''}><td>${i + 1}</td><td>${esc(r.pais)}</td><td>${esc(r.region)}</td>
+    <td class="num">${fmt(r.casos)}</td><td class="num">${r.poblacion ? fmt1(r.casos / r.poblacion * 1e5) : 's. d.'}</td><td class="num">${fmt(r.muertes)}</td>
+    <td class="num">${r.casos ? fmt2(r.muertes / r.casos * 100) + ' %' : 's. d.'}</td><td>${r.serotipos.length ? r.serotipos.join(', ') : 's. d.'}</td><td>${dmy(r.hasta)}</td></tr>`).join('');
+  draw('cWorldMini', {type: 'bar', data: {labels: o.regiones.slice(0, 5).map(r => r.region), datasets: [{data: o.regiones.slice(0, 5).map(r => r.casos / 1e6), backgroundColor: o.regiones.slice(0, 5).map(r => REGCOL[r.region]), borderRadius: 4}]},
+    options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${fmt2(c.raw)} M de casos`}}}, scales: {x: {grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
 }
 
 // ---------- tabla de riesgo ----------
@@ -312,96 +311,94 @@ function spark(arr, color) {
   return `<svg class="spark" width="${w}" height="${h}"><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.5"/></svg>`;
 }
 function renderRiskTable() {
-  const {k, dir} = state.sort, q = state.q.toLowerCase();
-  const val = r => k === 'level' ? r.score : r[k];
+  const {k, dir} = state.sort, q = state.q.toLowerCase(), y = C.meta.anio;
+  const val = r => k === 'level' ? r.score : k === 'cy' ? r.d.ind.casos_total[y] : k === 'dy' ? r.d.ind.defunciones_total[y] : r[k];
   const rows = M.rows.filter(r => r.name.toLowerCase().includes(q))
-    .sort((a, b) => (typeof val(a) === 'string' ? val(a).localeCompare(val(b)) : val(a) - val(b)) * dir);
+    .sort((a, b) => (typeof val(a) === 'string' ? val(a).localeCompare(val(b)) : (val(a) || 0) - (val(b) || 0)) * dir);
   $('#riskTbl tbody').innerHTML = rows.map(r => `<tr><td>${r.name}</td>
     <td class="num"><span class="bar" style="width:${r.score * .6}px;background:${r.level.color}"></span>${r.score}</td>
     <td><span class="lvl" style="background:${r.level.color}">${r.level.name}</span></td>
-    <td class="num">${fmt(r.cases)}</td><td class="num">${fmt1(r.inc4)}</td><td class="num ${arrow(r.trend)}">${pct(r.trend)}</td>
-    <td class="num">${fmt(r.pop)}</td><td>${spark(OBS[r.d.i].slice(state.t - 11, state.t + 1), r.level.color)}</td></tr>`).join('');
+    <td class="num">${fmt(r.last4)}</td><td class="num">${fmt1(r.inc4)}</td><td class="num ${arrow(r.trend)}">${pct(r.trend)}</td>
+    <td class="num">${fmt(r.d.ind.casos_total[y])}</td><td class="num">${fmt(r.d.ind.defunciones_total[y])}</td>
+    <td>${spark(r.d.semanas.slice(state.t - 11, state.t + 1), r.level.color)}</td></tr>`).join('');
 }
 
 // ---------- vista pronóstico ----------
 function renderForecast() {
   const d = DEPS.find(x => x.id === state.dep);
-  const fc = fcChart('cFc', OBS[d.i], expDep(d), state.h);
-  const tot = fc.reduce((s, f) => s + f.mean, 0), lo = fc.reduce((s, f) => s + f.lo, 0), hi = fc.reduce((s, f) => s + f.hi, 0);
-  const last = OBS[d.i].slice(state.t - state.h + 1, state.t + 1).reduce((a, b) => a + b, 0);
+  const fc = fcChart('cFc', d.semanas, state.h);
+  const tot = sum(fc.map(f => f.mean)), lo = sum(fc.map(f => f.lo)), hi = sum(fc.map(f => f.hi));
+  const last = sum(d.semanas.slice(state.t - state.h + 1, state.t + 1));
   $('#fcKpis').innerHTML =
-    kpi(`Casos proyectados (${state.h} semanas)`, fmt(tot), `Intervalo 80 %: ${fmt(lo)} a ${fmt(hi)}`, 'flat', '#22c55e') +
-    kpi(`Últimas ${state.h} semanas observadas`, fmt(last), d.name, 'flat', '#38bdf8') +
+    kpi(`Casos proyectados (${state.h} semanas)`, fmt(tot), `Suma de los límites semanales de 80 %: ${fmt(lo)} a ${fmt(hi)}`, 'flat', '#22c55e') +
+    kpi(`Últimas ${state.h} semanas observadas`, fmt(last), `${d.name}, hasta ${weekLabel(state.t)}`, 'flat', '#38bdf8') +
     kpi('Cambio esperado', pct(tot / Math.max(last, 1) - 1), 'Proyección frente a lo observado', arrow(tot - last), tot > last ? '#ef4444' : '#22c55e');
-  $('#fcTbl tbody').innerHTML = fc.map(f => `<tr><td>${labelLong(f.t)}</td><td class="num">${fmt(f.lo)}</td><td class="num"><b>${fmt(f.mean)}</b></td><td class="num">${fmt(f.hi)}</td></tr>`).join('');
+  $('#fcTbl tbody').innerHTML = fc.map(f => `<tr><td>${f.label.long}</td><td class="num">${fmt(f.lo)}</td><td class="num"><b>${fmt(f.mean)}</b></td><td class="num">${fmt(f.hi)}</td></tr>`).join('');
 }
 
-// ---------- SHAP ----------
-const FEATS = ['Temperatura media (rezago 4s)', 'Lluvia acumulada (rezago 6s)', 'Índice aédico', 'Casos de semanas previas', 'Anomalía del mar Niño 1+2', 'Densidad urbana', 'Viviendas sin agua por red', 'Movilidad interprovincial'];
+// ---------- componentes del índice ----------
 function renderShap() {
-  const d = DEPS.find(x => x.id === state.shapDep), r = M.rows.find(x => x.d.id === d.id);
-  const g = rng(500 + d.i * 31 + state.t);
-  const coastNorth = ['TUM', 'PIU', 'LAM', 'LAL'].includes(d.id);
-  let raw = FEATS.map((_, i) => {
-    const w = [1.3, 1.1, 1.2, 1.0, coastNorth ? 1.2 : .3, .6, .8, .4][i];
-    return w * ((d.base - .4) * 1.6 + (g() - .5) * .9);
-  });
-  const target = r.score - 40, s = raw.reduce((a, b) => a + b, 0);
-  raw = raw.map(v => v + (target - s) / raw.length);
-  const items = FEATS.map((f, i) => ({f, v: +raw[i].toFixed(1)})).sort((a, b) => Math.abs(b.v) - Math.abs(a.v));
-  draw('cShap', {type: 'bar', data: {labels: items.map(x => x.f), datasets: [{data: items.map(x => x.v), backgroundColor: items.map(x => x.v >= 0 ? '#ef4444' : '#22c55e'), borderRadius: 3}]},
-    options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${c.raw > 0 ? '+' : ''}${fmt1(c.raw)} puntos`}}}, scales: {x: {grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
-  $('#shapTitle').textContent = `${d.name}: puntaje ${r.score} (${r.level.name.toLowerCase()})`;
-  const up = items.filter(x => x.v > 0).slice(0, 2).map(x => x.f.toLowerCase()), dn = items.filter(x => x.v < 0).slice(0, 2).map(x => x.f.toLowerCase());
-  $('#shapText').innerHTML = `<p>El modelo parte de un valor base de 40 puntos, que es el puntaje promedio. Cada barra muestra cuántos puntos suma o resta una variable para llegar al puntaje final de ${d.name} (${r.score}).</p>
-    <p>${up.length ? `Lo que más empuja el riesgo hacia arriba: ${up.join(' y ')}.` : 'Ninguna variable empuja el riesgo hacia arriba de forma relevante.'} ${dn.length ? `Lo que más lo reduce: ${dn.join(' y ')}.` : ''}</p>
-    <p>La suma de todas las contribuciones más el valor base reproduce el puntaje. Esta propiedad de aditividad es la idea central de los valores SHAP. Aquí los valores son sintéticos y sirven para practicar la lectura del gráfico.</p>`;
+  const r = M.rows.find(x => x.d.id === state.shapDep), d = r.d;
+  const ci = 70 * r.I, ct = 30 * r.T;
+  draw('cShap', {type: 'bar', data: {labels: ['Incidencia de 4 semanas', 'Tendencia frente a las 4 previas'], datasets: [
+    {label: 'Puntos aportados', data: [+ci.toFixed(1), +ct.toFixed(1)], backgroundColor: ['#ef4444', '#f97316'], borderRadius: 3, order: 1, barPercentage: .55},
+    {label: 'Máximo posible', data: [70, 30], backgroundColor: '#1e293b', borderRadius: 3, order: 2, barPercentage: .55}]},
+    options: {indexAxis: 'y', datasets: {bar: {grouped: false}}, plugins: {legend: {position: 'bottom'}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${fmt1(c.raw)} puntos`}}}, scales: {x: {max: 70, grid: {color: '#1a2740'}}, y: {grid: {display: false}}}}});
+  $('#shapTitle').textContent = `${d.name}: índice ${r.score} (${r.level.name.toLowerCase()})`;
+  $('#shapText').innerHTML = `<p>En las 4 semanas hasta la ${weekLabel(state.t)}, ${d.name} notificó ${fmt(r.last4)} casos: ${fmt1(r.inc4)} por 100 mil habitantes. Esa incidencia aporta ${fmt1(ci)} de 70 puntos (la escala es logarítmica y llega al máximo con 300 por 100 mil).</p>
+    <p>Frente a las 4 semanas previas (${fmt(r.prev4)} casos), la variación es ${pct(r.trend)}; amortiguada con 10 casos en cada periodo queda en ${pct(r.trendAdj)} y aporta ${fmt1(ct)} de 30 puntos (una caída de 50 % o más suma cero; un aumento de 100 % o más suma 30).</p>
+    <p>El índice es la suma exacta de ambas partes: ${fmt1(ci)} + ${fmt1(ct)} = ${r.score}. Es un indicador propio de esta página, calculado con los casos reales del CDC; no es una clasificación oficial del MINSA.</p>`;
 }
 
 // ---------- simulador ----------
 function renderSim() {
-  const T = +$('#sT').value, R = +$('#sR').value / 100, C = +$('#sC').value / 100, W = +$('#sW').value / 100;
+  const T = +$('#sT').value, R = +$('#sR').value / 100, Cv = +$('#sC').value / 100, W = +$('#sW').value / 100;
   $('#oT').textContent = `${T >= 0 ? '+' : ''}${T.toFixed(1)} °C`; $('#oR').textContent = `${R >= 0 ? '+' : ''}${Math.round(R * 100)} %`;
-  $('#oC').textContent = `${Math.round(C * 100)} %`; $('#oW').textContent = `${Math.round(W * 100)} %`;
-  const mult = Math.exp(.22 * (T - 1)) * (1 + .35 * (R - .2)) * (1 - .55 * (C - .4)) * (1 + .6 * (W - .35));
-  const fc = forecast(NAT, expNat, state.t, 8);
-  const baseTot = fc.reduce((s, f) => s + f.mean, 0), simTot = baseTot * Math.max(mult, .05);
-  const simRows = M.rows.map(r => clamp(Math.round(r.score + 18 * Math.log(Math.max(mult, .05)) * (.4 + r.d.base)), 0, 100));
-  const vh = simRows.filter(s => s >= 70).length;
+  $('#oC').textContent = `${Math.round(Cv * 100)} %`; $('#oW').textContent = `${Math.round(W * 100)} %`;
+  const mult = Math.max(.05, Math.exp(.22 * (T - 1)) * (1 + .35 * (R - .2)) * (1 - .55 * (Cv - .4)) * (1 + .6 * (W - .35)));
+  const fc = forecast(NAT, state.t, 8);
+  const baseTot = sum(fc.map(f => f.mean)), simTot = baseTot * mult;
   $('#simKpis').innerHTML =
-    kpi('Casos próximas 8 semanas', fmt(simTot), `Línea base: ${fmt(baseTot)} (${pct(simTot / baseTot - 1)})`, arrow(simTot - baseTot), simTot > baseTot ? '#ef4444' : '#22c55e') +
-    kpi('Departamentos muy alto', vh, `Hoy: ${M.rows.filter(r => r.level.k === 4).length} de 25`, arrow(vh - M.rows.filter(r => r.level.k === 4).length), '#ef4444');
-  draw('cSim', {type: 'line', data: {labels: fc.map(f => labelAny(f.t)), datasets: [
-    {label: 'Línea base', data: fc.map(f => Math.round(f.mean)), borderColor: '#64748b', borderDash: [5, 4], borderWidth: 2, pointRadius: 0, tension: .3},
-    {label: 'Escenario', data: fc.map(f => Math.round(f.mean * Math.max(mult, .05))), borderColor: '#22c55e', backgroundColor: '#22c55e22', fill: true, borderWidth: 2, pointRadius: 0, tension: .3}
+    kpi('Casos próximas 8 semanas', fmt(simTot), `Línea base con datos reales: ${fmt(baseTot)} (${pct(simTot / baseTot - 1)})`, arrow(simTot - baseTot), simTot > baseTot ? '#ef4444' : '#22c55e') +
+    kpi('Multiplicador del escenario', `x${fmt2(mult)}`, 'Efecto combinado de los supuestos', arrow(mult - 1), '#a78bfa');
+  draw('cSim', {type: 'line', data: {labels: fc.map(f => f.label.short), datasets: [
+    {label: 'Línea base (pronóstico con datos reales)', data: fc.map(f => Math.round(f.mean)), borderColor: '#64748b', borderDash: [5, 4], borderWidth: 2, pointRadius: 0, tension: .3},
+    {label: 'Escenario supuesto', data: fc.map(f => Math.round(f.mean * mult)), borderColor: '#22c55e', backgroundColor: '#22c55e22', fill: true, borderWidth: 2, pointRadius: 0, tension: .3}
   ]}, options: {interaction: {mode: 'index', intersect: false}, plugins: {legend: {position: 'bottom'}}, scales: {x: {grid: {display: false}}, y: {beginAtZero: true, ticks: {callback: v => fmt(v)}}}}});
 }
 
-// ---------- El Niño ----------
+// ---------- El Niño (NOAA + ENFEN + casos de la costa norte) ----------
 function renderNino() {
-  const t = state.t, from = Math.max(8, t - 51);
-  const g = rng(77);
-  const sst = Array.from({length: NW}, (_, k) => { const {wk, yr} = weekInfo(k); return +((yr === 2025 ? .2 : .6) + .7 * Math.sin((wk - 2 + (yr === 2026 ? 52 : 0)) / 18) + (g() - .5) * .25).toFixed(2); });
-  const north = ['TUM', 'PIU', 'LAM'].map(id => DEPS.find(d => d.id === id));
-  const cases = Array.from({length: NW}, (_, k) => north.reduce((s, d) => s + OBS[d.i][k], 0));
-  const labels = Array.from({length: t - from + 1}, (_, i) => weekShort(from + i));
-  const cur = sst[t];
+  const n = G && G.nino12, e = G && G.enfen, t = state.t;
+  const north = DEPS.filter(d => ['TUM', 'PIU', 'LAM'].includes(d.id));
+  const from = Math.max(0, NW - 104);
+  const idx = Array.from({length: NW - from}, (_, i) => from + i);
+  const cases = idx.map(k => sum(north.map(d => d.semanas[k])));
+  const sst = idx.map(k => {
+    if (!n) return null;
+    const mid = +weekStart(yearOf(k), weekOf(k)) + 3 * 864e5;
+    let best = null, bd = 5 * 864e5;
+    for (const s of n.semanas) { const dd = Math.abs(Date.parse(s.fecha) - mid); if (dd < bd) { bd = dd; best = s.anomalia; } }
+    return best;
+  });
+  const lastN = n ? n.semanas[n.semanas.length - 1] : null;
   $('#ninoKpis').innerHTML =
-    kpi('Anomalía Niño 1+2', `${cur >= 0 ? '+' : ''}${cur.toFixed(2)} °C`, `${weekLabel(t)} (sintético)`, arrow(cur), '#f59e0b') +
-    kpi('Estado ilustrativo', 'Alerta', 'Consulte el comunicado oficial vigente del ENFEN', 'flat', '#f59e0b') +
-    kpi('Casos costa norte (4s)', fmt(cases.slice(t - 3, t + 1).reduce((a, b) => a + b, 0)), 'Tumbes, Piura y Lambayeque', 'flat', '#ef4444');
-  draw('cNino', {type: 'line', data: {labels, datasets: [
-    {label: 'Anomalía Niño 1+2 (°C)', data: sst.slice(from, t + 1), borderColor: '#f59e0b', backgroundColor: '#f59e0b', borderWidth: 2, pointRadius: 0, tension: .35, yAxisID: 'y'},
-    {type: 'bar', label: 'Casos costa norte', data: cases.slice(from, t + 1), backgroundColor: '#ef444466', yAxisID: 'y1'}
+    kpi('Anomalía Niño 1+2 (NOAA)', lastN ? `${lastN.anomalia >= 0 ? '+' : ''}${fmt1(lastN.anomalia)} °C` : 's. d.', lastN ? `Semana centrada en el ${dmy(lastN.fecha)} · ${fmt1(lastN.sst)} °C` : '', arrow(lastN ? lastN.anomalia : 0), '#f59e0b') +
+    kpi('Estado oficial (ENFEN)', e ? shortState(e.estado) : 's. d.', e ? `${esc(e.comunicado)} · ${dmy(e.fecha)}` : '', 'flat', '#f59e0b') +
+    kpi('Casos costa norte (4 semanas)', fmt(sum(north.map(d => sum(d.semanas.slice(t - 3, t + 1))))), `Tumbes, Piura y Lambayeque hasta ${weekLabel(t)}`, 'flat', '#ef4444');
+  draw('cNino', {type: 'line', data: {labels: idx.map(weekShort), datasets: [
+    {label: 'Anomalía Niño 1+2 (°C)', data: sst, borderColor: '#f59e0b', backgroundColor: '#f59e0b', borderWidth: 2, pointRadius: 0, tension: .3, yAxisID: 'y', spanGaps: true},
+    {type: 'bar', label: 'Casos semanales costa norte', data: cases, backgroundColor: '#ef444466', yAxisID: 'y1'}
   ]}, options: {interaction: {mode: 'index', intersect: false}, plugins: {legend: {position: 'bottom'}},
     scales: {x: {ticks: {maxTicksLimit: 13}, grid: {display: false}}, y: {position: 'left', title: {display: true, text: '°C'}}, y1: {position: 'right', grid: {display: false}, beginAtZero: true, title: {display: true, text: 'Casos'}}}}});
+  if (e) $('#ninoSrc').innerHTML = `Fuentes: NOAA CPC, índice semanal OISST v2.1 (anomalía frente a 1991-2020); ENFEN, <a href="${esc(e.documento)}" target="_blank" rel="noopener">${esc(e.comunicado)}</a> del ${dmy(e.fecha)}; casos: CDC-MINSA.`;
 }
 
 // ---------- orquestación ----------
 function syncDepSelects() { $('#depSel').value = state.dep; $('#shapSel').value = state.shapDep; if (state.view === 'pronostico') renderForecast(); if (state.view === 'shap') renderShap(); }
 function renderView() {
   const v = state.view;
-  if (v === 'resumen') { renderKpis(); renderMap(); renderCurves(); fcChart('cNatFc', NAT, expNat, state.h); renderWorld(); }
+  if (v === 'resumen') { renderKpis(); renderMap(); renderCurves(); fcChart('cNatFc', NAT, state.h); renderWorld(); renderProfile(); }
   if (v === 'riesgo') renderRiskTable();
   if (v === 'pronostico') renderForecast();
   if (v === 'shap') renderShap();
@@ -420,9 +417,23 @@ function go(v) {
   window.scrollTo({top: 0});
 }
 
-function init() {
+function setup(cdc, glob) {
+  C = cdc; G = glob;
+  L = C.nacional.semanas.labels; NW = L.length;
+  YEARS = [...new Set(L.map(l => +l.split('-')[0]))];
+  NAT = L.map((_, i) => C.nacional.semanas.confirmados[i] + C.nacional.semanas.probables[i]);
+  const byName = Object.fromEntries(C.departamentos.map(d => [norm(d.nombre), d]));
+  DEPS = GEO.map(([id, name, lon, lat], i) => {
+    const d = byName[norm(name)] || {semanas: Array(NW).fill(0), indicadores: {casos_total: {}, defunciones_total: {}}, poblacion: null};
+    return {id, name, lon, lat, i, pop: d.poblacion, semanas: d.semanas, ind: d.indicadores};
+  });
+  state.t = NW - 1 - PROVISIONAL;
+  M = metrics(state.t); Mprev = metrics(state.t - 1);
+
+  $('#srcNote').innerHTML = `Casos confirmados y probables del <a href="${esc(C.meta.url)}" target="_blank" rel="noopener">CDC-MINSA</a> con corte al ${dmy(C.meta.fecha_corte)} (SE ${C.meta.semana}-${C.meta.anio}), publicados por la fuente el ${dmy(C.meta.fecha_actualizacion)}. Las ${PROVISIONAL} últimas semanas son preliminares por el retraso en la notificación. El índice de riesgo, el pronóstico, las alertas y el simulador son cálculos propios de esta página, no información oficial.`;
+  $('#footSrc').textContent = `Vigía Dengue · datos del CDC-MINSA (corte ${dmy(C.meta.fecha_corte)}), OMS, NOAA y ENFEN · consultados el ${dmy(C.meta.obtenido)} · Taller de Estadística Aplicada`;
   const ws = $('#weekSel');
-  for (let t = NW - 1; t >= 20; t--) ws.insertAdjacentHTML('beforeend', `<option value="${t}">${weekLabel(t)}</option>`);
+  for (let t = NW - 1; t >= NW - 80; t--) ws.insertAdjacentHTML('beforeend', `<option value="${t}">${weekLabel(t)}${isProv(t) ? ' (preliminar)' : ''}</option>`);
   ws.value = state.t;
   ws.addEventListener('change', () => { state.t = +ws.value; M = metrics(state.t); Mprev = metrics(state.t - 1); renderView(); });
   const opts = [...DEPS].sort((a, b) => a.name.localeCompare(b.name)).map(d => `<option value="${d.id}">${d.name}</option>`).join('');
@@ -448,5 +459,10 @@ function init() {
   window.addEventListener('hashchange', () => { if (fromHash() !== state.view) go(fromHash()); });
   go(fromHash());
 }
-init();
+
+const VER = (document.currentScript && document.currentScript.src.split('?v=')[1]) || String(Date.now());
+const load = u => fetch(`${u}?v=${VER}`, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+Promise.all([load('data/cdc.json'), load('data/global.json').catch(() => null)])
+  .then(([cdc, glob]) => setup(cdc, glob))
+  .catch(err => { console.error(err); $('#main').insertAdjacentHTML('afterbegin', '<div class="notice"><strong>Sin datos.</strong><span>No se pudieron cargar los datos del CDC-MINSA. Intente más tarde.</span></div>'); });
 })();

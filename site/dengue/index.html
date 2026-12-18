@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vigía Dengue · Perú y el mundo (demo)</title>
-<meta name="description" content="Tablero demostrativo de vigilancia del dengue en el Perú y el mundo: riesgo por departamento, pronóstico, explicabilidad, simulador de escenarios y El Niño costero. Datos sintéticos.">
+<title>Vigía Dengue · Perú y el mundo</title>
+<meta name="description" content="Tablero de vigilancia del dengue en el Perú y el mundo con datos reales del CDC-MINSA, la OMS, la NOAA y el ENFEN: casos por departamento, índice de riesgo, pronóstico, El Niño costero y alertas.">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -23,7 +23,7 @@
       <small>Apoyo a decisiones · Vigilancia del dengue · Perú y el mundo</small>
     </div>
   </div>
-  <span class="chip chip-demo">DEMO INTERACTIVA</span>
+  <span class="chip chip-demo">DATOS REALES · CDC-MINSA</span>
   <label class="week">
     <span>Semana epi.</span>
     <select id="weekSel" aria-label="Semana epidemiológica"></select>
@@ -42,7 +42,7 @@
     <button class="icon-btn" type="button" id="printBtn" aria-label="Exportar informe">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
     </button>
-    <div class="user"><span class="avatar">TE</span><div><strong>Taller</strong><small>Modo demostración</small></div></div>
+    <div class="user"><span class="avatar">TE</span><div><strong>Taller</strong><small>Estadística aplicada</small></div></div>
   </div>
 </header>
 
@@ -52,19 +52,19 @@
     <button type="button" data-view="resumen" class="on"><i class="ico ico-grid"></i>Resumen ejecutivo</button>
     <button type="button" data-view="riesgo"><i class="ico ico-bars"></i>Nivel de riesgo</button>
     <button type="button" data-view="pronostico"><i class="ico ico-line"></i>Pronóstico</button>
-    <button type="button" data-view="shap"><i class="ico ico-brain"></i>Explicabilidad (SHAP)</button>
+    <button type="button" data-view="shap"><i class="ico ico-brain"></i>Componentes del índice</button>
     <button type="button" data-view="mundo"><i class="ico ico-globe"></i>Dengue en el mundo</button>
     <p class="side-h">Herramientas</p>
     <button type="button" data-view="simulador"><i class="ico ico-sliders"></i>Simulador de escenarios</button>
     <button type="button" data-view="nino"><i class="ico ico-wave"></i>Fenómeno El Niño <span class="tag-warn">ENFEN</span></button>
     <button type="button" data-view="alertas"><i class="ico ico-bell"></i>Alertas <span class="tag-red" id="sideCount">0</span></button>
-    <button type="button" data-view="acerca"><i class="ico ico-info"></i>Acerca de la demo</button>
+    <button type="button" data-view="acerca"><i class="ico ico-info"></i>Fuentes y método</button>
   </nav>
 
   <main id="main" class="main">
-    <div class="notice">
-      <strong>Demo visual.</strong>
-      <span>Todas las cifras, mapas, alertas y curvas de este tablero son sintéticas y se generan en el navegador. No son pronósticos validados ni información oficial del MINSA, la OPS o la OMS, y no deben usarse para decisiones sanitarias.</span>
+    <div class="notice notice-src">
+      <strong>Fuente.</strong>
+      <span id="srcNote">Cargando datos del CDC-MINSA...</span>
     </div>
 
     <!-- RESUMEN -->
@@ -72,21 +72,21 @@
       <div class="view-head">
         <div>
           <h1>Resumen ejecutivo nacional</h1>
-          <p class="sub" id="resSub">Escenario de vigilancia para la semana seleccionada</p>
+          <p class="sub" id="resSub">Cargando...</p>
         </div>
         <button class="btn-green" type="button" id="printBtn2">Exportar informe para directorio</button>
       </div>
 
       <div class="enfen">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#f59e0b" stroke-width="2"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M12 3v6M9 6h6"/></svg>
-        <p><span class="hl">Referencia climática ilustrativa:</span> el escenario supone un estado de alerta por El Niño costero. Verifique el comunicado oficial vigente del ENFEN antes de interpretar el contexto climático. <button type="button" class="link" data-go="nino">Ver detalle</button></p>
+        <p id="enfenTxt">Cargando el último comunicado del ENFEN...</p>
       </div>
 
       <div class="kpis" id="kpis"></div>
 
       <div class="grid-3">
         <article class="card">
-          <header class="card-h"><h2>Mapa ilustrativo de riesgo</h2><p>Departamentos del Perú, burbujas por casos semanales y color por nivel</p></header>
+          <header class="card-h"><h2>Mapa de riesgo</h2><p>Burbujas por casos de las últimas 4 semanas; color por nivel del índice (ubicación esquemática)</p></header>
           <div class="map-wrap">
             <svg id="map" viewBox="0 0 400 570" role="img" aria-label="Mapa esquemático del Perú con riesgo por departamento"></svg>
             <div class="tip" id="tip" hidden></div>
@@ -99,53 +99,64 @@
           </div>
         </article>
         <article class="card">
-          <header class="card-h"><h2>Curvas sintéticas de ejemplo</h2><p>Casos semanales, últimas 26 semanas, departamentos con mayor riesgo</p></header>
+          <header class="card-h"><h2>Curvas epidémicas</h2><p>Casos semanales de las últimas 26 semanas en los 4 departamentos con más casos recientes</p></header>
           <div class="chart-box tall"><canvas id="cCurves"></canvas></div>
           <div class="mini-stats" id="miniStats"></div>
         </article>
         <article class="card">
-          <header class="card-h row"><h2>Alertas simuladas</h2><button type="button" class="link" data-go="alertas">Ver todas</button></header>
+          <header class="card-h row"><h2>Alertas</h2><button type="button" class="link" data-go="alertas">Ver todas</button></header>
           <ul class="alerts" id="alertsShort"></ul>
         </article>
       </div>
 
       <div class="grid-2">
         <article class="card">
-          <header class="card-h"><h2>Perú en contexto mundial</h2><p>Casos acumulados en el año por región de la OMS (sintético)</p></header>
+          <header class="card-h"><h2>Perú en contexto mundial</h2><p>Millones de casos notificados a la OMS en el año, por región</p></header>
           <div class="chart-box"><canvas id="cWorldMini"></canvas></div>
         </article>
         <article class="card">
-          <header class="card-h"><h2>Casos nacionales y pronóstico</h2><p>Serie observada y proyección al horizonte elegido con intervalo de 80 %</p></header>
+          <header class="card-h"><h2>Casos nacionales y pronóstico</h2><p>Serie observada (CDC) y proyección propia al horizonte elegido, con intervalo de 80 %</p></header>
           <div class="chart-box"><canvas id="cNatFc"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-h"><h2>Casos y defunciones por curso de vida</h2><p>Acumulado del año, nivel nacional (CDC-MINSA)</p></header>
+          <div class="table-wrap"><table class="tbl" id="perfilTbl"><thead><tr><th>Grupo</th><th class="num">Casos</th><th class="num">%</th><th class="num">Tasa x100 mil</th><th class="num">Defunciones</th><th class="num">Letalidad</th></tr></thead><tbody></tbody></table></div>
+        </article>
+        <article class="card">
+          <header class="card-h"><h2>Clasificación de los casos</h2><p>Acumulado del año frente al mismo periodo del año anterior (CDC-MINSA)</p></header>
+          <div class="formas" id="formas"></div>
         </article>
       </div>
     </section>
 
     <!-- RIESGO -->
     <section class="view" id="v-riesgo">
-      <div class="view-head"><div><h1>Nivel de riesgo por departamento</h1><p class="sub">Puntaje de 0 a 100 que combina vulnerabilidad base, incidencia de 4 semanas y tendencia</p></div>
+      <div class="view-head"><div><h1>Nivel de riesgo por departamento</h1><p class="sub">Índice propio de 0 a 100 calculado con los casos reales: incidencia de las últimas 4 semanas y tendencia</p></div>
         <input class="search" id="search" type="search" placeholder="Buscar departamento" aria-label="Buscar departamento"></div>
       <article class="card">
         <div class="table-wrap">
           <table class="tbl" id="riskTbl">
             <thead><tr>
-              <th data-k="name">Departamento</th><th data-k="score" class="num">Puntaje</th><th data-k="level">Nivel</th>
-              <th data-k="cases" class="num">Casos semana</th><th data-k="inc4" class="num">Incidencia 4s (x100 mil)</th>
-              <th data-k="trend" class="num">Tendencia</th><th data-k="pop" class="num">Población (miles)</th><th>Últimas 12 semanas</th>
+              <th data-k="name">Departamento</th><th data-k="score" class="num">Índice</th><th data-k="level">Nivel</th>
+              <th data-k="last4" class="num">Casos 4 semanas</th><th data-k="inc4" class="num">Incidencia 4s (x100 mil)</th>
+              <th data-k="trend" class="num">Tendencia</th><th data-k="cy" class="num">Casos del año</th><th data-k="dy" class="num">Defunciones del año</th><th>Últimas 12 semanas</th>
             </tr></thead>
             <tbody></tbody>
           </table>
         </div>
       </article>
       <article class="card">
-        <header class="card-h"><h2>Método del puntaje</h2></header>
-        <p class="text">Puntaje = 45 % vulnerabilidad base (clima, vector, saneamiento) + 35 % incidencia acumulada de 4 semanas normalizada + 20 % tendencia frente a las 4 semanas previas. Cortes: muy alto de 70 a más, alto de 50 a 69, moderado de 30 a 49, bajo menor que 30. Es un método didáctico para el taller, no un índice oficial.</p>
+        <header class="card-h"><h2>Método del índice</h2></header>
+        <p class="text">Índice = 70 × I + 30 × T. I es la incidencia de las últimas 4 semanas por 100 mil habitantes en escala logarítmica, log10(1 + incidencia) / log10(301), acotada a 1 (300 por 100 mil o más da el máximo). T es la variación frente a las 4 semanas previas, amortiguada con 10 casos en cada periodo, (casos 4s + 10) / (casos previos + 10) − 1, y llevada a (variación + 50 %) / 150 %, acotada entre 0 y 1; así un paso de 1 a 3 casos no dispara el índice. Cortes: muy alto desde 70, alto de 50 a 69, moderado de 30 a 49, bajo menos de 30. La población se deduce de la tasa que publica el CDC. Es un indicador propio de esta página, no una clasificación oficial del MINSA; la semana elegida por defecto excluye las 2 últimas, que son preliminares.</p>
       </article>
     </section>
 
     <!-- PRONÓSTICO -->
     <section class="view" id="v-pronostico">
-      <div class="view-head"><div><h1>Pronóstico de casos</h1><p class="sub">Modelo estacional con ajuste al nivel reciente; intervalo de predicción de 80 %</p></div>
+      <div class="view-head"><div><h1>Pronóstico de casos</h1><p class="sub">Nivel de las últimas 3 semanas proyectado con el crecimiento semanal típico de 2021 a 2025; el intervalo de 80 % sale de los errores del mismo método aplicado en semanas pasadas</p></div>
         <select id="depSel" class="select" aria-label="Departamento"></select></div>
       <div class="kpis kpis-3" id="fcKpis"></div>
       <article class="card">
@@ -159,15 +170,15 @@
 
     <!-- SHAP -->
     <section class="view" id="v-shap">
-      <div class="view-head"><div><h1>Explicabilidad del riesgo</h1><p class="sub">Contribución de cada variable al puntaje del departamento (valores tipo SHAP, sintéticos)</p></div>
+      <div class="view-head"><div><h1>Componentes del índice</h1><p class="sub">Puntos que aporta cada componente al índice del departamento en la semana elegida (descomposición exacta)</p></div>
         <select id="shapSel" class="select" aria-label="Departamento"></select></div>
       <div class="grid-2">
         <article class="card">
-          <header class="card-h"><h2 id="shapTitle">Contribuciones</h2><p>Valor base del modelo: 40 puntos. Barras rojas suben el riesgo; verdes lo bajan.</p></header>
+          <header class="card-h"><h2 id="shapTitle">Componentes</h2><p>Incidencia hasta 70 puntos; tendencia hasta 30 puntos</p></header>
           <div class="chart-box xtall"><canvas id="cShap"></canvas></div>
         </article>
         <article class="card">
-          <header class="card-h"><h2>Cómo leer este gráfico</h2></header>
+          <header class="card-h"><h2>Lectura</h2></header>
           <div class="text" id="shapText"></div>
         </article>
       </div>
@@ -175,31 +186,31 @@
 
     <!-- MUNDO -->
     <section class="view" id="v-mundo">
-      <div class="view-head"><div><h1>Dengue en el mundo</h1><p class="sub">Panorama global ilustrativo, acumulado del año a la semana seleccionada</p></div></div>
+      <div class="view-head"><div><h1>Dengue en el mundo</h1><p class="sub" id="mundoSub">Vigilancia mundial de la OMS</p></div></div>
       <div class="kpis" id="worldKpis"></div>
       <div class="grid-2">
         <article class="card">
-          <header class="card-h"><h2>Casos por región de la OMS</h2><p>Millones de casos acumulados (sintético)</p></header>
+          <header class="card-h"><h2>Casos por región de la OMS</h2><p>Millones de casos notificados, año actual frente al anterior</p></header>
           <div class="chart-box tall"><canvas id="cRegions"></canvas></div>
         </article>
         <article class="card">
-          <header class="card-h"><h2>Curva global semanal</h2><p>Miles de casos por semana, año actual frente al anterior</p></header>
+          <header class="card-h"><h2>Casos mundiales por mes</h2><p>Miles de casos notificados; los últimos meses están incompletos por el retraso de los países</p></header>
           <div class="chart-box tall"><canvas id="cGlobal"></canvas></div>
         </article>
       </div>
       <article class="card">
-        <header class="card-h"><h2>Países con más casos notificados</h2><p>Ranking sintético; serotipos y letalidad ilustrativos</p></header>
-        <div class="table-wrap"><table class="tbl" id="countryTbl"><thead><tr><th>#</th><th>País</th><th>Región</th><th class="num">Casos acumulados</th><th class="num">Incidencia (x100 mil)</th><th class="num">Muertes</th><th class="num">Letalidad</th><th>Serotipos</th></tr></thead><tbody></tbody></table></div>
+        <header class="card-h"><h2>Países con más casos notificados</h2><p>Acumulado del año según la OMS; cada país llega hasta su última fecha informada</p></header>
+        <div class="table-wrap"><table class="tbl" id="countryTbl"><thead><tr><th>#</th><th>País</th><th>Región</th><th class="num">Casos acumulados</th><th class="num">Incidencia (x100 mil)</th><th class="num">Muertes</th><th class="num">Letalidad</th><th>Serotipos</th><th>Hasta</th></tr></thead><tbody></tbody></table></div>
       </article>
       <article class="card">
         <header class="card-h"><h2>Contexto</h2></header>
-        <p class="text">El dengue es una arbovirosis transmitida principalmente por Aedes aegypti. Cerca de la mitad de la población mundial vive en zonas con riesgo de transmisión, y las Américas y el Sudeste Asiático concentran la mayor parte de los casos notificados. El calentamiento, las lluvias intensas, la urbanización desordenada y el almacenamiento de agua en recipientes favorecen al vector. Para cifras reales consulte la OMS, la plataforma PLISA de la OPS y la sala situacional del CDC Perú.</p>
+        <p class="text">El dengue es una arbovirosis transmitida principalmente por Aedes aegypti. Cerca de la mitad de la población mundial vive en zonas con riesgo de transmisión, y las Américas y el Sudeste Asiático concentran la mayor parte de los casos notificados. El calentamiento, las lluvias intensas, la urbanización desordenada y el almacenamiento de agua en recipientes favorecen al vector. Las cifras de la OMS para el Perú difieren de las del CDC porque la OMS publica datos validados con meses de rezago y el CDC suma casos confirmados y probables hasta la última semana.</p>
       </article>
     </section>
 
     <!-- SIMULADOR -->
     <section class="view" id="v-simulador">
-      <div class="view-head"><div><h1>Simulador de escenarios</h1><p class="sub">Modelo de juguete: ajuste los factores y observe el efecto en las próximas 8 semanas</p></div></div>
+      <div class="view-head"><div><h1>Simulador de escenarios</h1><p class="sub">La línea base es el pronóstico nacional con datos reales; los factores son supuestos didácticos, no datos ni un modelo calibrado</p></div></div>
       <div class="grid-2">
         <article class="card">
           <header class="card-h"><h2>Factores</h2></header>
@@ -221,47 +232,53 @@
 
     <!-- NIÑO -->
     <section class="view" id="v-nino">
-      <div class="view-head"><div><h1>Fenómeno El Niño y dengue</h1><p class="sub">Anomalía de temperatura del mar en la región Niño 1+2 y casos en la costa norte (sintético)</p></div></div>
+      <div class="view-head"><div><h1>Fenómeno El Niño y dengue</h1><p class="sub">Anomalía semanal de la temperatura del mar en la región Niño 1+2 (NOAA) y casos semanales en Tumbes, Piura y Lambayeque (CDC-MINSA)</p></div></div>
       <div class="kpis kpis-3" id="ninoKpis"></div>
       <article class="card">
         <div class="chart-box xtall"><canvas id="cNino"></canvas></div>
+        <p class="src" id="ninoSrc"></p>
       </article>
       <article class="card">
         <header class="card-h"><h2>Por qué importa</h2></header>
-        <p class="text">El Niño costero calienta el mar frente al norte del Perú y suele traer lluvias intensas en Tumbes, Piura y Lambayeque. El agua acumulada y la mayor temperatura acortan el ciclo del mosquito y el periodo de incubación del virus, por lo que los brotes suelen crecer con un rezago de varias semanas. En 2023 el país registró una de sus peores epidemias en un contexto de El Niño costero y el ciclón Yaku. Los estados de vigilancia (alerta, aviso) los emite oficialmente la Comisión Multisectorial ENFEN.</p>
+        <p class="text">El Niño costero calienta el mar frente al norte del Perú y suele traer lluvias intensas en Tumbes, Piura y Lambayeque. El agua acumulada y la mayor temperatura acortan el ciclo del mosquito y el periodo de incubación del virus, por lo que los brotes suelen crecer con un rezago de varias semanas. En 2023 el país registró más de 250 mil casos en un contexto de El Niño costero y el ciclón Yaku. Los estados de vigilancia (alerta, aviso) los emite oficialmente la Comisión Multisectorial ENFEN.</p>
       </article>
     </section>
 
     <!-- ALERTAS -->
     <section class="view" id="v-alertas">
-      <div class="view-head"><div><h1>Alertas simuladas</h1><p class="sub">Generadas por reglas sobre el puntaje y la tendencia de la semana seleccionada</p></div></div>
+      <div class="view-head"><div><h1>Alertas</h1><p class="sub">Reglas propias sobre el índice y la tendencia de los casos reales en la semana seleccionada; no son alertas oficiales</p></div></div>
       <article class="card"><ul class="alerts alerts-full" id="alertsFull"></ul></article>
     </section>
 
     <!-- ACERCA -->
     <section class="view" id="v-acerca">
-      <div class="view-head"><div><h1>Acerca de la demo</h1></div></div>
+      <div class="view-head"><div><h1>Fuentes y método</h1></div></div>
       <article class="card text">
-        <p>Esta página replica, con fines didácticos para el Taller de Estadística Aplicada, el tipo de tablero de apoyo a decisiones descrito en la prensa peruana para anticipar zonas de riesgo de dengue: resumen ejecutivo, mapa de riesgo, pronóstico a varias semanas, explicabilidad, simulador de escenarios, vínculo con El Niño y alertas.</p>
-        <p>No usa marcas ni datos de ninguna institución. Todas las cifras se generan con un modelo estacional y ruido pseudoaleatorio con semilla fija, de modo que cada semana muestra siempre los mismos valores.</p>
-        <h3>Fuentes reales para reemplazar los datos sintéticos</h3>
+        <h3>Datos oficiales</h3>
         <ul>
-          <li>CDC Perú (MINSA): sala situacional de dengue y boletín epidemiológico semanal.</li>
-          <li>OPS: plataforma PLISA, indicadores de dengue en las Américas.</li>
-          <li>OMS: situación mundial del dengue y notas de brotes.</li>
-          <li>ENFEN: comunicados oficiales sobre El Niño costero.</li>
-          <li>SENAMHI: temperatura y precipitación.</li>
+          <li>CDC Perú (MINSA), <a href="https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/" target="_blank" rel="noopener">sala situacional de enfermedades metaxénicas</a>: casos semanales confirmados y probables desde 2021, por departamento; indicadores anuales (casos, tasas, defunciones, letalidad), clasificación de casos y curso de vida.</li>
+          <li>OMS, <a href="https://worldhealthorg.shinyapps.io/dengue_global/" target="_blank" rel="noopener">vigilancia mundial del dengue</a> (datos validados de su API pública): casos, muertes y serotipos por país.</li>
+          <li>NOAA CPC: índice semanal de temperatura superficial del mar en la región Niño 1+2 y su anomalía frente a 1991-2020.</li>
+          <li>Comisión Multisectorial ENFEN: estado oficial de El Niño costero según el último comunicado.</li>
         </ul>
+        <p>Un proceso automático vuelve a leer las cuatro fuentes cada día y la página muestra la fecha de corte de cada una. Las últimas 2 semanas del CDC son preliminares: los casos siguen llegando y suelen aumentar en las semanas siguientes.</p>
+        <h3>Cálculos propios</h3>
+        <ul>
+          <li>Índice de riesgo: incidencia de 4 semanas (70 puntos) y tendencia (30 puntos), descrito en la sección Nivel de riesgo.</li>
+          <li>Pronóstico: el nivel medio de las últimas 3 semanas se proyecta con el crecimiento logarítmico promedio de cada semana del año en 2021 a 2025 (suavizado a 3 semanas); el intervalo de 80 % y la corrección de sesgo salen de los cuantiles 10, 50 y 90 de los errores logarítmicos del mismo método en semanas pasadas, por horizonte.</li>
+          <li>Alertas y simulador: reglas y supuestos didácticos para el taller.</li>
+        </ul>
+        <p>Ninguno de estos cálculos es información oficial del MINSA ni debe sustituir la sala situacional del CDC para decisiones sanitarias.</p>
         <h3>Uso en el taller</h3>
-        <p>Cada sección sirve para practicar un concepto: tasas de incidencia por 100 mil habitantes, series de tiempo y estacionalidad, intervalos de predicción, puntajes compuestos, interpretación de contribuciones de variables y análisis de sensibilidad.</p>
+        <p>Cada sección sirve para practicar un concepto con datos reales: tasas de incidencia por 100 mil habitantes, series de tiempo y estacionalidad, intervalos de predicción empíricos, índices compuestos, retraso de notificación y comparación de fuentes.</p>
       </article>
     </section>
 
-    <footer class="foot">Vigía Dengue · demo con datos sintéticos · Taller de Estadística Aplicada</footer>
+    <footer class="foot" id="footSrc">Vigía Dengue · Taller de Estadística Aplicada</footer>
   </main>
 </div>
 
 <script src="../vendor/chart.umd.js"></script>
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

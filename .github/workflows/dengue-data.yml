@@ -1,0 +1,70 @@
+name: Vigía Dengue - datos reales
+# Lee la sala situacional del CDC-MINSA, la OMS, la NOAA y el ENFEN, valida y guarda site/dengue/data.
+# Si una fuente falla se conserva el último corte válido; el despliegue lo hace el flujo de cada dos horas.
+on:
+  workflow_dispatch:
+  schedule:
+    # Dos veces al día (08:41 y 18:41 en Lima); el CDC publica una vez por semana.
+    - cron: "41 13,23 * * *"
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/dengue-data.yml
+      - scripts/fetch_dengue_cdc.cjs
+      - scripts/fetch_dengue_global.py
+      - scripts/check_dengue.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dengue-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Instalar Chromium para leer la aplicación Shiny del CDC
+        run: |
+          npm i --no-save playwright@1.49.0
+          npx playwright install --with-deps chromium
+
+      - name: CDC-MINSA (casos semanales e indicadores por departamento)
+        continue-on-error: true
+        run: node scripts/fetch_dengue_cdc.cjs site/dengue/data/cdc.json
+
+      - name: OMS, NOAA y ENFEN
+        continue-on-error: true
+        run: python scripts/fetch_dengue_global.py site/dengue/data/global.json
+
+      - name: Validar los datos antes de guardarlos
+        run: python scripts/check_dengue.py
+
+      - name: Guardar datos en el repositorio
+        run: |
+          git config user.name "vigia-dengue-bot"
+          git config user.email "vigia-dengue-bot@users.noreply.github.com"
+          git add site/dengue/data
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos"
+            exit 0
+          fi
+          git commit -m "Vigía Dengue: datos del CDC, OMS, NOAA y ENFEN ($(date -u +%F))"
+          for intento in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((intento * 5))
+          done
+          exit 1

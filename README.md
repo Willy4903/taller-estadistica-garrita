@@ -69,3 +69,13 @@ Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muest
 ## IA Responsable (`site/etica-ia/`)
 
 Guía interactiva sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. La sección "Lo último" se alimenta de `site/etica-ia/data/news.json`, que genera `scripts/fetch_etica_news.py` desde Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO (feeds RSS y búsquedas de Google Noticias por sitio). El flujo `etica-ia-news.yml` lo ejecuta cada dos horas (minuto 7 de las horas impares de Lima) y publica el sitio. Si una fuente falla, se conservan sus noticias anteriores y el error queda en `sources` dentro del JSON.
+
+## Vigía Dengue (`site/dengue/`)
+
+Tablero de vigilancia del dengue con datos reales. `.github/workflows/dengue-data.yml` corre dos veces al día:
+
+- `scripts/fetch_dengue_cdc.cjs` abre con Playwright la [sala situacional de enfermedades metaxénicas del CDC-MINSA](https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/) (aplicación Shiny sin API) y lee los mensajes del websocket: serie semanal de casos confirmados y probables desde 2021, indicadores anuales, clasificación de casos y curso de vida, a nivel nacional y para cada departamento. Escribe `site/dengue/data/cdc.json` solo si los 25 departamentos suman el total nacional.
+- `scripts/fetch_dengue_global.py` consulta la API pública de la OMS (`V_DENGUE_GLOBAL_VALIDATED_PUBLIC`), el índice semanal Niño 1+2 de la NOAA y el último comunicado del ENFEN; si una fuente falla conserva su bloque anterior en `global.json`.
+- `scripts/check_dengue.py` valida ambos archivos antes del commit. El despliegue lo hace el flujo de cada dos horas.
+
+El índice de riesgo, el pronóstico, las alertas y el simulador se calculan en el navegador (`site/dengue/app.js`) y se presentan como cálculos propios, no como información oficial.
