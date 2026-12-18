@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-18T20:19:31Z",
+ "generado": "2026-12-18T20:31:31Z",
  "oficial": [
   {
    "title": "Goleador para rato: Alex Valera renovó con Universitario hasta el 2029",
@@ -49,6 +49,17 @@
   },
   {
    "title": "Melgar ya conoce los horarios de sus partidos de la fase preliminar por la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWtwRXNQbTh6UmZjQ1VZNTBOM05hdUxaWFVqby1BS1JfWDM3NGlCcUZSZzFmclhST2UwUW04VVlUN29ua2lPd0hxLUxoU1duTEtsNF9QNFdlTndWMGpqTm1YNmIyVkh4YnJEYkFQbmtxYTVUT1lhZnhSeUFRcUtoZkE5Y21TUWJEY0hYeDlxMGdBZk9LLS1YeG1EMmRRVFg4UldBQi00X25zYjNzaFJrN3htaFN5QjlGcnVyOTY1aTE1RFZraTlNQWtUcUxJVll0Y1ZUV0xUeFNMaEIwQjBfMk13?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-18T18:50:27Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Melgar ya conoce los horarios de sus partidos ante Real Potosí por la Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWtwRXNQbTh6UmZjQ1VZNTBOM05hdUxaWFVqby1BS1JfWDM3NGlCcUZSZzFmclhST2UwUW04VVlUN29ua2lPd0hxLUxoU1duTEtsNF9QNFdlTndWMGpqTm1YNmIyVkh4YnJEYkFQbmtxYTVUT1lhZnhSeUFRcUtoZkE5Y21TUWJEY0hYeDlxMGdBZk9LLS1YeG1EMmRRVFg4UldBQi00X25zYjNzaFJrN3htaFN5QjlGcnVyOTY1aTE1RFZraTlNQWtUcUxJVll0Y1ZUV0xUeFNMaEIwQjBfMk13?oc=5",
    "source": "RPP Noticias",
    "source_url": "https://rpp.pe",
@@ -345,17 +356,6 @@
    "u": false
   },
   {
-   "title": "Libertadores 2027: Melgar y Sport Huancayo ya saben cuáles son sus rivales en las fases preliminares",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMF84ang3M2ctc181amlhZTlBeW93aFNRbmlSNU1ZZER3cjlXejZUS01QMm9XX3d2VklVb3hlUGJZTDdmMklPcW9ZMTI4S1FmR3dwa0FvcnZkT1dBUXhNOGJOSU1NbXZQNTVKQkdER21QWk42Rmk3bEZZU3JTMHZ2SG05UUJsb0F0R3l2ci1fN3pXaEhQR2pfQTdYSl9zUUFIT1V2X3E3OThZd2xoOTFvMnFxQ09kQQ?oc=5",
-   "source": "ESPN México",
-   "source_url": "https://www.espn.com.mx",
-   "date": "2026-12-17T16:37:00Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Sport Boys y Binacional buscan sus licencias para jugar la Liga 1 2027 con 19 equipos",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXJRYzJaSkNkRW40WTFLMkVrUmhoaXhUTjFpZklzS3dBOE5IcmthVXBaTW4wODZ3Nzgyd2dkZmpZQXRNamhWOUdUU2QySVFiLUZQOHNIVGtOTVQzVm9BSkE3b2Q0VldwZi1PVS1MMG9QV1c0WDZGc0JNYkVGX0lJbw?oc=5",
    "source": "Crónica Viva",
@@ -510,11 +510,11 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "37 titulares 2027"
+   "detalle": "36 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "67 titulares 2027"
+   "detalle": "66 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -526,11 +526,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "29 titulares 2027"
+   "detalle": "28 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "17 titulares 2027"
+   "detalle": "19 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."

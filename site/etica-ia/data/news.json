@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-18T20:20:13.001184+00:00",
+ "checked": "2026-12-18T20:32:19.703489+00:00",
  "changes": {
-  "checked": "2026-12-18T20:20:13.001184+00:00",
-  "baseline": "2026-12-18T20:07:31.799271+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T20:07:31.799271+00:00",
-  "baseline": "2026-12-18T18:47:25.773323+00:00",
+  "checked": "2026-12-18T20:32:19.703489+00:00",
+  "baseline": "2026-12-18T20:20:13.001184+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
-    "d": "2026-12-18T19:19:51+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
+    "t": "ILPES-CEPAL y OGP fortalecen capacidades de gobierno abierto en América Latina con foco en la inteligencia artificial y la gobernanza efectiva",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXhhX1pFSTJ2MVZieXFjcnpCbDNPYm4ta0tvOFJURXhDSlhKVXliTFl2ZUQxTE96LVhITVdUek83Yy1EWnBmMFpkWFFRaHJ5WHlTOGgzSnFEa29zVmYtUEpaMmZQZ1NUUVV6eFpQTnVhUzVDQkJQcVFJUjFpRmJBTFNROG5fZk82Nm1UTHJfZUktUFhZU2ppU000V09fS2xZanZEMDZGM1kxSWllREdCemVUMHlzOUl3OUFWeGZBUQ?oc=5",
+    "d": "2026-12-18T17:17:05+00:00",
+    "f": "Comisión Económica para América Latina y el Caribe",
+    "r": "Latam",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "cepal",
+    "c": "etica",
+    "topic": "gobernanza",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T20:20:13.001184+00:00",
- "updated_lima": "18/12/2026 15:20",
+ "last_changes": {
+  "checked": "2026-12-18T20:32:19.703489+00:00",
+  "baseline": "2026-12-18T20:20:13.001184+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "ILPES-CEPAL y OGP fortalecen capacidades de gobierno abierto en América Latina con foco en la inteligencia artificial y la gobernanza efectiva",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXhhX1pFSTJ2MVZieXFjcnpCbDNPYm4ta0tvOFJURXhDSlhKVXliTFl2ZUQxTE96LVhITVdUek83Yy1EWnBmMFpkWFFRaHJ5WHlTOGgzSnFEa29zVmYtUEpaMmZQZ1NUUVV6eFpQTnVhUzVDQkJQcVFJUjFpRmJBTFNROG5fZk82Nm1UTHJfZUktUFhZU2ppU000V09fS2xZanZEMDZGM1kxSWllREdCemVUMHlzOUl3OUFWeGZBUQ?oc=5",
+    "d": "2026-12-18T17:17:05+00:00",
+    "f": "Comisión Económica para América Latina y el Caribe",
+    "r": "Latam",
+    "s": "",
+    "src": "cepal",
+    "c": "etica",
+    "topic": "gobernanza",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-18T20:32:19.703489+00:00",
+ "updated_lima": "18/12/2026 15:32",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -95,8 +108,9 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elperuano",
@@ -105,8 +119,9 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gobpe",
@@ -136,7 +151,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -156,7 +171,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 61
   },
   {
    "id": "uso-pe",
@@ -165,8 +180,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 46
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +192,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -196,7 +212,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
@@ -210,6 +226,17 @@
    "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "ILPES-CEPAL y OGP fortalecen capacidades de gobierno abierto en América Latina con foco en la inteligencia artificial y la gobernanza efectiva",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXhhX1pFSTJ2MVZieXFjcnpCbDNPYm4ta0tvOFJURXhDSlhKVXliTFl2ZUQxTE96LVhITVdUek83Yy1EWnBmMFpkWFFRaHJ5WHlTOGgzSnFEa29zVmYtUEpaMmZQZ1NUUVV6eFpQTnVhUzVDQkJQcVFJUjFpRmJBTFNROG5fZk82Nm1UTHJfZUktUFhZU2ppU000V09fS2xZanZEMDZGM1kxSWllREdCemVUMHlzOUl3OUFWeGZBUQ?oc=5",
+   "d": "2026-12-18T17:17:05+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "etica",
+   "topic": "gobernanza"
   },
   {
    "t": "Adultos mayores de Pueblo Libre aprenden a identificar estafas con inteligencia artificial",
