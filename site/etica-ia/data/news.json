@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T10:20:07.510878+00:00",
+ "checked": "2026-12-19T11:52:49.785165+00:00",
  "changes": {
-  "checked": "2026-12-19T10:20:07.510878+00:00",
-  "baseline": "2026-12-19T10:07:32.442842+00:00",
+  "checked": "2026-12-19T11:52:49.785165+00:00",
+  "baseline": "2026-12-19T10:20:07.510878+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-19T10:20:07.510878+00:00",
- "updated_lima": "19/12/2026 05:20",
+ "updated": "2026-12-19T11:52:49.785165+00:00",
+ "updated_lima": "19/12/2026 06:52",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -87,9 +87,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -109,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -139,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cepal",
@@ -2698,17 +2697,6 @@
    "src": "privacidad-pe",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Trump rechaza la regulación internacional de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1RxQ25WbDMtcm1OaHAtTjBUNXJTbURDT1ZBRVJQMFk0SHQ3QmZpNFFjM0F5Z1BxVldiQllMYkUxUE5MQnBVazlRSHN4TVRvS1FkWUh3eVlKbDlxOW9jX2NGRFFqZXNhRkFPbVNXeGJrQ0pFTXlnYlJTaC1GcmFVLVZOcldNSzdSZ2RqQ2F4N2l3a0Z2NEQ1ellzQXppanNySVE?oc=5",
-   "d": "2026-11-19T11:24:47+00:00",
-   "f": "Plaza de Armas | Querétaro",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }
