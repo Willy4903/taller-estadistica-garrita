@@ -1,20 +1,20 @@
 {
- "checked": "2026-12-19T18:07:12.871993+00:00",
+ "checked": "2026-12-19T18:19:47.217684+00:00",
  "changes": {
-  "checked": "2026-12-19T18:07:12.871993+00:00",
-  "baseline": "2026-12-19T16:55:12.747254+00:00",
+  "checked": "2026-12-19T18:19:47.217684+00:00",
+  "baseline": "2026-12-19T18:07:12.871993+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
-    "d": "2026-12-04T08:00:00+00:00",
-    "f": "LJA.MX",
-    "r": "Latam",
+    "t": "La regulación de la inteligencia artificial debe poner en el medio a los derechos humanos",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
+    "d": "2026-12-02T19:37:04+00:00",
+    "f": "Gaceta UNAM",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
@@ -22,28 +22,28 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-19T18:07:12.871993+00:00",
-  "baseline": "2026-12-19T16:55:12.747254+00:00",
+  "checked": "2026-12-19T18:19:47.217684+00:00",
+  "baseline": "2026-12-19T18:07:12.871993+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
-    "d": "2026-12-04T08:00:00+00:00",
-    "f": "LJA.MX",
-    "r": "Latam",
+    "t": "La regulación de la inteligencia artificial debe poner en el medio a los derechos humanos",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
+    "d": "2026-12-02T19:37:04+00:00",
+    "f": "Gaceta UNAM",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-19T18:07:12.871993+00:00",
- "updated_lima": "19/12/2026 13:07",
+ "updated": "2026-12-19T18:19:47.217684+00:00",
+ "updated_lima": "19/12/2026 13:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -109,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -139,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -169,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -179,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -2198,9 +2198,9 @@
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
    "d": "2026-12-02T19:37:04+00:00",
    "f": "Gaceta UNAM",
-   "r": "Latam",
+   "r": "Mundo",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },

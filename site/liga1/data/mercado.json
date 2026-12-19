@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-19T11:19-05:00",
+ "updated_at": "2026-12-19T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -2549,6 +2549,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "¿Carlos Zambrano continuará en Sport Boys para el centenario?",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNV9zTmFXcjNTT3NFUmQ5S05qaDNsTDRIb1B2bU4yaUtkZXd0Vkw2TmhTbERJOVYxLVNIOFBJZ3RxdmVsd0Zhei05NFVXWnlBaEF6WmxleDFyQVBsaDZ4cGlaNEJZcU9iUEF2a3Jsd3ZRR1NPSTlrZ1hWWGhEU2FxUldOci05a0FFZGt2aFc1MC1GbzQyeWZRRTBvQkpVSW1ibVRfdVZvQU5LNnZpU0pzZFNVTTJMcEE4UDM5X0szZ0Z0aVRoemVBb0hTUDVfVGZPWXhyR0s0aFFMNUVYMHRWUEY1VWpmckVhV2tMZQ?oc=5",
+     "date": "2026-12-19T12:51-05:00"
+    },
+    {
      "title": "Sport Boys aclaró el futuro de Carlos Zambrano para el Centenario del club: ¿se queda en el Callao?",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWDJiZm5Yby15MENfci0zU3Y1QXRoQTRRaHBXNzhwSVBDZEsyVW44NUxzX0pseTNxMkYwUFRmMWk1U2psTGxQZjhobHZ5TGRpaXpuY2NNNmc5YzUtNThKY3JCUGlJdUp1aHFkSXZNRFM0ZDhBSlV2VHZzMW5Sb2xBaU9WZ0U5OVZ0TzUxQUd4Q252c29DdzdRT01uRzRtM1R1bXNkVzk0cUNSY28wUHhxTUlaZ3VIU0YxRWczYkRsa19uei1DRl9xcS1vV1J1Wnl0NW84WTlVZXhoTjN6NU5mNHdnM1A?oc=5",
@@ -2579,12 +2585,6 @@
      "date": "2026-12-02T03:00-05:00"
     },
     {
-     "title": "🚨 ¡NO VAN MÁS! 🚨\n\nSport Boys inició la purga con miras al Centenario luego de confirmarse la salida de 7 futbolistas 😱 ¿Quiénes son? 👇🏼 - Facebook",
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaFlWVnZNTDE4aEJyU190ZnZZNFltdnRuRVFfM1RMRjh3RzlOVmZmSVd4U25xTjl0T0dnczFLU3FoOGpzLU5sX2t3Umt5RGtFamhUanpKdVRGSW5tTUhxbWRSQ3dHX2lXc21FS09LUkZXcS11Q3g2R0Q1Q29QVGVYRUZBR1FwdHRaZDJadlR0UWUyQTNvS2RoOXpFZDN3MzBpVEd4LWRmdnJJMVRKZkpESWNFRm80SW1oeGRHMmFZX2RQOTNQN0t3ajFoSU1jTzVudzZfZk8yMUZvR21YRmRRUFZ2RE8zdE5RLUE?oc=5",
-     "date": "2026-12-01T12:14-05:00"
-    },
-    {
      "title": "Sport Boys anuncia la salida de siete jugadores para el 2027: ¿qué pasará con Cueva y Zambrano?",
      "outlet": "Perú 21",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHFvZ2hXQ0pYZ3FHZXNhQk81MkphdUZid05HTGpSZ1BUekVJSi1qb2ZldmEtemJ5TkV4a1p1SE1yV1RTX1M3WG40bFBjNE0wRHpmSHhBUGRvYVlDWV9aVVFQR1M2ZDhwY1BqbDNmQzFCUmdIX0d5R1hNZXJyU1UyX0d5Ri1sa0VYLXlENk5LQzNuUQ?oc=5",
@@ -2603,92 +2603,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 61,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "items": 62,
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-19T11:19-05:00"
+   "retrieved_at": "2026-12-19T13:19-05:00"
   }
  }
 }
