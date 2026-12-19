@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T14:10:09Z",
+ "generado": "2026-12-19T14:19:14Z",
  "oficial": [
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
@@ -53,6 +53,17 @@
    "section": "mercado",
    "type": "alta",
    "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Ex Al-Fateh de Arabia Saudita elogió a Universitario tras firmar con el club crema: \"Historia\"",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUNOUVpnXzBZa0RaNTNYREpDX21oRlFjTEZ0RjNMclRCM05xcEY0WV9iSFhpQl9vbWdQUUh4cWpyNEdwbHhSZFZhODVJOXlFOTZPV1VsbFpLMjRsM3BzdjZ4S2F2QVgtcEpuOWxISFJlZm9WcWFoLVlJWm9LcGV5Z2w2dklKQm1lQ3habUgtY1hCcllrQ212dGFWWGFONFoyeFBjVjlvaFo1ejRrZjIzQ1d1SGN2Z1hhTFB3c1NEYmdCSnA5QTItQjdCZFR6ai1Ja3hEdE5BQ1VxSVpzbEJUWndkbFTSAeoBQVVfeXFMTWZucVkzYk03VFhvOEtBTktQM0c3QlBQMm9IV2h2aGtLdnJfOTF2TW1oYUxlUFR0STZ4OS0teUtiZC1BcWhOUnJzdkEzbG9CcDRPV2JPaDc0ZV95VGwyM2owaWh6ZXV1b3hKLWJtMnFBUnFlM1c2SjVJTG1za3JQc0VycUhGeGFCb3ZCNndqTUNqdk12X0hFbndkTmJPa1NlYUdIN2xCbmFmOFdsZDh5bXlEd0lnUDdoZXR3M1A5cnZIeHcxTUZ2Z3VLT2JKWm9OMlQ4bmRkM1FzZVExX0lUTlFFZEtDTERqY013?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-19T12:41:44Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
    "u": true
   },
   {
@@ -122,6 +133,17 @@
    "u": true
   },
   {
+   "title": "¡El segundo refuerzo del año! Universitario oficializó la llegada de Mathias Llontop",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOX3BYOGd0OFRjR2VvMl96dkZEX3g3Ri1aVy13Nm5uQ1g1dG9mMzZodU85ZmxJUHA2Y3AtOFJLcWxTT0h2eWVxbUlKVWNPYjlfS2NsYXJicHBkQWhxUnNLTnVVOUZQdXo2WGx3alVQTHNsb25jaVN1RG9OczEwMVB0bzE0ODNoX1Z3c0xxb1ZuS0EzVHRIaWVOWGQ0VlRGVWhvUW9iTmQ0dzBTd0JBbTJkMHdxcFZRSjJNbHk1Q3BZU1A2UHIwakRaNHh2c1VzaE04OVM4aEI3dzg2X2hFNTZkYUxyU0JWNEpTUl9aQVV0RFRnODhJaWNRc2d4azNHNWhTTHMwYWIydHRGSUNDbTNIZlhPSlp5OUI5MlFpQ1pJWnZfZkR0SThvcEJPVdIBvwJBVV95cUxNOTR0eFlrY3dPNnlMcHF4UDh0UExiRkp5S3RIRzdKX3k5SmhPanJ3dm1oWXA4TUJ0SG9kSkVjUFpOcFZwVDBwbVZzLVZGdko5Smw3Y016X2RXQm03XzI2RHd2ZkY4Yl9RcUh3UzFEUmlXaWNPNEdnWmNScGJIeHZFcUxpVFhyWktIT1BFaXBCRzIxQTNWZXl6dWl0ODlrNjljdUYwX0k0WWVRV0VYOWVDU1ppRU5Ua282V0QtUXVZSFVZZDZRel9GOXlhX1BRRkY0OHUxQVh2XzBOR1ZWdXZ5QmhOdjZrLU43ODlCNUE1U3daU0JZZjd5U244a1dkNkhNSFo1RWNIY3pIcUJxbkg3WUt2UTVRWlRKV2E5eWk2TUt0WmVaLUF4SS1yNkU0SU8xQ0tQMlc4aWwwTjdzRVNj?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-19T01:36:56Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Sporting Cristal retumba el mercado y firmó a campeón con Universitario para la Liga 1 2027",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVTFONktCVkVTOElGd1N5SHdBWW4yRTFDcmN6OThHNXh0Q2dRdDdJVUxmeFItaFduU2FrUU5PMFJqVUdnRUJmR2pscGJYVmU4N2VsTXF5SE4zTHltZEFyUlh1QzdtY0ZGM0NkMmhlT3RuRXlGVDFjSGFHLUpGeFFabnA1bUJNSTFmVkdkM2IxeGNBVENneWRZcmFuUUJjRWI1Tm1MUGxvUTh3aTU5VE56WVZORGg4Vml4ckV6TlJFQWtHak93TUNMRVROYXhEQ1pjU0k0ek12d0pCeG8zZDRJNEx0VdIB6AFBVV95cUxOUFRBSnZKbEN5eW1SWV9RcVpNSHd1LU1IeHpNeHBWVWVUbWpNUDVXUkNfS2dLTHJTaDhPNVBtbU9IdUZFS0JHTmxibXNLNXdsR01zNDJiVDFBWjlKZlpzb2pjd182aWh5RmpPWjlmUTlQYWZNQXpjeU45dE56WjJlZXpld3dKdi14X3o2Q1B4bDUzYnVOeTVFb0tfMmNtVE1FNmozMHFGbjNsMHBCcTV5bFhNeWtsOWZRRDhjOUxvdW5hZ0hxSDVoekhmVEtTbERqZW5rVk93aTZMS3VEVUR5dGFuSzNkb2VE?oc=5",
    "source": "Diario Libero",
@@ -174,28 +196,6 @@
    "section": "mercado",
    "type": "alta",
    "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¡Un nuevo refuerzo! Universitario anunció la contratación de Mathías Llontop para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSFNobEVIclotMUxYamduaU9TbHppM3JMN3QyMzh5UGFyNU1kUUNlY3QwTlI4ckc3cFdIUXhLekgwRERmNDlVTTlCOERoSzdJRzBxTi1NRDlTd2JaYTgyVS1RbVBoTGNJMnJOa0U3cmZMRjh5d05GY1gtd1ZUV2xaM21aZHI1WUgxU19ObHl1a1ZVSldPRUNGdklNRDlSSU54MGE4Ty13TGZ6aHJ5YUgzLXNValdmME42Vm84SGRWSjNHOUNsUGRSVEZEVFVJZjlxbUZxQjAxNDI1UVpMZDlxNnVoUkdEYnQ0akhrOXF30gGCAkFVX3lxTE1QNGQtUlJXaFZDUHhTYkJOZkczZW1CUEJKNGFwMTBUY05NaWVrSTRoVG9NY0h5M0ZmbHAxVlFHWjIxazV0OGk3UG9MRWZNWW9yQ1FENGwxcmRrSWt0YlVlNHhzU3B6cG10OVYzQ3pSY0VJTGtNRWVBMVhaZzlqY2EyRWk3V29OSEpVTE85Q2d2MHA2al9Ud3RyWmx1Q0ZPQ2JRRlowczNBdEJTZ0ZSdl9rbFItVW9hQjVSOHdIcTJfRmhoNFZYWW9EZUhzcnR3M1pZWVp4cGl3WGp6ZFdhdmR2VGNjNTdYMFhKcU44YjYzZjFmdy16N1BZcG5KNEk1ci1CQQ?oc=5",
-   "source": "El Comercio Perú",
-   "source_url": "https://elcomercio.pe",
-   "date": "2026-12-19T00:57:25Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¿Fabián Bustos continuará en Universitario para el 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaTdRUXVCMnZuTkxVN0RDTWs0Y1VkS2hTOUNhUXlneFdKWVhjWHVmZHhtUFdPZWFwUkN4SlUtMXEtRHJyZC16MVNYLWNITE43TWl3X0JtZm9TYlVPdDVGNmREUVdSR19ILXNlYTl0Zm1GQ09Nd1YtLW8xS0JfOGhfX3Rqb05wenJmc0VwTkJWaVY3eXE4VHIyYjhsMm1sN3JVRHlyRVBKTW5UYXBNaGx2bUFLMkVxa21uS0ZBZll4Q3JvQ3hqeHN4d2J5M2FUVkRyVDR2VWZCbW1ybkpSUXpQUA?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-19T00:54:48Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": true,
    "u": true
   },
   {
@@ -514,7 +514,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "86 titulares 2027"
+   "detalle": "85 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -526,7 +526,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -534,11 +534,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "29 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "21 titulares 2027"
+   "detalle": "22 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
