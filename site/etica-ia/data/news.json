@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-19T00:07:10.191035+00:00",
+ "checked": "2026-12-19T00:19:41.745247+00:00",
  "changes": {
-  "checked": "2026-12-19T00:07:10.191035+00:00",
-  "baseline": "2026-12-18T23:35:21.853012+00:00",
+  "checked": "2026-12-19T00:19:41.745247+00:00",
+  "baseline": "2026-12-19T00:07:10.191035+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-    "d": "2026-12-18T11:58:53+00:00",
-    "f": "Blogthinkbig.com",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-19T00:07:10.191035+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-19T00:07:10.191035+00:00",
- "updated_lima": "18/12/2026 19:07",
+ "updated": "2026-12-19T00:19:41.745247+00:00",
+ "updated_lima": "18/12/2026 19:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "elcomercio",
@@ -149,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 52
   },
   {
    "id": "normas-latam",
