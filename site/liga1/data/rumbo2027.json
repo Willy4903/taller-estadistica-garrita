@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T20:19:13Z",
+ "generado": "2026-12-19T22:19:51Z",
  "oficial": [
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
@@ -44,6 +44,28 @@
   }
  ],
  "prensa": [
+  {
+   "title": "'Fefa' Lacoste renovó con Universitario Femenino",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON18tN0dTRU9JN0Q4ekZHc3NNQWhjS0M4RWtvazZGNUZ2dmRQREptTGJEeGp6NjJjeVZoRGFSV3FoYjNmeWVFLUNsUEZtSDBlTnpaUG04NkJ6cmhPMktxNWdVaGNkcVV6TVB5TDFRc3drd3VZbndOWUZMeU9WQjB2NlI4bUJXWFBYYjZuU2hPSWpRdHZLMTVpa0hNWQ?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-19T20:50:53Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario cerró el 2026 con 76 medallas en tenis de mesa y será sede de un torneo internacional en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN2x5QV9xandXMFQyWEFSSklXSWh5MjVIc3pKQkhzcjV6VmxubnRQSDhsdGgybll2U1NaMUpTNmt4NlNpLUlkQ3JCeXRsbURCOHJMZDRhQlBfb1FRSGc4YkNabHI5eWwxMTBKVDFhYllKMWEzY0tQcUZQR0dlRHVNeUdtUm9wOGlXNm1LTUM1SUNzZ3BPdmx0MmNqM05fbHUyZTF1V2xMU1Nwa0VYY3Rid3Q0S3g0NGdDMVNqeTkyR3RWcU5NWWlvMXk3dmh3OTA4Sm0ycFVra2I?oc=5",
+   "source": "Universitario de Deportes",
+   "source_url": "https://universitario.pe",
+   "date": "2026-12-19T20:19:20Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "🔴🔵 Universitario hace oficial a su segundo fichaje: Mathías Llontop llega para la temporada 2027",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOWNibU1QM3h4SmdCNDFaMXhORGdxWjZDQmttWmJnZnNQNmRVbEhrZ01OVzAxU21KSjNSMFdsUWFiR3hqVTY3N3BwdWdNSEVTbGR1NlRXdk5LLTBpZEJ4eUoxX3BqM19HYkVsT09TcEhFai0wOXlkRnhRbUdGLTVZSVJRMlZQN0FaRXpSNkdqR1NURTgwV2ZLbzM2U2NBMVE0SVV1WG13NDZZeThjNF9LLWhRMmhpd2ZyTE9RSjM1RUQyWWFpbWc3enhvampxektIcUNfZ3FfcHBOODN4RUU1Qi03VFI?oc=5",
@@ -193,28 +215,6 @@
    "source": "ESPN Panamá",
    "source_url": "https://www.espn.com.pa",
    "date": "2026-12-19T11:23:15Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "\"Se queda en casa\": Álex Valera renovó con Universitario hasta finales del 2029",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaU9xVHlDaGQ2VUVmQU5wMzRiYVgtTEtCdlZkcmcxQkRYTEhCWnYxMGNEeVEyM1ZXQW1TbHUwa2g0TFJ0MEdlMEtYWVpCVUpiV0FnNmJzWVhtaGNKWG9FRnA3aXFHWWNpek16dWhZZVJhaWpiZnRMLWxyel91YWxOS3RQdjZvTjFrNVkzc3BZNjJpMFdnS3o1X2lvV1ZFZTNSRkdBM2I4UjA1Z1RKSkhLVGFLYUwwOTA?oc=5",
-   "source": "Agencia Andina",
-   "source_url": "https://andina.pe",
-   "date": "2026-12-19T05:22:44Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario oficializa a Mathías Llontop como segundo refuerzo para 2027 tras destacar en Sport Boys",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTXhNR1JxSGdBdzF1aGpVU05tSDdYN2RxS05ySERHZGoycGhWQTNMcU5Fc2hvZ2c4cFVMUGFQaWZVZEhJZjBldmczbzNlQ2xYUHVTS040Ykh6R010Y044dHB6Uk83bmhadG55MmNLVTJzSWI0bF9sUG83aktJVDRDdU5Ha1dkbzBmRmdjdmg1dUlxbmY1MEVhNXljSkFIaUQ3a3F2dHBrcWhFQ1IzTTNGd2lqbl8wSURrMDc3UGxQRDNsb3FsU0ZjOWlCYkFvSWVQV3hjamYyZTM5Y0pmSjhrQnFLWTRTZlo0?oc=5",
-   "source": "El Futbolero Perú",
-   "source_url": "https://www.elfutbolero.com.pe",
-   "date": "2026-12-19T04:53:01Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -518,15 +518,15 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "38 titulares 2027"
+   "detalle": "37 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "67 titulares 2027"
+   "detalle": "69 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,

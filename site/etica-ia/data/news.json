@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T22:07:35.035305+00:00",
+ "checked": "2026-12-19T22:20:31.294489+00:00",
  "changes": {
-  "checked": "2026-12-19T22:07:35.035305+00:00",
-  "baseline": "2026-12-19T21:10:02.058844+00:00",
+  "checked": "2026-12-19T22:20:31.294489+00:00",
+  "baseline": "2026-12-19T22:07:35.035305+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-19T22:07:35.035305+00:00",
- "updated_lima": "19/12/2026 17:07",
+ "updated": "2026-12-19T22:20:31.294489+00:00",
+ "updated_lima": "19/12/2026 17:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -1681,7 +1681,7 @@
    "f": "Mexico Business News",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
