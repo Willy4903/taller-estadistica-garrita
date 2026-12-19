@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T07:52:15Z",
+ "generado": "2026-12-19T08:19:33Z",
  "oficial": [
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
@@ -53,6 +53,17 @@
    "section": "mercado",
    "type": "alta",
    "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Falló penal clave con Universitario y podría llegar a la Universidad San Martín para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNldJUDJfdzJfU3NDSXhkek5LZEVMd0p2OVhUcVVzTFp4MVZ4M3J2eGFrUU1KRjdmajF5SUxlOXFYS1hDZldqSC1mT1Z4NFZKYXp6ZXRJQ0YtaEVaMjI1VmFacDVCOFJHZjBxV1otTmZQaUZ2UW1weElQeFZHcVBMNnY3NVRhb2wxSUM2NWRtdVgtOVll?oc=5",
+   "source": "Perú 21",
+   "source_url": "https://peru21.pe",
+   "date": "2026-12-19T02:21:23Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": true,
    "u": true
   },
   {
@@ -185,17 +196,6 @@
    "section": "mercado",
    "type": "salida",
    "rumor": true,
-   "u": true
-  },
-  {
-   "title": "Rival de estreno: Universitario enfrentaría a Barcelona SC en la Noche Crema 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOE9NNTlfbjFQc2V1S2ZucV9EdUlIZUFWVUVyVkxFYXNGeExseDkwc3JXbkFvWmtodU9DSktobm10ZUxMYlBDN0lxT21zVE1mM004OGY3ZTZkc3M0aUxoY0NEY0REa01wOGRpOWhZbV91UHFWU2VkTFdTWVo1V21NOHR1b1hacU5Ebmg3aEt2SmxPYmkyd18wcXpQb0FmNEwyN1RpQjRTQ3o3VzZwajF4TnlkMmcyUjMwaUU1S2hB?oc=5",
-   "source": "Agencia Andina",
-   "source_url": "https://andina.pe",
-   "date": "2026-12-18T22:37:11Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
    "u": true
   },
   {
@@ -513,32 +513,32 @@
    "detalle": "33 notas leídas, 0 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%202027%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%20fichajes%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "35 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%20renov%C3%B3%20OR%20refuerzo%20OR%20salida%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "66 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=%22Liga%201%202027%22%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Liga%201%202027%20calendario%20OR%20formato%20OR%20inicio%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "3 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Copa%20Libertadores%202027%20Universitario%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "31 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Libertadores%202027%20equipos%20peruanos%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "19 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
