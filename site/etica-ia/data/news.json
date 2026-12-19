@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-19T01:17:32.899917+00:00",
+ "checked": "2026-12-19T02:07:14.579168+00:00",
  "changes": {
-  "checked": "2026-12-19T01:17:32.899917+00:00",
-  "baseline": "2026-12-19T00:19:41.745247+00:00",
+  "checked": "2026-12-19T02:07:14.579168+00:00",
+  "baseline": "2026-12-19T01:17:32.899917+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Desarrollo y validación de un robot educativo con inteligencia artificial para el aprendizaje adaptativo de matemática en educación primaria pública",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2czRlUwQlR1cVZNRjNoeENQQktmWDRYZWthZmtNNlhfZFR4enlmMlM3dnkxRjJLZDNwa19rSlYxcDZUUE9WS3dPQldZWktEYlUzNUNIVlp2Y3NVS3cwYlotVDRvUkdGc0lqUHZWNnZkbnBtdk0yTnFBUmlmdnJJZ2RVQzRjRkF3VEcw?oc=5",
-    "d": "2026-12-18T16:58:37+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-19T01:17:32.899917+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-19T01:17:32.899917+00:00",
- "updated_lima": "18/12/2026 20:17",
+ "updated": "2026-12-19T02:07:14.579168+00:00",
+ "updated_lima": "18/12/2026 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "infobae",
@@ -149,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 51
   },
   {
    "id": "normas-latam",
