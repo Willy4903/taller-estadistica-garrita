@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-19T04:07:15.901660+00:00",
+ "checked": "2026-12-19T04:20:06.828303+00:00",
  "changes": {
-  "checked": "2026-12-19T04:07:15.901660+00:00",
-  "baseline": "2026-12-19T02:20:19.085430+00:00",
+  "checked": "2026-12-19T04:20:06.828303+00:00",
+  "baseline": "2026-12-19T04:07:15.901660+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRU5VN3B3WTF4ODlaOEw1M25ZUTJzNFFCak5fVDlkSGdwZ2l1QmNSU0NxYWRyMW5OZEZySlRFcGtrN0V2Zm91REFoRTY5NWo3TFNaWS14bkZqTzlzeXNXekZCTmN2Q3RhRmc2RlN0N24tUmFTYl8wanpGalhkblQ5V2c4a084bGY0a09uaFpUQmdiZUFYMDgtc1g0Z2V5bHhnZVo1ZkhsRnoxNmoyMThxX0Q1VzVoTS0xTEEzcA?oc=5",
-    "d": "2026-12-17T21:09:31+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "Regulación de la inteligencia artificial: ONU advierte",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
-    "d": "2026-12-16T19:01:00+00:00",
-    "f": "Diario Occidente",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-19T04:07:15.901660+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-19T04:07:15.901660+00:00",
- "updated_lima": "18/12/2026 23:07",
+ "updated": "2026-12-19T04:20:06.828303+00:00",
+ "updated_lima": "18/12/2026 23:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "id": "infobae",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cepal",
@@ -173,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "unesco",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "id": "uso-pe",

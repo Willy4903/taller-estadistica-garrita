@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-18T21:19-05:00",
+ "updated_at": "2026-12-18T23:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -250,28 +250,6 @@
    ],
    "renovaciones": [
     {
-     "player": "Alex Valera",
-     "type": "renovacion",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-12-17",
-     "sources": [
-      {
-       "title": "¡Rumbo a los 100 goles! Alex Valera renueva con Universitario hasta 2029",
-       "outlet": "Perú 21",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkRSb1RDZFpTdDNHTFlUcG95d0l2aGhOZEs0RUQxZ3Bia2ZsM1JsNUpmbTA4SmQ1SWppTi1HdDhuS0ZZYjJEOExUeTNTOFJjMi1MRGNkU0l5YlYycHZTRC1Hb2x0Y1EzU3NrZWxlZ0ExWWktczM2OHNTRlI3SFVTdXNhZGVvU01KczNWUE5vVEEwM09YN2JVeV8zN0FlUExJckExQ1RheThCTWtKTkE?oc=5",
-       "date": "2026-12-17T17:42-05:00"
-      },
-      {
-       "title": "Se queda en Liga 1: Alex Valera renovó con Universitario de Deportes hasta 2029",
-       "outlet": "RPP Noticias",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU29BNFpMeUw4NDVmLW1UM0dHbkdKZHAzcnJmZURjMTJPV3QwQ0VXUkFLcVdMQkNtRkxBaW0tNUl2RzZSVDZSR0lKN2ZFYjdva1dSdjlDMXpJYmZ1cmItNUt3Yjd0bTZOWk82TXg4dFYxMnF6NDRseDF2SVlFWWE2OTZNb2lCTks5dS01bVVzYWNfRXl4YlAwbjlRSThsRHREN3VGSUp4aVBRcWs?oc=5",
-       "date": "2026-12-17T19:20-05:00"
-      }
-     ],
-     "auto": true
-    },
-    {
      "type": "renovacion",
      "player": "Horacio Calcaterra",
      "status": "oficial",
@@ -354,10 +332,10 @@
      "date": "2026-12-13T11:46-05:00"
     },
     {
-     "title": "Universitario vs Alianza Lima: ¿dónde ver en vivo la ida de la final de Liga 1 2026?",
-     "outlet": "tvperu.gob.pe",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1lnbEtIQl9VdWVPZFVUY3JSZHRfNTdZMF9Sc05IWGl1TGtqTjg3ZFBwMmZ6OHFlX0Z4a005cXJoUnRQZG9HTENsU1QwanR2akxPVWJRcjU1dHFWVWdlRmRhZWY3d21RUFlXMWxDaFV4V0pEaExjR3A1ZlpLaTZ0MHlBekVhZzlCdFg2R2Jra01oV0xRbl9Pd3FoOFRWMmZKMFFrLUxNYmtqa3BFOE9CaE5SZ2lYdEJXN3NpczNCa0N4anc?oc=5",
-     "date": "2026-12-08T17:58-05:00"
+     "title": "Liga 1 reveló por qué Universitario quiere cambiar el horario de la final de ida ante Alianza Lima",
+     "outlet": "Bolavip Perú",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmd6dXNLWUhEZU5NcGcxM19QazZUbjRKMHdoUWpvQjBUWUpfUEo5OGdrVzFFMUdoa2stQkw3UG1DZGlwNFZCdDZjLU9KU0dtaXpqMFZiZWhiSENBdUx6dnZ6Z2pXT2w5UGZNeVZTWWd5ZmxRNnlQcllXOUdkeDlELVZvamlMcUtVaEZfMWlRLXBCZ3VEUXg5MngxTkx4TVpVUDBaakJYWk9zNDJOMGU3c3JXa0JneG5xLXFtNTlJN0FrZVJJWmxB0gHMAUFVX3lxTE15RXpnWlVCWldzMURxOGk2bjE3Q0c3MUdxSjdlQ1FpdmhBOFpWREs3VHk4UnBZU0V2QlBLOFh4VWJOYXFUQlVmajcyd29fS3pZdkVXcDVpVGJINUNhM29kRFNKNFhJMWF1WDI2bnN2SVBOQ0pmVkZ6c1hwazBaT1lDekNGMHZtWHkxQWN6UWxkR2hxNURDcENpRmdxM3FHdXVhdDZZa2ZaRk4xVi1YMUFOUUxfbVNMZklUdGgyU01qVG5kNkZRWWdjcGdKSg?oc=5",
+     "date": "2026-12-06T03:00-05:00"
     }
    ]
   },
@@ -416,6 +394,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Guillermo Viscarra, ex Alianza Lima, es pretendido por dos clubes grandes para 2027: \"Interés\"",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMld3djZZM083cFZoUUVLNUhsMnZOMVlFazl2ZEFISEZGUUlINEZpQk51bDllcmNoaElWUnZFdC02ZlJDVkJsMmtuS2JFZ0plLVZ3eGF2V1FKWmJHaXFTOEZ4ZXlhSDVrVi1aMHFQUWZ4R3FET21hb1E3NlloamVwcS05Njh4bWZWZklSN1J0QllVck9kSUttZ3k3dlRPR1FEeFg4ZEc3QTZCajk1cGQwUVNxVFpOcTRGNGU4WDI5eXloOWk3Z2dmcURQRnJ6T1ctWmx6ck5iRGtKTG1QVWZPYmtVX19Ha1pfT3fSAe8BQVVfeXFMTk10bUplZGhlU1gtcjBfVVloY1Jqa3JVNXMyb0xuYWI4SzItel8wMkVudXVGOGE5SWQ4VDdlUHVyUlZlbDF2eHBJbXA2OXBTN2VwTktPYUNpVlJST2FUUWRDb2I4VDI2d1g0dlVBUk9scEtjRXhoNlA5NWV3Q2l2QnZzcmp0bk02d28wMnVHejZvMkpNN2ktSTVMd0d5czFRNTVZMGJiNm92U0pYdkMwbXNxU0MxMThSSTRvSXhhRkgtWnpBSDNPTWxOeWJfaDJWSVBuZk1vRnAyekFranM3T3Q1RTFWWUliUEhEbHp1ZjA?oc=5",
+     "date": "2026-12-18T21:57-05:00"
+    },
+    {
      "title": "¿Cómo avanza la renovación de Pablo Guede en Alianza Lima? Franco Navarro Mandayo reveló detalles",
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOckpnblU1WkNCV3JrU3YtR09XTFlOTktQaW82S1pfdGdHbncwQ0hydk5QdTFRR01LZ1llNExJSnZ6NVhLYmp5eFlnWFZTSTl2TVFVU3BRbzczN2xKaDI3REtVLTRHZloxMjZxQkVHMmxEeGVOaDB3el9vS2JqVWVFclp6dEVMVUdRaFR4alBiV2FTRENjOFpfUXdVVlRnNW1LMV9wd2RZZEd2US02VlJiUDlaNklzWVkwaDJJNUtHemwycWY4VzhILVJ4Y3loWVR3cWVmWjZkMlhmT21icUQyME5ucTM1Sk5UZlJFeV96V2R2UjZCTDB3MGN4cEJ6M3BTODRiNkttengzeV9XLS1CdDJudzNObXVTQWwwVWl1Q3JwRjjSAbcCQVVfeXFMT2M2azNUa1BJV3l1bTBZMkMxdWVUS24wUHNreFJndlEzN09fZHViN2M3T1hvU1djcm5taXZaa3RXTEdKVUdVM2gyRTZURWhGSThVWGdpNkRZemprYzZ0NkFnbktkTk1NNlZNM085MXZFWTZkYWJ6dldVOS1veWJpVWlnS0RGWTRxLWp3bkRkN1RSQjlhX2NzQXZVNHFOMXREV2trdXNZRll0ZVo0SHBqTHFYXzY3MGlaU2pzWWw2OFFYekdjeGd2V0o5TkxIeXBMUUxDcXJCVU5UQWJlb0NxaDlqYXV4dm5YdXFteHh5Y1dMUWJwYXZnZnZLdW9aU3Zadms2dVhtYklNemM4YjZiWW9TOUdJTjdUS1U1Mi1LT3IzYTRVSjNhWTVqZmltc1FBWHY4OUhfTUk?oc=5",
@@ -450,12 +434,6 @@
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONGFnX1RBelRyN3Q3MEx4SHhIb1JVNV9lamozeHoyVDU1V2lQSzBublU0RnR1LUx2Wk1zazVOSmQtclVhaEZKOVF4WE5hbVpFN3VhX210bG9WQXZQQ3N2dy1jSTJYRU9SNUk0V1hWLXF0YWJMRmkyWFpOZmFvNFRmN091S1l2Q0dmb2lZRGZMQURFRVppemNTcDZtaHVBQzRKVVpJR0FyUkNUaFl5czFOb3dJMXFfTE1WNmFfSmN2a2EzTmdfNlN6VUg1S2loMlhQMTFkU0hxSzhobnlUVGpraVVrQQ?oc=5",
      "date": "2026-12-15T12:15-05:00"
-    },
-    {
-     "title": "¿Alianza Lima podría tener dos equipos en una misma división luego de su ascenso a la Liga 2?",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGNveEc3aVZLRWpHRWxFQnp6ejV5STQ3Ulc5QktrOTZQSW5ueTNFdDhRU184b19WN3FnU1FNR21vdXh2NjVpTDZ2YVNsb3RLZVFZUFVCWjFEYXRzNk05U1NfbW5XdS1xdjBQWjYtWG9uNzJjNVVZTWNibmtua1pPd21GYjBxdkNoWjZ6ZTJyTnlKSE5fcWY1VVZYU2YzWGVETXFsTzVzZjl0ZnZLTEJtbElVaUZWN284QXRCWUplMWZOZWZLeGNsMmlrVHJicmttcVE?oc=5",
-     "date": "2026-12-15T11:50-05:00"
     },
     {
      "title": "Alianza mira hacia Portugal: el defensor peruano que aparece como opción para reforzar la zaga",
@@ -1174,12 +1152,6 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd215bUZvVVB2ZlpqdGR4cUtwb2NXUEthMHI0aWpnSEw3RHlSNW1iZjhHSE1PSllqdk8zUUNVWXA5NllCQ0c1TkNRcUpYM3VxMktFTkR0ZXBUSWRzUmRaUU55QnduczFXZHpHU3A1Vm5YUml6b3Rpa09KWXotVTcxNHA3OTFzdEtuQklCeHZNYm9NdTQ3NjBCWWdhRm5JTF96NG5ZS3dhenMtbkJTUXduU2QyMGhsdjda?oc=5",
      "date": "2026-11-21T03:00-05:00"
-    },
-    {
-     "title": "Carlos Cáceda llegaría a un grande de la capital tras acabar contrato con Melgar: \"Interesa\"",
-     "outlet": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
-     "date": "2026-11-20T03:00-05:00"
     }
    ]
   },
@@ -2406,15 +2378,15 @@
      "date": "2026-11-11T03:00-05:00"
     },
     {
-     "title": "¿Dónde ver ADT Tarma vs Sporting Cristal EN VIVO? Canales y streaming de la Liga 1",
-     "outlet": "365Scores",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYnpRVTNxQjQ0ekQxeWtLaHdTUW1UUVdjQVRmd0dhY0pzc0pnQXdzeDY1b2o3TzZ5bXN6QVpNeE9wdkdtUTgzWEgxSHZfR3lxTVB1NkxrYjYwNy1GbEQzbm5MRXVEbDJsSGJ4VnRyLVVUYUJVSkxtaWdpVEpaczA?oc=5",
-     "date": "2026-11-07T03:00-05:00"
-    },
-    {
      "title": "Se salvó Sporting Cristal: ADT estuvo cerca de anotar tras error en salida de Diego Enríquez [VIDEO]",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVVCODk1Mk0xQ2dWemhTUjRrQXNZNFNoMmozdlkwOEJNenNReWJCbFI5RG5EZW5hd0pEV1pkTUo5a1g5b01FLW95T3hxeW1MalBQTllhb2xoLVhJZUh3SkRldjM4RG1JVFpBWjUwQ0FxZTJ0ZHJMV19JcDBzYjBvQ19ORmxwLUhiUjlXbm5xZXFhQi1MVURHRDVpVTJiRkd6T2R3bVVEMC1VM3pBaFF6ZFVTazkxVGVldWZOaUFkMXNKZGh2OFdWTnIzVkVsRkhRQmc?oc=5",
+     "date": "2026-11-07T03:00-05:00"
+    },
+    {
+     "title": "¿Dónde ver ADT Tarma vs Sporting Cristal EN VIVO? Canales y streaming de la Liga 1",
+     "outlet": "365Scores",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYnpRVTNxQjQ0ekQxeWtLaHdTUW1UUVdjQVRmd0dhY0pzc0pnQXdzeDY1b2o3TzZ5bXN6QVpNeE9wdkdtUTgzWEgxSHZfR3lxTVB1NkxrYjYwNy1GbEQzbm5MRXVEbDJsSGJ4VnRyLVVUYUJVSkxtaWdpVEpaczA?oc=5",
      "date": "2026-11-07T03:00-05:00"
     },
     {
@@ -2434,6 +2406,12 @@
    "bajas": [],
    "renovaciones": [],
    "rumores": [
+    {
+     "title": "Falló penal clave con Universitario y podría llegar a la Universidad San Martín para la temporada 2027",
+     "outlet": "Perú 21",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNldJUDJfdzJfU3NDSXhkek5LZEVMd0p2OVhUcVVzTFp4MVZ4M3J2eGFrUU1KRjdmajF5SUxlOXFYS1hDZldqSC1mT1Z4NFZKYXp6ZXRJQ0YtaEVaMjI1VmFacDVCOFJHZjBxV1otTmZQaUZ2UW1weElQeFZHcVBMNnY3NVRhb2wxSUM2NWRtdVgtOVll?oc=5",
+     "date": "2026-12-18T21:21-05:00"
+    },
     {
      "title": "San Martín quiere dar la sorpresa del mercado de pases fichando a jugador del Barcelona",
      "outlet": "Futbolperuano.com",
@@ -2553,21 +2531,27 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Sport Boys aclaró el futuro de Carlos Zambrano para el Centenario del club: ¿se queda en el Callao?",
+     "outlet": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWDJiZm5Yby15MENfci0zU3Y1QXRoQTRRaHBXNzhwSVBDZEsyVW44NUxzX0pseTNxMkYwUFRmMWk1U2psTGxQZjhobHZ5TGRpaXpuY2NNNmc5YzUtNThKY3JCUGlJdUp1aHFkSXZNRFM0ZDhBSlV2VHZzMW5Sb2xBaU9WZ0U5OVZ0TzUxQUd4Q252c29DdzdRT01uRzRtM1R1bXNkVzk0cUNSY28wUHhxTUlaZ3VIU0YxRWczYkRsa19uei1DRl9xcS1vV1J1Wnl0NW84WTlVZXhoTjN6NU5mNHdnM1A?oc=5",
+     "date": "2026-12-18T19:10-05:00"
+    },
+    {
      "title": "¿Goles asegurados? Administrador de Sport Boys confirmó acuerdo con delantero Lucas Pratto",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0tKeERLUkc1SXpDZktJeS00Rk9BZWhlT2JkSHlOQlZYUm5FdUxZWXFXTktHaDZkbXFBVU9mbGZpMUNtSFIxWnJYRFF5NE1oU2psRTY1TXVNR2FNZXZSUDZmT2VLV1FmYnJJMXFxUVhiZnhsTUIxWGh5eElHaUFlRmZDMGxsZ1ZyY0lZZ0YyYkNtQ3RoUTZKZWw4WFZiZGppV2dSdWdvQXp5U2RzcUpKaDE5UnVYdVI0cDZNRy13cFRiZw?oc=5",
      "date": "2026-12-18T16:48-05:00"
     },
     {
-     "title": "Lucas Pratto sería nuevo refuerzo de Sport Boys para la temporada 2027",
-     "outlet": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV2JFaHI1bk5zVW9WWDljNWhYYWlUZFRXUXdlOTNTd3ZxX3ZkMTY3VEJ0bmkyQnVQLUk0ZVp1NDdOQUhNdHRibzgwMWhhUU5GRnRFbDN5TkRZemJ1MkdZZERGVC1UbHdNaHloQ3dQY0U3bXNKODROZjZaSWViS2lLLXhvQUhXTVozLWtHczJGNXZLMFVCQVBCS0lHcEdBTUhMYk95TmVrblBIQ3lMbWFSSmk0LXYzU0lfUld3cHhlZERtMXZMams0Skw5MjQ5c1psdGdzTi04MEs4RF9GVXfSAfIBQVVfeXFMTzlmWVNjTWotdGcxLXhhZEN0TFZLZ0MtOFFYaXdCY3R4bUxwdjNSNlJKOFgxdGJiWGRyank1OFRJdTVURTdtOThZTmlHcVVfQVE0OHp6Sy1Hbk1HN1pMWUNKUjgwSDBHYjBjMVM4UXdleWQ1aXdQTnNja0JWQ2dHOEZtbGhNblFzRWtKYWE3MEpkQW9TZEZTSVd0dkk3M3NJazdEYlFFeV8zRG9ERHJ1cUtlVmp6eFZuWi1iUE5PME9VNXdKRWlOMEN6WG1FT1Z0RXhDMThBSmU2U3FVNVJhTmlqaXc4cHQ4RFZ2c2hmYVoyX3c?oc=5",
-     "date": "2026-12-10T16:22-05:00"
-    },
-    {
      "title": "Sport Boys estaría cerca de reforzarse con campeón de CONMEBOL Libertadores",
      "outlet": "espn.com.pe",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzdUTzJXSWRGLWdfRVpTNTZIcjVvalZyRjlieG9rNEt4N2hwV1N3bEx1VXNDWEM0MldYeXA0RG9SZ1RZS3ZDWml1STBrMEtxbFdIOE1GMFdXbXhlTXpvcW14bFRmczZMd3ZRQXlwbkREZmdkWFRIUnRlM0dsRFMtNTBxdi1tODRNSUE0YmhoenlGeC1uamY4dEZ3Q1hfeVFpXzE1R2Q5QU9ZRjA?oc=5",
+     "date": "2026-12-10T03:00-05:00"
+    },
+    {
+     "title": "Lucas Pratto sería nuevo refuerzo de Sport Boys para la temporada 2027",
+     "outlet": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV2JFaHI1bk5zVW9WWDljNWhYYWlUZFRXUXdlOTNTd3ZxX3ZkMTY3VEJ0bmkyQnVQLUk0ZVp1NDdOQUhNdHRibzgwMWhhUU5GRnRFbDN5TkRZemJ1MkdZZERGVC1UbHdNaHloQ3dQY0U3bXNKODROZjZaSWViS2lLLXhvQUhXTVozLWtHczJGNXZLMFVCQVBCS0lHcEdBTUhMYk95TmVrblBIQ3lMbWFSSmk0LXYzU0lfUld3cHhlZERtMXZMams0Skw5MjQ5c1psdGdzTi04MEs4RF9GVXfSAfIBQVVfeXFMTzlmWVNjTWotdGcxLXhhZEN0TFZLZ0MtOFFYaXdCY3R4bUxwdjNSNlJKOFgxdGJiWGRyank1OFRJdTVURTdtOThZTmlHcVVfQVE0OHp6Sy1Hbk1HN1pMWUNKUjgwSDBHYjBjMVM4UXdleWQ1aXdQTnNja0JWQ2dHOEZtbGhNblFzRWtKYWE3MEpkQW9TZEZTSVd0dkk3M3NJazdEYlFFeV8zRG9ERHJ1cUtlVmp6eFZuWi1iUE5PME9VNXdKRWlOMEN6WG1FT1Z0RXhDMThBSmU2U3FVNVJhTmlqaXc4cHQ4RFZ2c2hmYVoyX3c?oc=5",
      "date": "2026-12-10T03:00-05:00"
     },
     {
@@ -2593,12 +2577,6 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbktrdlpKLVpvX2U5eXFINFdSLWxXdkhlRG9IRlBfSE5VaVhCakY1ald4NzVzUk4wXzFBd1N6Z1M4ZEVZcVRLTXAwdFlFUXdqMHdCSjJPeWFqcWZQME1zSDJNVWtuQWNwemY4Q0p3OWhiY1VBSUwwYmZxQlpkQnVVTGFqM0J4cl9nUzN6clMxOEVFNGUwT01yU1RXTmFxRjFRNksyYXVRZUVKNzl6TklSR3pFdDNuM3FaLUNaU1I0UUc0WFZJWlo4N3d4RHlMWU9yTDlfV3F1OFBEaS02WlVhMkFiUG4wT21jMDNSTWxNaFZldGx2NG9PUVQzNXdNc2tRalZSa1BBVjHSAZwCQVVfeXFMTWw1QVFUUjBselBhc1Y2Mk1pcklqUDRic2ZMWnRpVkVXU3lwMjU0QVZYNFVPMzNVUU9LSHFMd0h3ZUQ4dUlreEpvUWZ2T29hNkVmOVZQWXk2R3pGUXF1bGlPVF9abHFtM3VRRzZzVk4wMl8tc1R2bzdwYU5jbkZQTDR4N2VtVkZGWlY5cnpOV2ZhR1F6UW9OTHdHSE56TU0yR3c1VkduYkxmOU9YQ1ZBaXFwRlFES0tNeGtaNTlBdWh0NEV6Y1k0Mm82U1RXWHI1Z1FkZWVyRnBfem1HZ1pCbVdwRDlQRGh4Z0F4bFVmd1JsaEJHaXVjZ3M5M0tGLUtNOXFieVNhR0FRdlpQV0ZFX2Z3R3l2bFQ0SlpPZHQ?oc=5",
      "date": "2026-11-28T07:19-05:00"
-    },
-    {
-     "title": "El primer fichaje de Sport Boys para su centenario: Germán Díaz, el ‘10′ de Alianza Atlético, se suma por pedido de Carlos Desio",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMGgwOW43R2NTdFZoR1dfNlNhWm4zTkdNMXhkTlhRLXRTN0RVdWxUb3NMV3RTMzR3TWZEU3VzVl9FVkZfRU90QWZndjQ4SDlFR2hXSTdqaGo5dmRqWThkV3ptdWdCSkRJdllYajg1YS1SNnlmRVktbDRDLVczTDVaN2VaYTFJU21nUFpIYWdpazFmbmJYOERQX1JyNS1CWEUzZDYzOVV5LVluZmlyTXpkelYwV2dTajM2UzdEOUZEbmZ2NTJNa2UxcDNwREhHNnZ5c3FfcFRCUXlKYmxFMHU2TllKMkFUeUxjMWlJaWZSMmxHeWlmLTNPODMyQzJhY3EzX3pz0gGeAkFVX3lxTFBtLVNHTXNpZDlZQ196SWlSYl9IOXdTbkJ2cy1EZlYtc0pzSjFRTl9ZUk1UdFFmeTRiQ3I3Y19GeHM2WkNIaEhodEVFRWw1UDBGcFdMQWFFVU53Uk9iOGo0Wmt1SU5TNTBuaHB0UzVOdzdyLW5WWWVuSnM1dDlOYkhzWVhSeDhlQURTTDFxUkJQUDV1dVdGR0VBMC0wX1pqMzI2ZXJCYXpZTjU0RnhYNExEVG10dXNRdHNEZmk5bzFlRkZELXRWdFowMUJkMUxFVzYwY01FaE5tSkhxUUpha1ZQUmV2dFNvNjROSlhGRDAxVENqN3lqU0FNVXlFcjlrdjltMi1sVUVGR2V5czBuT1dtQ29QWldacGQ2czdFMlE?oc=5",
-     "date": "2026-11-26T03:00-05:00"
     }
    ]
   }
@@ -2607,92 +2585,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 62,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "items": 63,
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 61,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "items": 60,
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 60,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "items": 61,
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 62,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-18T21:19-05:00"
+   "retrieved_at": "2026-12-18T23:19-05:00"
   }
  }
 }
