@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T06:19:41Z",
+ "generado": "2026-12-19T07:52:15Z",
  "oficial": [
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
@@ -513,32 +513,32 @@
    "detalle": "33 notas leídas, 0 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
-   "ok": true,
-   "detalle": "86 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Universitario%202027%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · Universitario fichajes": {
-   "ok": true,
-   "detalle": "35 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Universitario%20fichajes%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
-   "ok": true,
-   "detalle": "65 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Universitario%20renov%C3%B3%20OR%20refuerzo%20OR%20salida%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · \"Liga 1 2027\"": {
-   "ok": true,
-   "detalle": "5 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=%22Liga%201%202027%22%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
-   "ok": true,
-   "detalle": "3 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Liga%201%202027%20calendario%20OR%20formato%20OR%20inicio%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
-   "ok": true,
-   "detalle": "29 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Copa%20Libertadores%202027%20Universitario%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
-   "ok": true,
-   "detalle": "21 titulares 2027"
+   "ok": false,
+   "detalle": "https://news.google.com/rss/search?q=Libertadores%202027%20equipos%20peruanos%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
