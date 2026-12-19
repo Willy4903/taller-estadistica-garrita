@@ -1,7 +1,15 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T00:19:03Z",
+ "generado": "2026-12-19T01:16:53Z",
  "oficial": [
+  {
+   "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
+   "url": "https://universitario.pe/noticias/mathias-llontop-se-convierte-en-nuevo-jugador-de-universitario-de-deportes",
+   "date": "2026-12-18",
+   "type": "alta",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcover.jpg.jpg&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
   {
    "title": "Goleador para rato: Alex Valera renovó con Universitario hasta el 2029",
    "url": "https://universitario.pe/noticias/goleador-para-rato-alex-valera-renovo-con-universitario-hasta-el-2029",
@@ -37,6 +45,72 @@
  ],
  "prensa": [
   {
+   "title": "Universitario anuncia a su segundo refuerzo para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbF9ERkcxZTVtaV9BbU9ZcElaMF9QQnRBbHJWR3NIaXR0dXFzZFlwQjA4SVRuRy1wUDRmemlCQ3RRTnhCUmw1YnJtdzJtdTNkT0QxUUl6cy0tcFptckVmMGtsZVIzVEVmZ29YWUwxMTdvY0pVRV9rbHVnam84RU92bW42elBIMGtLN1liaDZjSVJvSm1fY19kMEh6TFFyN3RhZTk2Mi1fMTlISnZDVDM4cEdGQTYyR1hlQWRIdFo5TktZNFRDWXdBZXJPTmdQTUZIamtaeHozWQ?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-19T01:15:16Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario anunció a su segundo fichaje para la Liga 1 2027: Mathias Llontop ya es crema",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0FLQVRQOWR6aTYwblZaUWRNVVV5MjF4UnQydTFIa0dJdjJXX0ZGRjMxSWt3WnlfMGRHT1FuUlYzYVBjd0Npdld2eFpvcFJ5ZzhTaWFUWVFsTnVsd09sN2ZnUzhYMXpOb3ZXY0FLSkVwT2IySXV4Y0xGRUhIaGtncGJoeUxvaHRLS1VMZDdNcUFkdi1BYkJMVWd6VDZDU05paWFFOENIalVTNFF3ZElDb1JWMWJsUDlMVzEtT1lELW50VEctbE5NVmJhWG94dHFMUUU4dkR2ZW9zcUXSAeABQVVfeXFMTjJRcVR5S2VXbDZibktydlNhQnVxN3Yzel8yS1VLTm1lenZ0cVBGRERWWEd6bVRTaEd5OFZueEFZUFRxOTFnYkpaQnM2Vm02OEg1bHRIVm9NRUJiOHZCX1ZXM2NidVc5NVc5MGd1WldyTDBCNGNxdXQxTGFxVm5KekVral9UQU90Y2hQUjZXdzExTXNObklZVVN6VTZpNk56MjYwMnVUSjF6cnFtN21rSm5MSjlMYXdNUDV4WXhCTlVMN0x4MEJ1V0wxN1Z0c2VxbEhXZFhKZFpKZnlZeUE5djE?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-19T01:04:49Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¡Un nuevo refuerzo! Universitario anunció la contratación de Mathías Llontop para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSFNobEVIclotMUxYamduaU9TbHppM3JMN3QyMzh5UGFyNU1kUUNlY3QwTlI4ckc3cFdIUXhLekgwRERmNDlVTTlCOERoSzdJRzBxTi1NRDlTd2JaYTgyVS1RbVBoTGNJMnJOa0U3cmZMRjh5d05GY1gtd1ZUV2xaM21aZHI1WUgxU19ObHl1a1ZVSldPRUNGdklNRDlSSU54MGE4Ty13TGZ6aHJ5YUgzLXNValdmME42Vm84SGRWSjNHOUNsUGRSVEZEVFVJZjlxbUZxQjAxNDI1UVpMZDlxNnVoUkdEYnQ0akhrOXF30gGCAkFVX3lxTE1QNGQtUlJXaFZDUHhTYkJOZkczZW1CUEJKNGFwMTBUY05NaWVrSTRoVG9NY0h5M0ZmbHAxVlFHWjIxazV0OGk3UG9MRWZNWW9yQ1FENGwxcmRrSWt0YlVlNHhzU3B6cG10OVYzQ3pSY0VJTGtNRWVBMVhaZzlqY2EyRWk3V29OSEpVTE85Q2d2MHA2al9Ud3RyWmx1Q0ZPQ2JRRlowczNBdEJTZ0ZSdl9rbFItVW9hQjVSOHdIcTJfRmhoNFZYWW9EZUhzcnR3M1pZWVp4cGl3WGp6ZFdhdmR2VGNjNTdYMFhKcU44YjYzZjFmdy16N1BZcG5KNEk1ci1CQQ?oc=5",
+   "source": "El Comercio Perú",
+   "source_url": "https://elcomercio.pe",
+   "date": "2026-12-19T00:57:25Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¿Fabián Bustos continuará en Universitario para el 2027?",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaTdRUXVCMnZuTkxVN0RDTWs0Y1VkS2hTOUNhUXlneFdKWVhjWHVmZHhtUFdPZWFwUkN4SlUtMXEtRHJyZC16MVNYLWNITE43TWl3X0JtZm9TYlVPdDVGNmREUVdSR19ILXNlYTl0Zm1GQ09Nd1YtLW8xS0JfOGhfX3Rqb05wenJmc0VwTkJWaVY3eXE4VHIyYjhsMm1sN3JVRHlyRVBKTW5UYXBNaGx2bUFLMkVxa21uS0ZBZll4Q3JvQ3hqeHN4d2J5M2FUVkRyVDR2VWZCbW1ybkpSUXpQUA?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-19T00:54:48Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "¡El segundo refuerzo del año! Universitario oficializó la llegada de Mathias Llontop",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOX3BYOGd0OFRjR2VvMl96dkZEX3g3Ri1aVy13Nm5uQ1g1dG9mMzZodU85ZmxJUHA2Y3AtOFJLcWxTT0h2eWVxbUlKVWNPYjlfS2NsYXJicHBkQWhxUnNLTnVVOUZQdXo2WGx3alVQTHNsb25jaVN1RG9OczEwMVB0bzE0ODNoX1Z3c0xxb1ZuS0EzVHRIaWVOWGQ0VlRGVWhvUW9iTmQ0dzBTd0JBbTJkMHdxcFZRSjJNbHk1Q3BZU1A2UHIwakRaNHh2c1VzaE04OVM4aEI3dzg2X2hFNTZkYUxyU0JWNEpTUl9aQVV0RFRnODhJaWNRc2d4azNHNWhTTHMwYWIydHRGSUNDbTNIZlhPSlp5OUI5MlFpQ1pJWnZfZkR0SThvcEJPVdIBvwJBVV95cUxNOTR0eFlrY3dPNnlMcHF4UDh0UExiRkp5S3RIRzdKX3k5SmhPanJ3dm1oWXA4TUJ0SG9kSkVjUFpOcFZwVDBwbVZzLVZGdko5Smw3Y016X2RXQm03XzI2RHd2ZkY4Yl9RcUh3UzFEUmlXaWNPNEdnWmNScGJIeHZFcUxpVFhyWktIT1BFaXBCRzIxQTNWZXl6dWl0ODlrNjljdUYwX0k0WWVRV0VYOWVDU1ppRU5Ua282V0QtUXVZSFVZZDZRel9GOXlhX1BRRkY0OHUxQVh2XzBOR1ZWdXZ5QmhOdjZrLU43ODlCNUE1U3daU0JZZjd5U244a1dkNkhNSFo1RWNIY3pIcUJxbkg3WUt2UTVRWlRKV2E5eWk2TUt0WmVaLUF4SS1yNkU0SU8xQ0tQMlc4aWwwTjdzRVNj?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-19T00:40:17Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Ex Al-Fateh de Arabia Saudita elogió a Universitario tras firmar con el club crema: \"Historia\"",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUNOUVpnXzBZa0RaNTNYREpDX21oRlFjTEZ0RjNMclRCM05xcEY0WV9iSFhpQl9vbWdQUUh4cWpyNEdwbHhSZFZhODVJOXlFOTZPV1VsbFpLMjRsM3BzdjZ4S2F2QVgtcEpuOWxISFJlZm9WcWFoLVlJWm9LcGV5Z2w2dklKQm1lQ3habUgtY1hCcllrQ212dGFWWGFONFoyeFBjVjlvaFo1ejRrZjIzQ1d1SGN2Z1hhTFB3c1NEYmdCSnA5QTItQjdCZFR6ai1Ja3hEdE5BQ1VxSVpzbEJUWndkbFTSAeoBQVVfeXFMTWZucVkzYk03VFhvOEtBTktQM0c3QlBQMm9IV2h2aGtLdnJfOTF2TW1oYUxlUFR0STZ4OS0teUtiZC1BcWhOUnJzdkEzbG9CcDRPV2JPaDc0ZV95VGwyM2owaWh6ZXV1b3hKLWJtMnFBUnFlM1c2SjVJTG1za3JQc0VycUhGeGFCb3ZCNndqTUNqdk12X0hFbndkTmJPa1NlYUdIN2xCbmFmOFdsZDh5bXlEd0lnUDdoZXR3M1A5cnZIeHcxTUZ2Z3VLT2JKWm9OMlQ4bmRkM1FzZVExX0lUTlFFZEtDTERqY013?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-19T00:30:32Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "\"Se queda en casa\": Álex Valera renovó con Universitario hasta finales del 2029",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaU9xVHlDaGQ2VUVmQU5wMzRiYVgtTEtCdlZkcmcxQkRYTEhCWnYxMGNEeVEyM1ZXQW1TbHUwa2g0TFJ0MEdlMEtYWVpCVUpiV0FnNmJzWVhtaGNKWG9FRnA3aXFHWWNpek16dWhZZVJhaWpiZnRMLWxyel91YWxOS3RQdjZvTjFrNVkzc3BZNjJpMFdnS3o1X2lvV1ZFZTNSRkdBM2I4UjA1Z1RKSkhLVGFLYUwwOTA?oc=5",
    "source": "Agencia Andina",
@@ -45,6 +119,17 @@
    "section": "mercado",
    "type": "renovacion",
    "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Fabián Bustos respondió a los rumores de salida de Universitario para irse a Barcelona SC: “No hay nada”",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXc1bFhpNlpoeFFaSFN4NEhVdEQ3blRZNzc4UFlPdnp0TEZoWXhjTEJNRDZNT2oyd2t4aHBVSHhsaVlKZW9wNWMtaUJPQUhaLWJKcXBQbGhxZlFZNmlfQVIwdFJaMGN3Z0RocVlnYUhITW1hUUNzbG9qUUVCeGNSNk5MZWVheWpIWDcxcFlybXBiYlFJY21la1VFQW1VbnNIbUFRbTBOLWpDd29GSXhIdndvbmlScVNFUVVPQUF3RmNHbWUzenZpZG1rNjdmS3diMGFtaNIB2gFBVV95cUxPM3A4NmFEbm5Tem1XVGhDMU50NE00RV92MEVkdVJaYWFibFQ5ZlFlbl9wa2g5NFZkeVRuZGY3X2JrVmpQMjAzOUVPVHdBRjBYUVp1akFPRWRrWkt3RjFPZlFJdEtBbUYxLTVrOUNjVW5NUTVlNmpTc0p3Q1NtRU9LWTNRUzFqbHNjbTRTR2V4ZkRkMXVuNGtyUmdYdmtLeF9tSVFlYzNzb3oxdGs5S1dxZjF3ZFRXSXFyQWtOYUhtRVBYT2VlMC1NTXVrNDZaVThjVnNlVTZNSGZBQQ?oc=5",
+   "source": "Bolavip Perú",
+   "source_url": "https://bolavip.com",
+   "date": "2026-12-18T22:37:49Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": true,
    "u": true
   },
   {
@@ -158,17 +243,6 @@
    "u": true
   },
   {
-   "title": "Universitario busca a Ureña y DT de Millonarios revela su situación: \"Quedó en venir a la pretemporada\"",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcFdXM0gwd2ZKN3pVQUR5WEdJNXpxWXVEWXhYcTNhdk5oTDU2T0pWNF9GRkZ5dmNrdXFLdTFiZk5GLV9yUnNQR0VGTHlPQ0tDZHhCZ2NoSkcwcERsdVNrX2RtMEJ5cW85ZjcxTHRRV05qQXRtclFfSFNlMEZhaFR5a0U3WWNzdTFCSndhclZ2cnQ2OUhCeUx3ekhqZVlONUdYQTctbEhtbE1JbzdoR2hONU8yUklWbm1CR2g5WF9Takp4LUdkOW9UUGxkbXozTE1BTlFCTmtFQTdrTVVhMDBjNEtWbnhZaFdsUEhRLS0wQTdnRmZ3d2hYUldfWk5iYTV00gGGAkFVX3lxTE9mZTNTeFNWdnI0Y29DTlY4bFlmUlhMd3B1djlkM1dpVW5UckFVb01LRDZKWDBRMTM2Nno0amtOc2VKZzZuN196NUlCWVp6UkpzQ0hvU3I1Ykp3WmM3Tl9nZ0JXei10NDhlbnFFc19MNU9uUlBFZkIwOEkyaVo0eXB5WFJzRUo1VTZnRnp4OU4xTk9IMnNMbXBxU2xTZUtNSEt1c2Y1cng0bTFYVWRqYzk3WUVmZHAxRDVCWXQ4STZuaVV1VVhPWk95RC1hNHJmZEQ5bVNTRzJzYlVMSWFVeF9vYWo5aU85N3d0WEQxbVlpek55cVBobHZPVTExOTVxOEZSM1lEMmc?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-18T15:09:24Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Copa Libertadores 2027: Sport Huancayo vs. Atlético Nacional en la Fase 2",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV2xueXNvRVNBMUVKM3ZpbktRTlhhWV9NZ1BINHBHWVZhbXh2VlA5czJaV21UTXdDM0ExSnhrdEsyZElaWFlOX3d2V1BRa3FQOFdRQ3laSHZwUENza3NWRVJTQTdXTXV6bUE3V3VZTjFyRndEZjlMUnRiVVhlQUFUdlhPRGZKdw?oc=5",
    "source": "Diario Ahora",
@@ -178,39 +252,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "¡Con rival de peso! Universitario ya tiene invitado de lujo para la Noche Crema 2027",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWYtbVl3S2pBajZmVnNiRm11Wnd1NnBiZzVEREpsNW1sUFo5aHVOQzlsQ1ZCVGdYdjdqV1pYSjZJcm1PaV93Z2JYQkx4eVdlLXpSUjY2dW1nTU1Pd1Rxcmd3cHVyTUY4dTM0cUZBOXRiczFKcW5RNnFzamo4dTFuMWV1M3VCanBoTkdqR19xMWlOYWV6TWF2UFIzeS1DenhxTHpmZG5MMW5DbmFrMEhpaHFKTmxwMTA?oc=5",
-   "source": "Exitosa Noticias",
-   "source_url": "https://www.exitosanoticias.pe",
-   "date": "2026-12-18T13:48:00Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Barcelona SC será el rival de Universitario de Deportes en la Noche Crema 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWtZNER2MDhfTzBHWFhjeS1OLVN1cGNhR1FRSllVS0dJQXg0cUdGd2tlTm1XdXRMdzRQZGt3Tld5bDdwVURHR0hDOHZfOVBJRXJaQzNJRWdFOEJBV3hkQnlURi1jWUUxR1QxbEwzcHV3Q1MyLUJOZWxpYk5HbW5Pd29oY0cyN3h2QXQ3MGxQMXVIX09NbjVJNUUtUENaYXhZLVFfQWZZUjhWVzdweDEtellvN2tKVXRzaUpZX2JB?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-18T13:46:26Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Fichajes Universitario: Altas, bajas, rumores y renovaciones de cara a la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc1EtM0c1WGVzNFc2TWdHVnU5d0NNSzVyY0NqWDM3NEJfQVZDV1ZJYl9KcE9xWGIzV0ptQnVMM1lUdjRwd0JwemJ6czQ1VUlxZ1Q5Q29LN0Z6YVdzMTcteEJrYWhsSWNzUmw2VldiajBoV3pBcWpydmV2a01CZW1wRWVhTkJHUWU3c0dTU0U1aUk1VC1LVkx5T3Qta2NBZXpTZFNNRF9UUE5VYi1RS0lCTUJYdERuNW1qek1NZExFSlEzWjVZN2ViZDJZNjZ4a0JKdUlJRDIxd9IB3AFBVV95cUxOb2NoSkhJbFltQXY3NWx1S3ppLWhmRTIyWEdkSXU2RzNuallTSktBTEEyQnZHbXdEbzJpNzBqNzdDdjdXZjdYd2RFd3ctdGQxcmkwWGZ6N0pURDJLMl9wMEZYbGxFbmVnRXJoOEN1NFQwdTZYUHNDZ0s4LXM3LVd0MmZFUGtPMGRYT2FyejFfNW5UeUlCVlhmRGNEbFN2eUJrQUhOenprdk5QUnJTM0pxSklZeFpwX3FhOWJPUjNLaWFRZnZBa1NXY1JCd2Z0NFZQUzRXTG10ZmNEbXlH?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-18T12:39:46Z",
-   "section": "mercado",
-   "type": "resumen",
-   "rumor": true,
-   "u": true
   },
   {
    "title": "Alex Valera y sus objetivos con Universitario para 2027: renovación, los 100 goles y el reto de la Libertadores",
@@ -231,39 +272,6 @@
    "date": "2026-12-18T05:32:02Z",
    "section": "libertadores",
    "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario comunicó qué sucederá con Álex Valera para 2027: \"En la memoria crema\"",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnVjTldSaUtNSnRFbjYybkhyeHZTdy11N2tYSFpLWE5qX1FzT3c2c1p1OXRydWpUR0N4bnAwZUt1YWE4dFpKZjYxa3YwX0xBOW52a1RmcHlEMjdsc2JqWTZWTWhNZkQtcnhRaW1WVTVWNzdST2U1NWk0RXJFYkdHMk1sLWxsR1ZiTC0xZ0VrWDVxYzVCakgta2NaWU12MjZOUmxqbkRCU0lveG1YU3I1T3k3aURsZ1JVX1FGdzZQNjZTY2dtbHN6bVowcHdHZG9CcUZVSzZ30gHbAUFVX3lxTFAyem1rWEQzSkppemNsOURhdV9VaHd1aVdfYmJXejNoQlFtRzZCUG1Ia1NfZS1wMzJTdkVWd0E2d1RHc25TdVAtMVZYNTNsVW5ENGxfMHRDQ29LNTBLNGZYWEJHX0ctazFvSzRjMV80X00wYWJOT2ViSkhkNDVZdFF5bjZ1bElVUEhabE9OVEs4Njk3czZDMWpaLXQwV1dqcUZtT0RaRDFwOFNJQ0g2VW1oclZITHM0SU9NclVZOFhZVkpKbk9PdVl0WHpDcG5WSnA5WnREa2xZUEVKOA?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-18T03:41:32Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Álex Valera renovó contrato con Universitario: los detalles del nuevo vínculo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ214OU9NVTY2b09XZ3RyZzNDUlpTcms2LVQyUXJvcWhpb1pGRG1UVlJjUjFMeDZzaVducWtMYUxSNWJ4SVFyeXhpZkNjYkFlbHcxYjZQQU1nMF9kMmgwaTlBcHlCSHZYUUZwd1FpX2JxOVAxWFpSVFU4dDJsU0Jkc2ZGRFBMWkFXRDltMU0xbjREUDJFXzRnTW5feVV3aF9yd0ZFaktOODdZVzl4LUNGWE5pMNIBuAFBVV95cUxNNmRJQWhoVWVxVG1qSXFXb0U2cElXNXE1WE8yY2NMMTJyNnducjVPcEF1WFgxbnFTNjFWaWNTeGtmMTRmRVZwYnhLTGhNLWlQVnhlUHIwanZ5dHFtZ3ZlczZMVndBN25uVnlkZVdTUVk4bHZKbDFCR0owejdaakw0LWZPMy1rZ1ZwajhTNDE4S3BKcGhVX3N6cEFXUjc4bmw5di1vaDlodkdKc1FwTHdKbHlQUEVvWF8t?oc=5",
-   "source": "Bolavip Perú",
-   "source_url": "https://bolavip.com",
-   "date": "2026-12-18T03:35:34Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario retumba el mercado y firmó a campeón con Sporting Cristal para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWFl1Z0JYS1Vmdk9pQ2pGNkJjdlY1VlYyQkFvc0RvS3d0YmRlR1dXbjRncWt3d1g3R0VNLVJjbGJRcGYydklkejZJVU1vQWh1azlfOVk5WkcxN052aFJvazZUUXNHUGdpQVl0ajhwX0RMR1JPa05RSWF6azZCLVB2Z2I4N3VvSnVyeHlUeUtZM2plMEd4ME1aVlN4RmJ0clROX3prLTV2bmJyNVVUc0J4bFNaTTdQYVR4TnJfZVg2Q0FLdDlEYTdJOGRsT3dWbllIQ2ZSaUpuTUdtWEF3WkZUSGVIdmZaZEIwcEpwUW4xSkxXS0ViLUc1UNIB_gFBVV95cUxQNVlCSnlUZHplTElJZV93aHVOYjA0WEdFakpmdThsamNjOUZFS3YtTXM5akpfMlphQmtLUl8yemZubUJGdnBVT3JScXdac2RfMW1DM0VRM1ZGM2tlN1BhQnUxVjNlN3F2eFg5cS0wMFBmei1oTnJCVGVwMHlaTnk3ZkFZMjA5MEstNmYwM3ZzaDFjUDFNdjVncTlGbTlVRHZsdkU4amtjS19fbTlzMk5VMS0xbUl1SlpPQmNjYmRySUhFWlRpZjRxZVNNdGxyeVFrTVZmdG1FbWNld21iOE9EdTZ5SDkxX19KUXMyRWl0U1RhdG5tOFRJWFdLZGYtQQ?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-18T03:10:52Z",
-   "section": "mercado",
-   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -502,35 +510,35 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 0 anuncios nuevos"
+   "detalle": "33 notas leídas, 1 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "75 titulares 2027"
+   "detalle": "78 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "36 titulares 2027"
+   "detalle": "35 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "69 titulares 2027"
+   "detalle": "67 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "3 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "31 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "20 titulares 2027"
+   "detalle": "19 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."

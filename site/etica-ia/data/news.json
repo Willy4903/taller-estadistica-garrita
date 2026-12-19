@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-19T00:19:41.745247+00:00",
+ "checked": "2026-12-19T01:17:32.899917+00:00",
  "changes": {
-  "checked": "2026-12-19T00:19:41.745247+00:00",
-  "baseline": "2026-12-19T00:07:10.191035+00:00",
+  "checked": "2026-12-19T01:17:32.899917+00:00",
+  "baseline": "2026-12-19T00:19:41.745247+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-19T00:07:10.191035+00:00",
-  "baseline": "2026-12-18T23:35:21.853012+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-    "d": "2026-12-18T11:58:53+00:00",
-    "f": "Blogthinkbig.com",
-    "r": "Mundo",
+    "t": "Desarrollo y validación de un robot educativo con inteligencia artificial para el aprendizaje adaptativo de matemática en educación primaria pública",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2czRlUwQlR1cVZNRjNoeENQQktmWDRYZWthZmtNNlhfZFR4enlmMlM3dnkxRjJLZDNwa19rSlYxcDZUUE9WS3dPQldZWktEYlUzNUNIVlp2Y3NVS3cwYlotVDRvUkdGc0lqUHZWNnZkbnBtdk0yTnFBUmlmdnJJZ2RVQzRjRkF3VEcw?oc=5",
+    "d": "2026-12-18T16:58:37+00:00",
+    "f": "Prociencia",
+    "r": "Perú",
     "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-19T00:19:41.745247+00:00",
- "updated_lima": "18/12/2026 19:19",
+ "last_changes": {
+  "checked": "2026-12-19T01:17:32.899917+00:00",
+  "baseline": "2026-12-19T00:19:41.745247+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Desarrollo y validación de un robot educativo con inteligencia artificial para el aprendizaje adaptativo de matemática en educación primaria pública",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2czRlUwQlR1cVZNRjNoeENQQktmWDRYZWthZmtNNlhfZFR4enlmMlM3dnkxRjJLZDNwa19rSlYxcDZUUE9WS3dPQldZWktEYlUzNUNIVlp2Y3NVS3cwYlotVDRvUkdGc0lqUHZWNnZkbnBtdk0yTnFBUmlmdnJJZ2RVQzRjRkF3VEcw?oc=5",
+    "d": "2026-12-18T16:58:37+00:00",
+    "f": "Prociencia",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-19T01:17:32.899917+00:00",
+ "updated_lima": "18/12/2026 20:17",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -66,7 +79,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "gestion-gn",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "gobpe",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "cepal",
@@ -136,7 +149,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "unesco",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 61
   },
   {
    "id": "uso-pe",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 54
   },
   {
    "id": "normas-latam",
@@ -232,6 +245,17 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "Desarrollo y validación de un robot educativo con inteligencia artificial para el aprendizaje adaptativo de matemática en educación primaria pública",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2czRlUwQlR1cVZNRjNoeENQQktmWDRYZWthZmtNNlhfZFR4enlmMlM3dnkxRjJLZDNwa19rSlYxcDZUUE9WS3dPQldZWktEYlUzNUNIVlp2Y3NVS3cwYlotVDRvUkdGc0lqUHZWNnZkbnBtdk0yTnFBUmlmdnJJZ2RVQzRjRkF3VEcw?oc=5",
+   "d": "2026-12-18T16:58:37+00:00",
+   "f": "Prociencia",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
