@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-19T08:19:33Z",
+ "generado": "2026-12-19T10:19:26Z",
  "oficial": [
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
@@ -44,6 +44,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Rival de estreno: Universitario enfrentaría a Barcelona SC en la Noche Crema 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOE9NNTlfbjFQc2V1S2ZucV9EdUlIZUFWVUVyVkxFYXNGeExseDkwc3JXbkFvWmtodU9DSktobm10ZUxMYlBDN0lxT21zVE1mM004OGY3ZTZkc3M0aUxoY0NEY0REa01wOGRpOWhZbV91UHFWU2VkTFdTWVo1V21NOHR1b1hacU5Ebmg3aEt2SmxPYmkyd18wcXpQb0FmNEwyN1RpQjRTQ3o3VzZwajF4TnlkMmcyUjMwaUU1S2hB?oc=5",
+   "source": "Agencia Andina",
+   "source_url": "https://andina.pe",
+   "date": "2026-12-19T04:37:11Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Otro refuerzo más: Mathías Llontop es nuevo jugador de Universitario",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWFzVnJmY1ZvRFdMT2h5TC1CaHZuNWM1OVplSEk1WTROc2dTcG8xYVZRVklleWdmRXNENUllOExaRXQ0cnRPQ3FlZXBjeWZXSnZBeU9zdmc4TXNNQkI2eWFZQ0JFQWs5RGpybGxCOHBzd1NUTEljUHEwZzJaMWxlSU55MG5COWNyWjBwaWdPZFNwd1N4QmNoOUdCSQ?oc=5",
@@ -185,17 +196,6 @@
    "section": "mercado",
    "type": "renovacion",
    "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Fabián Bustos respondió a los rumores de salida de Universitario para irse a Barcelona SC: “No hay nada”",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXc1bFhpNlpoeFFaSFN4NEhVdEQ3blRZNzc4UFlPdnp0TEZoWXhjTEJNRDZNT2oyd2t4aHBVSHhsaVlKZW9wNWMtaUJPQUhaLWJKcXBQbGhxZlFZNmlfQVIwdFJaMGN3Z0RocVlnYUhITW1hUUNzbG9qUUVCeGNSNk5MZWVheWpIWDcxcFlybXBiYlFJY21la1VFQW1VbnNIbUFRbTBOLWpDd29GSXhIdndvbmlScVNFUVVPQUF3RmNHbWUzenZpZG1rNjdmS3diMGFtaNIB2gFBVV95cUxPM3A4NmFEbm5Tem1XVGhDMU50NE00RV92MEVkdVJaYWFibFQ5ZlFlbl9wa2g5NFZkeVRuZGY3X2JrVmpQMjAzOUVPVHdBRjBYUVp1akFPRWRrWkt3RjFPZlFJdEtBbUYxLTVrOUNjVW5NUTVlNmpTc0p3Q1NtRU9LWTNRUzFqbHNjbTRTR2V4ZkRkMXVuNGtyUmdYdmtLeF9tSVFlYzNzb3oxdGs5S1dxZjF3ZFRXSXFyQWtOYUhtRVBYT2VlMC1NTXVrNDZaVThjVnNlVTZNSGZBQQ?oc=5",
-   "source": "Bolavip Perú",
-   "source_url": "https://bolavip.com",
-   "date": "2026-12-18T22:37:49Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": true,
    "u": true
   },
   {
@@ -514,15 +514,15 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "86 titulares 2027"
+   "detalle": "85 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "35 titulares 2027"
+   "detalle": "36 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "66 titulares 2027"
+   "detalle": "65 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -534,7 +534,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "31 titulares 2027"
+   "detalle": "32 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,

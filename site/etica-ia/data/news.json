@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T10:07:32.442842+00:00",
+ "checked": "2026-12-19T10:20:07.510878+00:00",
  "changes": {
-  "checked": "2026-12-19T10:07:32.442842+00:00",
-  "baseline": "2026-12-19T08:20:15.638303+00:00",
+  "checked": "2026-12-19T10:20:07.510878+00:00",
+  "baseline": "2026-12-19T10:07:32.442842+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-19T10:07:32.442842+00:00",
- "updated_lima": "19/12/2026 05:07",
+ "updated": "2026-12-19T10:20:07.510878+00:00",
+ "updated_lima": "19/12/2026 05:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -87,8 +87,9 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elcomercio",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "id": "infobae",
@@ -168,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -208,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
