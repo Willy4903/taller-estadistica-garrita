@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-19T14:19:53.940675+00:00",
+ "checked": "2026-12-19T14:24:05.666658+00:00",
  "changes": {
-  "checked": "2026-12-19T14:19:53.940675+00:00",
+  "checked": "2026-12-19T14:24:05.666658+00:00",
   "baseline": "2026-12-19T14:10:52.571052+00:00",
   "comparable": true,
   "added_count": 1,
@@ -22,7 +22,7 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-19T14:19:53.940675+00:00",
+  "checked": "2026-12-19T14:24:05.666658+00:00",
   "baseline": "2026-12-19T14:10:52.571052+00:00",
   "comparable": true,
   "added_count": 1,
@@ -42,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-19T14:19:53.940675+00:00",
- "updated_lima": "19/12/2026 09:19",
+ "updated": "2026-12-19T14:24:05.666658+00:00",
+ "updated_lima": "19/12/2026 09:24",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -128,9 +128,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "infobae",
@@ -140,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -180,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -189,9 +188,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -210,8 +208,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 94
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1602,17 +1601,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -1622,6 +1610,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
