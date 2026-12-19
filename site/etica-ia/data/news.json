@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-19T16:07:10.996949+00:00",
+ "checked": "2026-12-19T16:19:53.699560+00:00",
  "changes": {
-  "checked": "2026-12-19T16:07:10.996949+00:00",
-  "baseline": "2026-12-19T14:24:05.666658+00:00",
+  "checked": "2026-12-19T16:19:53.699560+00:00",
+  "baseline": "2026-12-19T16:07:10.996949+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Inteligencia artificial autónoma: América Latina corre atrás en regulación",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVE3cUdVS1ZSdkpNSVZ1ekFlZ3ctU2tTMTVDd2VOYzRnOVdQZlVYcVVKX1pzNERGcXJaQnA3WERXMU5JMXAtSWpndEwwYU1GTHg0ZFAzS2pZTzBBMzdBeUg5Ri1iLVpYeEdoXzRnaThiNm9zLVZfNXZYQmJISFp3VEFrX2s1aFpNMlU3Z1FNbk9MdWxqMmMwcDdfRnljRWNOakZhSFVNd2dLQUs4QTJaajBLRUZkV0R2WC13YTVra0hsNWNG?oc=5",
-    "d": "2026-12-19T15:05:14+00:00",
-    "f": "Identidad Correntina",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "“Están por encima de la ley”, la crítica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJvRXowbmhjd2hCTVIxcmRLQkt6SS1KY25pWGVWalB5Rnk1ZFVEd1NzQTlCQ2JjMmZyYTl0bjJlSkp5S195S1BIZUF5eVk1aWhITFplWFR2Yld3WE81dlZlRDhUVUVFZ0tpak92eEdYTEo1N2g4eW82dTc5cDNXUlNwTE1jTnBzd21kQ2lvblQzUy0zalRxQzNESU9SYThDVkQxSGpBcWM3QUxFaXdkUUhsNDBibng3bklHc0dOeFY0cTFENWZiWnRzOFQ4NjdSRExQVUh0SE82OXlZbzBRQzJVVnhRWGc5eHZuN3FOb9IBigJBVV95cUxQWEFRTFdXMUpTNzVEZ3BtNnpPU3QzQ2FBZFdZYUg2Q0xZM3daV2JTaHI0TlBsRm84NnRRQzZoSlZRbE9McEZjcmNhNFBsMVV3SHFlNmhMQzZVSWcwYVluNXgwb3hybWJkazBIZUhKUzJ4X2dVdVNZdzZ0MGR4N2RMWG1GZ2xiYjJGWXpkWUEyRmFYYzFMSV9vSWhQazRpTnFZOFVPc2Q4RXpPZnNkZ0ViUnF1amlJNlBQT0pTZlNYNDhLRTdMUnI2UkxoRW9STXBUZlBmcHFJZ2VvUFlGOWVyR0sxVkt2V3ZOWk1QaldtSHFRRDBUUk5KcEVkcGJaU2RHWGtjNkl5c2xlUQ?oc=5",
-    "d": "2026-12-19T12:04:59+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-19T16:07:10.996949+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-19T16:07:10.996949+00:00",
- "updated_lima": "19/12/2026 11:07",
+ "updated": "2026-12-19T16:19:53.699560+00:00",
+ "updated_lima": "19/12/2026 11:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -143,7 +118,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "infobae",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cepal",
@@ -173,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
