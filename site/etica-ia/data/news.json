@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T21:10:02.058844+00:00",
+ "checked": "2026-12-19T22:07:35.035305+00:00",
  "changes": {
-  "checked": "2026-12-19T21:10:02.058844+00:00",
-  "baseline": "2026-12-19T20:19:51.636392+00:00",
+  "checked": "2026-12-19T22:07:35.035305+00:00",
+  "baseline": "2026-12-19T21:10:02.058844+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-19T21:10:02.058844+00:00",
- "updated_lima": "19/12/2026 16:10",
+ "updated": "2026-12-19T22:07:35.035305+00:00",
+ "updated_lima": "19/12/2026 17:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "infobae",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 12
   },
   {
    "id": "cepal",
