@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-19T16:55:12.747254+00:00",
+ "checked": "2026-12-19T18:07:12.871993+00:00",
  "changes": {
-  "checked": "2026-12-19T16:55:12.747254+00:00",
-  "baseline": "2026-12-19T16:19:53.699560+00:00",
+  "checked": "2026-12-19T18:07:12.871993+00:00",
+  "baseline": "2026-12-19T16:55:12.747254+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-19T16:07:10.996949+00:00",
-  "baseline": "2026-12-19T14:24:05.666658+00:00",
-  "comparable": true,
-  "added_count": 2,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Inteligencia artificial autónoma: América Latina corre atrás en regulación",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVE3cUdVS1ZSdkpNSVZ1ekFlZ3ctU2tTMTVDd2VOYzRnOVdQZlVYcVVKX1pzNERGcXJaQnA3WERXMU5JMXAtSWpndEwwYU1GTHg0ZFAzS2pZTzBBMzdBeUg5Ri1iLVpYeEdoXzRnaThiNm9zLVZfNXZYQmJISFp3VEFrX2s1aFpNMlU3Z1FNbk9MdWxqMmMwcDdfRnljRWNOakZhSFVNd2dLQUs4QTJaajBLRUZkV0R2WC13YTVra0hsNWNG?oc=5",
-    "d": "2026-12-19T15:05:14+00:00",
-    "f": "Identidad Correntina",
+    "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
+    "d": "2026-12-04T08:00:00+00:00",
+    "f": "LJA.MX",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "“Están por encima de la ley”, la crítica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJvRXowbmhjd2hCTVIxcmRLQkt6SS1KY25pWGVWalB5Rnk1ZFVEd1NzQTlCQ2JjMmZyYTl0bjJlSkp5S195S1BIZUF5eVk1aWhITFplWFR2Yld3WE81dlZlRDhUVUVFZ0tpak92eEdYTEo1N2g4eW82dTc5cDNXUlNwTE1jTnBzd21kQ2lvblQzUy0zalRxQzNESU9SYThDVkQxSGpBcWM3QUxFaXdkUUhsNDBibng3bklHc0dOeFY0cTFENWZiWnRzOFQ4NjdSRExQVUh0SE82OXlZbzBRQzJVVnhRWGc5eHZuN3FOb9IBigJBVV95cUxQWEFRTFdXMUpTNzVEZ3BtNnpPU3QzQ2FBZFdZYUg2Q0xZM3daV2JTaHI0TlBsRm84NnRRQzZoSlZRbE9McEZjcmNhNFBsMVV3SHFlNmhMQzZVSWcwYVluNXgwb3hybWJkazBIZUhKUzJ4X2dVdVNZdzZ0MGR4N2RMWG1GZ2xiYjJGWXpkWUEyRmFYYzFMSV9vSWhQazRpTnFZOFVPc2Q4RXpPZnNkZ0ViUnF1amlJNlBQT0pTZlNYNDhLRTdMUnI2UkxoRW9STXBUZlBmcHFJZ2VvUFlGOWVyR0sxVkt2V3ZOWk1QaldtSHFRRDBUUk5KcEVkcGJaU2RHWGtjNkl5c2xlUQ?oc=5",
-    "d": "2026-12-19T12:04:59+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-19T16:55:12.747254+00:00",
- "updated_lima": "19/12/2026 11:55",
+ "last_changes": {
+  "checked": "2026-12-19T18:07:12.871993+00:00",
+  "baseline": "2026-12-19T16:55:12.747254+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
+    "d": "2026-12-04T08:00:00+00:00",
+    "f": "LJA.MX",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-19T18:07:12.871993+00:00",
+ "updated_lima": "19/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -98,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "andina",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "infobae",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "id": "cepal",
@@ -168,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -178,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -1693,7 +1694,7 @@
    "f": "Mexico Business News",
    "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1753,6 +1754,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
+   "d": "2026-12-04T08:00:00+00:00",
+   "f": "LJA.MX",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3FrajFuVFM5dXVzRnJBdGdYV1JBM1FnR0dQVjdBOVVCWHJfM0k3cGQzV3lNenpOWm1nWTNVY0pDSGl6aEdXdnFpbGZZMjFZWmp0SDRKWENHSmxJbWh2bWRxM1NKRFgzTWRxWVIwMDEzdkdMVGVla2N3V3o3OWtnbHFhTDBlUGtMZjRmUTlCVUdsU3lKWWU0MzFSQjhTUVo3S3FwTE1CQUx4WHg2ckhzNUdGZVR2NFhQY1Y2am1JR0JFSUk?oc=5",
    "d": "2026-12-04T07:10:20+00:00",
@@ -1762,17 +1774,6 @@
    "src": "andina",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Sheinbaum buscará regulación de la inteligencia artificial en México",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpoUjlSdkhhMHdBa0NRX2NzQnJyNGduY0ZldVUzdTFieE9SRVhzRjVONEYtQVJEYlUxQmlMQ0oyWUxDYWFVN2l1TzU4WTBqenV6SHBNcTFQTTRyX2h1X0JWRDdYWDRzRFF5ZV9pbmUtSzhLSjlIYVBraXBpaXZYWm1HZHNIQmx2ZlBZOEhsb0dVQUM1dlhfNGZxUEM?oc=5",
-   "d": "2026-12-04T06:05:22+00:00",
-   "f": "LJA.MX",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
   },
   {
    "t": "México no puede quedarse atrás en la regulación de la IA: Sheinbaum",
