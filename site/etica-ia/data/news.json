@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T02:07:14.579168+00:00",
+ "checked": "2026-12-19T02:20:19.085430+00:00",
  "changes": {
-  "checked": "2026-12-19T02:07:14.579168+00:00",
-  "baseline": "2026-12-19T01:17:32.899917+00:00",
+  "checked": "2026-12-19T02:20:19.085430+00:00",
+  "baseline": "2026-12-19T02:07:14.579168+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-19T02:07:14.579168+00:00",
- "updated_lima": "18/12/2026 21:07",
+ "updated": "2026-12-19T02:20:19.085430+00:00",
+ "updated_lima": "18/12/2026 21:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "gobpe",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "id": "infobae",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
