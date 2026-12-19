@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-19T02:20:19.085430+00:00",
+ "checked": "2026-12-19T04:07:15.901660+00:00",
  "changes": {
-  "checked": "2026-12-19T02:20:19.085430+00:00",
-  "baseline": "2026-12-19T02:07:14.579168+00:00",
+  "checked": "2026-12-19T04:07:15.901660+00:00",
+  "baseline": "2026-12-19T02:20:19.085430+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-19T01:17:32.899917+00:00",
-  "baseline": "2026-12-19T00:19:41.745247+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Desarrollo y validación de un robot educativo con inteligencia artificial para el aprendizaje adaptativo de matemática en educación primaria pública",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2czRlUwQlR1cVZNRjNoeENQQktmWDRYZWthZmtNNlhfZFR4enlmMlM3dnkxRjJLZDNwa19rSlYxcDZUUE9WS3dPQldZWktEYlUzNUNIVlp2Y3NVS3cwYlotVDRvUkdGc0lqUHZWNnZkbnBtdk0yTnFBUmlmdnJJZ2RVQzRjRkF3VEcw?oc=5",
-    "d": "2026-12-18T16:58:37+00:00",
-    "f": "Prociencia",
+    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRU5VN3B3WTF4ODlaOEw1M25ZUTJzNFFCak5fVDlkSGdwZ2l1QmNSU0NxYWRyMW5OZEZySlRFcGtrN0V2Zm91REFoRTY5NWo3TFNaWS14bkZqTzlzeXNXekZCTmN2Q3RhRmc2RlN0N24tUmFTYl8wanpGalhkblQ5V2c4a084bGY0a09uaFpUQmdiZUFYMDgtc1g0Z2V5bHhnZVo1ZkhsRnoxNmoyMThxX0Q1VzVoTS0xTEEzcA?oc=5",
+    "d": "2026-12-17T21:09:31+00:00",
+    "f": "Gestión",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
+    "src": "gestion-gn",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   },
+   {
+    "t": "Regulación de la inteligencia artificial: ONU advierte",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+    "d": "2026-12-16T19:01:00+00:00",
+    "f": "Diario Occidente",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-19T02:20:19.085430+00:00",
- "updated_lima": "18/12/2026 21:20",
+ "last_changes": {
+  "checked": "2026-12-19T04:07:15.901660+00:00",
+  "baseline": "2026-12-19T02:20:19.085430+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 2,
+  "items": [
+   {
+    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRU5VN3B3WTF4ODlaOEw1M25ZUTJzNFFCak5fVDlkSGdwZ2l1QmNSU0NxYWRyMW5OZEZySlRFcGtrN0V2Zm91REFoRTY5NWo3TFNaWS14bkZqTzlzeXNXekZCTmN2Q3RhRmc2RlN0N24tUmFTYl8wanpGalhkblQ5V2c4a084bGY0a09uaFpUQmdiZUFYMDgtc1g0Z2V5bHhnZVo1ZkhsRnoxNmoyMThxX0Q1VzVoTS0xTEEzcA?oc=5",
+    "d": "2026-12-17T21:09:31+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   },
+   {
+    "t": "Regulación de la inteligencia artificial: ONU advierte",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+    "d": "2026-12-16T19:01:00+00:00",
+    "f": "Diario Occidente",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-19T04:07:15.901660+00:00",
+ "updated_lima": "18/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +93,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "gestion-tec",
@@ -76,7 +113,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -106,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "gobpe",
@@ -116,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "infobae",
@@ -126,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -312,12 +349,12 @@
   },
   {
    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
-   "u": "https://gestion.pe/economia/estafas-en-peru-superarian-las-40-mil-denuncias-en-2026-como-opera-el-fraude-con-ia-noticia/",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRU5VN3B3WTF4ODlaOEw1M25ZUTJzNFFCak5fVDlkSGdwZ2l1QmNSU0NxYWRyMW5OZEZySlRFcGtrN0V2Zm91REFoRTY5NWo3TFNaWS14bkZqTzlzeXNXekZCTmN2Q3RhRmc2RlN0N24tUmFTYl8wanpGalhkblQ5V2c4a084bGY0a09uaFpUQmdiZUFYMDgtc1g0Z2V5bHhnZVo1ZkhsRnoxNmoyMThxX0Q1VzVoTS0xTEEzcA?oc=5",
    "d": "2026-12-17T21:09:31+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "Las denuncias por estafas en el Perú superarían las 40 mil este año, en un contexto en el que los ciberdelincuentes recurren a herramientas de inteligencia artificial (IA) para perfeccionar sus métodos de engaño y suplantar la identidad de personas y empresas, de acuerdo con Zerodays.",
-   "src": "gestion",
+   "s": "",
+   "src": "gestion-gn",
    "c": "etica",
    "topic": "seguridad"
   },
@@ -452,6 +489,17 @@
    "src": "infobae",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "Regulación de la inteligencia artificial: ONU advierte",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
+   "d": "2026-12-16T19:01:00+00:00",
+   "f": "Diario Occidente",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
@@ -1558,17 +1606,6 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VEQmxaMVY4OTRQdVRLUXE0MnlQQ0FGcFY3ZjRibndEZ0M4UndhS0wxU3BZQUE4dDZtSGFNazJLRzNENEhva2ExczF1YTFjTXdYNFJjXzFDVWZfUmFLeHd4SFFxZ2hHZk94bEp1Q3NxQzVjME9pN21Rc2VkcFVHWGhLRWo0R2VPdWEwblN6MzdGV0ZKaWd3VUk0eGwtRjl1RXdzOEhwLThvSmc0OHFZTTZLcnVqUmZtLVBIanEyaw?oc=5",
    "d": "2026-12-06T11:46:38+00:00",
    "f": "ULL",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: ONU advierte",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
-   "d": "2026-12-06T08:30:00+00:00",
-   "f": "Diario Occidente",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
