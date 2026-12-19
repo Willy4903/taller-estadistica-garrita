@@ -1,6 +1,12 @@
 """Traducción local al español (argostranslate) con correcciones de marca."""
+import os
 import re
 import sys
+
+# Separador de oraciones: Stanza ya no carga sus modelos con PyTorch 2.6 o superior (weights_only=True)
+# y cada traducción fallaba, por lo que las noticias se publicaban en inglés. MiniSBD no depende de PyTorch.
+# Debe fijarse antes de importar argostranslate, que lee la variable al cargarse.
+os.environ.setdefault("ARGOS_CHUNK_TYPE", "MINISBD")
 
 from common import clean
 
@@ -9,10 +15,14 @@ from common import clean
 ES_FIXES = [("Antrópico", "Anthropic"), ("Antrópica", "Anthropic"), ("Antropic", "Anthropic"), ("Antropico", "Anthropic")]
 
 
+# "AI" suelto se pasa a "IA", salvo en nombres de producto (Meta AI, Google AI Studio, etc.).
+AI_RE = re.compile(r"(?<!Meta )(?<!Google )(?<!Mistral )(?<!Apple )(?<!Microsoft )\bAI\b(?! Studio)(?!-)")
+
+
 def fix_es(text):
     for bad, good in ES_FIXES:
         text = text.replace(bad, good)
-    return text
+    return AI_RE.sub("IA", text)
 
 
 _translate = None

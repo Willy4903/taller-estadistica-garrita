@@ -46,14 +46,14 @@
       const topic = n.topic && WHY[n.topic] ? n.topic : "modelos";
       const score = (n.kind === "lab" ? 3 : 1.5) + (TW[n.topic] || 1) + Math.max(0, 3 - ageDays(n.published) / 10) + (BOOST.test(n.title) ? 2 : 0) + Math.min(1, (n.summary || "").length / 200);
       return { n, cats, topic, score };
-    }).filter((x) => okCat(x.cats) && x.score >= 6.5 && (x.n.summary_es || x.n.summary || "").length > 60 && !NEG.test(x.n.title) && !pinned.some((p) => overlap(p.title, x.n.title))).sort((a, b) => b.score - a.score);
+    }).filter((x) => okCat(x.cats) && x.score >= 6.5 && x.n.title_es && (x.n.summary_es || "").length > 60 && !NEG.test(x.n.title) && !pinned.some((p) => overlap(p.title, x.n.title))).sort((a, b) => b.score - a.score);
     const bySrc = {}, auto = [];
     for (const x of pool) {
       bySrc[x.n.source] = (bySrc[x.n.source] || 0) + 1;
       if (bySrc[x.n.source] > 2) continue;
       if (pinned.length + auto.length >= 5) break;
       const w = WHY[x.topic] || WHY.modelos;
-      auto.push({ title: x.n.title_es || x.n.title, what: x.n.summary_es || x.n.summary || "", why: w[0], affects: w[1], date: x.n.published.slice(0, 10), source: x.n.source, url: x.n.link, level: x.n.kind === "lab" ? 1 : 4, topic: TOPIC_NAME[x.topic], editorial: false });
+      auto.push({ title: x.n.title_es, what: x.n.summary_es, why: w[0], affects: w[1], date: x.n.published.slice(0, 10), source: x.n.source, url: x.n.link, level: x.n.kind === "lab" ? 1 : 4, topic: TOPIC_NAME[x.topic], editorial: false });
     }
     const rest = pool.map((x) => x.n).filter((n) => !auto.some((a) => a.url === n.link)).slice(0, 12);
     return { items: pinned.concat(auto).slice(0, 5), rest };
@@ -78,7 +78,7 @@
       </article>`).join("") : `<div class="callout">${ico("info")}<p>No hay acontecimientos relevantes que cumplan este filtro en el periodo elegido. Amplía el periodo a 7D o 30D, o quita la categoría.</p></div>`);
     const more = document.getElementById("hoy-more");
     more.hidden = !rest.length;
-    more.querySelector("ul").innerHTML = rest.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title_es || n.title)}</a><span class="muted">${esc(n.source)} · ${esc(fmtDate(n.published.slice(0, 10)))}</span></li>`).join("");
+    more.querySelector("ul").innerHTML = rest.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title_es)}</a><span class="muted">${esc(n.source)} · ${esc(fmtDate(n.published.slice(0, 10)))}</span></li>`).join("");
   }
 
   I.hoyPick = (period) => { const old = { ...st }; st.period = period; st.cat = "Todas"; const r = pick(I.D); Object.assign(st, old); return r; };
