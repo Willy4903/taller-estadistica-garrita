@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-20T07:55:25.508873+00:00",
+ "checked": "2026-12-20T08:07:18.829337+00:00",
  "changes": {
-  "checked": "2026-12-20T07:55:25.508873+00:00",
-  "baseline": "2026-12-20T06:19:50.718876+00:00",
+  "checked": "2026-12-20T08:07:18.829337+00:00",
+  "baseline": "2026-12-20T07:55:25.508873+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T07:55:25.508873+00:00",
- "updated_lima": "20/12/2026 02:55",
+ "updated": "2026-12-20T08:07:18.829337+00:00",
+ "updated_lima": "20/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -186,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -2707,17 +2707,6 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "IA sin control en las oficinas: 61% de trabajadores la usa y solo 10% de empresas la regula",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOejg2VXNEU256Nk9CeU1mVWFjdFNFMzRmQmUzYmdkcVMzTTJjdGRqQTBNT25QWGQyMTZWQkFsempxc04tWG9jVVp4eVlFMVhfR1Y5QUEzWkJ1REd0bDEzT1dQaXZycWpvaFlXejlZTHNlRFUzU29pbTI1NjN4Z1RMQTlqbjJoM0ZrczVDYVQyd1p3TGRZRTVMZ29CNHVRN2pQT3N4bXdNTXNIcnVjck94ZGQ2em9lbXFxaVRqSERsUU9SZlhBcTl5QjBiUDJtNXRFQm5JODA2NW85b1U3eHlZNlNzR2c2TngxYUU1eTJyekczdG5zZGtrdUJIc3MybFFZ?oc=5",
-   "d": "2026-11-20T08:00:00+00:00",
-   "f": "La República",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
