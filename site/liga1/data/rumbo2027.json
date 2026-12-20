@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-20T16:19:41Z",
+ "generado": "2026-12-20T17:18:37Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -60,6 +60,17 @@
    "date": "2026-12-20T15:49:00Z",
    "section": "mercado",
    "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Pilar importante en el tricampeonato vuelve a Universitario para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ3JBX29LRzJzSXRKLUN4eV9aRWxjX0d6Rmhnc1lCZkx6TjUxYV9HaHhjdGVOSWJYZEc1aE92VnBFUldHdTJhWWFNZGlVLTJJQ3dadUgyX1dfNkJCS3lLMjJFZHJtSFpHTmNPeXRYS21qMUU1NnRLV3NYWG5MV2R6RVZiTGxCcXB3RTR0bXp1aXBkNGFYT0lFM1hIejBxM3ZaNWtXS0RGZlpoUUtpakoydnVzbW9oTzBFdDNoM1FZMl9wUFdkLVlQX19yTkxPTW1NaXVlc2F5Yw?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-20T14:27:59Z",
+   "section": "mercado",
+   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -203,17 +214,6 @@
    "date": "2026-12-19T23:23:13Z",
    "section": "mercado",
    "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Chilena Araya renovó con Universitario",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXJyUWtIWjRxOEhqU2JFOEFiVlFBbVdCUGlSX0dTNmhIYnlFSFdYRFhMRTh3aGR1b0FKeDdOdHpBWHI0cDBUTExZUG9TMWFTbTVnY240RjJVa1NjakFXYnNUaVc0dmVKMkNaS0lTcE5Qd2NEYUxkdVVsdFp2NHJVbXMtbXlDNTZPd2FWM3VranNQekNOM3Ew?oc=5",
-   "source": "ovacion.pe",
-   "source_url": "https://ovacion.pe",
-   "date": "2026-12-19T23:12:44Z",
-   "section": "mercado",
-   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -522,15 +522,15 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "81 titulares 2027"
+   "detalle": "82 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "39 titulares 2027"
+   "detalle": "38 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "73 titulares 2027"
+   "detalle": "72 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -542,11 +542,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "33 titulares 2027"
+   "detalle": "34 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "26 titulares 2027"
+   "detalle": "24 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
