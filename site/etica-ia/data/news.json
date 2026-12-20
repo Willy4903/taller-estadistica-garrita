@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-20T00:19:51.116161+00:00",
+ "checked": "2026-12-20T00:48:02.337344+00:00",
  "changes": {
-  "checked": "2026-12-20T00:19:51.116161+00:00",
-  "baseline": "2026-12-20T00:07:25.184881+00:00",
+  "checked": "2026-12-20T00:48:02.337344+00:00",
+  "baseline": "2026-12-20T00:19:51.116161+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T00:19:51.116161+00:00",
- "updated_lima": "19/12/2026 19:19",
+ "updated": "2026-12-20T00:48:02.337344+00:00",
+ "updated_lima": "19/12/2026 19:48",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "id": "cepal",
