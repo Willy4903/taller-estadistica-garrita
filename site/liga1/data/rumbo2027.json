@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-20T08:19:23Z",
+ "generado": "2026-12-20T10:19:08Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -108,6 +108,17 @@
    "u": true
   },
   {
+   "title": "Álex Valera renovó contrato con Universitario: los detalles del nuevo vínculo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ214OU9NVTY2b09XZ3RyZzNDUlpTcms2LVQyUXJvcWhpb1pGRG1UVlJjUjFMeDZzaVducWtMYUxSNWJ4SVFyeXhpZkNjYkFlbHcxYjZQQU1nMF9kMmgwaTlBcHlCSHZYUUZwd1FpX2JxOVAxWFpSVFU4dDJsU0Jkc2ZGRFBMWkFXRDltMU0xbjREUDJFXzRnTW5feVV3aF9yd0ZFaktOODdZVzl4LUNGWE5pMNIBuAFBVV95cUxNNmRJQWhoVWVxVG1qSXFXb0U2cElXNXE1WE8yY2NMMTJyNnducjVPcEF1WFgxbnFTNjFWaWNTeGtmMTRmRVZwYnhLTGhNLWlQVnhlUHIwanZ5dHFtZ3ZlczZMVndBN25uVnlkZVdTUVk4bHZKbDFCR0owejdaakw0LWZPMy1rZ1ZwajhTNDE4S3BKcGhVX3N6cEFXUjc4bmw5di1vaDlodkdKc1FwTHdKbHlQUEVvWF8t?oc=5",
+   "source": "Bolavip Perú",
+   "source_url": "https://bolavip.com",
+   "date": "2026-12-20T01:57:34Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Vuelta en 'U': José Carabalí regresa a Universitario para la temporada 2027",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1FwWFRfMkNpNlBTeXhUNG9BLXZvWFpvSno3WDJid0c4bHdPY0JxcVZadjlSbWtEeGFLMFB5blp2UnBTaE0zaGN6RmRFclFUQWZmSm0zTkp2MVVoOVkwLVpMZUI4RUJaaU1YWXlFMEtnNkdGdVZZNHRPdEpGSW10eGRaYUlITHVmV3J3c0l1OA?oc=5",
    "source": "Perú 21",
@@ -192,17 +203,6 @@
    "date": "2026-12-19T23:12:44Z",
    "section": "mercado",
    "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¡En casa! Universitario anunció a volante de Chile para la temporada 2027: \"Jerarquía\"",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRlQ0UTlnWFBxZjAyQzQ4a28wekdCelA5bFFjZzljdHNWLTQ0WG5aU3JJRUY2a2M3WTdDT2hWM0ZBNHU1bFU3dEFaWGxrSlVjLWFqSTRUT3laSVk2a2NHY3B1M1ROUFVaeG8zd3RKVDRfOEx1aWZoZkpHQ0txZi1NT2J0Vm16NjFseHNHbmJIenVTSnpZZzVmbnV2RmN1UEFDQXVQTEJLVWFUbTU0V3dERWoyN21ENVBiYm5naVAtSEVYdUlqWVY3QnkwcHRVLW9UQmo40gHYAUFVX3lxTE9WSEVsd2Q2dkVudGhhSV9wYkFQS3NIZDJLR1JTWEdGUlRfaHhiWVJ6R0o1bkYtTjhQRWNyZHZobnNBUy1IVWpGSEpiRERXNGtVYnJoamU4Nmw2NGFJS0tuWS1FWkF6Z1oxQ3liYU9JSnRPS3hsVUo3NERYNVNfMk9ua2Zoekc5TE1yRkRpbjg4SnpBVldDMDhScThUWld6dS1BQllpV2JpazdPY1VtdGctUDdmdEVtOW53NVk0by1lUlJaOUtHNENEZHUzWE5QRUNVZGtVWG80Zw?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-19T22:54:42Z",
-   "section": "mercado",
-   "type": "general",
    "rumor": false,
    "u": true
   },
@@ -522,15 +522,15 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "80 titulares 2027"
+   "detalle": "81 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "39 titulares 2027"
+   "detalle": "38 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "74 titulares 2027"
+   "detalle": "73 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -542,11 +542,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "33 titulares 2027"
+   "detalle": "32 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "23 titulares 2027"
+   "detalle": "22 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
