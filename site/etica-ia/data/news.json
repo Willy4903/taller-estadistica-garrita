@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-20T08:20:09.597574+00:00",
+ "checked": "2026-12-20T10:07:10.736084+00:00",
  "changes": {
-  "checked": "2026-12-20T08:20:09.597574+00:00",
-  "baseline": "2026-12-20T08:07:18.829337+00:00",
+  "checked": "2026-12-20T10:07:10.736084+00:00",
+  "baseline": "2026-12-20T08:20:09.597574+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Método de reconstrucción de imágenes de atenuación ultrasónica asistida por inteligencia artificial para la detección y diagnóstico de cáncer de mama",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFFQTJ4TVktNE9sSnMzRVQ1T200UGpTckM1ZG5FdFpuRzNEV1pwc2NIME0zcWktS3ZpME1pS3hNTmRRUlp2c040RTNUTEJRZWR1R0I3UGU1dzRTSUw1cVdKQ1N0U3Jkb3c3V09nbTloejU3OERoODFLYVZUOW1NcDVYbFdJVi05aE44?oc=5",
-    "d": "2026-12-19T18:41:09+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T08:20:09.597574+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T08:20:09.597574+00:00",
- "updated_lima": "20/12/2026 03:20",
+ "updated": "2026-12-20T10:07:10.736084+00:00",
+ "updated_lima": "20/12/2026 05:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 9
   },
   {
    "id": "cepal",
@@ -149,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "unesco",
@@ -159,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 62
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 42
   },
   {
    "id": "privacidad-pe",
