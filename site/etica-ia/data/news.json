@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-20T04:07:14.572971+00:00",
+ "checked": "2026-12-20T04:20:05.648597+00:00",
  "changes": {
-  "checked": "2026-12-20T04:07:14.572971+00:00",
-  "baseline": "2026-12-20T02:20:03.814568+00:00",
+  "checked": "2026-12-20T04:20:05.648597+00:00",
+  "baseline": "2026-12-20T04:07:14.572971+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
-    "d": "2026-12-20T02:37:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T04:07:14.572971+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T04:07:14.572971+00:00",
- "updated_lima": "19/12/2026 23:07",
+ "updated": "2026-12-20T04:20:05.648597+00:00",
+ "updated_lima": "19/12/2026 23:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 39
   },
   {
    "id": "privacidad-pe",
