@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-20T12:19:57.446539+00:00",
+ "checked": "2026-12-20T14:07:13.100708+00:00",
  "changes": {
-  "checked": "2026-12-20T12:19:57.446539+00:00",
-  "baseline": "2026-12-20T12:07:28.055211+00:00",
+  "checked": "2026-12-20T14:07:13.100708+00:00",
+  "baseline": "2026-12-20T12:19:57.446539+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-20T12:06:40.340383+00:00",
-  "baseline": "2026-12-20T10:19:49.556409+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
-    "d": "2026-12-20T05:40:00+00:00",
-    "f": "Infobae",
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-20T13:00:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
     "c": "uso",
     "topic": "uso",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-20T12:19:57.446539+00:00",
- "updated_lima": "20/12/2026 07:19",
+ "last_changes": {
+  "checked": "2026-12-20T14:07:13.100708+00:00",
+  "baseline": "2026-12-20T12:19:57.446539+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-20T13:00:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-20T14:07:13.100708+00:00",
+ "updated_lima": "20/12/2026 09:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "elcomercio",
@@ -86,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "cepal",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 38
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+   "d": "2026-12-20T13:00:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
@@ -483,17 +507,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON09sNUFqaEgteklpTTEwRnNkcDZsTEEzdG03OHZRMmI3REJMdlhZVUdwSElXeVh2cEFUYUdNVFk4dzMxZXVET25pZTNXNDBySXNxWmxQOEVPWktRUGlIdHlzNE5DelpEam1ucDF0ZjlERXE0d1p0ejY4MGVWOWNyYktfMDJCWXd1bmlyazZVWlB1U2JUNkQ1emlfR3U0b3o2Q2hfZ2JDOUNUMk1Oak14enVFaEl2TVVaQWNnTEMtX256NTg1NGpRa00yRHgxdE95TzBPMjNNWVBWNV9yMDhsSTEyQUFNQkQ5Z2JJ0gH_AUFVX3lxTE9fbnFFQXZVeXVyN3BCb2twaHJ0X2ZXUWFuMzBvOTkwMDBYR3lGZnllTkxFZG5DTVlRY0t0bmZLa0VYSmxtNlVuZ1RBSDVKZlJwbnNtVWpuNFlXanZ4R2VYQ3FJMjFUSDVNY0VJUkcxd0ZVNkp3a25FX0d0V0ZrWkhyM21pakdIZGRnbndJVXdYSHFaNkEyQXNFTXdsQUlZSE1mbktqQk9EUjI0SnAyV1E3aTlsZFNsMnJIeWkwaTh5bXUtRzN3ZXZFSWQ4YjFiUDd4VHJvMl9EZUpmRGk4MGI2a2tQU3d3MFV3NmhJZVRCeUZjZlJXbnFhT05scUVRaw?oc=5",
-   "d": "2026-12-16T20:45:00+00:00",
-   "f": "El Comercio Perú",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   },
