@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-20T16:07:14.598875+00:00",
+ "checked": "2026-12-20T16:20:21.616043+00:00",
  "changes": {
-  "checked": "2026-12-20T16:07:14.598875+00:00",
-  "baseline": "2026-12-20T14:21:49.070873+00:00",
+  "checked": "2026-12-20T16:20:21.616043+00:00",
+  "baseline": "2026-12-20T16:07:14.598875+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
-    "d": "2026-12-20T14:16:00+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T16:07:14.598875+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T16:07:14.598875+00:00",
- "updated_lima": "20/12/2026 11:07",
+ "updated": "2026-12-20T16:20:21.616043+00:00",
+ "updated_lima": "20/12/2026 11:20",
  "schedule_lima": [
   "01:07",
   "03:07",

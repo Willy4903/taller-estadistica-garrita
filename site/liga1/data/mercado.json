@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-20T09:19-05:00",
+ "updated_at": "2026-12-20T11:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -394,6 +394,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Eddie Fleischman explotó por el posible regreso de Carlos Zambrano a Alianza Lima: “Sería indigno y vergonzoso”",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTTVWRlEySnlOcXNDd0IzVDdLeTB4aUNZOXd1MkE1QTBpb01tM1pqUnptTUhDTDR0d0Mwak5PaTZRWmZvOWFmVDV2WGFSREQtSVloSDZZamhLRlVJcFhfeXVDNnVWME50QWtGQjZ2MzlIRGFZMHFjNEthbGpwR1NWMXlkMzQ3LXhlNTRCeHQwMUtGdkstbkZIWU9KSDFoOFFwTEdGZzlweVI1WlNxS1VzenJuV3FZMUUwb0VSNkFVMjhfbVNCNE5iZGZpQVVLR0ZBZ1R1dTk0MExzcWxJWVBlNmY0NW8xOEhuR1JyUVhrWdIBigJBVV95cUxQWFV4M0N5aTVCQnZZQ3FZRkx0ZzZoR1lqZHJ6ZUVtQVBDT1hnNGg0Q0JyN0NQQ0JlNWwxN3pwUmFfcjBrTlJJVjlQdVpma1h4VnEyeVFrdkg4b1BReEw4ejN4NzRzTzZWOV9pUkFSVTBfQ0MxNDBCQnI0V0pxNGp0VnE3QmQ5d05IXzE4UVUtX04tWDJPamxTaFNPZjlWd003a05GbXRGTnRuUWdzYXIwejZXYnRlRUNnN3JvV2FVcXZnMk5TNmdxcHJ5anpBN3VrWGptaTJ5OXJFUE5ZUGduWmRONWhqRjFqbWIwVEgxeFNZcVp6RDN4cHpyM2c3ZmNWQkw5bE5LcWRGdw?oc=5",
+     "date": "2026-12-20T09:50-05:00"
+    },
+    {
      "title": "Guillermo Viscarra, ex Alianza Lima, es pretendido por dos clubes grandes para 2027: \"Interés\"",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMld3djZZM083cFZoUUVLNUhsMnZOMVlFazl2ZEFISEZGUUlINEZpQk51bDllcmNoaElWUnZFdC02ZlJDVkJsMmtuS2JFZ0plLVZ3eGF2V1FKWmJHaXFTOEZ4ZXlhSDVrVi1aMHFQUWZ4R3FET21hb1E3NlloamVwcS05Njh4bWZWZklSN1J0QllVck9kSUttZ3k3dlRPR1FEeFg4ZEc3QTZCajk1cGQwUVNxVFpOcTRGNGU4WDI5eXloOWk3Z2dmcURQRnJ6T1ctWmx6ck5iRGtKTG1QVWZPYmtVX19Ha1pfT3fSAe8BQVVfeXFMTk10bUplZGhlU1gtcjBfVVloY1Jqa3JVNXMyb0xuYWI4SzItel8wMkVudXVGOGE5SWQ4VDdlUHVyUlZlbDF2eHBJbXA2OXBTN2VwTktPYUNpVlJST2FUUWRDb2I4VDI2d1g0dlVBUk9scEtjRXhoNlA5NWV3Q2l2QnZzcmp0bk02d28wMnVHejZvMkpNN2ktSTVMd0d5czFRNTVZMGJiNm92U0pYdkMwbXNxU0MxMThSSTRvSXhhRkgtWnpBSDNPTWxOeWJfaDJWSVBuZk1vRnAyekFranM3T3Q1RTFWWUliUEhEbHp1ZjA?oc=5",
@@ -404,12 +410,6 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOckpnblU1WkNCV3JrU3YtR09XTFlOTktQaW82S1pfdGdHbncwQ0hydk5QdTFRR01LZ1llNExJSnZ6NVhLYmp5eFlnWFZTSTl2TVFVU3BRbzczN2xKaDI3REtVLTRHZloxMjZxQkVHMmxEeGVOaDB3el9vS2JqVWVFclp6dEVMVUdRaFR4alBiV2FTRENjOFpfUXdVVlRnNW1LMV9wd2RZZEd2US02VlJiUDlaNklzWVkwaDJJNUtHemwycWY4VzhILVJ4Y3loWVR3cWVmWjZkMlhmT21icUQyME5ucTM1Sk5UZlJFeV96V2R2UjZCTDB3MGN4cEJ6M3BTODRiNkttengzeV9XLS1CdDJudzNObXVTQWwwVWl1Q3JwRjjSAbcCQVVfeXFMT2M2azNUa1BJV3l1bTBZMkMxdWVUS24wUHNreFJndlEzN09fZHViN2M3T1hvU1djcm5taXZaa3RXTEdKVUdVM2gyRTZURWhGSThVWGdpNkRZemprYzZ0NkFnbktkTk1NNlZNM085MXZFWTZkYWJ6dldVOS1veWJpVWlnS0RGWTRxLWp3bkRkN1RSQjlhX2NzQXZVNHFOMXREV2trdXNZRll0ZVo0SHBqTHFYXzY3MGlaU2pzWWw2OFFYekdjeGd2V0o5TkxIeXBMUUxDcXJCVU5UQWJlb0NxaDlqYXV4dm5YdXFteHh5Y1dMUWJwYXZnZnZLdW9aU3Zadms2dVhtYklNemM4YjZiWW9TOUdJTjdUS1U1Mi1LT3IzYTRVSjNhWTVqZmltc1FBWHY4OUhfTUk?oc=5",
      "date": "2026-12-18T20:41-05:00"
-    },
-    {
-     "title": "Eddie Fleischman explotó por el posible regreso de Carlos Zambrano a Alianza Lima: “Sería indigno y vergonzoso”",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTTVWRlEySnlOcXNDd0IzVDdLeTB4aUNZOXd1MkE1QTBpb01tM1pqUnptTUhDTDR0d0Mwak5PaTZRWmZvOWFmVDV2WGFSREQtSVloSDZZamhLRlVJcFhfeXVDNnVWME50QWtGQjZ2MzlIRGFZMHFjNEthbGpwR1NWMXlkMzQ3LXhlNTRCeHQwMUtGdkstbkZIWU9KSDFoOFFwTEdGZzlweVI1WlNxS1VzenJuV3FZMUUwb0VSNkFVMjhfbVNCNE5iZGZpQVVLR0ZBZ1R1dTk0MExzcWxJWVBlNmY0NW8xOEhuR1JyUVhrWdIBigJBVV95cUxQWFV4M0N5aTVCQnZZQ3FZRkx0ZzZoR1lqZHJ6ZUVtQVBDT1hnNGg0Q0JyN0NQQ0JlNWwxN3pwUmFfcjBrTlJJVjlQdVpma1h4VnEyeVFrdkg4b1BReEw4ejN4NzRzTzZWOV9pUkFSVTBfQ0MxNDBCQnI0V0pxNGp0VnE3QmQ5d05IXzE4UVUtX04tWDJPamxTaFNPZjlWd003a05GbXRGTnRuUWdzYXIwejZXYnRlRUNnN3JvV2FVcXZnMk5TNmdxcHJ5anpBN3VrWGptaTJ5OXJFUE5ZUGduWmRONWhqRjFqbWIwVEgxeFNZcVp6RDN4cHpyM2c3ZmNWQkw5bE5LcWRGdw?oc=5",
-     "date": "2026-12-17T06:18-05:00"
     },
     {
      "title": "Noticias de Alianza Lima hoy: la renovación de Jesús Castillo, la continuidad de Eryc Castillo y el interés...",
@@ -1354,6 +1354,12 @@
      "date": "2026-11-30T03:00-05:00"
     },
     {
+     "title": "Neri Bandiera no renovaría su contrato con Cienciano para la Liga 1 2027: ¿Cuál será su futuro?",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV0NGV1Fkb0ZieFVBdE1ySDB3VmNWZEJRQlZRcnRXU19tM3g5WlBCdkQwSkozOTIyU0h6TzdvQTMtVHphWlROVDZySXlfTV93RW8waWEzU0RKdWlEalhfenJGZXAxTTBlakd4VVJWaVdfdjl5WEdaYU5rMW1ZV1pOXzE2R0VNUDFZRXQ4VlV1UmpNUHlZejRQZnNXTHRsUHZoTFlibEJTRDJxZHFULVdDdTczVU9CNWZqQTFFcXJQWGM3bG5jZVY5enVyeEx2V2xfbWE0Z3Z3N0JyZ9IB9AFBVV95cUxQM0R0VnBtTnFYUFhXZGU0bHJqdzg2c3JfcHBfdU9UXzgxdnczUFhaTEFxdHVTMWo0SlhoMldoTERSbWMxR3hBNkdxZHRhb29wemh4UzhvSlE2SWEyRUpscmFLaG1VNEpVWmZrc0VOMVA3WHRDTUNXeVlnWVRGY0pYZjExQVhjV1NmRng0R2dFUldSYzgwUlRGUUZ5ZFNHS1VrX2JvT2ozRFhvemtaRUJmLWp0VEV6TnBvaEdnZDNxNTZQZk5pNVVkQ1paQVA4aGlIM19vVklxLWR5WDZ1bktqc0Nubmhfd1NQVWxrWkZ5VzJMYUNM?oc=5",
+     "date": "2026-11-30T03:00-05:00"
+    },
+    {
      "title": "Horacio Melgarejo sueña con regresar a Universitario tras salida de Cienciano: \"Sé que voy a volver\"",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzVoSEFhQm54QlhVSHQ4TngyX1FCcm9DZ2QwMzBsc1RrcUdfdGFRTnJlYUQzQ3NQZTR5MHVsVURDM0l5b2NGMXN3NHAzRmVUVXZDemgzYjJWT3ktMUFSU2NmRmZzQzlkYkdEMEpuMzAwSGZIN2xSdTZybVNzSUJScDIySlM5TWZJdVd5QzB1dF85VWl1MUZ2RkZWaVJNeWpoLXNMQzFZdC1WaVQ4ZHdtWVRTaFhLd0tYV0pRLVRiZkFNOGgtRFFucy1wbVdWWW5seGtzLWptSG1pXzU5S3Yw0gHkAUFVX3lxTE52UzU0dkJhSHJlMm1RQ01EVk1oOVJmRzdDeFd2V3JPUjVEZ0E0ZllWd2Y2bGVvd0h0REJCc05JMm1EZVIzNjZzODRlaTRvYUNTbzdYNzZRYmc3Y2UyLThGVkN4dm5iYWZLdWo1SHctbkRfVWdYOFlleHNzUXRva3labTNSRUxnaWpHOUlpWlpfWUJCS0llUnN6d3NVTTBjZkV2elFOWDlhVU1iOThSOWVuR296U1ZtaHRGb3BFR1gzVkZDV2d1Z0c4N2pYZDIxd0wtODRidDdpdnprQ2E0RFllek16ag?oc=5",
@@ -1370,12 +1376,6 @@
      "outlet": "Evidencia.pe",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
      "date": "2026-11-25T03:00-05:00"
-    },
-    {
-     "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes analizó la posibilidad de que Horacio Melgarejo pueda dirigir a Deportivo Garcilaso tras anunciar su salida de Cienciano. Al respecto, Óscar Paz formuló la pregunta de si era favorable para el 'Pedacito de cielo' contratar a un entrenador que está sancionado por 14 fechas; ante ello, Juan Pablo Torres sostuvo que dicha cantidad podría reducirse porque el estratega apelaría la medida.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY2VxUEhqYWJCN3p6enNUMkE5b08xUHktb05qSTdmOWlEaHhram14RWVwZ3BaRy1ITnBDMnVRMlJFWE5PLVdnRGVDb3cxX0VuYWVzR18wdkxzVDYzTmxCM1RFSjFvUEdlUTVHWlNES3k1VEtaSnE5MnJHX28welFHRlEzWURqUWVRVGxjWHhMd3Rac2tGOEJ6SXRwUHp2b3F6aU5Pd2tNclBUbGV4dzdnUVA3VUZoVGdvSnZzVGFob01fendFV1d4REF0WmlIMUFCQVZIZGJ0RFJwS0Y3bmZsNmtkTE1NZw?oc=5",
-     "date": "2026-11-20T03:00-05:00"
     }
    ]
   },
@@ -2609,92 +2609,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 60,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 65,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 61,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 64,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 76,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-20T11:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T09:19-05:00"
+   "retrieved_at": "2026-12-20T11:19-05:00"
   }
  }
 }

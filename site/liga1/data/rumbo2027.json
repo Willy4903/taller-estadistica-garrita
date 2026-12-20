@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-20T14:19:04Z",
+ "generado": "2026-12-20T16:19:41Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -53,6 +53,17 @@
  ],
  "prensa": [
   {
+   "title": "Antonio García Pye reconoció error en el manejo de la salida de Jorge Fossati de Universitario: “Pude haber levantado la voz”",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPT1lCQTJfV0x2MnZyUXVVS2ZEYlQyaHhkTnp4R283Z25XZkY2eDlYczIwMEE2ejhZVURyUlB6ZTVDVDRsUEp6Ymw3TldMckd1M1N3U3V1NDljTlhyTjllVml3NVNqS2dZU085TW8yUkhCczRyVE9pbDI3cm53bkM3VGpqSllzQTRlYTZpRVBlZ01wWDM2Zml5TWpMRl9yTFNTUGxjZGg0bXpNTUhyakE2VEp2Zmpua2UwQUZmYmtaaXQwYnhGM2JzYTFFczUwMVA5MUhqQ1liMEZoQ3VkTGpxbEFWX05pQkJBR0pfM2o5ZURRU3k3V1R6RGlqSVdVc1FBMXfSAZwCQVVfeXFMUGoxcUVXSG8wVDF4aDE4bkRjQ2hYc2xqN19qbW52d28tcXJsemstVXdaVklWeHFDTTZNbU9mMDMySFp6MTBXRlNxbE9xdUZOVTd0MUwzOGNPNEJUN0pTaVpsdzZjMlhkSGtuRkZiSGVadFo5SklZVFZvWDk2UXVFQl9MLW5UM2Zldjh2QTNGWGRXMzdCMjFWYnVteG84Q1ZJNlFhNVNpamZYX2UtX2xUeGpuMXN5UnluTG1VbDktZjRZUzVFckR5b3BqR3BaOG81dXZSQ1JVNndiTUNPaUxVdlJJTjhkeE9hVXBrMGdUUXNCc2J6RmV2UVdZTUdpcmpHSGZpY2x2TVk0dTd6bGthb0pWT0NmNFVlWXhabkY?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-20T15:49:00Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Universitario Fichajes: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjJaVUFGejZTN3g0d1RaSXlIMnhRb3hFQkpreF9ab0U0dFJhQ3AzNGFZc0Fnd1FreHlhWU5kczQ0X3lPSFpWc2VQNmo5Sk02d1hOeE5RdlJEUXBoNUw0RXNrWlpycnJyMUNoUExHSnFfaExKTHdtc3pKWVhqanpudk5sQ2JxVGxMX1hNTktXWHVDZDR4SDE4MUZiRWx2STRzRXVIdXR2N3JpVkNWeGR5NmlwTzV5WXlPSDlNQ2pCcmEzbFZGMVk1ajVUWUY0QnhZM0FyX3VLLXJIcFRUcjNUdUpiRFbSAeoBQVVfeXFMTnZwcm9ZemVXSVVETDJidUFZTS1kUlpyaDdUMGtEcHFucW1qZGJFUTVXNi1qeG1RLUtsMUtTQkpNdHRYcHFBUU9WSzIzZmxJSzJyenRsYm1GYk90ejZ6ZnFaSlZHUHRpUDdVbTJxaXRXbzJBb2Y1V3NnbDBweVhiM09lWGpyQTM0ajd3VXA3MW1ObEFsUUMxT2Y2SmtzQ183VU5sb0RhSUs1N01LNmxGcG9STkN0b2VpdWxPcFJVYk1HaFBUNmpMTmZXanplazQya19hY3g4cXdRckxtOWRqOHZsSTlvTVhEbHpR?oc=5",
    "source": "Diario Libero",
@@ -80,17 +91,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-20T03:46:37Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "José Carabalí vuelve a Universitario para el 2027",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbW1rRVR5eV96dFdvMVREUjM1SzZ0YkswTU5lem9iZTR3Q0pTZ0RZM2tvM1RETDVnR09zVThzSDNLTUIzM1dZeVpwb21uaV92N2RvSGtITnpyMTRsbzYxcURSZHJCS1RGOXIxYkEtNkdoU1BsakRfQzdpaWljSTN1eEhEMVp1RkI1cDNWVjNoSmU3OUljbE1yaTVFTERJeVI4WGx6TGFsRQ?oc=5",
-   "source": "ESPN México",
-   "source_url": "https://www.espn.com.mx",
-   "date": "2026-12-20T03:08:00Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -317,6 +317,17 @@
    "u": true
   },
   {
+   "title": "Copa Libertadores 2027: Melgar y Sport Huancayo ya conocen a sus rivales en la Fase 1 y 2",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjVwd0pRbkx6RW55cTFhTnRibjJPdlpCek5kREoxTk1KOFBVeWFRYXVfeC1KNURsdHFlckVOYjh2UFVndXh1SkJIZDg2QjVTQnI2SUc3cW5OQUc2RnlCTGlfTDl5Y0wxRDdQV3RiQjRMY3FlRFBDWFZubTBNaE55cC1wSjItUXgzNThpVTJ4YVYwT24tcWsyU2l6OGxxc01ZN1N6ZW9HMnB3YWw5NHVNU3RQY082SS12M1FaVjA2TUZRQQ?oc=5",
+   "source": "tvperu.gob.pe",
+   "source_url": "https://www.tvperu.gob.pe",
+   "date": "2026-12-18T01:43:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
    "title": "¡Se vienen duelos de candela! Clubes peruanos ya conocen sus rivales en Libertadores y Sudamericana",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOenJfMnhVcVZQS2JzU29vWVg4V1YtaV8wWG5ZbTlodEhzQW1MamQwdTRoZFdGLUYtYzhvbTExN3JBVzU1Zl9iMnprejc2QVlWZVgycElUVzhEQUtsdXdaTmgzX1hkUm1pWWZjeC1HbGpSb0NXTW1LNmg0REdIdEkzaXlHNVBlU1JjQVJXNTBCTHF2UUlHZnk4a2xsTXh4WklkSzBpXzRfdkljMlRJS2dRN3FNRjVfSnhsSm1sVGJGZ2xQbVZlQnVNUnZadTNtdmszMGx0Um5zV29VaHlGWk9oY0ktcW5GQW02SjdKbzZHUXctS2JvWERlNXE0R3VLRGcxWmfSAZYCQVVfeXFMTkdXUUlzbWNuNzlwUERIOHg3bXh0QWc0aTZmQzFBWGJTRVRVQXhyenR4U1Y3T1dxdkROYi0yVUJvNjlad1gzdDNWMThlbVFaSnVVOHQ1NWNZaEpXUFRRcnYyUUhJVnBLLWdyOXRyZHluUXJBTGNSanAyNEQzQ1FQWmNoaFhvUjVoWEh4Sy16QjFaS1h1NWlCOWpvcDM1Q04yTTZOXzIxU0xJS1FoRTdOTTB3RVBrUExFOF8tMk4xOTVCb1BFaG5IWjZVbzItNDUyVExBVEx4VjE1ZEhtQ1ZrNXhoYlFBeV9sVWlrV0paRm5FNmFXZE5MeVhEeE9hNnY2dldlRzRncHZWWGpCbVRUQ1dwVzE1a0E?oc=5",
    "source": "Trome.com",
@@ -355,17 +366,6 @@
    "source": "América TV",
    "source_url": "https://www.americatv.com.pe",
    "date": "2026-12-17T18:01:30Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Melgar se refuerza con un ex Sporting Cristal para la Liga 1 y la Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzF3TEtQZzJQZVVWMzBRa21adjhHajc1Q3B2MnZWMHlCc3RUaUtKamJEQ3pyTFIyTm1XbWdmZ2toRjlqMVNhV0RaY2pPYk0tUkhiQTh2S0t2dVcxSHdIa1UtQXpiNmFpc19VLUpzdVhzams5MDVVZHFWM3h2STZvZzNsQmNqUDFPeUItN2NmMjZacXNMOGtNa2tRbzdVbk1ibDN0Vy12WXY?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-17T17:40:35Z",
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
@@ -522,7 +522,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "82 titulares 2027"
+   "detalle": "81 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -530,11 +530,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "72 titulares 2027"
+   "detalle": "73 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -542,11 +542,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "34 titulares 2027"
+   "detalle": "33 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "24 titulares 2027"
+   "detalle": "26 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
