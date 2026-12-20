@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-20T12:19:15Z",
+ "generado": "2026-12-20T14:19:04Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -52,6 +52,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Universitario Fichajes: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjJaVUFGejZTN3g0d1RaSXlIMnhRb3hFQkpreF9ab0U0dFJhQ3AzNGFZc0Fnd1FreHlhWU5kczQ0X3lPSFpWc2VQNmo5Sk02d1hOeE5RdlJEUXBoNUw0RXNrWlpycnJyMUNoUExHSnFfaExKTHdtc3pKWVhqanpudk5sQ2JxVGxMX1hNTktXWHVDZDR4SDE4MUZiRWx2STRzRXVIdXR2N3JpVkNWeGR5NmlwTzV5WXlPSDlNQ2pCcmEzbFZGMVk1ajVUWUY0QnhZM0FyX3VLLXJIcFRUcjNUdUpiRFbSAeoBQVVfeXFMTnZwcm9ZemVXSVVETDJidUFZTS1kUlpyaDdUMGtEcHFucW1qZGJFUTVXNi1qeG1RLUtsMUtTQkpNdHRYcHFBUU9WSzIzZmxJSzJyenRsYm1GYk90ejZ6ZnFaSlZHUHRpUDdVbTJxaXRXbzJBb2Y1V3NnbDBweVhiM09lWGpyQTM0ajd3VXA3MW1ObEFsUUMxT2Y2SmtzQ183VU5sb0RhSUs1N01LNmxGcG9STkN0b2VpdWxPcFJVYk1HaFBUNmpMTmZXanplazQya19hY3g4cXdRckxtOWRqOHZsSTlvTVhEbHpR?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-20T12:46:23Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Salida de Adrián Gilabert del club Universitario provocó la reacción del Administrador Franco Velazco",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0JyT20wdk1EV3dSNXEyUUxSWUc5M0FjOXhGRUpuV2NpOFNLdzZ0bkxiaFpTRTZOR0FnWjVQUUZTblFZam9ucmNyYS05OVk1ZHQxV2cybnBuMU5sQ2F4bldLVFZmdExsejJUOFYxWFo5Nmg2MUl3QkZ0SEY1NkpsVkRzRlVOQnNtd281M09pZy10QUtHa3NCdG5YWjJmUTQzNlpVUk41V041dGxlSXVMbDFNbVdCeTJqZnVmOUhYYS1GRmtPZThkUURJdTRIRHfSAc8BQVVfeXFMTmtCck9tMHZNRFd3UjVxMlFMUllHOTNBYzl4RkVKbldjaThTS3c2dG5MYmhaU0U2TkdBZ1o1UFFGU25RWWpvbnJjcmEtOTlZNWR0MVdnMm5wbjFObENheG5XS1RWZnRMbHoyVDhWMVhaOTZoNjFJd0JGdEhGNTZKbFZEc0ZVTkJzbXdvNTNPaWctdEFLR2tzQnRuWFoyZlE0MzZaVVJONVdONXRsZUl1TGwxTW1XQnkyamZ1ZjlIWGEtRkZrT2U4ZFFESXU0SER3?oc=5",
@@ -361,17 +372,6 @@
    "u": false
   },
   {
-   "title": "Copa Libertadores 2027: Melgar y Sport Huancayo ya conocen a sus rivales en la Fase 1 y 2",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjVwd0pRbkx6RW55cTFhTnRibjJPdlpCek5kREoxTk1KOFBVeWFRYXVfeC1KNURsdHFlckVOYjh2UFVndXh1SkJIZDg2QjVTQnI2SUc3cW5OQUc2RnlCTGlfTDl5Y0wxRDdQV3RiQjRMY3FlRFBDWFZubTBNaE55cC1wSjItUXgzNThpVTJ4YVYwT24tcWsyU2l6OGxxc01ZN1N6ZW9HMnB3YWw5NHVNU3RQY082SS12M1FaVjA2TUZRQQ?oc=5",
-   "source": "tvperu.gob.pe",
-   "source_url": "https://www.tvperu.gob.pe",
-   "date": "2026-12-17T17:23:00Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Sport Boys y Binacional buscan sus licencias para jugar la Liga 1 2027 con 19 equipos",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXJRYzJaSkNkRW40WTFLMkVrUmhoaXhUTjFpZklzS3dBOE5IcmthVXBaTW4wODZ3Nzgyd2dkZmpZQXRNamhWOUdUU2QySVFiLUZQOHNIVGtOTVQzVm9BSkE3b2Q0VldwZi1PVS1MMG9QV1c0WDZGc0JNYkVGX0lJbw?oc=5",
    "source": "Crónica Viva",
@@ -534,19 +534,19 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "3 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "32 titulares 2027"
+   "detalle": "34 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "22 titulares 2027"
+   "detalle": "24 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
