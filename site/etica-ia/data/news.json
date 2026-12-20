@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-20T17:19:16.099921+00:00",
+ "checked": "2026-12-20T18:07:13.953913+00:00",
  "changes": {
-  "checked": "2026-12-20T17:19:16.099921+00:00",
-  "baseline": "2026-12-20T16:20:21.616043+00:00",
+  "checked": "2026-12-20T18:07:13.953913+00:00",
+  "baseline": "2026-12-20T17:19:16.099921+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Shakira compartió reflexión sobre el rumbo de la educación en pleno avance de la inteligencia artificial: “Necesitamos mantener viva la curiosidad”",
-    "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeG9GTzkyUzRMVGFYeVdWZ2pfQjhuQ1E5ZmlMNnNTODRrajU1WmhMdlNERE9wT1lqOTRiNVpUQUxrRno0bXkzSjJkQU1VXy1ITUlWa2N4ckg2Q2VVMHJmTXVZNjlLVEpNaDFSRFk5RjByakhlMm41SXlIYnU5ZUpTclpCME5NTkdZVVp1aVN4ZUFycnNZME5PRFRqVW1mVk5seDFiN2RRcGphV2FHeVdJODN1amFUbTU3N1pRTUlGZkdaM1pmOUhVTWhXRWFGLWRtclVOVHd4MlQzM3RYTjRjX0FNQVczRDgwbXZMbkRWVnl4dDh5UXMxbXA4dWpMUzZlcUYzWVBFLWRiLUNxV3R0aHVvU1BTZWhI0gGzAkFVX3lxTE03WlROWEJNZnBDY1RRYUZndmVmdUswdW9QUy1hRjdVbURzSjBHOGxfbURObkZYMDB3SHVhbFU3Y3FJUy1IR0hoNzk0Ykp4RGhtajdyMEtzNmZTVXQwamlWdUdweHFDcGR5NHZQWExaMEdTMlBnN3A0SXdwbDY3d1dVbE04MmNpak11V2E5dDYxdUZoWjlndGJ6Z3lWdWlqMHgyM2FxNGpqRjR0LVpDclNiR1pLNUVIRzNGN0prckdWY1FlQ2ViMXlMejlDM2RxUDNfVk12T09Ya0FZRGc4dFdzT1k4OEdrNFFhejFVYlhJT00wMW9NYW1zS1h4NXpwNlFkdFJ2QV94OGtNLUJVek9NZzc0UXlxTGpvc0pHZXhfbUJjWXJ5RXVOTmJkYkgtRlU1TkE?oc=5",
-    "d": "2026-12-18T20:18:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T17:19:16.099921+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-20T17:19:16.099921+00:00",
- "updated_lima": "20/12/2026 12:19",
+ "updated": "2026-12-20T18:07:13.953913+00:00",
+ "updated_lima": "20/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cepal",
@@ -213,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
