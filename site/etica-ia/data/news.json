@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-20T14:21:49.070873+00:00",
+ "checked": "2026-12-20T16:07:14.598875+00:00",
  "changes": {
-  "checked": "2026-12-20T14:21:49.070873+00:00",
-  "baseline": "2026-12-20T14:19:46.115663+00:00",
+  "checked": "2026-12-20T16:07:14.598875+00:00",
+  "baseline": "2026-12-20T14:21:49.070873+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-20T14:19:46.115663+00:00",
-  "baseline": "2026-12-20T14:07:13.100708+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Educación inclusiva: cómo la inteligencia artificial y la tecnología ayudan a transformar las aulas",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamV3WjI3MUxGeDhEZWh2X2VNSWpUTGhETm9sQXFMUGNuNTNiR0JjUlRfRFc0ZC1zOGRtYk9zUGlPWmNTRUVjbGxRWUxpZEZJYlpIaE14Z1lwQzltWngxSGFCNFFRMWJFMWZHeVRkZ3hrTkx6bC1Eay1VVGdhc3BpbFBOMlpXNUU5ZU03MC1lNzRCNVZkRGg2cmNNMmdFQ1J4R19nWlpnR2lOYU5oQ3EtVUpwTFA0cTg?oc=5",
-    "d": "2026-11-26T18:44:55+00:00",
-    "f": "tvperu.gob.pe",
+    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
+    "d": "2026-12-20T14:16:00+00:00",
+    "f": "Agencia Andina",
     "r": "Perú",
     "s": "",
-    "src": "uso-pe",
+    "src": "andina",
     "c": "uso",
     "topic": "uso",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-20T14:21:49.070873+00:00",
- "updated_lima": "20/12/2026 09:21",
+ "last_changes": {
+  "checked": "2026-12-20T16:07:14.598875+00:00",
+  "baseline": "2026-12-20T14:21:49.070873+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
+    "d": "2026-12-20T14:16:00+00:00",
+    "f": "Agencia Andina",
+    "r": "Perú",
+    "s": "",
+    "src": "andina",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-20T16:07:14.598875+00:00",
+ "updated_lima": "20/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 8
   },
   {
    "id": "cepal",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 62
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
+   "d": "2026-12-20T14:16:00+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
