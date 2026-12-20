@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-20T10:19:49.556409+00:00",
+ "checked": "2026-12-20T12:06:40.340383+00:00",
  "changes": {
-  "checked": "2026-12-20T10:19:49.556409+00:00",
-  "baseline": "2026-12-20T10:07:10.736084+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-20T08:20:09.597574+00:00",
-  "baseline": "2026-12-20T08:07:18.829337+00:00",
+  "checked": "2026-12-20T12:06:40.340383+00:00",
+  "baseline": "2026-12-20T10:19:49.556409+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Método de reconstrucción de imágenes de atenuación ultrasónica asistida por inteligencia artificial para la detección y diagnóstico de cáncer de mama",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFFQTJ4TVktNE9sSnMzRVQ1T200UGpTckM1ZG5FdFpuRzNEV1pwc2NIME0zcWktS3ZpME1pS3hNTmRRUlp2c040RTNUTEJRZWR1R0I3UGU1dzRTSUw1cVdKQ1N0U3Jkb3c3V09nbTloejU3OERoODFLYVZUOW1NcDVYbFdJVi05aE44?oc=5",
-    "d": "2026-12-19T18:41:09+00:00",
-    "f": "Prociencia",
+    "t": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
+    "d": "2026-12-20T05:40:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "infobae",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-20T10:19:49.556409+00:00",
- "updated_lima": "20/12/2026 05:19",
+ "last_changes": {
+  "checked": "2026-12-20T12:06:40.340383+00:00",
+  "baseline": "2026-12-20T10:19:49.556409+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
+    "d": "2026-12-20T05:40:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-20T12:06:40.340383+00:00",
+ "updated_lima": "20/12/2026 07:06",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "cepal",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 61
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -175,8 +188,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 51
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "normas-latam",
@@ -200,6 +214,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Generación GPT: cómo cambió la formación de los primeros universitarios que cursaron toda su carrera con IA",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamg5U1B3cDZZdVJBOHVMODZqWFRPZnR4VFRoQWpzREpxWmpNbUk3eEhkYlhnWlEtcUczREZXZDZQVG9aU3E3Zms3R0Z1bTlfVUtXaFFwd1lzOEp6dmQxU3NwNHZfX1VldmM4dHk5UkFJUnBpUXVhU1VncWptZ2poRmdNRXdtNnRPRERObExSSWNiTnliNU1HRVNCYW82YTlCMW9fOExaZHVfd1hjdXJnYU80YnBEcUFMS09TZHlHTUZfTlV3WTJOUEk5WHM2MTBmQjZLbkFKU3cxUG5VSU14UVpVQnVyMU3SAYICQVVfeXFMTjlFWUsxUk1hT3k0NkJPQ3NQYWZJczBVNzF6X3BaZERUYXJ1LVdITUFaeHhPYlZ1NE92Q2pxZ2x6WjJ5OF9aZ1FqeGM2QWFqaW5nWC1NemphcUJiQS1NM3BNMWFSa1BrbUFqbWZGcjdGaVp0Xzhqa21OSzFSUHMyNUJBNnFXd1Faem5PSnN2Vl9XQnNMejBnUUcxdzhIME1CT3BRZ3k2Z0xrWTEzQWJONWl4WmJZQ0ZROUM4c25ObE5MN2hSeUpGQUZCQWNkTDRWZUktQmdaWElvYmpOa3NSRDVqM2MtaHdzZG90a3JKZlExWExsWXR3Uk5kYkVoSF9nanJR?oc=5",
+   "d": "2026-12-20T05:40:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
    "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
