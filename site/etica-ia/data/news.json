@@ -1,27 +1,19 @@
 {
- "checked": "2026-12-20T02:20:03.814568+00:00",
+ "checked": "2026-12-20T04:07:14.572971+00:00",
  "changes": {
-  "checked": "2026-12-20T02:20:03.814568+00:00",
-  "baseline": "2026-12-20T02:07:29.615086+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-20T00:07:25.184881+00:00",
-  "baseline": "2026-12-19T23:02:21.409267+00:00",
+  "checked": "2026-12-20T04:07:14.572971+00:00",
+  "baseline": "2026-12-20T02:20:03.814568+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-    "d": "2026-12-20T00:01:00+00:00",
+    "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
+    "d": "2026-12-20T02:37:00+00:00",
     "f": "El Comercio",
     "r": "Perú",
-    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+    "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
     "src": "elcomercio",
     "c": "etica",
     "topic": "seguridad",
@@ -29,8 +21,29 @@
    }
   ]
  },
- "updated": "2026-12-20T02:20:03.814568+00:00",
- "updated_lima": "19/12/2026 21:20",
+ "last_changes": {
+  "checked": "2026-12-20T04:07:14.572971+00:00",
+  "baseline": "2026-12-20T02:20:03.814568+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
+    "d": "2026-12-20T02:37:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-20T04:07:14.572971+00:00",
+ "updated_lima": "19/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -86,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "andina",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "id": "cepal",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
+   "d": "2026-12-20T02:37:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
@@ -375,17 +399,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/exinvestigadores-de-openai-y-anthropic-acusan-a-ambas-empresas-de-relajar-la-seguridad-de-sus-modelos-por-presiones-noticia/",
-   "d": "2026-12-17T15:49:07+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "Jóvenes armaron su candidato ideal con IA: una mujer de 52 años que priorice el empleo, la educación y a la clase media",
