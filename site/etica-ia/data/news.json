@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-20T06:07:14.346724+00:00",
+ "checked": "2026-12-20T06:19:50.718876+00:00",
  "changes": {
-  "checked": "2026-12-20T06:07:14.346724+00:00",
-  "baseline": "2026-12-20T04:55:51.845724+00:00",
+  "checked": "2026-12-20T06:19:50.718876+00:00",
+  "baseline": "2026-12-20T06:07:14.346724+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
-    "d": "2026-12-16T17:12:14+00:00",
-    "f": "Ahora Tabasco Noticias",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T06:07:14.346724+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T06:07:14.346724+00:00",
- "updated_lima": "20/12/2026 01:07",
+ "updated": "2026-12-20T06:19:50.718876+00:00",
+ "updated_lima": "20/12/2026 01:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 39
   },
   {
    "id": "privacidad-pe",
