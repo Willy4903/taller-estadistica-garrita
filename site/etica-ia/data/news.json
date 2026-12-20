@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-20T20:07:12.037623+00:00",
+ "checked": "2026-12-20T20:20:04.865795+00:00",
  "changes": {
-  "checked": "2026-12-20T20:07:12.037623+00:00",
-  "baseline": "2026-12-20T19:56:42.649824+00:00",
+  "checked": "2026-12-20T20:20:04.865795+00:00",
+  "baseline": "2026-12-20T20:07:12.037623+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-20T20:07:12.037623+00:00",
- "updated_lima": "20/12/2026 15:07",
+ "updated": "2026-12-20T20:20:04.865795+00:00",
+ "updated_lima": "20/12/2026 15:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -178,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
