@@ -1,7 +1,15 @@
 {
  "temporada": 2027,
- "generado": "2026-12-20T00:19:11Z",
+ "generado": "2026-12-20T02:19:21Z",
  "oficial": [
+  {
+   "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
+   "url": "https://universitario.pe/noticias/un-campeon-vuelve-a-casa-jose-carabali-se-suma-como-refuerzo-de-universitario",
+   "date": "2026-12-19",
+   "type": "alta",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FCOVER-WEB-CARABALI.png&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
   {
    "title": "Mathías Llontop se convierte en nuevo jugador de Universitario de Deportes",
    "url": "https://universitario.pe/noticias/mathias-llontop-se-convierte-en-nuevo-jugador-de-universitario-de-deportes",
@@ -45,6 +53,28 @@
  ],
  "prensa": [
   {
+   "title": "Universitario oficializó el regreso de José Carabalí para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2pTaVlZQzN5dkFZU0M1YzlfYVFSS2tvU0xlUFlYdm1fd0FxT29Id3FxUS1tR25zSC04WFNLQ0JkNVRNemxCM2tWbldBYl9lTDNJUVlRMEpVajJzU3ctenhpUXFwNzNuaE1DdU02Y2xVTWpUdTc5YjhKeTdLYnJrT2tJVlJNQmJia3RScFVONmFvUXltdzNXbVc1bEs2RngwdjVVZWhubWVhQVRiakNnWUZtSWh6VjdIU1AzUlhUOEI?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-20T01:40:54Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario remece el mercado y oficializó a José Carabali para Liga 1 2027: “En casa”",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcy1QM1ItblE3bDJHdmdPQl94VC1saDZqRklaU1pNMFlRVEZSQlpYaTl5NkY1NHhTaExwX2tqMWRVbE9nYnh6QVU2dGZxcTBHYmNkb3k1VEVHcVo2ZVhJS09jVzFyWkZMa1hVWjMwWUdCODlFOVRaMUJubl9Mc3pDSUl5R2o0QzRXQlU3TktKbjlWTGNKZGNHU0dZWGJ1NXNySXVZZE9pYkd3WVY5NWtBODlTZHMzTkFsYVoyU1lrdE90U0FxalU3VHV5TjJHNnpWLVFjeNIB2gFBVV95cUxNUW4wR1VLMXhwdXJGaUR1VzdZeXY4Rl9XSjJmdUxDMHdqb0Q4M3VSOWxfQ3huR1pfUTM5UW02X0lNa3Uxd3ZGREpzNTBlYS1BYXlzSGF2ZmlHX3JYc180TWs5NGlnLTFrZmhpcVlNRFJhdjc3SS14bUlpamFRWXkzaWZRNFJQc24xWFZUT0VrYlktTTVfLVRrMW1GajMwUGFHUWp2VEJMa0JiLXVCNnR4VU9GLUdMeVZibFhTcVVuNHdiV0tjNHdwSDEzelhETHdEQUwzcjhiU1hkdw?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-20T00:45:03Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Adrián Quiroz, con contrato en Universitario, reforzará a rival directo en la Liga 1 2027",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSGxnM0VtMDVyTzQ0RmlqNlo4T3RFeVNQU2F4QmRyWExlNXVRSHJuOWJGemQ2bnFlX1R1Tzkwc2FLV3ZTRVB0djU2bXZxcGxpdkc0TTc2OUw1T0I1RVp1WkdoTlZadHRyUi1iMVpkbm5kNU1PbDdtNWY4dmYyMmRpSUl4eFpBOWR3T01kV2lhNFc5d0dzVDV2MnpFeEVBZXh6cVJxN2lyZnFubkRUVXFMTktMcThYWmZyczdRc1JWaDgtSk92T1BwQk5qbm5aTll6YUcxS3JuUGJ3M19v0gHiAUFVX3lxTE5oTVc4MHZ6dGpJd1otRGx5bkFqNjZUU3pWZF81V3FtdGF1NklJQUtZUWVuekVyMVU4RDBqUGxsWVBoeGtIRGllY09yTkJndEl3RzZkUlg3cUJTYlpNeFBtZ0VzaGNKdG5Lb2FqSXRkZ1JFNXhzVFE0MlFmV1RoeFQ4bVJMRDJ6MmEyR3dqQnI4Wkt0RmlBcUw2M3NwTmtnc0RBSjRFR0pRNVZUdEp1cGNIa1I5Z2hiNlc4NEpyRjZvR2JscFA4VDlfb2k5T1pRR041b0F4UnV6Rmd1ajlPdE90WFE?oc=5",
    "source": "Diario Libero",
@@ -64,6 +94,28 @@
    "section": "mercado",
    "type": "alta",
    "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Yuriel Celi, con contrato en Universitario, recibió fuerte noticia para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcktEaXgySzI1S2JKcnMwdTJ4dFdiLVN2X0Q1X0tqVTI2eERKeEhjMU04WGtaeWY1Vi02eDJ1WXl4UnpqbmRiNHBEZjMzVmlEdDVSbjRSY1F4cUh3RE5fTm9SdzlKZWJxRXNSVy0xU3gxY3VBQWVrZUFlMDVFVHNHTWpEeGpRMU5LSG50bEpoUkhFU2lBUmhYM2ZFQ3l0TE44YlMwZ0daNy1yNmhYTFFpN2hkTGdnWlZlQjU4VDNEWDQ1Z2hCQjRudUlueTNHMUNyWUYwN9IB2gFBVV95cUxPM2dTTEZLdnZ3WmNWMDRaSEk1NDFsT3NKamJ0U3J5bjF6TWh0SjNNdWZJZC1jN1pwZXRURlBLV3NrUzlNUmFPMlExOGNtQlo0c1R3b2hWcUVjaXhOOV9Ca19WLVhOMG4ybDRYejZqd05OSm42MTVvamxQblZydlVfazFnUWV0eWFBTXl0UVE1ay1KQXR3dzRlaXE1SzRyQ2NCbldlak5LRkpHeVl4RFVRcDg2MmtmdXVGSGE3NGFFM1EtU2RvbmJvR3BBamQwRi1yNktKYUhoZEtnQQ?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-19T23:30:00Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Ex Al-Fateh de Arabia Saudita elogió a Universitario tras firmar con el club crema: \"Historia\"",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUNOUVpnXzBZa0RaNTNYREpDX21oRlFjTEZ0RjNMclRCM05xcEY0WV9iSFhpQl9vbWdQUUh4cWpyNEdwbHhSZFZhODVJOXlFOTZPV1VsbFpLMjRsM3BzdjZ4S2F2QVgtcEpuOWxISFJlZm9WcWFoLVlJWm9LcGV5Z2w2dklKQm1lQ3habUgtY1hCcllrQ212dGFWWGFONFoyeFBjVjlvaFo1ejRrZjIzQ1d1SGN2Z1hhTFB3c1NEYmdCSnA5QTItQjdCZFR6ai1Ja3hEdE5BQ1VxSVpzbEJUWndkbFTSAeoBQVVfeXFMTWZucVkzYk03VFhvOEtBTktQM0c3QlBQMm9IV2h2aGtLdnJfOTF2TW1oYUxlUFR0STZ4OS0teUtiZC1BcWhOUnJzdkEzbG9CcDRPV2JPaDc0ZV95VGwyM2owaWh6ZXV1b3hKLWJtMnFBUnFlM1c2SjVJTG1za3JQc0VycUhGeGFCb3ZCNndqTUNqdk12X0hFbndkTmJPa1NlYUdIN2xCbmFmOFdsZDh5bXlEd0lnUDdoZXR3M1A5cnZIeHcxTUZ2Z3VLT2JKWm9OMlQ4bmRkM1FzZVExX0lUTlFFZEtDTERqY013?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-19T23:23:13Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
    "u": true
   },
   {
@@ -166,28 +218,6 @@
    "u": true
   },
   {
-   "title": "Capitana para rato: Stephanie Lacoste continuará en Universitario de Deportes para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDV2Vmd4ZTlUQ2h0U0JKN3gwTVRaR05qUVdaQ3ZLb0x2VUVWUzhFRUZBNmwtNEVPN3EwLWRQdmRqVkpGd2c4V2xZZlEtZ3FtVnBIcDE1UkpCU3FQRkFwaGZ3VjNaLXJjcmZzX2pxeGJXSzUtbGN5NkQ0elJLV01PMVp1NmU5bDA2eFg1aXRGNUt6VEFvRnI1MURrMEhkNTY1eDFvY3d6OXNicUFMNFZfblFidlRoWHYwZ0M2RVJVU3FRVmtveXpyVnVqWV9WRjRX?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-19T15:51:17Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario oficializó la salida de Adrián Gilabert y anunció quién asumirá la Gerencia Legal",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNlI1Tk9aZWtGTUdUWDJtWjNTcmpia3NFbEk3WHl4c29Cb3M2U3RMZkI4QW1FOU0wczFrYXhsYUtNMDI5NnkxcmNoNjlDVjNEZlRqa3FWMjY0OUtNQkpFSTBpSHJOaFVtTWIzT1M0b0dLNkJFS3dpRFBWT2RUSmhIQ2pGb2F0Y29fZThXQjZBZGQzUGozeU1jWFpRUUdmd3NUT2dKdW5tSXA5SkZEYnNBUFFYeTdLTE90YVV6UWkyMTRVUFQ1dVNyUjdOWVdrT1IxdzdZSlJUaW5CdVoxVEJpRWNsVThaZ0thbUZn0gH_AUFVX3lxTFB4cDV2Q1FTdGFXLUxNLThCZUg5Y1RZalFrUkJodTJaMHdZRXRSZkhNOTdnRkhzeW5tZ2NRX29Eb3d4Mk1pOE1WbEdINzNLU2lkVWZ4czExeE1RNDBzWm9Tc2pDcWo4a3YtNWdjeEdYeE1JMTFudTloeGQ5bjZsZmRscHpwYVAzalI5bzgtdjRHSDdPUTNQOG90SVAxRkRLNnBjeHNzMVlQVnBnYXNleDZtZVhsTGxuLWcxa0ZWakF4WkF4RUNhd3hxMy0yRi1id3NQRlpIbU1paWgzMDFETVRfLWZiQ0MydXp1bVJlVDJIWWZKWVNHeUNLUnpQNDd4RQ?oc=5",
-   "source": "El Comercio Perú",
-   "source_url": "https://elcomercio.pe",
-   "date": "2026-12-19T15:46:26Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Fichajes Alianza Lima: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTUtnaWxkYWkwOHdFX01OY3hsZWM2VzlYV0wyS25iZlhEUmljdlpVSFl6dnhmYTZlR19RVW5BTWQ0WENPOWZFS1dhRTNmLWZGeGZnM3A0NC1fcWdNbVI5RVBoTzFYUjNHeDVJN2ZkdXR0WGE2MTRlcU5tdWdZNUlYRUpBRXNMc3Zzak1SaGpUd1BnUUtzaXBnNU1hdkFrekpVMW5wOTVtclpfVTVPQTFoc0wwR1l1ei1aMVdMOWp4a0owdE84TGQ3VWREblZBUlR1ODNoVDdjbVRpNDVkNG5hT2thWdIB6AFBVV95cUxPWkFuU2U2cEVKMXJDUlZlaVNrbTFKNDZUbGlQOEdHX0hDVjRBbVNDQm1veng0QWFvNmdBcndMeDhMSWtSSGdFR05qamE4ZmJnZmlpTWMtR1p0OGxMRkZ0Yzg0cUMyNGFOb3E2SlJVSzdidFNKeVNVWWJYb0ZxU2V6QVRuc3VpV2EtVlFzcTRhSUg3RWNIWkpJZXV1WUFVeVJCellhb1Bna3ZhN09weG83LWNYa1RTUkE3QTM0dF9WeHBJLWd4QTNfRlQzZjYyT3lObmtUUWVmOFNYWEV6dU9ObjVPaTVMbF9z?oc=5",
    "source": "Diario Libero",
@@ -197,28 +227,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Franco Velazco respondió a Adrián Gilabert tras su salida de Universitario: “Lamento sus palabras inoportunas”",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDJMX0ZUOV81bUpfdVNLMXBiVkxZQy12eWtULTJVcG42QVlGOVMyeUZTN0QwbjJ6aFE0Rjg4ZG0wQ2xBekpIRkJkR1MwWWFVNDV3X2pCWk9pRldid0tBT2FmUWdvanhQWFN1YnZwNUVCV1VlYlQ4ajBLT3RCNGtnNC1NekJ4WnU0LWdHQ1UyR0k0MjVqQ0d4VVB6SVQ3eER2alhsQXNkcjdCeEc2b2JqZ3psbzd1V0JVRzI5RlNCUFdlSUVHbUtsR0JwcEs1eTdjTm5sNDVR?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-19T15:07:50Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "\"Dejé de sentirme parte\": Adrián Gilabert, gerente legal de Universitario, anunció su salida del club tras cinco años",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYWpJdGVoTXdjN05qVHNFN1B3TlZPMnZZUlJmUVFrRUxCT0ZmdnJSMjlSLUZydm10QUxseXBicFBZVVo4RzhCWXd0UExRVHVfUV9OVGo4U3g5SGJmMDlqcWVPbjZmZjRpaUFzX29vaHNTWkRJeEV5LWtLQU9HQThCTjFaWF9uVlBQMEQydGRNdmVMMTlQRFYtUVNXTnFvcm5tUGJTRE81MzJPeC14WHJ1aXVFaFVYMnk2NW5pZVpHdjJiNnViRGhQbzQ3a0t2OU1QQXdlYlM0LTN3bkFkOUtKZg?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-19T14:40:47Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
   },
   {
    "title": "Sport Huancayo vs Atlético Nacional: programación confirmada de los partidos por la fase 2 de la Copa Libertadores 2027",
@@ -510,11 +518,11 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 0 anuncios nuevos"
+   "detalle": "33 notas leídas, 1 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "83 titulares 2027"
+   "detalle": "82 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -522,11 +530,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "69 titulares 2027"
+   "detalle": "71 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "6 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -534,7 +542,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "31 titulares 2027"
+   "detalle": "32 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
