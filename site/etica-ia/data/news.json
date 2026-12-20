@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-20T14:19:46.115663+00:00",
+ "checked": "2026-12-20T14:21:49.070873+00:00",
  "changes": {
-  "checked": "2026-12-20T14:19:46.115663+00:00",
-  "baseline": "2026-12-20T14:07:13.100708+00:00",
+  "checked": "2026-12-20T14:21:49.070873+00:00",
+  "baseline": "2026-12-20T14:19:46.115663+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Educación inclusiva: cómo la inteligencia artificial y la tecnología ayudan a transformar las aulas",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamV3WjI3MUxGeDhEZWh2X2VNSWpUTGhETm9sQXFMUGNuNTNiR0JjUlRfRFc0ZC1zOGRtYk9zUGlPWmNTRUVjbGxRWUxpZEZJYlpIaE14Z1lwQzltWngxSGFCNFFRMWJFMWZHeVRkZ3hrTkx6bC1Eay1VVGdhc3BpbFBOMlpXNUU5ZU03MC1lNzRCNVZkRGg2cmNNMmdFQ1J4R19nWlpnR2lOYU5oQ3EtVUpwTFA0cTg?oc=5",
-    "d": "2026-11-26T18:44:55+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T14:19:46.115663+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-20T14:19:46.115663+00:00",
- "updated_lima": "20/12/2026 09:19",
+ "updated": "2026-12-20T14:21:49.070873+00:00",
+ "updated_lima": "20/12/2026 09:21",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "infobae",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
