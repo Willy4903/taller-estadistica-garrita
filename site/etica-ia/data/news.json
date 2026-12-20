@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-20T08:07:18.829337+00:00",
+ "checked": "2026-12-20T08:20:09.597574+00:00",
  "changes": {
-  "checked": "2026-12-20T08:07:18.829337+00:00",
-  "baseline": "2026-12-20T07:55:25.508873+00:00",
+  "checked": "2026-12-20T08:20:09.597574+00:00",
+  "baseline": "2026-12-20T08:07:18.829337+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-20T06:07:14.346724+00:00",
-  "baseline": "2026-12-20T04:55:51.845724+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
-    "d": "2026-12-16T17:12:14+00:00",
-    "f": "Ahora Tabasco Noticias",
-    "r": "Mundo",
+    "t": "Método de reconstrucción de imágenes de atenuación ultrasónica asistida por inteligencia artificial para la detección y diagnóstico de cáncer de mama",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFFQTJ4TVktNE9sSnMzRVQ1T200UGpTckM1ZG5FdFpuRzNEV1pwc2NIME0zcWktS3ZpME1pS3hNTmRRUlp2c040RTNUTEJRZWR1R0I3UGU1dzRTSUw1cVdKQ1N0U3Jkb3c3V09nbTloejU3OERoODFLYVZUOW1NcDVYbFdJVi05aE44?oc=5",
+    "d": "2026-12-19T18:41:09+00:00",
+    "f": "Prociencia",
+    "r": "Perú",
     "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-20T08:07:18.829337+00:00",
- "updated_lima": "20/12/2026 03:07",
+ "last_changes": {
+  "checked": "2026-12-20T08:20:09.597574+00:00",
+  "baseline": "2026-12-20T08:07:18.829337+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Método de reconstrucción de imágenes de atenuación ultrasónica asistida por inteligencia artificial para la detección y diagnóstico de cáncer de mama",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFFQTJ4TVktNE9sSnMzRVQ1T200UGpTckM1ZG5FdFpuRzNEV1pwc2NIME0zcWktS3ZpME1pS3hNTmRRUlp2c040RTNUTEJRZWR1R0I3UGU1dzRTSUw1cVdKQ1N0U3Jkb3c3V09nbTloejU3OERoODFLYVZUOW1NcDVYbFdJVi05aE44?oc=5",
+    "d": "2026-12-19T18:41:09+00:00",
+    "f": "Prociencia",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-20T08:20:09.597574+00:00",
+ "updated_lima": "20/12/2026 03:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "id": "infobae",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 61
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -221,6 +234,17 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "Método de reconstrucción de imágenes de atenuación ultrasónica asistida por inteligencia artificial para la detección y diagnóstico de cáncer de mama",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFFQTJ4TVktNE9sSnMzRVQ1T200UGpTckM1ZG5FdFpuRzNEV1pwc2NIME0zcWktS3ZpME1pS3hNTmRRUlp2c040RTNUTEJRZWR1R0I3UGU1dzRTSUw1cVdKQ1N0U3Jkb3c3V09nbTloejU3OERoODFLYVZUOW1NcDVYbFdJVi05aE44?oc=5",
+   "d": "2026-12-19T18:41:09+00:00",
+   "f": "Prociencia",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Inteligencia artificial autónoma: América Latina corre atrás en regulación",
