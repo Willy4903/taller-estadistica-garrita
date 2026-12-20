@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-19T23:02:21.409267+00:00",
+ "checked": "2026-12-20T00:07:25.184881+00:00",
  "changes": {
-  "checked": "2026-12-19T23:02:21.409267+00:00",
-  "baseline": "2026-12-19T22:20:31.294489+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-19T20:07:29.336279+00:00",
-  "baseline": "2026-12-19T18:24:59.437968+00:00",
+  "checked": "2026-12-20T00:07:25.184881+00:00",
+  "baseline": "2026-12-19T23:02:21.409267+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "La regulación de la inteligencia artificial debe poner en el medio a los derechos humanos",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
-    "d": "2026-12-02T19:37:04+00:00",
-    "f": "Gaceta UNAM",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
+    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+    "d": "2026-12-20T00:01:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+    "src": "elcomercio",
     "c": "etica",
-    "topic": "normativa",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-19T23:02:21.409267+00:00",
- "updated_lima": "19/12/2026 18:02",
+ "last_changes": {
+  "checked": "2026-12-20T00:07:25.184881+00:00",
+  "baseline": "2026-12-19T23:02:21.409267+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+    "d": "2026-12-20T00:01:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-20T00:07:25.184881+00:00",
+ "updated_lima": "19/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "cepal",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+   "d": "2026-12-20T00:01:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "Inteligencia artificial autónoma: América Latina corre atrás en regulación",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVE3cUdVS1ZSdkpNSVZ1ekFlZ3ctU2tTMTVDd2VOYzRnOVdQZlVYcVVKX1pzNERGcXJaQnA3WERXMU5JMXAtSWpndEwwYU1GTHg0ZFAzS2pZTzBBMzdBeUg5Ri1iLVpYeEdoXzRnaThiNm9zLVZfNXZYQmJISFp3VEFrX2s1aFpNMlU3Z1FNbk9MdWxqMmMwcDdfRnljRWNOakZhSFVNd2dLQUs4QTJaajBLRUZkV0R2WC13YTVra0hsNWNG?oc=5",
@@ -364,17 +388,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-   "d": "2026-12-17T18:01:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
@@ -680,7 +693,7 @@
    "f": "24-horas",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
