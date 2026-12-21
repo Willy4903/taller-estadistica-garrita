@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-21T04:07:12.442591+00:00",
+ "checked": "2026-12-21T04:20:50.032742+00:00",
  "changes": {
-  "checked": "2026-12-21T04:07:12.442591+00:00",
-  "baseline": "2026-12-21T02:20:03.913869+00:00",
+  "checked": "2026-12-21T04:20:50.032742+00:00",
+  "baseline": "2026-12-21T04:07:12.442591+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
-    "d": "2026-12-21T02:20:40+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-21T04:07:12.442591+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-21T04:07:12.442591+00:00",
- "updated_lima": "20/12/2026 23:07",
+ "updated": "2026-12-21T04:20:50.032742+00:00",
+ "updated_lima": "20/12/2026 23:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -109,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -178,8 +165,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 39
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "privacidad-pe",
@@ -189,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -208,8 +196,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 94
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1287,7 +1276,7 @@
    "f": "Comisión Económica para América Latina y el Caribe",
    "r": "Latam",
    "s": "",
-   "src": "cepal",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
   },
