@@ -1,49 +1,49 @@
 {
- "checked": "2026-12-21T05:18:20.296678+00:00",
+ "checked": "2026-12-21T06:07:31.295707+00:00",
  "changes": {
-  "checked": "2026-12-21T05:18:20.296678+00:00",
-  "baseline": "2026-12-21T04:20:50.032742+00:00",
+  "checked": "2026-12-21T06:07:31.295707+00:00",
+  "baseline": "2026-12-21T05:18:20.296678+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Brasil avanza con una ley para regular la inteligencia artificial: estos son los límites que tendrán las empresas",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTXNnTVdJX2F2ZVZ4anVlV2xRRVduTkNZNkhiMjBKSmVWcFJVYkhUdExEQnM0YUgwM3NENE9pZnhwRTQ3NWFnRm1TVHl4LUdidHlXd2RQVDhfQTc2ZjloQnIxMlNITS1Hb0VGTjlpQ0J4Q25GQWV3LWlNVlg2d055U21LWFJ2QXJXelBDSGZ0WFlFWjFaZVZRZURSS0VfcUZYakJwbHlLalEwSVo5U2c5UExEcElOSjI2ekl0LWEydUF2VW5fSjV0aElJZmZpb09MSkZCMklBV2F4aUJqdFN1Uzc4ZGZNb3k2b0HSAYQCQVVfeXFMTW92MmtycUVFQ2d1SUduVVVQVmJpbnJHUWJLYzVsUWljZnVxQTBQSGJvandiNFBpVFpzNDVOREI2Z2RyajVqLS1hUVVnclpxSTJTSFRFLUlTb3pNU1NYUnByVkY0TTVJSlNnQnp5VHRmeDUyb2hxeWVQY1B6NWVCdnRESThuaVRHTmVna1pDWExMUWwxNjVLbVpoZUcxa0dTUzBJeklYVkxCdTVBc3RLMWZDTTJOVC1wU3RlN0JMZ1NKeXFwUWdIejUtQ2NHc0VDeFlMOW55NWlrVHN5bkJUZU9pUkRZUnE4c21PenpwM0tWTkg3UlFVdEN3UXdENEJlVUFyVE0?oc=5",
-    "d": "2026-12-19T13:16:00+00:00",
-    "f": "Infobae",
-    "r": "Latam",
+    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
+    "d": "2026-12-21T05:24:10+00:00",
+    "f": "Agencia Andina",
+    "r": "Perú",
     "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "src": "andina",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-21T05:18:20.296678+00:00",
-  "baseline": "2026-12-21T04:20:50.032742+00:00",
+  "checked": "2026-12-21T06:07:31.295707+00:00",
+  "baseline": "2026-12-21T05:18:20.296678+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Brasil avanza con una ley para regular la inteligencia artificial: estos son los límites que tendrán las empresas",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTXNnTVdJX2F2ZVZ4anVlV2xRRVduTkNZNkhiMjBKSmVWcFJVYkhUdExEQnM0YUgwM3NENE9pZnhwRTQ3NWFnRm1TVHl4LUdidHlXd2RQVDhfQTc2ZjloQnIxMlNITS1Hb0VGTjlpQ0J4Q25GQWV3LWlNVlg2d055U21LWFJ2QXJXelBDSGZ0WFlFWjFaZVZRZURSS0VfcUZYakJwbHlLalEwSVo5U2c5UExEcElOSjI2ekl0LWEydUF2VW5fSjV0aElJZmZpb09MSkZCMklBV2F4aUJqdFN1Uzc4ZGZNb3k2b0HSAYQCQVVfeXFMTW92MmtycUVFQ2d1SUduVVVQVmJpbnJHUWJLYzVsUWljZnVxQTBQSGJvandiNFBpVFpzNDVOREI2Z2RyajVqLS1hUVVnclpxSTJTSFRFLUlTb3pNU1NYUnByVkY0TTVJSlNnQnp5VHRmeDUyb2hxeWVQY1B6NWVCdnRESThuaVRHTmVna1pDWExMUWwxNjVLbVpoZUcxa0dTUzBJeklYVkxCdTVBc3RLMWZDTTJOVC1wU3RlN0JMZ1NKeXFwUWdIejUtQ2NHc0VDeFlMOW55NWlrVHN5bkJUZU9pUkRZUnE4c21PenpwM0tWTkg3UlFVdEN3UXdENEJlVUFyVE0?oc=5",
-    "d": "2026-12-19T13:16:00+00:00",
-    "f": "Infobae",
-    "r": "Latam",
+    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
+    "d": "2026-12-21T05:24:10+00:00",
+    "f": "Agencia Andina",
+    "r": "Perú",
     "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "src": "andina",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-21T05:18:20.296678+00:00",
- "updated_lima": "21/12/2026 00:18",
+ "updated": "2026-12-21T06:07:31.295707+00:00",
+ "updated_lima": "21/12/2026 01:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "infobae",
@@ -139,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 7
   },
   {
    "id": "cepal",
@@ -189,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -209,14 +209,14 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
   {
    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
-   "d": "2026-12-21T02:20:40+00:00",
+   "d": "2026-12-21T05:24:10+00:00",
    "f": "Agencia Andina",
    "r": "Perú",
    "s": "",
