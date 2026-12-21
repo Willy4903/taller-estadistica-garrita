@@ -127,11 +127,15 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_etica_news.py
 
+      - name: Actualizar datos de Vigía Dengue (OMS, NOAA y aviso de boletín CDC)
+        continue-on-error: true
+        run: python scripts/fetch_dengue.py
+
       - name: Guardar datos en el repositorio
         run: |
           git config user.name "ia-radar-bot"
           git config user.email "ia-radar-bot@users.noreply.github.com"
-          git add site/data site/history site/liga1/data site/liga1/img site/visual/photos site/futbol/crests site/etica-ia/data
+          git add site/data site/history site/liga1/data site/liga1/img site/visual/photos site/futbol/crests site/etica-ia/data site/dengue/data
           if git diff --cached --quiet; then
             echo "Sin cambios en los datos"
           else
@@ -148,7 +152,7 @@ jobs:
               # los conflictos solo afectan a instantáneas de datos: se conserva la versión de esta
               # ejecución y la siguiente actualización la corrige. Cualquier otro conflicto detiene el flujo.
               conflictos="$(git diff --name-only --diff-filter=U)"
-              if [ -n "$conflictos" ] && ! echo "$conflictos" | grep -qvE '^site/(data|history|liga1/data|etica-ia/data|futbol/data)/'; then
+              if [ -n "$conflictos" ] && ! echo "$conflictos" | grep -qvE '^site/(data|history|liga1/data|etica-ia/data|futbol/data|dengue/data)/'; then
                 for f in $conflictos; do
                   git checkout --theirs -- "$f"
                   git add "$f"
