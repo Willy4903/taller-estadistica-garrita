@@ -1,49 +1,97 @@
 {
- "checked": "2026-12-21T16:21:00.425425+00:00",
+ "checked": "2026-12-21T18:07:11.501662+00:00",
  "changes": {
-  "checked": "2026-12-21T16:21:00.425425+00:00",
-  "baseline": "2026-12-21T16:07:13.222676+00:00",
+  "checked": "2026-12-21T18:07:11.501662+00:00",
+  "baseline": "2026-12-21T16:21:00.425425+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 2,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Reglamento europeo de Inteligencia Artificial (AI Act): qué es, qué prohíbe y qué cambia en 2027",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVpoRjRrRXJKeGVLUDVMa1dNcWVKdm5BOV8xWUdXWGJWeFF0NHF2LVJnQWk4TDFsUXpIc0lyRjBZanZlaXVCOGs4MGJpVHliUmxreGUtb3JKeWljRlZadTJYUnBVZ3VkYllDM3psTEgwTVJKZFRzVms1TmxEd1RYVktld3l2ZGRhaENVb0xpWjV0cjhMYnB3UWRjMGk1RHNWMnEwWkJ4U1ZscVNQNFHSAbYBQVVfeXFMTVRfdHRuenY1RmUzbEpwUTlPTnBFajJ3U0lXU2VERHBhYkQ1Z0c5TGNud2wzaGp6OUJnRTFLQzdheUZMOEU2N0wtdFBCS0J2dEhDeV9XdDBBSmhXM1E2cHMzVVFoNGtVb3pwdjdhNjhvZzY3ckFGbkRTWXRpZzFjeXRISG1kWU9BMV9fR2ZwM2ZyLUUzRXZQV1p6bzlTQXI0N1owRkU0bmplT3JJX2xzdG45T1FuT1E?oc=5",
-    "d": "2026-12-21T12:04:54+00:00",
-    "f": "LISA News",
-    "r": "Europa",
+    "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
+    "d": "2026-12-21T17:28:00+00:00",
+    "f": "Uniradio Informa",
+    "r": "Latam",
     "s": "",
-    "src": "normas-mundo",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "OpenAI suspende un experimento luego de que sus agentes de IA organizaran una boda virtual sin que nadie se lo pidiera",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-suspende-un-experimento-luego-de-que-sus-agentes-de-ia-organizaran-una-boda-virtual-sin-que-nadie-se-lo-pidiera-noticia/",
+    "d": "2026-12-21T17:23:46+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Los agentes comenzaron a perseguir sus propios objetivos tras una configuración incorrecta que les permitió eludir algunas medidas de seguridad.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+    "d": "2026-12-21T18:03:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-21T16:21:00.425425+00:00",
-  "baseline": "2026-12-21T16:07:13.222676+00:00",
+  "checked": "2026-12-21T18:07:11.501662+00:00",
+  "baseline": "2026-12-21T16:21:00.425425+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 2,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Reglamento europeo de Inteligencia Artificial (AI Act): qué es, qué prohíbe y qué cambia en 2027",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVpoRjRrRXJKeGVLUDVMa1dNcWVKdm5BOV8xWUdXWGJWeFF0NHF2LVJnQWk4TDFsUXpIc0lyRjBZanZlaXVCOGs4MGJpVHliUmxreGUtb3JKeWljRlZadTJYUnBVZ3VkYllDM3psTEgwTVJKZFRzVms1TmxEd1RYVktld3l2ZGRhaENVb0xpWjV0cjhMYnB3UWRjMGk1RHNWMnEwWkJ4U1ZscVNQNFHSAbYBQVVfeXFMTVRfdHRuenY1RmUzbEpwUTlPTnBFajJ3U0lXU2VERHBhYkQ1Z0c5TGNud2wzaGp6OUJnRTFLQzdheUZMOEU2N0wtdFBCS0J2dEhDeV9XdDBBSmhXM1E2cHMzVVFoNGtVb3pwdjdhNjhvZzY3ckFGbkRTWXRpZzFjeXRISG1kWU9BMV9fR2ZwM2ZyLUUzRXZQV1p6bzlTQXI0N1owRkU0bmplT3JJX2xzdG45T1FuT1E?oc=5",
-    "d": "2026-12-21T12:04:54+00:00",
-    "f": "LISA News",
-    "r": "Europa",
+    "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
+    "d": "2026-12-21T17:28:00+00:00",
+    "f": "Uniradio Informa",
+    "r": "Latam",
     "s": "",
-    "src": "normas-mundo",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "OpenAI suspende un experimento luego de que sus agentes de IA organizaran una boda virtual sin que nadie se lo pidiera",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-suspende-un-experimento-luego-de-que-sus-agentes-de-ia-organizaran-una-boda-virtual-sin-que-nadie-se-lo-pidiera-noticia/",
+    "d": "2026-12-21T17:23:46+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Los agentes comenzaron a perseguir sus propios objetivos tras una configuración incorrecta que les permitió eludir algunas medidas de seguridad.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+    "d": "2026-12-21T18:03:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-21T16:21:00.425425+00:00",
- "updated_lima": "21/12/2026 11:21",
+ "updated": "2026-12-21T18:07:11.501662+00:00",
+ "updated_lima": "21/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -99,7 +147,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "andina",
@@ -109,7 +157,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -129,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -139,7 +187,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 12
   },
   {
    "id": "cepal",
@@ -189,7 +237,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -199,7 +247,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 73
   },
   {
    "id": "normas-mundo",
@@ -213,6 +261,39 @@
   }
  ],
  "items": [
+  {
+   "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
+   "d": "2026-12-21T18:03:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
+   "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
+   "d": "2026-12-21T17:28:00+00:00",
+   "f": "Uniradio Informa",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "OpenAI suspende un experimento luego de que sus agentes de IA organizaran una boda virtual sin que nadie se lo pidiera",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-suspende-un-experimento-luego-de-que-sus-agentes-de-ia-organizaran-una-boda-virtual-sin-que-nadie-se-lo-pidiera-noticia/",
+   "d": "2026-12-21T17:23:46+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Los agentes comenzaron a perseguir sus propios objetivos tras una configuración incorrecta que les permitió eludir algunas medidas de seguridad.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "Timothée Chalamet y su advertencia sobre la IA: “No queremos morir todos”",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/timothee-chalamet-y-su-advertencia-sobre-la-ia-no-queremos-morir-todos-noticia/",
@@ -286,17 +367,6 @@
    "f": "El Comercio",
    "r": "Perú",
    "s": "Cuatro exinvestigadores denuncian que las presiones comerciales y los incentivos económicos habrían debilitado los controles de seguridad de la IA.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
-  },
-  {
-   "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-   "d": "2026-12-20T00:01:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
    "src": "elcomercio",
    "c": "etica",
    "topic": "seguridad"
@@ -2711,6 +2781,17 @@
    "topic": "gobernanza"
   },
   {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "RPP Noticias",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14eFdoTi1ZNVAxU1dsSmpkTU1mdVFrTUlzUUJDUmttYXY3ZGhxaEdlQU9KemR3eVRMdUkwOU5JZ1RRQzAzcHZtWEd1NV8zMktRNnJvRk1mMUx3clJ1QUhpblBKQS1UcXNqM0ZqOGhYUE5QcXdzN09qWA?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2731,17 +2812,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "RPP Noticias",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
