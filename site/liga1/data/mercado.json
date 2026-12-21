@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-21T01:19-05:00",
+ "updated_at": "2026-12-21T03:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -440,12 +440,6 @@
        "date": "2026-12-20T20:23-05:00"
       },
       {
-       "title": "¡Culebra para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
-       "outlet": "Depor",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
-       "date": "2026-12-20T20:27-05:00"
-      },
-      {
        "title": "Alianza Lima renueva a Eryc Castillo con un contrato a largo plazo (VIDEO)",
        "outlet": "Yahoo",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdW0wc1hBNjdsQ2RKZ3ZjN3c0Yk8waXdIdzNwVS1wSExSSkhubDJ3Rk5rd0U2RlRrTFREdTdyWkhZN1N2cTU4M2RsRElHZVFsaXlzTjN4dzdEV3RmTURtTjJvYnh3UlJpTGVUY0s3NFMyUW1IeVhSR3NuVDZQVVgyYlBFc1l0NU5zVmZXZ3BaS1dmWWNHRlE?oc=5",
@@ -456,6 +450,12 @@
        "outlet": "ESPN Argentina",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnpmbW9jcFpmQlRXTEs3SGYyc3Z5dUNCMDZMWHBkNjB2ZDFrRVZmd1kyNFlpUjdmRDFzVTViQkc1YkFfWm04ME51ZmpiZ0c1Y3Z4VXlvbkhlN1VOTFZfUUViSV9CRG94RzR4XzBELWVuRjl0YkZ5ZFVTNGctVjhmTzVnelZ4MzItZWxEWVV1QmpacHBmaTZOMmNGQU10c2Y2aC1vR0JQWWpHakg4Wm5n?oc=5",
        "date": "2026-12-20T20:38-05:00"
+      },
+      {
+       "title": "¡Culebra para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
+       "outlet": "Depor",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
+       "date": "2026-12-21T00:29-05:00"
       }
      ],
      "auto": true
@@ -493,6 +493,12 @@
      "date": "2026-12-18T20:41-05:00"
     },
     {
+     "title": "Alianza Lima está cerca de concretar una importante incorporación para la temporada 2027: “Vuelve”",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLVhZMEhtUElLbGEzZVhoejdLeWtfNTdFUDgzeEhVa01td3dmZ2xGdDY1U1Z5LW5tODM1V2VLS0hzRE5VVTBZTVpqMG9FTkI2WDZOdXBIbm9Gb3JnY29lbjFZY1M3V1JzS0FxYU51UWZaMTlXVEEtTEhzdWZZSjJDcVZUWDFRS19xZ1JELXRpTEhxaHA3czNwa0l4aVFqZzVDYnI5bVhoUnZkbXNfWFRxNEMzNHJYalFKb282T0wwelZESHlkNng5YVIxUWlnQnJYUVBnc2RnNWZjSDjSAeABQVVfeXFMUGwyTGhGYTRmUHFaSWtSTVdNVkNmVVFNV3djTzJRS1hKNjBZbmdkUFNvVE1nbk5wNG9fVGt5cTFBMTRlbk5jdWR4bzZGLVJSc1J5Q05XOVpRVllSQlVCc1JST0pQVTJ4RmVQZkMyenIzVWdFYlN6T2phRWZ3dFRHdUMwOG5xd05GRUY4OXJ4Znl0eUJHR1U0eFpLTWh4QzVObmxHdmNIa29QaUQ1NkxNVTQwRFFiVHdRaldpMzNYeHpqZzcwWHRsdGNXS2tPQjZ0YWtjMHhfYjNGYlZPdTZwVzY?oc=5",
+     "date": "2026-12-17T13:01-05:00"
+    },
+    {
      "title": "Noticias de Alianza Lima hoy: la renovación de Jesús Castillo, la continuidad de Eryc Castillo y el interés...",
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQjBicjdLdzVVWWhlcHphOHc1REs3NG41UWtJYkxRMjdPVzU0UUlYS0E5dmE3dHp0TnFzeFVWVjBKdEZ1RWJTVTVlRmExTG4wN2xCSE83V2R3a2NVTXQzbl9VeXJQQzQ4N0duX2NOdnlDZlhMdVZvUVdOUHdNUWZ6NjBwTTNEZV8xdVNsbXFTR192c3NraDVjUndkX2lSNVBSV184bmgzM3M5dVFHcFhJdUM2Yk8waURseXUwTnM0NGJubTVWSW1NdmV2d2QwZTdrV2hYaGF4MGJVV0dTcWp2d1BrYk0tNDdvQTduVUZSZ9IB9AFBVV95cUxQVlZGSmRZNFMzOGVSNENwY0hObWxHeWVwMG8tWWxmdXdtdjEwa0oxa2pIM1JwVW1xaU9vY21XMGd1aE4wSmhhcTJZSngwVUZqMkNxaVZZaEdjUDZ5aWJLLXRodVotaFBpbkgwbU5ZNmdENld4YjducEZHU3hGaTFabUIxS1J6TWZTYXJwYkZJeTUzRTBOYXdiYWJnOUktU0dpTnpUc3IzZTR6N2lleC0zdjhlMnl2anBFMVFTVG1YSzU2dUM0WGxGLVJ4bVI4aFNLZnhzZFdNRGtILVZ0aHlJc09xd1NjQ1o4S1RJQi02aXQydnNV?oc=5",
@@ -503,12 +509,6 @@
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmpYd05nWG9seFZlNkdFT1JmQVlHTUlPNFprbUpCVHloUDliSmY4N2hySWJnTVYtdFNJakw5UXRjYV9oZGVjOVpQM3Z1RGppZkFlam9CSHJzTFdWR1J6SE5TeFNMT1dtcjA5YUh2U3pSZWxSSDJhWjdiTVpMbGJqSGhpMUdPV2RiMjl6bUNHVUlEUVRrWXN2QkQwaGdkdXpDS3QyTDk5bnpPUWlzczBNbVVKVTRNeV85RlhJZUI0Yks5QjdpUGsxM0JKRFlhVUhnOF9tQ2lzSmpaNUxEYkpHedIB5gFBVV95cUxNanhweEJjWTlNelhpbTBhUDhkVXRpczVWLVlkczI2TG42T0J4SGFQSnhSNUsyUzNhWHY1M3RVeFprZE82OGd4VHRubVU1eHlXczZWcGNPaGtsQllPbHhObjI1djU4UFpQOFNkMzBWZV9tTzZEOEdZbll3c3RudUFsMUpqUFNZMklJUnFkUGlZelJHMzBvRmJZSnF3QXh1cDg4bW5RZF9CZURobV81b2JTaTR2aW92ZW1ReUVIRW1na0QxT3YtanFLOTdReHRCRnN6UmVmSUtlSFFCN28xZEhLZWVzT2ExQQ?oc=5",
      "date": "2026-12-16T06:58-05:00"
-    },
-    {
-     "title": "¿Carlos Zambrano volverá a Alianza Lima en 2027? Se conoció la postura de Pablo Guede",
-     "outlet": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanhkRmpacUxRREphM3UxMTF6SUpWWkw3QXlDOU1URHFkRVU4Z2lhUjhacXdMT3FpNVZ5ZmR2YjdsbGdmMW83NlhaUW1heUJicUhBQXJCZ3U5REJFVlQzcWFuQnBGeEpYN1IyaWVvR2tyVkpCUGs1MVdKYXFhRGRrTVI3SFNYYUlWWm5LTXJCX2RlMExSajUxU0JRbFFRLTdZN2ZWcXh3V0lIUTkyRzhZUnVldEJKYi1Id2pxMnhJa1FQRUV0bFA4OGdEcmF4Yms1blBMNFNROA?oc=5",
-     "date": "2026-12-15T19:24-05:00"
     }
    ]
   },
@@ -1729,10 +1729,10 @@
      "date": "2026-11-26T03:00-05:00"
     },
     {
-     "title": "Daniel Porozo le puso punto final a las especulaciones y renovó con Sport Huancayo: ¿Por cuánto tiempo?",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0N6WU45b3NuUGx4azE4NHBPbHY0bTktMEZ5alFwRnhVbkh6QW96VFBOeWY0Z3ZYQmZWVU50MUhiWVRtMFQ3VnhwT05DUFF0R0RBTHp4ZlhRbE9UNEFrWUFsc0hRbWo3czAzc3JRYjBWc0NqaThYRkYwbjl6MzRwWkFVZWNEN2xhSWwyWnJMU0lNbE9Uel9tQjRCd1J6WEFUUjVWQTlfWXJqaWxISXR6c3I0VXpVdVgzdnRtdlVJRnFGV2s5YldxZ3ZKSFF0b2dSeHpyWmdGMGJzOGFtQ1pheEliNHDSAf8BQVVfeXFMUFdHNkx6NzZQSEZva3NiNTFXeVZCbkFnLWZKSkNWeF9PajN2R1JKem5HenNmQlFtUDd6bUVZWjVHQWlQbXlkRUZjcVk0dXNCMHNIREpycjJNUWE1bzdwS1Y1QWU5Vkdob2U0RGhOYVVrbFVoQW5TZjhyQVE0QkptV3RPQUh5VXhhSUNFeXZVNVZqTlphYy05Q0VrUld3eTlJeDZnOHp2OEQ0cVZtR3lZUk83eGViYXFybVFQaHU3MW9RQy1MRmZfS29QQjZaTlZWR2xGaHBYQUdnRnhSaG5LX21TaGlmTWtienZ2TlgzUnV3VndXdG96d3UxaXlmSU5v?oc=5",
-     "date": "2026-11-25T03:00-05:00"
+     "title": "¿Cuándo viaja Universitario a Huancayo? El itinerario crema para la semifinal de la Liga 1",
+     "outlet": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS2ZGUDJMYmhaQ2FKYURJS1JMcFE5aUlXd0FiLWdsSWhaU0FlWWxvU2RoY2xZRV93VnNwYjVFcVpqc1ZhdkZtQV9ka3plOTlfTElmellSZUo4c1c1UWNDby1rTW5zY0tqRm1fSVo1cFEwMmwwQ1Frb1lhY2ZkR3JaMjNBZF9qZEVUTENPZFpQODk1QjV0d3NMSUZ1Z0hsUTZfa09ETEotbFBWcmxOc2JNakg0eHJPOTZxaFhSdXU3UHVKRHcyUUdzejVvSnlJY3pyM21iSlBDcnVpR21yaVY3RE1IOGNkZGdKdGZjamwxYklXNDhMeGY0VlpJTktSMlotMDQ5bWFBcGdQM0NIOWRVZUxqV0ZnWlnSAasCQVVfeXFMT2IyamFGQkNKM19tZHR5dnBubldBNE15V2VXZUNvcnI5NXhkM0FsblNUMFdhVTU2b1l3SGQyVHBnVGgtVWh4eHVHN0tmYzdPNFpDY3VvRUp1NW1JOUVTNk5xLXBDcHRabDdHZkltYjBvZmFiS1VIRzZiNzlnWmozOG5NVkdYQUZudzBISTc3ZXdxUDVJUUU3WVF4VjJGYkpSX01RZnRQNjRsM0hUMXBzbTBoSWljQjNZb1lRbkl1X3hfQzEzZG9FbEdJVWZMR2Rsdm9XM0R0NV9USGtkR3FDLVBIWVdSMGUtaXRTa01jTXZiMHY1c0xGWWNuVlJveFRTeC1ZdTBVam55TFU3UzNORThHX1VqajE5VkhfR0N6amx3SWQ5UEJBQmk4Vzg?oc=5",
+     "date": "2026-11-26T03:00-05:00"
     }
    ]
   },
@@ -2465,12 +2465,6 @@
      "date": "2026-11-07T03:00-05:00"
     },
     {
-     "title": "¿Dónde ver ADT Tarma vs Sporting Cristal EN VIVO? Canales y streaming de la Liga 1",
-     "outlet": "365Scores",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYnpRVTNxQjQ0ekQxeWtLaHdTUW1UUVdjQVRmd0dhY0pzc0pnQXdzeDY1b2o3TzZ5bXN6QVpNeE9wdkdtUTgzWEgxSHZfR3lxTVB1NkxrYjYwNy1GbEQzbm5MRXVEbDJsSGJ4VnRyLVVUYUJVSkxtaWdpVEpaczA?oc=5",
-     "date": "2026-11-07T03:00-05:00"
-    },
-    {
      "title": "¿A qué hora juegan ADT vs. Sporting Cristal? El duelo que define la punta del Clausura",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWxvQ1I4dVMzSU9rMXlYVWR0d3JxYjdQY2lOeDY1TkU4Z0VUM0VrY2x4TzBEeW5ESGpCdHJaSVRxaWltRk04WTVacVk4eGtSNGF6QndNc0lEblpLaTF4X2JNUEMyUWtWSk9qSlN1M2FuamxQS3NrQzdYUF9TbXRzd2I0NVdxZHNhX2tLYWFOU1hWZmJlNlRjVUlmODU4X2VkTjBiRHFmNHFxZ3B0aVR6el9n?oc=5",
@@ -2684,92 +2678,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 46,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "items": 45,
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 75,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "items": 76,
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T01:19-05:00"
+   "retrieved_at": "2026-12-21T03:19-05:00"
   }
  }
 }
