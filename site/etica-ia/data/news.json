@@ -1,25 +1,17 @@
 {
- "checked": "2026-12-21T19:11:35.401238+00:00",
+ "checked": "2026-12-21T19:51:20.392852+00:00",
  "changes": {
-  "checked": "2026-12-21T19:11:35.401238+00:00",
-  "baseline": "2026-12-21T18:20:03.664695+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-21T18:07:11.501662+00:00",
-  "baseline": "2026-12-21T16:21:00.425425+00:00",
+  "checked": "2026-12-21T19:51:20.392852+00:00",
+  "baseline": "2026-12-21T19:11:35.401238+00:00",
   "comparable": true,
   "added_count": 2,
-  "revised_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
-    "d": "2026-12-21T17:28:00+00:00",
-    "f": "Uniradio Informa",
+    "t": "Brasil prorrogó hasta 2027 el tratamiento de su nueva regulación de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnFWS2hqXzZkSkY3cXRDLWxveFhGTjZKbWtxMVZmbFl1a1R6cXpxbV9yT0VxZ0dSYXZaOXoxMVdWN2JVS3BMVEFOaXlRcW1NRlNNY005SE5HeDlSbE0zb29VUS1OSjljVzZ5VjRFOWl2OXlPZVVZQTlmZU56eU9zdkNIQ1Izck9pTUotc1lkaE1JMThnbUt5dTc3UGtONnBxRktzbWV4NkY0RXJEZEFMU01pcmE1M0FKSG83bk5Pd3RHenJJQXlqZy14N28zNzVt?oc=5",
+    "d": "2026-12-21T19:31:42+00:00",
+    "f": "TeleSemana.com",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
@@ -28,33 +20,54 @@
     "change": "new"
    },
    {
-    "t": "OpenAI suspende un experimento luego de que sus agentes de IA organizaran una boda virtual sin que nadie se lo pidiera",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-suspende-un-experimento-luego-de-que-sus-agentes-de-ia-organizaran-una-boda-virtual-sin-que-nadie-se-lo-pidiera-noticia/",
-    "d": "2026-12-21T17:23:46+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Los agentes comenzaron a perseguir sus propios objetivos tras una configuración incorrecta que les permitió eludir algunas medidas de seguridad.",
-    "src": "elcomercio",
+    "t": "Brasil pospone la votación de la regulación de la inteligencia artificial hasta febrero de 2027",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm0tbjNkQXdDU0J5aTdiaVltY0U5M2NEU08xSVQxQ2pRTFdWTEwyZDNrQ3ZycDYzOHI2QWptTlY2U0w3NWZXYUVzLXczR1B5dnNiOG8ta3Faa0hTNmplRFBhZ29GZndYOXhBbXZuang2MFhEM2FmZ2lvaGl1Z3NzM3RBam5fRU1XajhZXzVFdVpZZw?oc=5",
+    "d": "2026-12-21T18:45:33+00:00",
+    "f": "Espacio Diario",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
     "c": "etica",
-    "topic": "seguridad",
+    "topic": "normativa",
     "change": "new"
-   },
-   {
-    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
-    "d": "2026-12-21T18:03:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "ESET advierte que los agentes de IA, el robo de identidades digitales y las nuevas vulnerabilidades marcarán los desafíos de 2027.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-21T19:11:35.401238+00:00",
- "updated_lima": "21/12/2026 14:11",
+ "last_changes": {
+  "checked": "2026-12-21T19:51:20.392852+00:00",
+  "baseline": "2026-12-21T19:11:35.401238+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Brasil prorrogó hasta 2027 el tratamiento de su nueva regulación de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnFWS2hqXzZkSkY3cXRDLWxveFhGTjZKbWtxMVZmbFl1a1R6cXpxbV9yT0VxZ0dSYXZaOXoxMVdWN2JVS3BMVEFOaXlRcW1NRlNNY005SE5HeDlSbE0zb29VUS1OSjljVzZ5VjRFOWl2OXlPZVVZQTlmZU56eU9zdkNIQ1Izck9pTUotc1lkaE1JMThnbUt5dTc3UGtONnBxRktzbWV4NkY0RXJEZEFMU01pcmE1M0FKSG83bk5Pd3RHenJJQXlqZy14N28zNzVt?oc=5",
+    "d": "2026-12-21T19:31:42+00:00",
+    "f": "TeleSemana.com",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Brasil pospone la votación de la regulación de la inteligencia artificial hasta febrero de 2027",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm0tbjNkQXdDU0J5aTdiaVltY0U5M2NEU08xSVQxQ2pRTFdWTEwyZDNrQ3ZycDYzOHI2QWptTlY2U0w3NWZXYUVzLXczR1B5dnNiOG8ta3Faa0hTNmplRFBhZ29GZndYOXhBbXZuang2MFhEM2FmZ2lvaGl1Z3NzM3RBam5fRU1XajhZXzVFdVpZZw?oc=5",
+    "d": "2026-12-21T18:45:33+00:00",
+    "f": "Espacio Diario",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-21T19:51:20.392852+00:00",
+ "updated_lima": "21/12/2026 14:51",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,9 +152,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 24
   },
   {
    "id": "infobae",
@@ -151,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 9
   },
   {
    "id": "cepal",
@@ -211,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 67
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -225,6 +237,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Brasil prorrogó hasta 2027 el tratamiento de su nueva regulación de inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnFWS2hqXzZkSkY3cXRDLWxveFhGTjZKbWtxMVZmbFl1a1R6cXpxbV9yT0VxZ0dSYXZaOXoxMVdWN2JVS3BMVEFOaXlRcW1NRlNNY005SE5HeDlSbE0zb29VUS1OSjljVzZ5VjRFOWl2OXlPZVVZQTlmZU56eU9zdkNIQ1Izck9pTUotc1lkaE1JMThnbUt5dTc3UGtONnBxRktzbWV4NkY0RXJEZEFMU01pcmE1M0FKSG83bk5Pd3RHenJJQXlqZy14N28zNzVt?oc=5",
+   "d": "2026-12-21T19:31:42+00:00",
+   "f": "TeleSemana.com",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Brasil pospone la votación de la regulación de la inteligencia artificial hasta febrero de 2027",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm0tbjNkQXdDU0J5aTdiaVltY0U5M2NEU08xSVQxQ2pRTFdWTEwyZDNrQ3ZycDYzOHI2QWptTlY2U0w3NWZXYUVzLXczR1B5dnNiOG8ta3Faa0hTNmplRFBhZ29GZndYOXhBbXZuang2MFhEM2FmZ2lvaGl1Z3NzM3RBam5fRU1XajhZXzVFdVpZZw?oc=5",
+   "d": "2026-12-21T18:45:33+00:00",
+   "f": "Espacio Diario",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "El futuro del cibercrimen: tres tendencias que podrían redefinir la seguridad digital en 2027",
    "u": "https://elcomercio.pe/tecnologia/actualidad/el-futuro-del-cibercrimen-tres-tendencias-que-podrian-redefinir-la-seguridad-digital-en-2027-noticia/",
@@ -1766,17 +1800,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -1786,6 +1809,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
