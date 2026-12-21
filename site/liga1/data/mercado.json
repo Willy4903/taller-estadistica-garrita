@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-21T11:20-05:00",
+ "updated_at": "2026-12-21T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -412,12 +412,6 @@
        "date": "2026-12-20T20:06-05:00"
       },
       {
-       "title": "Eryc Castillo renovó con Alianza Lima hasta el 2029",
-       "outlet": "Diario Ahora",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ET1FDSkJkNFJQZ3VwTXNkcWNPR3hmOF9pYTNlTTRXTlpZcE5vR3RyRVVsUHNoS2x0VVk2ZThiN3hlVXpsV0pIR2JZWGwxNVJsUmJWRGhrQ0hreWU1aWJZS3JpQXBTSzJGOXVILV90eVhCTHluckNv?oc=5",
-       "date": "2026-12-20T20:23-05:00"
-      },
-      {
        "title": "Alianza Lima renueva a Eryc Castillo con un contrato a largo plazo (VIDEO)",
        "outlet": "Yahoo",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdW0wc1hBNjdsQ2RKZ3ZjN3c0Yk8waXdIdzNwVS1wSExSSkhubDJ3Rk5rd0U2RlRrTFREdTdyWkhZN1N2cTU4M2RsRElHZVFsaXlzTjN4dzdEV3RmTURtTjJvYnh3UlJpTGVUY0s3NFMyUW1IeVhSR3NuVDZQVVgyYlBFc1l0NU5zVmZXZ3BaS1dmWWNHRlE?oc=5",
@@ -440,6 +434,12 @@
        "outlet": "Depor",
        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
        "date": "2026-12-21T06:58-05:00"
+      },
+      {
+       "title": "Alianza Lima renovó a Eryc Castillo hasta 2029 tras ser goleador de la Liga 1",
+       "outlet": "DIARIO VIRAL",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEFtVmNvM3R6MW1fYl9xa0xIZXozMm5GcS00a0xobjZ3WE5taGhQelBkaENvbTFocjh0WnBhVnJDdG9nbFNxRVRwaGg3cGNMZW5iTUZFeHRNTE04NW9xQ0hJcEZuTGdPWWRqa2lDb3g1dm1idWlWaEJKaGNkRzQ2Vk9kWXlNT2p4MVI1d0JhS1R3LW1MZGdZX0ZweUNJV2NLa2tKcDJldjk3NXcwYzAydGtoM1k?oc=5",
+       "date": "2026-12-21T10:36-05:00"
       }
      ],
      "auto": true
@@ -811,6 +811,12 @@
      "date": "2026-12-17T17:33-05:00"
     },
     {
+     "title": "Sporting Cristal tendría en la mira a Ricardo Adé, defensor de LDU de Quito y Haití",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBIYnRTTndPY2RQc3p3U0lZdEgtT1VmeTV1ZjJKVEZ1bjl2U2s4VTZ1Mm5mdUc2T21PSjAxT3lhTFVid1dHNVh1c2xhS2djNWZmemZibk9BQTY1SmpWcW9BLW9yUi1XTUY4ZzhQb1ppQ0xqV0NPd0t4YXZyeUR6a203aGhNcGRtbWQ0c1hrSlhhajJhY1JZaE1VNXMzdEcxc2NLTDF3NDlnbWVaSURhcExLb0VvcmM?oc=5",
+     "date": "2026-12-17T14:05-05:00"
+    },
+    {
      "title": "¡Oficial! Sporting Cristal anunció la renovación de Hernán Barcos: ¿hasta cuándo jugará el 'Pirata'?",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDM3S1FCLWZCMXBUYTJEUjgzOGZ4NGRBVzJ5bnFSZ0J3SFhSOUZERG05eENTRTh3ODc1RFFoUlNFWGNuS3NLQnMyYVJZZFJDQTdfMjlfcnAyRFIyUzFXOHlFc3NxQmdoVXl4cmxIY0NKVGlYdl9ISnJpaUZFZ0czVkxTTHp5ZVVNelRUb0dOLTVXMG9TT0Z5RUhqdTFFZHdLSWxjVGZmVnRmQUowclhiUHAyVnBZOWpLLXlTSjd6RFRHUzU3YXBZbWtjNFJGU0FKNWdyNVJB?oc=5",
@@ -844,12 +850,6 @@
      "title": "¿Se va o renueva? Sporting Cristal definió el futuro de Santiago González",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcGZ2MEY3T2RHd0UyRHRaTm1XbVVVb1Y2RG5mUWo0VlBrY3g5NTR4WkdKbl9UcjJYS1lJM0J2TFRVaVVld1FwS0hyT0tLZXpTdnpDNFRneENBczk3OWdVWndHb2VHVVg3QXpFSldOSmIxekUtVUt6SGYxdzhkbzRHSnVyM1g5QUVCQ0taQzhpTU91WXYzR0FvSllfaE1xMkVNbkFEalJMamx2Y0FCOUhOUHRRT1hUc28?oc=5",
-     "date": "2026-12-01T03:00-05:00"
-    },
-    {
-     "title": "Santiago González asegura su continuidad con Sporting Cristal: ¿Hasta cuándo renovó el argentino en La Florida?",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHVTcGVDOXFRUlBUWFNuOGEwQnpESm82UUZybGw1YkxxdG01MllkRl9JbDVXRk9JY295MFZGTG9WYnE2QXZLdXZTcUlfcmhpc1dLc3VHMGNjOUtGMmF4anl2SENDamYxSmptY243akNlMHpaQmt1RzJ1VXVQNldrd2RGbEVTWjRaaUFZMzl2THlRQy1BbWIxMnhNVFk2SV84Wmdsd3NmLTM3OEk1ZVU3UXcwZXNVNC1GRTQzVVRWUWh3Q3VuYWFVY05yN21kMmRjVnpFSWJLYi1GVjd2TUx5czFFa3hIeVRZSzNQdllPd9IBigJBVV95cUxPSlJQOTE3OTZBOUFxVWVaWE4yWG16VENEd3pZVGc0QjdnOXh0dFFzMTl5LUlCcm80S3Rqbml5OU1xWmwzTXBrMUNaaWFXWFU5SVJwT1FUbGdRN3VOdVZJS0gxbk9fVEVpZlB3bnVUaHRZZ3ZySEF0c1pCX1ZMcFd5VGJ5bmlQdWE1RHhJd1dMOTEtdFFVMy02UXI4NDNfTEFaRVcySlNESFMtMUJpcXpWQ3hyRUdIeWlzTFB3d2ZPcWhvWkxZT1E2Rzd0bXdHT0R0eDQybFBNLTJSeXhjTE93ZUJ1MFdGck1pM2I2SUR5NWl0a1JjRVZpd09ubkVMS2RoTlRmU2RNX21TUQ?oc=5",
      "date": "2026-12-01T03:00-05:00"
     }
    ]
@@ -1177,12 +1177,6 @@
      "date": "2026-12-14T22:56-05:00"
     },
     {
-     "title": "Melgar confirma salida de Matías Sarue por nueva oferta laboral: iría al Racing Club",
-     "outlet": "Exitosa Noticias",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnZwUXpQZFFuc2RZTmdyWG96ZkxTZkJ5Z21ybjItZ2lrVlVONmFVVUpJbG9WYVlId0lQQ0tSNWFUdFhnZ01JNGFCNTZmTEJ2Y0JTakF5RV9EMjV3YVV2YTRZODJDVUJ5Tng5WUVzam9SQlRyX19tbTFaYjRNcVZHazh5LTNJUWNReGxuc3I0V1daZHJNbEtOd0xTOWhtaXZDZXAxVkJPZkQ5WEp5bXdFTXViSDVjNEs2T3g2eG13?oc=5",
-     "date": "2026-12-08T03:00-05:00"
-    },
-    {
      "title": "Piero Magallanes fichó por Melgar con un extenso contrato, pese a interés de Universitario y Alianza Lima para la Liga 1 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQmRMcWtfblhTMXk1bzZrU294bVpGMUZ0aEMyeVZkRm1MeVZkMF92OTFGa1JDVHNnWmFjWWd4NmJ3cU9kTFNzb2RNU0w1QnNtaV9mcDUtTUZDZXNWT3BFc3R0NXFoVWdxd0JUS0RWcDdKSU82QWxsM3lMcmM4M1FPMTg4M0hqMno3UjZaZEw1NEZnMGtxR2JTS1l3RFZncURTQ1h2OXY2Mm1rbTA2ZXM2Y3N1TWpMYnZUU29yQUN6RlpzZmZsc25QUk1BRDNCcmZBYWFnUWJuN3JfS0NtX01HNXVvcTkxYjZMbEtNQWxXdTI1Z1ZVaHhBM0tiYi1iZFF3MTR3bNIBnwJBVV95cUxOcFhlNll1ZndiTWk0dlhxZHlibERNb3p6Zmk1d2RKZ2dzN3E5OUtZZFN2MUtialZZNjEzcDBLOUh6S2QwcVdnVEdOekZRVkpqS3B0OUVBb28zZTRtci1JSUxuN21EdTVhUmhIVTN2RGVLa05OUkxqS0ZyOEFuUWRiU3BvTlk0TnVKN2cwMWdhUVZSNENMRkJ5RkxScWRMR3lxZmhDOUJObkpZV2FEVWVRMnhUam8yMWVMakxlT2d0Z2F5aTRGejBXSmdPbGdVdkFjai01N3dqVF9PeEdDdTRlT09uR0picW1kcl9PcWFQa3gtajRRaXp3NEI3eHVtZFJUR0dqMlNEZ0tGNlhzMjVuNXZ6eHJJSVpWb0Q0N0VJOA?oc=5",
@@ -1211,6 +1205,12 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd215bUZvVVB2ZlpqdGR4cUtwb2NXUEthMHI0aWpnSEw3RHlSNW1iZjhHSE1PSllqdk8zUUNVWXA5NllCQ0c1TkNRcUpYM3VxMktFTkR0ZXBUSWRzUmRaUU55QnduczFXZHpHU3A1Vm5YUml6b3Rpa09KWXotVTcxNHA3OTFzdEtuQklCeHZNYm9NdTQ3NjBCWWdhRm5JTF96NG5ZS3dhenMtbkJTUXduU2QyMGhsdjda?oc=5",
      "date": "2026-11-21T03:00-05:00"
+    },
+    {
+     "title": "Carlos Cáceda llegaría a un grande de la capital tras acabar contrato con Melgar: \"Interesa\"",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
+     "date": "2026-11-20T03:00-05:00"
     }
    ]
   },
@@ -1949,12 +1949,6 @@
      "date": "2026-12-01T03:00-05:00"
     },
     {
-     "title": "Lupu se despidió de Alianza Atlético y habló sobre su futuro: ¿llegará a Universitario?",
-     "outlet": "ovacion.pe",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJ4dWJqZ01ZajU1aUVpR0c3Y3NJOGRDM0t0c0pad1ZYdHljcjFrNkRMcjRFYlN6NmhDWjFNMlgxWDNNYV9wa3VUbmxjTGhaQjUxeXZiSm9fZ1BVbENZeDVMTmo4M3l1eDVqX3ZlR2xxZl82d1pvLUZERVpRX3h5LXV5UFYzSUcwM0VDajUxcm5wamtXamRpZ21mQnhlVWNoV1dPZ05UMmc1NXFW?oc=5",
-     "date": "2026-12-01T03:00-05:00"
-    },
-    {
      "title": "El primer fichaje de Sport Boys para su centenario: Germán Díaz, el ‘10′ de Alianza Atlético, se suma por pedido de Carlos Desio",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMGgwOW43R2NTdFZoR1dfNlNhWm4zTkdNMXhkTlhRLXRTN0RVdWxUb3NMV3RTMzR3TWZEU3VzVl9FVkZfRU90QWZndjQ4SDlFR2hXSTdqaGo5dmRqWThkV3ptdWdCSkRJdllYajg1YS1SNnlmRVktbDRDLVczTDVaN2VaYTFJU21nUFpIYWdpazFmbmJYOERQX1JyNS1CWEUzZDYzOVV5LVluZmlyTXpkelYwV2dTajM2UzdEOUZEbmZ2NTJNa2UxcDNwREhHNnZ5c3FfcFRCUXlKYmxFMHU2TllKMkFUeUxjMWlJaWZSMmxHeWlmLTNPODMyQzJhY3EzX3pz0gGeAkFVX3lxTFBtLVNHTXNpZDlZQ196SWlSYl9IOXdTbkJ2cy1EZlYtc0pzSjFRTl9ZUk1UdFFmeTRiQ3I3Y19GeHM2WkNIaEhodEVFRWw1UDBGcFdMQWFFVU53Uk9iOGo0Wmt1SU5TNTBuaHB0UzVOdzdyLW5WWWVuSnM1dDlOYkhzWVhSeDhlQURTTDFxUkJQUDV1dVdGR0VBMC0wX1pqMzI2ZXJCYXpZTjU0RnhYNExEVG10dXNRdHNEZmk5bzFlRkZELXRWdFowMUJkMUxFVzYwY01FaE5tSkhxUUpha1ZQUmV2dFNvNjROSlhGRDAxVENqN3lqU0FNVXlFcjlrdjltMi1sVUVGR2V5czBuT1dtQ29QWldacGQ2czdFMlE?oc=5",
@@ -2668,92 +2662,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 65,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 64,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 60,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 61,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 64,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 76,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 75,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-21T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T11:20-05:00"
+   "retrieved_at": "2026-12-21T13:19-05:00"
   }
  }
 }
