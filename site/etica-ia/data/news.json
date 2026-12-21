@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-20T23:22:52.272367+00:00",
+ "checked": "2026-12-21T00:07:13.283141+00:00",
  "changes": {
-  "checked": "2026-12-20T23:22:52.272367+00:00",
-  "baseline": "2026-12-20T22:19:59.045113+00:00",
+  "checked": "2026-12-21T00:07:13.283141+00:00",
+  "baseline": "2026-12-20T23:22:52.272367+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Inteligencia artificial generativa y desigualdad en la educación superior peruana: ventaja acumulativa, mitigación de riesgos y oportunidades de política pública",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNU4zUWtJanFJOXd3UmQ3OHZfNmF4cEVDOU42NXZ5TUoxWDVDREVlVjJQQXkxZUh3SkNDMWF1LXR2RnA1RkJfZW13RXprWE1lWW0tZldJSnpFS3Z4VTN1ZnhhSVp0V19URHRENzlzbHdpdFpiUU1XSkRvQjdaWkVyN3Q2SEFXWWcybGFr?oc=5",
-    "d": "2026-12-20T05:11:34+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Trump \"rechaza totalmente\" en el G20 cualquier regulación global sobre la IA",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3FjYXhFalFCVnZzMUFFbmNLZllDOThNVzlmUDNoQmlkZnFDcDJOT2tiaVJ1QmJOTFVvMk9hQzczdUh4UnU5d2xUZ3ktMm40ZjV0V0xwN2w1c29QR3BBc3g3eTZ2dWhyRE4wSTFGNmMzMXJxMkVIeGE5Wi1yTHJ1aTNMM3BDaWhyNDRXZS0wZ3ZzMTJiT0poWTljTktVZm9aRkl1ZmxFWTdmVFdWSnhvNnFtdWU2dmFpOWtKTWdReUd2UdIBxwFBVV95cUxQS2gxWXVfck1LbFM1cnZJZlM5UTJiWDZEWUIwV2dqbE12N3lIMHFVdWpaR3NHM2RISGZGUEFlOEg5ZTZNUzRyTlpsWFNibFR3TklONHVtSXRFYTNLU2Zab25SNjRrZmk2cWJjUXcxVmk2cWQtYVZLZkQyeUVuVC1YaTNHSEJ4WE1XUTlwNnRwMjhJZU42MUx4R184eU42OGVGT2ZLS2lKdkVtVmx3NG50Z1JHZS1fZ19ZaGpaQVFvUF9aQUUzOE13?oc=5",
-    "d": "2026-12-15T17:58:15+00:00",
-    "f": "El Economista",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-20T23:22:52.272367+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-20T23:22:52.272367+00:00",
- "updated_lima": "20/12/2026 18:22",
+ "updated": "2026-12-21T00:07:13.283141+00:00",
+ "updated_lima": "20/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -113,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -203,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -213,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
