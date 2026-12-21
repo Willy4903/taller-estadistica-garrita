@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-21T00:19:17Z",
+ "generado": "2026-12-21T01:16:02Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -52,6 +52,39 @@
   }
  ],
  "prensa": [
+  {
+   "title": "¡Se queda en Ate! Andy Polo renovó con Universitario hasta el año 2029",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUxMczNHWnFHOGEwZ3FzUllwZ1c4LWpYMzQ0bHRVSXV1LXFRaTBzQXhjZUtEVjZjNGJmRUhubVhpSFpZUDdNRkdPMXd5dndwQzNGM3l1UEtEeDkyWGxBTmV5NVViUnBYSTlXbmhIeHVpUDZwRklpWmVZVDNpYWhHRFdLclFuZ09lT2d5TjRic0ZHZk5qaHoyRnBqVWxuNnhjSDIwYWNYQ1BPcjRKck9OSnBUb1FENXFUMlllV0FsdWt3REN6TUdr0gHbAUFVX3lxTE1RNEx0am9xSXJMSUduT2c0OGF2TEFfSFNNWmhwX002VGFCRklNUjhzQ3JLSzI2ZDhjcl9Wa1hnM1ZuQUFhYjkxM3QtWEFVVDhLRkNWa3k4WjdmNW5QRDlwZFRoNFBNaDdZR05pTkhmV0pUZ2Vkc01jRVpfZmFwa1R3RWpIRVQ3b2UtbnNTeW1KaTRUaEl0NkhyV1MzaVRhSnVfTmhkdHM2VGtRRVV0cVZFcDNJYnFKbkZ5RGtUdDZHOXdSaXZDdWNBUE9US0dqZWI4Zm1KOGZwa21abw?oc=5",
+   "source": "El Comercio Perú",
+   "source_url": "https://elcomercio.pe",
+   "date": "2026-12-21T00:33:47Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario hizo oficial la firma de ex de Inter de Milán hasta el 2029: \"Historia\"",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ3VrVTZpakd3Tk5LRlpCbVZLa1RUajJzVWtxNVVsQVVOaVhzQ0Q0bkpCbER3UHp4TDZqLTZYQWI1aEt3eklhQjZiVFVwX3JzbDJVS19kbmItLTN3UVRBSk5OSWZmX1lsWU1ZbW1CNktnazlUclZ2T0J4YVUwUG9ZRGZPT2hGMzJNNldVakpOdS0tSjhZbXZVQTVkeW5SNkxGYkxZalFIc1dtMTV4cVRjQ3NGeUZBelVjX21vVWxWUHk2T0h5bzdIZVo5ZG5XWlE1TFNrYlJyaXZmOFFCVlHSAeMBQVVfeXFMTlhqOVktczJxbV9kQjR5cVZGalpQQVRnQzB4WUp5aThHSVk4WkRMQTE3aWJBV1FfT0JOanN4X2JZR1NXVENnR0R5TlpoUkkzQjBQRGpxaFJpbDZ3elVTZlpaSFNiQnh1NkZTWXNaZ01UTjVWVTlDczF0R1dzektObXVtdHpVX2lWZ2ZwT05Fb3haM0FhekVnNkVidklwcEVVRFRJa0toRTctZWljZmt3V1JIcDV6RVhrS1hraG9DZkZjNndkcUUxNkYxQ1ZJRVRJWXBTaGJQeG1tRXBpb1RpeHdSWEU?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-21T00:28:04Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Hasta el 2029: Andy Polo renovó con Universitario",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYU9LTlptU2N3YlBvVXJMTjk4MUttWWJHT3k5UnJDd1FKN0JTaDNhZ2dIQzdZMmpITmd6WkFCdjZBaDZCQ3JUY0tZaGIyc0lpMmNBeGFWVUpRVDZxTVA2SjdzWUYxSW93Q0dQdDRNWW9qRG9SOXl2UVdOX1h0Z0M5UHMzSnhoaUVFdmpn?oc=5",
+   "source": "ovacion.pe",
+   "source_url": "https://ovacion.pe",
+   "date": "2026-12-21T00:18:16Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "La advertencia de Johan Fano para Atlético Nacional antes de jugar en Huancayo por Copa Libertadores 2027: “No es una travesía bonita”",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1VHT2NKaXZrYzVJaGN4eTlqcXFQSjBzVTdUN0Z6aXZrVEwwdm1qWGJWcWwxWEJXQm5kYnNOb21ucWFiR3lJeDFESjN6cmNmOF9nd2RMRGl2REtBTTQxNHZqcUR6Y3lBS2ozZXhvS1dNcm5ha3pvZTh2MHp0elVCRjhyRWdFTkljT2F6bDRvMnJjX2Z6cThlMGhXSkFzVlA1T0xna0xLUHNja1hIbllRSndKaWdoYno5QkFzSlFnU3ZkblBXM2k3UVRRR0hmeGpTaF9haGtxV0xKY1NHOGZSTEJkY1dkTmpHQmNKczU2RVUzcTBtVV9tcFNXZmY0eldKY0RBc0dCOXdDeXdOLVHSAagCQVVfeXFMUHRaYW1qU3JpSWwzNDRoSjhwVDBkeGNrWWdZVHFDajBKSnF3S05ETmhKQ3RtMmgxQ0FNcm1VOHJrN1p3T3ZfVkxoMW9EVjBDR3VzR203THFfaENBRFFXZnBhcXcxUGtkWkoydWo5S0lCVC1nSDhvMkxPWXpDQmxSWjJfcFZTQm01aEQ2TjRtcFFfVFY0MGQzLVNWVGNzMGE3dGEtSDA0UFJuUk1rX0lpZXBfc0NGNnFETUNVcGVyREJVTW1BaV9UcENUWkRtcE9WUTdWTkhJVFdXLTdfWW9xOU1ucXNUY203MDhtY0VyWWl6aGFyUGNzd200amVrcFRpbDM2VU04aUlWczJsODhHQ1NDeFNmcXk0Uk1iR1hlSUhHTzBGdnRVVjA?oc=5",
@@ -201,39 +234,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-20T12:40:18Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Salida de Adrián Gilabert del club Universitario provocó la reacción del Administrador Franco Velazco",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0JyT20wdk1EV3dSNXEyUUxSWUc5M0FjOXhGRUpuV2NpOFNLdzZ0bkxiaFpTRTZOR0FnWjVQUUZTblFZam9ucmNyYS05OVk1ZHQxV2cybnBuMU5sQ2F4bldLVFZmdExsejJUOFYxWFo5Nmg2MUl3QkZ0SEY1NkpsVkRzRlVOQnNtd281M09pZy10QUtHa3NCdG5YWjJmUTQzNlpVUk41V041dGxlSXVMbDFNbVdCeTJqZnVmOUhYYS1GRmtPZThkUURJdTRIRHfSAc8BQVVfeXFMTmtCck9tMHZNRFd3UjVxMlFMUllHOTNBYzl4RkVKbldjaThTS3c2dG5MYmhaU0U2TkdBZ1o1UFFGU25RWWpvbnJjcmEtOTlZNWR0MVdnMm5wbjFObENheG5XS1RWZnRMbHoyVDhWMVhaOTZoNjFJd0JGdEhGNTZKbFZEc0ZVTkJzbXdvNTNPaWctdEFLR2tzQnRuWFoyZlE0MzZaVVJONVdONXRsZUl1TGwxTW1XQnkyamZ1ZjlIWGEtRkZrT2U4ZFFESXU0SER3?oc=5",
-   "source": "Diario UNO",
-   "source_url": "https://diariouno.pe",
-   "date": "2026-12-20T06:32:36Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Sporting Cristal retumba el mercado y firmó a campeón con Universitario para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVTFONktCVkVTOElGd1N5SHdBWW4yRTFDcmN6OThHNXh0Q2dRdDdJVUxmeFItaFduU2FrUU5PMFJqVUdnRUJmR2pscGJYVmU4N2VsTXF5SE4zTHltZEFyUlh1QzdtY0ZGM0NkMmhlT3RuRXlGVDFjSGFHLUpGeFFabnA1bUJNSTFmVkdkM2IxeGNBVENneWRZcmFuUUJjRWI1Tm1MUGxvUTh3aTU5VE56WVZORGg4Vml4ckV6TlJFQWtHak93TUNMRVROYXhEQ1pjU0k0ek12d0pCeG8zZDRJNEx0VdIB6AFBVV95cUxOUFRBSnZKbEN5eW1SWV9RcVpNSHd1LU1IeHpNeHBWVWVUbWpNUDVXUkNfS2dLTHJTaDhPNVBtbU9IdUZFS0JHTmxibXNLNXdsR01zNDJiVDFBWjlKZlpzb2pjd182aWh5RmpPWjlmUTlQYWZNQXpjeU45dE56WjJlZXpld3dKdi14X3o2Q1B4bDUzYnVOeTVFb0tfMmNtVE1FNmozMHFGbjNsMHBCcTV5bFhNeWtsOWZRRDhjOUxvdW5hZ0hxSDVoekhmVEtTbERqZW5rVk93aTZMS3VEVUR5dGFuSzNkb2VE?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-20T03:46:37Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Adrián Quiroz, con contrato en Universitario, reforzará a rival directo en la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSGxnM0VtMDVyTzQ0RmlqNlo4T3RFeVNQU2F4QmRyWExlNXVRSHJuOWJGemQ2bnFlX1R1Tzkwc2FLV3ZTRVB0djU2bXZxcGxpdkc0TTc2OUw1T0I1RVp1WkdoTlZadHRyUi1iMVpkbm5kNU1PbDdtNWY4dmYyMmRpSUl4eFpBOWR3T01kV2lhNFc5d0dzVDV2MnpFeEVBZXh6cVJxN2lyZnFubkRUVXFMTktMcThYWmZyczdRc1JWaDgtSk92T1BwQk5qbm5aTll6YUcxS3JuUGJ3M19v0gHiAUFVX3lxTE5oTVc4MHZ6dGpJd1otRGx5bkFqNjZUU3pWZF81V3FtdGF1NklJQUtZUWVuekVyMVU4RDBqUGxsWVBoeGtIRGllY09yTkJndEl3RzZkUlg3cUJTYlpNeFBtZ0VzaGNKdG5Lb2FqSXRkZ1JFNXhzVFE0MlFmV1RoeFQ4bVJMRDJ6MmEyR3dqQnI4Wkt0RmlBcUw2M3NwTmtnc0RBSjRFR0pRNVZUdEp1cGNIa1I5Z2hiNlc4NEpyRjZvR2JscFA4VDlfb2k5T1pRR041b0F4UnV6Rmd1ajlPdE90WFE?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-20T03:28:04Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -530,7 +530,7 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "72 titulares 2027"
+   "detalle": "73 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,

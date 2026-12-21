@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-20T19:19-05:00",
+ "updated_at": "2026-12-20T20:16-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -250,6 +250,28 @@
    ],
    "renovaciones": [
     {
+     "player": "Alex Valera",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-17",
+     "sources": [
+      {
+       "title": "¡Rumbo a los 100 goles! Alex Valera renueva con Universitario hasta 2029",
+       "outlet": "Perú 21",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkRSb1RDZFpTdDNHTFlUcG95d0l2aGhOZEs0RUQxZ3Bia2ZsM1JsNUpmbTA4SmQ1SWppTi1HdDhuS0ZZYjJEOExUeTNTOFJjMi1MRGNkU0l5YlYycHZTRC1Hb2x0Y1EzU3NrZWxlZ0ExWWktczM2OHNTRlI3SFVTdXNhZGVvU01KczNWUE5vVEEwM09YN2JVeV8zN0FlUExJckExQ1RheThCTWtKTkE?oc=5",
+       "date": "2026-12-17T17:42-05:00"
+      },
+      {
+       "title": "Se queda en Liga 1: Alex Valera renovó con Universitario de Deportes hasta 2029",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU29BNFpMeUw4NDVmLW1UM0dHbkdKZHAzcnJmZURjMTJPV3QwQ0VXUkFLcVdMQkNtRkxBaW0tNUl2RzZSVDZSR0lKN2ZFYjdva1dSdjlDMXpJYmZ1cmItNUt3Yjd0bTZOWk82TXg4dFYxMnF6NDRseDF2SVlFWWE2OTZNb2lCTks5dS01bVVzYWNfRXl4YlAwbjlRSThsRHREN3VGSUp4aVBRcWs?oc=5",
+       "date": "2026-12-17T19:20-05:00"
+      }
+     ],
+     "auto": true
+    },
+    {
      "type": "renovacion",
      "player": "Horacio Calcaterra",
      "status": "oficial",
@@ -289,6 +311,12 @@
     }
    ],
    "rumores": [
+    {
+     "title": "Andy Polo renueva con Universitario de Deportes: ¿Hasta cuándo es el nuevo acuerdo del extremo con los ‘cremas’?",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVDEwNTJFR1NUTC1FdjJmRzRPbmZpaGRicjhfSGt5X1RLMkRDempRZnJud3hOdjk1aEFHRVh5cDVLMVJmZGlNVkw5YlhPVU13ZC00MW9lTGNpWGNGYmprUGs1X2JqeG1mZUtRQmFkbkZyNGtFV2ptUG9ORDUyR0NaU2czdV9wN3JFdWxuQlYtYlZUd25VOXQzMV9YYUZRYkNndGRQdzQyZXNITG5Cb3FvQlRVVmZCRVVZYlZNTFF4Q0F2M21JQmF0Y1Z0aWlhcHlkZGwxbWpwLWVCNmNGVEpUTS1LLTMxOEtXdVRqMmVR0gGIAkFVX3lxTE83UXNKYkZMVDRBM2JUWTZmbElJbjZZWEwxVFBSRkpBcWdfSWtvOWE0WEZSSXVFYUNIN2JkOFNFcFluRFNCeDhCSVQ5X21UNDBkQWRFbmdreW1GVjdJekpjb2VfRkRDOHg4QXpLZ0UyNUZiZFBWYkdjUWxVMmcyejBoeEsyUmpZaEpYdWJmcUpuZVlvY0ZLQ053aC1wYnEwRjUtVlFGVUpsMkIxTXd5emtIX2VkZGhua1RuSGl2dzJ6NGpqVDJ5MmtDOVRxUERsNFJTaHgyTXNlaWVid2FkcFZqYlpDZUpmMGFIQ3pwSFYxZ0dfVElySUdYdU0yM2hfTElzZFZkclM5WA?oc=5",
+     "date": "2026-12-20T20:05-05:00"
+    },
     {
      "title": "Universitario busca el fichaje de portero mundialista para la Liga 1 y Libertadores: \"Propuesta\"",
      "outlet": "Diario Libero",
@@ -330,12 +358,6 @@
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGR1eHIxVjVBbnBiNkZ0X2dienpJV1lRNzEzRVVRM1hFbFJYYmVEeV9ldGJXLV9wckxNX2VaTXd1eTd4YllpR3ZWNjNuM29oREs1SnJtMk9oZl9qZklncXJDSVprWmRrVnhOQkptc1VPdnJJWUY3OFV5cndzNVU1cVNTcUs4WndOUFBQWlp6MGZpd3ZnLUxGdGxlLVRXaVhMZ0dOeHd5M3M4cUp6UlkzUE1uaWkxa3ZZMDh2TXJHZTZLRjDSAcgBQVVfeXFMUGJsRDZzXzFwYUt6NDlHeHhHMHNYLXVXbkxNZXlOQnVNSXNfbVFpT080NXBxaTcxQ1BmbWtzNzFJSms3MnhSV09CYWhlNXU2MG1PQ0ZjR1gtUENuOUlOWG94NDEyR1dvWkU5VldYeFFyVXVlR1JpRDFMMy1FcGp3aUdGWHdrTmRWeUxNX2VKZTd1M3VDeVJrVDJGVkVEYTdpb29EV1FDRG1qOVB4b2psMEZSZ1dSTWNpYlJadUJyWG9uc01Xcko3MjY?oc=5",
      "date": "2026-12-13T12:37-05:00"
-    },
-    {
-     "title": "¿Qué resultados necesita hoy Alianza Lima para ser campeón nacional de Liga 1 ante Universitario?",
-     "outlet": "Bolavip Perú",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSTNVZkV1aFh1dzdUNzRLMkFtdXVfTmVCd2RnUm01dGdGc25pWTM4ekVLRy1uS2JQUVJpb0FsUXM2aHZqVDc2ZlBFeEdxSFZvUW9VMm5lX2F0amtRZ3Z4MFJWTVhXWjVxNDJpYXl1YVFBVzVJajU0Z0pOLW1OTUVtdHcyejVkN1pMRGxuR3ZJS2E3aW80OHJuTjVVV3gtamV4eUVwem43TWJxRW1Nc0NibTEwN0hjM3RFSHQ3ZGV2NnB3NlHSAcgBQVVfeXFMUGRIaE5iM2pwWWpUYklkM0FVdWFTdm05VjJGX2FaS1BaODJmd0FRRTdhSGgzSDdVVm1sY0MtQU5IcGdGSjB2aXJ5c1lsaF9oZ05OTHVkQ3NqdG9CREtndXFuc2xVeHVSalVwUTRSR0d1eUMxblBsMVBCNmllN05RM3pneGNPYWdRQ1k0eTc5SXRLRXJlQ1pBY3MwV1M2WWdWQy1nMUoxOWY0MHd4UldDNVRMaEoycmhxWUpjUU81RWhWZ3pPclBJcXk?oc=5",
-     "date": "2026-12-13T11:46-05:00"
     }
    ]
   },
@@ -2609,92 +2631,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 57,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "items": 60,
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "COM": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 75,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "items": 76,
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T19:19-05:00"
+   "retrieved_at": "2026-12-20T20:16-05:00"
   }
  }
 }
