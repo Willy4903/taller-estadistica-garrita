@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-20T20:16-05:00",
+ "updated_at": "2026-12-20T21:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -321,7 +321,7 @@
      "title": "Universitario busca el fichaje de portero mundialista para la Liga 1 y Libertadores: \"Propuesta\"",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeTVsR1gySXBMSHh1YjNjUUxRaFZhUkFPNjlqbUdrUkFwdzFLdzhiTnFXSHZOMFRJV215amJOd2FNYWVrN3RzenhOSHZITXpFZ3RZNjFOM1ZtZGduWWJoSmdzOTRVZ0hZTXdDNkRhVWN6T2pZRkFJQ241am4xeEFFZng0OTljNndtZDBXYlp4S1g2aXhuOFh0WVJ6SUc2RDFuUnBxaW1vUHROWklRNndlX3F3SlhnYklfNmcwSTk1Z2xFeXVwZVZaY1UyeG95ejBSX2ZGc3RyZC1sRW5iaEhkS3dVUUzSAeoBQVVfeXFMT3c4cG5OUXBFSElrVk1BQTB3NnR1NHFrSEI0SlRrSW5TSVpyREJxeURNM0Q4empiMER4Zm1VNVVXekh4UjZSTWplVjhiTnp2d3dSal9BTE5rZUNUSTNpQmUwdnJmNkJJZ3dHbURrMEdoekR6d2hfelI4aUU0clhFOC1BaU00MEF5VUUtcFhrSU9oOWZkcmJ3akstelAySmdQVzhQUjh4dktQUkNSZlpreHAweHFyN2Z6RFd4Zmo3WUpvRV9lYXVab21NQXR0aUNjZFRMUUNYVUMzclc0MExTM2FNQUtKWko1czd3?oc=5",
-     "date": "2026-12-20T17:38-05:00"
+     "date": "2026-12-20T20:01-05:00"
     },
     {
      "title": "Universitario habría tomado sorpresiva decisión con el futuro de Bryan Reyna | Fabián Bustos | Liga 1 | Belgrano",
@@ -413,7 +413,36 @@
     }
    ],
    "bajas": [],
-   "renovaciones": [],
+   "renovaciones": [
+    {
+     "player": "Eryc Castillo",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-20",
+     "sources": [
+      {
+       "title": "¡Culebra para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
+       "outlet": "Depor",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
+       "date": "2026-12-20T19:39-05:00"
+      },
+      {
+       "title": "Alianza Lima renueva a Eryc Castillo con un contrato a largo plazo (VIDEO)",
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdW0wc1hBNjdsQ2RKZ3ZjN3c0Yk8waXdIdzNwVS1wSExSSkhubDJ3Rk5rd0U2RlRrTFREdTdyWkhZN1N2cTU4M2RsRElHZVFsaXlzTjN4dzdEV3RmTURtTjJvYnh3UlJpTGVUY0s3NFMyUW1IeVhSR3NuVDZQVVgyYlBFc1l0NU5zVmZXZ3BaS1dmWWNHRlE?oc=5",
+       "date": "2026-12-20T20:29-05:00"
+      },
+      {
+       "title": "Alianza Lima confirmó la renovación de Eryc Castillo hasta 2029",
+       "outlet": "espn.com.pe",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjM0Y01rdE0waVBoMmg1aTlJV1hMWm1lSkpZYk1ma3BkTU9tQmdJeHhlRWhhVFh4UzRnSmdMUDlfb1hrMWhrQ2RMbTlJSkNzNDkyVkhIMXRZejkyU3lhQ3lqQ1JBYU5NMlprbUVDN0RhWkZiejBHRmZTM1ZDOXhkYkloMUMyVGtCY3ZGRDIxbnYyYld4Z0Y5eFlFQWFvaHRiX3NMcWFnbURLM3lQZUln?oc=5",
+       "date": "2026-12-20T20:45-05:00"
+      }
+     ],
+     "auto": true
+    }
+   ],
    "rumores": [
     {
      "title": "🤑 ¿Eso le pagará Alianza Lima? 🤑\n\nAndré Carrillo era de los mejores pagados en Corinthians 👀 Por eso se filtró el enorme y ostentoso sueldo que tenía en el Timao 😱 - Facebook",
@@ -2113,6 +2142,12 @@
      "date": "2026-11-25T03:00-05:00"
     },
     {
+     "title": "Liga 1: el goleador de Los Chankas, cerca de cambiar de equipo para el año 2027",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHo4MXIybDh3ZTM0ak5Sb0NZczB6Vm04MDVYakZEUG1RRWpXWmZxNXBpWkRUaXFWYlM3Z09JbFhkekNjclZnVW5KMmIwZFAxVTJJVTFoTlAyeUxxeWNVcUxVTDhBNUtLcDJtSnVHZ0cyTVpheWF4OEVEMWQtMlMxYWJqVDg4UkZPTDQ1V2FEcWJhZ21kNzRvbzI4a1dpR0FXNVdTYVY4ZWNsZUNqczE2Vy16SDNPQ3MxdDQ2bTVFUkw?oc=5",
+     "date": "2026-11-24T03:00-05:00"
+    },
+    {
      "title": "Alianza Lima se despide del Clausura: empató con Los Chankas y ahora apunta a la final de la Liga 1",
      "outlet": "Buena Pepa",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ0NLYmRUZ0tqZ3pBOUxheno4emlqcFdhRzlPZmVxbFhjNG0zODNHSkt5ODdXeE02RkRuS3NnV0pZQXRIamkxRWp2SFV3ZW1CZ2R3WXpuSW1PcVAtSTluSC1HMk1xT3JoZFlzUkJpRkFWeGpNc24ycm5iWHRBc1BsZTJubGU?oc=5",
@@ -2631,92 +2666,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 58,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "items": 57,
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "items": 66,
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 76,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "items": 75,
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "items": 60,
+   "retrieved_at": "2026-12-20T21:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-20T20:16-05:00"
+   "retrieved_at": "2026-12-20T21:19-05:00"
   }
  }
 }
