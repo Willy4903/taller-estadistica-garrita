@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-21T18:19:22Z",
+ "generado": "2026-12-21T19:10:48Z",
  "oficial": [
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
@@ -52,6 +52,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Arquero mundialista, que no es Pedro Gallese, se pronunció a rumores que lo acercan a Universitario de Deportes",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzV6aWo3UzUwRlBjYW5OdXVxdDhwNU5WcWowZEItNi05RWNYNTFnMDB3ZW9vcldBdEpnSGxVblZXZEZHOE0zNWdValh5RU1jYzFjdHNHa1V0ekRRTjFVRDBPNnVGbC10NExJNHlQcU1IWFcxaDAteE9EWWJ1SFFtZEhSV0tLMDJ1cWFUc0tWN2JFVTNtMlppb3A1QWV1RDVMRFRVLUxYWHR3eDhkX2FUVDZaazdZenJuTHk0ajh5TERTQXhiNGNYbHFB?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-21T18:35:57Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": true,
+   "u": true
+  },
   {
    "title": "Universitario renovó a Andy Polo hasta 2029: capitán seguirá en el equipo crema",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUpMeWhnQXJRWFUyYm9DaUJUcnN5b011eTJReWVCWkY0NGs3SUY5R0E2R1BFUzUxRC1BSkF0ZU1vQU1tcEVTN2RraU9oZGc5ZlU2YXNzM3ZtempiVTl2ODJySFlUUzZ5Y0U4LVRneTMtcXlrS19uYlplVEtqcS15bTNaREVrTF9hN3doS0NmZ1BFUVJBV2pUdTJCUklsRVRfQ2RkWE1kMVVQQWgzeV9JTDdwMA?oc=5",
@@ -262,17 +273,6 @@
    "u": true
   },
   {
-   "title": "Lisandro Alzugaray definió su futuro con Universitario para la Liga 1 2027: “Revancha”",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDVPNE5iekpZaVZQdjVqeGR5aUhMT0hyaS1yZTRaQ295OUlObE4wU2pvQ1k4eUlYaGkxd085TkdiaDVPclc2cEFybmZ3UnlHb1JKbWJWb014WVdEbVpUNDdCWnY3MWJoVE9CM1hySnNRYjYxVTJ2OF9CSUFTR0hMU3RXa04ybnNzTlhpdzdNWlF1ZmhkV1BNQ3R4NTlHS3M0dFl2Q0RsRGoybFVicjdGdXp3Wi1Yc21ISXhkMzFhNjRYS09vbXhmYTJhOTU2Z1pRRGfSAdcBQVVfeXFMT0JBWkRycFdCYlBGY1hMRzZlSkhVdVNSaWNNaGRRS0lZUzRpakVMdFZaZGt4QmFWUklTTFpPdjNHd2VsUGdFNlJ0LXMzdDhJNURxV29pU2psT0tvY2JCaGJGa1FOMDZyWmhrTzlLeTNvN295alBEbjJVQUtoUzhMRHBYdkNQMEJmT3VRZE5namt6UUFyQkxJQ3pxanRnd2NvWmVPQkJEV3MxdGo1SnNuSUpTY2tualM4ZFhoVWVMbHZEZFhYQVhEYjBKd0dQeXljalhzLTJ2RnM?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-20T19:08:09Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Universitario Fichajes: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjJaVUFGejZTN3g0d1RaSXlIMnhRb3hFQkpreF9ab0U0dFJhQ3AzNGFZc0Fnd1FreHlhWU5kczQ0X3lPSFpWc2VQNmo5Sk02d1hOeE5RdlJEUXBoNUw0RXNrWlpycnJyMUNoUExHSnFfaExKTHdtc3pKWVhqanpudk5sQ2JxVGxMX1hNTktXWHVDZDR4SDE4MUZiRWx2STRzRXVIdXR2N3JpVkNWeGR5NmlwTzV5WXlPSDlNQ2pCcmEzbFZGMVk1ajVUWUY0QnhZM0FyX3VLLXJIcFRUcjNUdUpiRFbSAeoBQVVfeXFMTnZwcm9ZemVXSVVETDJidUFZTS1kUlpyaDdUMGtEcHFucW1qZGJFUTVXNi1qeG1RLUtsMUtTQkpNdHRYcHFBUU9WSzIzZmxJSzJyenRsYm1GYk90ejZ6ZnFaSlZHUHRpUDdVbTJxaXRXbzJBb2Y1V3NnbDBweVhiM09lWGpyQTM0ajd3VXA3MW1ObEFsUUMxT2Y2SmtzQ183VU5sb0RhSUs1N01LNmxGcG9STkN0b2VpdWxPcFJVYk1HaFBUNmpMTmZXanplazQya19hY3g4cXdRckxtOWRqOHZsSTlvTVhEbHpR?oc=5",
    "source": "Diario Libero",
@@ -282,6 +282,17 @@
    "type": "libertadores",
    "rumor": false,
    "u": true
+  },
+  {
+   "title": "Libertadores 2027: Melgar y Sport Huancayo ya saben cuáles son sus rivales en las fases preliminares",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYk1WUURjbVI5SExHQWU5UmFyaTZjdk9mckU3ajdYLXAyWXl5a0ZxVjRONVJIZzI0OFNpNUFSX0J5MWJDYUxjNHZ3NzdnZ2czTkg3UlZHd2hHVVZlV3k1YTJEOU5jTnRrcGFaWF8tYUNPZGdna3B3bHkxVzA0REtVZHBvTWNVQ2V0Sk9uUFd5Q1Jyd0t3UmhJc0NTSU5YdVMzajlDQXhtUFhHM0ExWjctd2ZtRHNBZw?oc=5",
+   "source": "espn.com.pe",
+   "source_url": "https://www.espn.com.pe",
+   "date": "2026-12-19T16:39:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
   },
   {
    "title": "Fichajes Universitario: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
@@ -340,17 +351,6 @@
   },
   {
    "title": "Melgar ya conoce los horarios de sus partidos de la fase preliminar por la Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWtwRXNQbTh6UmZjQ1VZNTBOM05hdUxaWFVqby1BS1JfWDM3NGlCcUZSZzFmclhST2UwUW04VVlUN29ua2lPd0hxLUxoU1duTEtsNF9QNFdlTndWMGpqTm1YNmIyVkh4YnJEYkFQbmtxYTVUT1lhZnhSeUFRcUtoZkE5Y21TUWJEY0hYeDlxMGdBZk9LLS1YeG1EMmRRVFg4UldBQi00X25zYjNzaFJrN3htaFN5QjlGcnVyOTY1aTE1RFZraTlNQWtUcUxJVll0Y1ZUV0xUeFNMaEIwQjBfMk13?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-18T18:50:27Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Melgar ya conoce los horarios de sus partidos ante Real Potosí por la Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWtwRXNQbTh6UmZjQ1VZNTBOM05hdUxaWFVqby1BS1JfWDM3NGlCcUZSZzFmclhST2UwUW04VVlUN29ua2lPd0hxLUxoU1duTEtsNF9QNFdlTndWMGpqTm1YNmIyVkh4YnJEYkFQbmtxYTVUT1lhZnhSeUFRcUtoZkE5Y21TUWJEY0hYeDlxMGdBZk9LLS1YeG1EMmRRVFg4UldBQi00X25zYjNzaFJrN3htaFN5QjlGcnVyOTY1aTE1RFZraTlNQWtUcUxJVll0Y1ZUV0xUeFNMaEIwQjBfMk13?oc=5",
    "source": "RPP Noticias",
    "source_url": "https://rpp.pe",
@@ -522,11 +522,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "84 titulares 2027"
+   "detalle": "83 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "38 titulares 2027"
+   "detalle": "39 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -534,7 +534,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "7 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -542,7 +542,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "32 titulares 2027"
+   "detalle": "31 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
