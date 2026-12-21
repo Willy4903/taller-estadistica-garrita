@@ -202,6 +202,21 @@ function finder(rows){
 }
 const rankRows=list=>[...list].sort((a,b)=>b.pts-a.pts||b.dg-a.dg||b.gf-a.gf||a.name.localeCompare(b.name)).map((r,i)=>({...r,rank:i+1,effectiveness:r.pj?r.pts/(3*r.pj)*100:null}));
 
+/** Partido detrás de cada letra de la racha (orden antiguo → reciente). Se alinea desde el más reciente
+ *  y se detiene al primer desacuerdo con la racha publicada: nunca se atribuye un partido dudoso. */
+export function formMatches(team,results){
+  const form=team?.form||[];if(!form.length)return [];
+  const hasId=team.team_id!=null&&team.team_id!=='';
+  const is=(id,name)=>hasId&&id!=null&&id!==''?String(id)===String(team.team_id):name===team.name;
+  const played=finished(results||[]).filter(m=>is(m.home_id,m.home)||is(m.away_id,m.away))
+    .sort((a,b)=>Date.parse(a.date)-Date.parse(b.date))
+    .map(m=>{const home=is(m.home_id,m.home),gf=home?m.hg:m.ag,ga=home?m.ag:m.hg;
+      return {opponent:home?m.away:m.home,opponentId:home?m.away_id:m.home_id,home,gf,ga,date:m.date,result:gf>ga?'V':gf===ga?'E':'D'};});
+  const out=form.map(()=>null);
+  for(let i=1;i<=Math.min(form.length,played.length);i++){const g=played[played.length-i];if(g.result!==form[form.length-i])break;out[form.length-i]=g;}
+  return out;
+}
+
 /** ¿Los resultados publicados cubren todos los partidos de la tabla? */
 export function coverage(rows,results){
   const find=finder(rows),count=new Map();

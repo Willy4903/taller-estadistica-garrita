@@ -2,6 +2,7 @@ import React,{useState} from 'react';
 import {Search,Star,ChevronUp,ChevronDown,Minus} from 'lucide-react';
 import {Crest,Form,Num} from './ui.jsx';
 import {normalized,number} from '../data.js';
+import {formMatches} from '../lib.js';
 
 const PREVIEW=10;
 /** Franjas visuales de parte alta y baja. No equivalen a zonas oficiales: la fuente no las publica. */
@@ -14,7 +15,7 @@ function Move({delta}){
   return <span className="text-slate-600" title="Misma posición que en la fecha anterior"><Minus size={11} aria-hidden="true"/><span className="sr-only">Sin cambio</span></span>;
 }
 
-export function Standings({rows,leagueId,national=false,favorites,onFavorite,onDetail,query,onQuery,savedOnly,onClearSaved,highlight=[],moves=null,analysis=false,emptyText}){
+export function Standings({rows,results=null,leagueId,national=false,favorites,onFavorite,onDetail,query,onQuery,savedOnly,onClearSaved,highlight=[],moves=null,analysis=false,emptyText}){
   const [all,setAll]=useState(false);
   const searchable=rows.length>8;
   const filtered=rows.filter(t=>normalized(t.name).includes(normalized(searchable?query:''))&&(!savedOnly||favorites.includes(t.name)));
@@ -60,7 +61,7 @@ export function Standings({rows,leagueId,national=false,favorites,onFavorite,onD
             <td className="px-2 text-center"><Num className="text-base font-extrabold text-white">{t.pts}</Num></td>
             {analysis&&<><td className="hidden px-1.5 text-center text-[#67E8F9] @2xl:table-cell"><Num>{t.pj?number(t.pts/t.pj,2):'—'}</Num></td>
               <td className="hidden px-1.5 @2xl:table-cell"><span className="flex items-center justify-center gap-1.5"><span className="h-1.5 w-10 rounded-full bg-white/[.06]"><span className="block h-full rounded-full bg-[#06B6D4]" style={{width:`${t.effectiveness||0}%`}}/></span><Num className="text-xs text-slate-300">{Number.isFinite(t.effectiveness)?`${number(t.effectiveness,0)}%`:'—'}</Num></span></td></>}
-            <td className="hidden px-2 text-center @xl:table-cell"><Form values={t.form} small/></td>
+            <td className="hidden px-2 text-center @xl:table-cell"><Form values={t.form} small matches={results&&formMatches(t,results)} team={t.name}/></td>
             <td className="pr-0.5 text-right"><button aria-label={fav?`Quitar a ${t.name} de favoritos`:`Agregar a ${t.name} a favoritos`} aria-pressed={fav} onClick={e=>{e.stopPropagation();onFavorite(t.name);}} className="grid h-11 w-9 place-items-center text-slate-500 hover:text-[#10B981] sm:w-11"><Star size={15} className={fav?'fill-[#10B981] text-[#10B981]':''}/></button></td>
           </tr>;})}
         </tbody>
