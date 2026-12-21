@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-21T06:19:52.168344+00:00",
+ "checked": "2026-12-21T08:07:13.315016+00:00",
  "changes": {
-  "checked": "2026-12-21T06:19:52.168344+00:00",
-  "baseline": "2026-12-21T06:07:31.295707+00:00",
+  "checked": "2026-12-21T08:07:13.315016+00:00",
+  "baseline": "2026-12-21T06:19:52.168344+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-21T06:19:52.168344+00:00",
- "updated_lima": "21/12/2026 01:19",
+ "updated": "2026-12-21T08:07:13.315016+00:00",
+ "updated_lima": "21/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -146,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 39
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -186,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 73
   },
   {
    "id": "normas-mundo",
@@ -196,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
@@ -2762,17 +2762,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
-  },
-  {
-   "t": "Bogotá establece pautas para el uso de inteligencia artificial generativa en comunicaciones institucionales del Distrito",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcjR6aURXN3ZWYUEybkRmZFZEdUpKMDRnbGxtUWFUam9yTVF1N3FQR2s2eWlheEVSSGVNVkFpN05VVDFWWEVDLTM0ZTNWeWliSGJkREUxMExWdk44bk5lV2hTRFJwR01oNXlVd1RLYm9XN25LNnBYMGZObWwxQVVNTVVlLW55WjJ5cnkybGVxcHZTQlVIU3dFWnRCU0RQcXptbC11Uk9US1UtS0JDZkFtMExjTFhudk92N2dJRWhCSVNsWUU2c0JNbUNPYk9sOXV0SFJFazVRUW13MGIxTGZDUtIB5gFBVV95cUxOUXVWWktJMTRDenlXRTM2eS1DMThCejc1Ym5BVkpCc3pZRFcwRTFCOVZVQmRGa202T2djeXE3dzBTQjZOVFdvR19ZenVnWXhLbFNPTzhudUQxbjA4aHJraExOaU5lR3FpS3VIaHRZRmNEeVJOMmlraElXVFVCVDdLUVBNM3RJT2ZHbHJwV2ZIejVrSnlpSnlkUmozanplYm5oaUE2RnpiNkFOYzNMU3V3SE1YSUE2TC03dmVIUmE5RS1WM3gtQ21wTl9wR09NRF9PRmhGcUlFX0Qya1ZOX1pQS1hfUXA0QQ?oc=5",
-   "d": "2026-11-21T08:00:00+00:00",
-   "f": "Pulzo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
