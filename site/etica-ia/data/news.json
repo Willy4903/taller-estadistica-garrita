@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-21T19:51:20.392852+00:00",
+ "checked": "2026-12-21T20:07:15.880260+00:00",
  "changes": {
-  "checked": "2026-12-21T19:51:20.392852+00:00",
-  "baseline": "2026-12-21T19:11:35.401238+00:00",
+  "checked": "2026-12-21T20:07:15.880260+00:00",
+  "baseline": "2026-12-21T19:51:20.392852+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Brasil prorrogó hasta 2027 el tratamiento de su nueva regulación de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnFWS2hqXzZkSkY3cXRDLWxveFhGTjZKbWtxMVZmbFl1a1R6cXpxbV9yT0VxZ0dSYXZaOXoxMVdWN2JVS3BMVEFOaXlRcW1NRlNNY005SE5HeDlSbE0zb29VUS1OSjljVzZ5VjRFOWl2OXlPZVVZQTlmZU56eU9zdkNIQ1Izck9pTUotc1lkaE1JMThnbUt5dTc3UGtONnBxRktzbWV4NkY0RXJEZEFMU01pcmE1M0FKSG83bk5Pd3RHenJJQXlqZy14N28zNzVt?oc=5",
-    "d": "2026-12-21T19:31:42+00:00",
-    "f": "TeleSemana.com",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Brasil pospone la votación de la regulación de la inteligencia artificial hasta febrero de 2027",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm0tbjNkQXdDU0J5aTdiaVltY0U5M2NEU08xSVQxQ2pRTFdWTEwyZDNrQ3ZycDYzOHI2QWptTlY2U0w3NWZXYUVzLXczR1B5dnNiOG8ta3Faa0hTNmplRFBhZ29GZndYOXhBbXZuang2MFhEM2FmZ2lvaGl1Z3NzM3RBam5fRU1XajhZXzVFdVpZZw?oc=5",
-    "d": "2026-12-21T18:45:33+00:00",
-    "f": "Espacio Diario",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-21T19:51:20.392852+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-21T19:51:20.392852+00:00",
- "updated_lima": "21/12/2026 14:51",
+ "updated": "2026-12-21T20:07:15.880260+00:00",
+ "updated_lima": "21/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "infobae",
