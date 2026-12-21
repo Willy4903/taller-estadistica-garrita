@@ -2,7 +2,7 @@ import React,{useState,useMemo,useEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
 import {X} from 'lucide-react';
 import {competitions,number,goalsPerMatch} from './data.js';
-import {getRows,matchesForTeams,radarAxes,groupLabel,teamGroups,tableCsv,shortSeason} from './lib.js';
+import {getRows,matchesForTeams,formMatches,radarAxes,groupLabel,teamGroups,tableCsv,shortSeason} from './lib.js';
 import {Navbar} from './components/Header.jsx';
 import {MatchTicker} from './components/MatchTicker.jsx';
 import {Carousel} from './components/Carousel.jsx';
@@ -101,7 +101,7 @@ function App(){
       {detail&&<div className="p-6"><div className="flex items-start justify-between gap-3"><div className="flex items-center gap-3"><Crest name={detail.name} leagueId={leagueId} logo={detail.logo} size={44}/><div><p className="text-xs text-slate-400">{league.name} · Posición <Num>{detail.rank}</Num></p><h3 id="detail-title" className="font-heading text-xl font-extrabold text-white">{detail.name}</h3></div></div>
         <button aria-label="Cerrar" onClick={()=>setDetail(null)} className="grid h-9 w-9 place-items-center rounded-full border border-white/[.08]"><X size={16}/></button></div>
         <dl className="mt-5 grid grid-cols-4 gap-2 text-center">{[['PJ',detail.pj],['G',detail.g],['E',detail.e],['P',detail.p],['GF',detail.gf],['GC',detail.gc],['DG',detail.dg],['PTS',detail.pts]].map(([l,v])=><div key={l} className="rounded-lg bg-[#162032] py-2"><dt className="text-[11px] text-slate-400">{l}</dt><dd><Num className="text-base font-bold text-white">{v}</Num></dd></div>)}</dl>
-        <p className="mt-4 flex items-center justify-between text-sm"><span>% de efectividad <Num className="font-bold text-white">{Number.isFinite(detail.effectiveness)?`${number(detail.effectiveness)}%`:'—'}</Num></span><Form values={detail.form}/></p>
+        <p className="mt-4 flex items-center justify-between text-sm"><span>% de efectividad <Num className="font-bold text-white">{Number.isFinite(detail.effectiveness)?`${number(detail.effectiveness)}%`:'—'}</Num></span><Form values={detail.form} matches={formMatches(detail,publication?.results)} team={detail.name}/></p>
         {detail.pj>0&&<div className="mt-4"><Radar axes={radarAxes(rows.filter(r=>r.pj>0),detail)} teamName={detail.name}/></div>}</div>}
     </dialog>
   </CrestContext.Provider>;

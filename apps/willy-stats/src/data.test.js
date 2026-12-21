@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {competitions,parity,goalsPerMatch} from './data.js';
-import {getRows,matchesForTeams,matchdays,lastRound,highImpact,streaks} from './lib.js';
+import {getRows,matchesForTeams,matchdays,lastRound,highImpact,streaks,formMatches} from './lib.js';
 
 const m=(id,home,away,date,hg=null,ag=null)=>({id,home,away,date,hg,ag,home_id:home,away_id:away});
 
@@ -158,4 +158,13 @@ test('tarjetas por equipo con detalle completo',()=>{
  const list=[res('k1','A','1','B','2','2026-09-05T19:00Z',1,0,{cards:[{team_id:'1',card:'Y'},{team_id:'2',card:'R'},{team_id:'2',card:'Y'}]})];
  assert.deepEqual(cardsByTeam(grp,list).map(t=>[t.name,t.yellow,t.red]),[['B',1,1],['A',1,0]]);
  assert.equal(cardsByTeam(grp,[res('k2','A','1','B','2','2026-09-05T19:00Z',1,0)]),null);
+});
+test('racha: cada letra se asocia a su partido y se detiene ante un desacuerdo',()=>{
+ const t={name:'A',team_id:'A',form:['D','V','E']};
+ const list=[m(1,'A','B','2026-12-01T20:00Z',0,1),m(2,'C','A','2026-12-08T20:00Z',0,2),m(3,'A','D','2026-12-15T20:00Z',1,1),m(4,'B','C','2026-12-15T20:00Z',3,0)];
+ const out=formMatches(t,list);
+ assert.deepEqual(out.map(g=>g&&[g.opponent,g.home,g.gf,g.ga]),[['B',true,0,1],['C',false,2,0],['D',true,1,1]]);
+ assert.deepEqual(formMatches({...t,form:['V','V','E']},list).map(g=>!!g),[false,true,true]);
+ assert.deepEqual(formMatches({...t,form:['V','E','E']},list).map(g=>!!g),[false,false,true]);
+ assert.deepEqual(formMatches({name:'Z',form:[]},list),[]);
 });

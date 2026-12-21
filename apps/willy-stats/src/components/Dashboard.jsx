@@ -107,7 +107,7 @@ function TableCard(p){
           className={`flex min-h-9 shrink-0 items-center gap-1 rounded-full px-3.5 text-xs transition ${view===v?'bg-[#162032] font-semibold text-white shadow ring-1 ring-white/10':'text-slate-400 hover:text-white'} disabled:cursor-not-allowed disabled:opacity-40`}>{locked&&<Lock size={11} aria-hidden="true"/>}{l}</button>;})}
       </div>
     </div>
-    {view==='general'&&<Standings rows={rows} {...common} highlight={p.highlight} moves={moves}/>}
+    {view==='general'&&<Standings rows={rows} results={results} {...common} highlight={p.highlight} moves={moves}/>}
     {view==='home'&&splits&&<Standings rows={splits.home} {...common} emptyText="Sin partidos de local."/>}
     {view==='away'&&splits&&<Standings rows={splits.away} {...common} emptyText="Sin partidos de visita."/>}
     {view==='perf'&&<Advanced rows={rows} leagueId={league.id} national={national} onDetail={p.onDetail}/>}
