@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-22T08:20:08.663087+00:00",
+ "checked": "2026-12-22T08:52:06.964777+00:00",
  "changes": {
-  "checked": "2026-12-22T08:20:08.663087+00:00",
-  "baseline": "2026-12-22T08:07:20.163987+00:00",
+  "checked": "2026-12-22T08:52:06.964777+00:00",
+  "baseline": "2026-12-22T08:20:08.663087+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -11,7 +11,7 @@
     "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
     "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
+    "f": "Alicia",
     "r": "Perú",
     "s": "",
     "src": "gobpe",
@@ -22,8 +22,8 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-22T08:20:08.663087+00:00",
-  "baseline": "2026-12-22T08:07:20.163987+00:00",
+  "checked": "2026-12-22T08:52:06.964777+00:00",
+  "baseline": "2026-12-22T08:20:08.663087+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -32,7 +32,7 @@
     "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
     "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
+    "f": "Alicia",
     "r": "Perú",
     "s": "",
     "src": "gobpe",
@@ -42,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-22T08:20:08.663087+00:00",
- "updated_lima": "22/12/2026 03:20",
+ "updated": "2026-12-22T08:52:06.964777+00:00",
+ "updated_lima": "22/12/2026 03:52",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "cepal",
@@ -209,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
@@ -1493,7 +1493,7 @@
    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
    "d": "2026-12-10T05:01:18+00:00",
-   "f": "ALICIA (Concytec)",
+   "f": "Alicia",
    "r": "Perú",
    "s": "",
    "src": "gobpe",

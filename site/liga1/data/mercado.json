@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-22T03:19-05:00",
+ "updated_at": "2026-12-22T03:51-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -1623,6 +1623,12 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGpWOTZKcnpVcmhhSkNLVjdYY0Y5UHU3UEtBZHRlTmY4RFh4Q3pxaC05dXktMzAySnhBZXlLb3dpYXpZMFFtY2Exei0zbmdBUFc5SUpFZzEtel9lbjk2b2hXblg0VmppUzVsalNEc3E3OE1EV1BOZGhXQmktbkZSRnhFVzZPNURvZUhRdXFtQmhvQWFQTXJHdlhyLW9MX0dPYjFPQi0zMTBxX3ZCdEVUaHRtU3N0dl9neGlERGNnUjBJWWZhdHd3ZDlxcGJibnlNMHRn?oc=5",
      "date": "2026-11-24T03:00-05:00"
+    },
+    {
+     "title": "Universitario quiere arrebatarle su gran figura a Deportivo Garcilaso",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3BxSTVER3pTa1Q0RVVBR3RhWlp6bTI0VkVqR2Jld3FweE1OcVdxTkhTUTBlZ2M0bEdYb1g4a25wdE1nbkF0LUxLY3pGQWQ2eVh1Z1g2QV9wUDVraFRmVUgwa09pSy1ndFJoS1hrRmRWamVnb1dWMXZpT3BLNzZELTlwTkpyenhEUVF6ekVsYmRmU0NFd2hHTjE4aUJpZFdZX2pleXdXMTV0aEtFaWFiRi02d2xJVjNwNGY0em1XVUJXalpwWTBYbGFhSVVSd3R4aklTcmlNNTA1SDFxZGs0?oc=5",
+     "date": "2026-10-28T02:00-05:00"
     }
    ]
   },
@@ -2303,6 +2309,12 @@
    ],
    "rumores": [
     {
+     "title": "Marco Saravia, cerca de Atlético Grau para la Liga 1 2027",
+     "outlet": "Diario Ahora",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCcG9XQXBva2hocHFiLTRmM0tjeGVvaWcySzd5SUt3WmM3cnY2TnVRU3NaRUMzUU9xaVN4bVpWVWh0R3BBMzdaVE9ncHZlOHlTcHB4SkNfNmN1aXppd2g2YlQ1TzNfMWZveGY0NllHZVFJMVZDeUFCWg?oc=5",
+     "date": "2026-12-04T03:00-05:00"
+    },
+    {
      "title": "Liga 1: ¿Quién será el árbitro del Deportivo Moquegua vs Atlético Grau?",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjRtbEV4cnpscnI1dGQ3dU42RlhjZWlVQUI1NEtGU1QxVDFTTnFFSjVvS3BnaVA2RHY1aU4xV211TzdNRTJPdkFCcDV5LXNLWGdLQVBVTGxoRXZ6M1hreWpaMXljaExMaEdZVFVqeTBScFBDQk9pOERRTklLek1oVTFzZEJPQ3VpRnhIQzFCbW40NVVrWkhVM3o4LWxtWWlIMjhuQjlnbTNoLVZxUjNoRkthV01kdFJ2NW80VFF3?oc=5",
@@ -2718,92 +2730,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 57,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "COM": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "USM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T03:19-05:00"
+   "retrieved_at": "2026-12-22T03:51-05:00"
   }
  }
 }
