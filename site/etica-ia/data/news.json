@@ -1,49 +1,73 @@
 {
- "checked": "2026-12-22T04:20:30.388059+00:00",
+ "checked": "2026-12-22T06:07:13.764249+00:00",
  "changes": {
-  "checked": "2026-12-22T04:20:30.388059+00:00",
-  "baseline": "2026-12-22T04:07:15.253514+00:00",
+  "checked": "2026-12-22T06:07:13.764249+00:00",
+  "baseline": "2026-12-22T04:20:30.388059+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
-    "r": "Perú",
+    "t": "Regulación de la IA en Chile: Senado analiza nuevo enfoque legislativo y ACTI llama a no seguir regulando",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVHpQelVKZUJ5UnFMRkY4NkFtWXdDYjBEVzYtYVVKdHlXNndXVWVvcFVQQ0JuQ3VNVy0tZ3R2a2g2MTdBcTIzZVRoZ0FhZ3Ffa0w3aGhBRkhmcmZ2TF9wODIzdkp2Qkp1dmZiZE1oZk9YbDNuSWh2SkVIQVo3X1R3S3Q4d1FMa0ZfZUl5aWY1M1VrdTVGUERwODBGUlZmejZhcndEVmNPdXZKeE1aV1hMUmxLMUxJZ1Jrb3MzdWlSYzY0LUJQalZQV1JiSVU5VXlWWVFv0gHbAUFVX3lxTE92amVHbU45UWlOM0k0S3JKRGt0dk9sUFFXdExfMnFxWFRyVGxDRkpjUEhXSnRzMDFvTW1RdWM5M3NfYW8zbzdDNDNQM0pQNWNEVVFOYlpuRjItanJycFEzX0N1UzRkUkdEWWpRX0R5RF9mZHllZ0ZudFRPSDloaUk3V3BUYWt5c2pDUThlbjI1MnRnTHZRNVFMdXlZTDZzdldUa25JSDNJaWZLRjlOaUM3S0ZEUmpsUWE5Qk9UY1JJY2FjbUFKWVl3OFByQVduZFhZQzRwOFJ3VGUzNA?oc=5",
+    "d": "2026-12-21T14:03:46+00:00",
+    "f": "trendTIC",
+    "r": "Latam",
     "s": "",
-    "src": "gobpe",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "gobernanza",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-22T04:20:30.388059+00:00",
-  "baseline": "2026-12-22T04:07:15.253514+00:00",
+  "checked": "2026-12-22T06:07:13.764249+00:00",
+  "baseline": "2026-12-22T04:20:30.388059+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
-    "r": "Perú",
+    "t": "Regulación de la IA en Chile: Senado analiza nuevo enfoque legislativo y ACTI llama a no seguir regulando",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVHpQelVKZUJ5UnFMRkY4NkFtWXdDYjBEVzYtYVVKdHlXNndXVWVvcFVQQ0JuQ3VNVy0tZ3R2a2g2MTdBcTIzZVRoZ0FhZ3Ffa0w3aGhBRkhmcmZ2TF9wODIzdkp2Qkp1dmZiZE1oZk9YbDNuSWh2SkVIQVo3X1R3S3Q4d1FMa0ZfZUl5aWY1M1VrdTVGUERwODBGUlZmejZhcndEVmNPdXZKeE1aV1hMUmxLMUxJZ1Jrb3MzdWlSYzY0LUJQalZQV1JiSVU5VXlWWVFv0gHbAUFVX3lxTE92amVHbU45UWlOM0k0S3JKRGt0dk9sUFFXdExfMnFxWFRyVGxDRkpjUEhXSnRzMDFvTW1RdWM5M3NfYW8zbzdDNDNQM0pQNWNEVVFOYlpuRjItanJycFEzX0N1UzRkUkdEWWpRX0R5RF9mZHllZ0ZudFRPSDloaUk3V3BUYWt5c2pDUThlbjI1MnRnTHZRNVFMdXlZTDZzdldUa25JSDNJaWZLRjlOaUM3S0ZEUmpsUWE5Qk9UY1JJY2FjbUFKWVl3OFByQVduZFhZQzRwOFJ3VGUzNA?oc=5",
+    "d": "2026-12-21T14:03:46+00:00",
+    "f": "trendTIC",
+    "r": "Latam",
     "s": "",
-    "src": "gobpe",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "gobernanza",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-22T04:20:30.388059+00:00",
- "updated_lima": "21/12/2026 23:20",
+ "updated": "2026-12-22T06:07:13.764249+00:00",
+ "updated_lima": "22/12/2026 01:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "cepal",
@@ -291,6 +315,17 @@
    "topic": "seguridad"
   },
   {
+   "t": "Regulación de la IA en Chile: Senado analiza nuevo enfoque legislativo y ACTI llama a no seguir regulando",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVHpQelVKZUJ5UnFMRkY4NkFtWXdDYjBEVzYtYVVKdHlXNndXVWVvcFVQQ0JuQ3VNVy0tZ3R2a2g2MTdBcTIzZVRoZ0FhZ3Ffa0w3aGhBRkhmcmZ2TF9wODIzdkp2Qkp1dmZiZE1oZk9YbDNuSWh2SkVIQVo3X1R3S3Q4d1FMa0ZfZUl5aWY1M1VrdTVGUERwODBGUlZmejZhcndEVmNPdXZKeE1aV1hMUmxLMUxJZ1Jrb3MzdWlSYzY0LUJQalZQV1JiSVU5VXlWWVFv0gHbAUFVX3lxTE92amVHbU45UWlOM0k0S3JKRGt0dk9sUFFXdExfMnFxWFRyVGxDRkpjUEhXSnRzMDFvTW1RdWM5M3NfYW8zbzdDNDNQM0pQNWNEVVFOYlpuRjItanJycFEzX0N1UzRkUkdEWWpRX0R5RF9mZHllZ0ZudFRPSDloaUk3V3BUYWt5c2pDUThlbjI1MnRnTHZRNVFMdXlZTDZzdldUa25JSDNJaWZLRjlOaUM3S0ZEUmpsUWE5Qk9UY1JJY2FjbUFKWVl3OFByQVduZFhZQzRwOFJ3VGUzNA?oc=5",
+   "d": "2026-12-21T14:03:46+00:00",
+   "f": "trendTIC",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Reglamento europeo de Inteligencia Artificial (AI Act): qué es, qué prohíbe y qué cambia en 2027",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVpoRjRrRXJKeGVLUDVMa1dNcWVKdm5BOV8xWUdXWGJWeFF0NHF2LVJnQWk4TDFsUXpIc0lyRjBZanZlaXVCOGs4MGJpVHliUmxreGUtb3JKeWljRlZadTJYUnBVZ3VkYllDM3psTEgwTVJKZFRzVms1TmxEd1RYVktld3l2ZGRhaENVb0xpWjV0cjhMYnB3UWRjMGk1RHNWMnEwWkJ4U1ZscVNQNFHSAbYBQVVfeXFMTVRfdHRuenY1RmUzbEpwUTlPTnBFajJ3U0lXU2VERHBhYkQ1Z0c5TGNud2wzaGp6OUJnRTFLQzdheUZMOEU2N0wtdFBCS0J2dEhDeV9XdDBBSmhXM1E2cHMzVVFoNGtVb3pwdjdhNjhvZzY3ckFGbkRTWXRpZzFjeXRISG1kWU9BMV9fR2ZwM2ZyLUUzRXZQV1p6bzlTQXI0N1owRkU0bmplT3JJX2xzdG45T1FuT1E?oc=5",
    "d": "2026-12-21T12:04:54+00:00",
@@ -385,7 +420,7 @@
    "f": "Infobae",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "infobae",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1183,9 +1218,9 @@
   },
   {
    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
    "d": "2026-12-14T21:45:27+00:00",
-   "f": "Publimetro México",
+   "f": "Publimetro",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
