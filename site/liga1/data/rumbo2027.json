@@ -1,7 +1,15 @@
 {
  "temporada": 2027,
- "generado": "2026-12-22T00:19:19Z",
+ "generado": "2026-12-22T02:08:48Z",
  "oficial": [
+  {
+   "title": "Un mundialista con ADN campeón: Ricardo Adé es nuevo refuerzo de Universitario",
+   "url": "https://universitario.pe/noticias/un-mundialista-con-adn-campeon-ricardo-ade-es-nuevo-refuerzo-de-universitario",
+   "date": "2026-12-21",
+   "type": "alta",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcover.jpg-1.jpg&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
   {
    "title": "Un campeón vuelve a casa: José Carabalí se suma como refuerzo de Universitario",
    "url": "https://universitario.pe/noticias/un-campeon-vuelve-a-casa-jose-carabali-se-suma-como-refuerzo-de-universitario",
@@ -53,6 +61,72 @@
  ],
  "prensa": [
   {
+   "title": "🔴🔵 Para el 2027, Universitario ha cerrado la incorporación de un defensa de talla internacional. El zaguero Ricardo Adé, haitiano, mundialista y campeón de la Copa Sudamericana se vestirá de crema.",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTG5vdVJJQm9KUUZXT1lYUGp6NE8xS18waHVRa3h0S1hjTHpBU2RXLVRGQVJGLVBGT01EbF9tVW40SG9KdXFzSGc0dHN3ZE0wUjZaMnJINHhiVVVSLWIxSFAwcFVIekVVNkNicFZ3a2tQM0ZEVlhyblNmcllKbGhUWmFvUmlNMm1jOHFpVlliMzhNOUVuNDJISmY0anNhZjJBTG1ZMUI3U041SW0tclk2dW9Tdlp1SmNZZHRjbUtFa3BmZVFOd2dYbEtPMllTV1pmWllrUWMyaktmTTgyc1ZWeHByTUY?oc=5",
+   "source": "Facebook",
+   "source_url": "https://www.facebook.com",
+   "date": "2026-12-22T01:09:49Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¿Por cuántos años firmó Ricardo Adé, mundialista con Haití, con Universitario de Deportes?",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNVd5UVFVcXdJVGRtRnhueS11TjVYMXplVlBQOEFZanQ5dEJjQkNkUDBrb25pSTRHcFB3Rl9ycENqcTB0bUUzQkpKaHlyZm85ZzEwdUotSVZqUjhHaHZSSTcycUsyVjFwdzFpYTR3QjhWSnBxOXE2MWVvbmJWZlFrVFJ4WWh0dlR2QWEzWkNtemF3c2NWQkx0ak9BdV9nX0lnd3RvQlg4Vk5QMzFTRjhXVEttbFlGakluSjFwSGhrYjFfNjhXeEtIaWk1UlU3NUtlYm8wTFgwdjhaSjVlMXhEOW8tb9IB6AFBVV95cUxOaVE2WFVMaWg1Q0FNdVhJOGYyUllFNDlnaUlpUDlsRDJfRUVVYWRLNGxyX2JSMlc3QXRGR1NWN2llQlQxZXN0OHBJVUxRWEtVTE5kQndfdmZta2RmZWhVVlZ0X2x0X0ZUOXY2SGZNTkVRM3NDdnl3c2JsdW9UR3JTV1Q2ajRKRTYyTGxRRnNIZ1Y5dktINktMMWJNVFNUemhaUmp2LXFuQkFzUlJRTE1wTXExUF9lN3M2Q292UUJjNEJ1c1duTHRMWnhfbDRrTkhuTDZLWG9zMnJUSUZjUjBMWTBJemVxZERG?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-22T00:56:15Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Universitario renovó con Pierina Núñez",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDJsVTl4MmFEU21KM0N2TmtVVndhaVdfRFlEY3pNMEYySTZSWE43YzYzTTA5QkVyUzNfcWRiMkdSMEJHMTc3dUlIckFHTmtEaWNJWXJQNWpfaFpPMHpjODMwc2JVdTg3WlVmVHh4TVFQMXZDQldmX2FDZ1ZsamRLLXhGVjFSYW9pMzlZUWhRakg2YUd5M3gw?oc=5",
+   "source": "ovacion.pe",
+   "source_url": "https://ovacion.pe",
+   "date": "2026-12-22T00:52:20Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¡Oficial! Ricardo Adé fue anunciado como nuevo jugador de Universitario",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSmp4b2wwdlJoc0VkNUZzZ01rY04yUzNOM3RhZ2ZGODdoQkRSU2FXRGNaSU5oU1V2dzZTa1JJYzdlXzJQYTdUb1drSnZlQkF0aENCU3VVQ2o1RTdKWWhFeG1idkpvdmotZDR2cThPa0Q2TEdidmlEdERjMnZnbllpcUtDYkxMY25UbzV3SXhFTVFIdUVqOXZYalE4UGxiWEhOVDg0b1VWZ3dxWnlPUTh4d3ctbU9sWGV3dXlXaTlDMmJSQQ?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-22T00:40:10Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSmZBMVRkY05vYzROMFJwdE1fVnZyemZhdlROQ3d4T3prX2pSMTlaUnU5aXo3QWxVa1Z0OGc3X09qeHVrR2JLTm5HNThMekpsZGdNSkRvUlRRc3B6b2ZQVDhCQW0tZ3RmZDZLWFVtbDhtWG9TQ1E0ODkyaXlrdDR6Nm0wOXFwdmkxMTIzZ0Z4WXAzN0llNHp2STZoWHM5Skt4X3U2clh3RjN6a3dicEVyYm42T1hHSzAzMklGOWNseVNmMGN0Zk9hSWtSUVpReWJUaTlsdXNpR3lpOG9TZEZfRjdNanVzb3RKUEtBTUVfa29WczhmYzJraFdIck3SAZcCQVVfeXFMTTh5RkJYT2xkMHBEZkk4dnBjaHByanNpbkl0RVdjeGk5MmFXM0pQTXd1dW1pcGpCUVJpRk1MMGppQURHdWNsY0FhbFpxLUo3QmZZeEh4bVVpWjZtaUtTQ0xYWEMxVnVTcUxJX1pibzNhUjBlYzV0bDlLNVhUc2FuSGlNSjFuUUdITF81WGF5UlZaekJlYzk2WXJFOU5oWWdzX0FEMUFuRDRTcUtXeUYybW80eDhIanB4WVg2d1lqc1VPbWhGUWdrX1BqQ0l4Zk9CRWhlSlNjaFEzQmdveHhxbXdfOWk5eVUtSVJrVXJ1clhMcHlUeEpodDZaVzJYNENoeUdQWDBldExCQlZRSldIUXl2OWR6VWpn?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-22T00:30:00Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario fichó a Ricardo Adé: defensor haitiano es nuevo refuerzo crema para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZlVZQ3Bob2phYklOMGFKY2hyUk12ODhkQTg0azNnVC1DWDM4LXRwZTFhVVBiN2N4TU1VdVpuUlRiRGNwaEVFWDgtd0puLXlZempBZURGeklEVnBHWkpPMVR6X01Sam5jcUNqaEl4X29fSGtFNXpHUy15SE13bGJJZ2xsR3A4RG5VT1JRblJxb3Vwd0VFRWpuMnptSGtYMmxLcEUySndyREZ4dVY2WHhCN1gtc2YyRmM1eFMwa25PNmNVOHVLOER0RVFBS28tRkE1akZxY2dKejIxUUVIa24xa0ZpODFfTDBFek9aVm9xUdIBgwJBVV95cUxPSDV2enUtcm1zeDItX29sdlJyQWJRQThXWXpLUUNFMHZvOEo0emtaejNOY2ozTzJ1MWw4TU9scjVaMm5MRGNmS2RXckJvODAzWVpUd1RkYWNEVXA1NUNYcjV5UGJOQmZ6RGJOeEhnUlNGT1lFd09oc0hLNmxpeHI0amFzXzVqSmNQR1lPZTlUU0xXdWNHdWJjNGpXcWJacXBxZWExSEE4eWkzd0RhVTVwY0ZBemE3RmJ5UFJ2RlAtdEp5MHRRcUN2bm84U3lEWHM4STZNV3l3bWlkWVUyT2xNNVZXSS03UHBxVDIyMG52SC0yTWxYQ25wWnJLbkhSZ0UxRFA4?oc=5",
+   "source": "El Comercio Perú",
+   "source_url": "https://elcomercio.pe",
+   "date": "2026-12-22T00:26:49Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Ricardo Adé llega a un acuerdo para ser el nuevo defensor de Universitario en 2027",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVVNxY2hOeVFJWTN3cTNtbW96Nm5yelRERkF6ejZreUJuV1BiY2J2dHhpWFppbW95LTFxYjZFcThKcTBVVEYyRG5BR1haZGNNakNqUWhyWDlqdTdZN3ZkQkE0SVVwdHpaYXNieGtPQjNJT0RBM1ZHNExMS090dTltYkNpWkJBamFyM2s1Q2JMWTYyeG41Wk1TSFgtdTdzMXYtZ2tSQXk5MkNsZXBEelFYTUVfd051eWxOLUcwd0tJeU5wM3A1S19tVjNyeFY5QkQtX0JVVWpHRjFsMjhsZkFhN0V5YkFJQnM4Y1VtUlFMRmMzd9IBhgJBVV95cUxOVHllVmJQRUs2MVJ0UDJJeE03bk5ISXdWbFZzNG9nSUI3WVhkSS1EMldFZWFTSmFUc2hFR1VsQUc4MFJWNk9RRmNXaU5EcWc4Z0x0YlV0eDJZNGpSSVJCYzVzNHpDZ29yYUFYT1FHVTNKZXppaFBZU3hFc3lWMFpLd0Z1SExNeHpoNm51aVJhRUpvd2VoZ1J4LU1oRXlOT2ZFcTc4WmNIUFFoek5ON1FYekRrTFp3SnQ1WkVxX0QyNVdVM25DZFJ2SVRPcDFyalZDRjVkS0dzYTFGU2hSZ09DNnpBeVB2M093T0ZwZkFEcmJGZnlQMzhyTXFNSUU5WWxBNU9OOHN3?oc=5",
    "source": "Trome.com",
@@ -65,10 +139,10 @@
   },
   {
    "title": "Ricardo Adé, nuevo refuerzo extranjero de Universitario para 2027",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMU81VVUxQ1JaMEJPTGhkc1FxTGd2MkJjWTBVckVxRlpRUGZJMm5GN1I0cHZfa3RwQThNbm93Tl9lMjh0MzNHX0h1RjNnV2VfQWlwWnd2YUY0YWd4MUZRMVowSExvMk1HaGZKNU9oeUhSUDhoU29wQVZWTW01NVp2MHlnN21oMGMwZTFNaFhxekJDREpma0tiaW96Smpkb25OSGpkRGZSOVZuZUVBVVlDMVJuNjA?oc=5",
-   "source": "ESPN Ecuador",
-   "source_url": "https://www.espn.com.ec",
-   "date": "2026-12-21T23:46:26Z",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSTU2ZnFfXzZiZWJDVVN6eWxRZXdydnRfd3lmSlc2elJfRzMwZHo1Y3VvS05qWndoU2t2bldYdGZjYWxLbHpyb3dKVVQxN3RpN0dzYS1oMlJCdW14bWRzRjZBaFNyT1JsRi1jMnBva1p1WF9sc0xzV3NJVXkxWUx6YXVFOEJiVjdaUUw0S3d3STJINkkyaW9sSEY3TWhYRTM4RTl0VVRSS05HdjZYR05Rck5tVFg?oc=5",
+   "source": "ESPN Argentina",
+   "source_url": "https://www.espn.com.ar",
+   "date": "2026-12-21T23:29:00Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -108,6 +182,17 @@
    "u": true
   },
   {
+   "title": "Universitario hizo oficial la firma de ex Inter de Milán hasta el 2029: \"Historia\"",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ3VrVTZpakd3Tk5LRlpCbVZLa1RUajJzVWtxNVVsQVVOaVhzQ0Q0bkpCbER3UHp4TDZqLTZYQWI1aEt3eklhQjZiVFVwX3JzbDJVS19kbmItLTN3UVRBSk5OSWZmX1lsWU1ZbW1CNktnazlUclZ2T0J4YVUwUG9ZRGZPT2hGMzJNNldVakpOdS0tSjhZbXZVQTVkeW5SNkxGYkxZalFIc1dtMTV4cVRjQ3NGeUZBelVjX21vVWxWUHk2T0h5bzdIZVo5ZG5XWlE1TFNrYlJyaXZmOFFCVlHSAeMBQVVfeXFMTlhqOVktczJxbV9kQjR5cVZGalpQQVRnQzB4WUp5aThHSVk4WkRMQTE3aWJBV1FfT0JOanN4X2JZR1NXVENnR0R5TlpoUkkzQjBQRGpxaFJpbDZ3elVTZlpaSFNiQnh1NkZTWXNaZ01UTjVWVTlDczF0R1dzektObXVtdHpVX2lWZ2ZwT05Fb3haM0FhekVnNkVidklwcEVVRFRJa0toRTctZWljZmt3V1JIcDV6RVhrS1hraG9DZkZjNndkcUUxNkYxQ1ZJRVRJWXBTaGJQeG1tRXBpb1RpeHdSWEU?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-21T22:32:01Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Juan Manuel Requena suena fuerte para salir de Universitario y firmar por club de la Liga 1",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUzZUQ2phcHliWk4wQTVuY2hVYVpVREctdEw4LWw1aGpfUFYxTHd3OW96MmQ5cEtYWXRxWGY1bmRVU1dvcUxrXzNOVjFpQjlGU1lPejZLSVdjZVpyX1FKbnVrb0gtQjk1U3N3NVhjY1dOUGYyOFdjRFAtemNhVWdzZGF5RVZGZ0p5eVVHNWlEWmYwVVpyeDE1OHVuWU82ek1VNFhPUzA4WG9zU1pYYkhOeVBDVjV6NVhVTTVpSUdTZ3F4S2VpcTg4YWhBakhRMGxSUGRxeHlSQ0ZhY2k0WUliUjFMYm1LbFHSAewBQVVfeXFMTzgzX0Z4U1hWRDlrN0xiTXdtX182YTVSNkh5LUZCSGxoZzVpblM0RVFCS1E3Ukstb1BHN0FVc2Nfb1ExUE42Nkx3OFh6X2gyaXh2em42NHFuckhLX1R5UHMxZHdRTXRlZDJFd2pVVWt0bTMtSTBDZEQzc3BqSGY5SDBsZlVyazUtLVU2OTBrV3d6RkFwbW9pVl9uRnVjQkNvOHFFQzBkZkNFWXdrUDh4aFZYWmNPQTZWVkNrSmlYdzdzQzl6UFF5dHNIMDJIeGV4eGJLZ2lZLWhqQzUwOG1wbHE4SzNUbXQtT1ctcE4?oc=5",
    "source": "Diario Libero",
@@ -138,28 +223,6 @@
    "section": "mercado",
    "type": "salida",
    "rumor": false,
-   "u": true
-  },
-  {
-   "title": "🔴🔵 #ElArranque 🗣️⚽ | En El Arranque, nuestros panelistas Jorge Kieffer, José Chávarri, Vicente Cisneros y Óscar Paz analizaron los principales fichajes anunciados por Universitario de Deportes y otros clubes del fútbol peruano de cara a la próxima temporada. Durante el programa, comentaron las incorporaciones de Mathías Llontop y José Carabalí, dos opciones para el carril izquierdo del equipo crema, y compartieron sus impresiones sobre lo que pueden aportar al plantel.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMkpmcjd6TXBwa0NHWXVOZmlRdUhoS2s5RGZ1aDF0d0dkYmRFOXRXNS12WC1rY01tTmNDTXVveHVuMUc5SVV2NE5ENnUzQXJ2VU5wVjhwMGhqbDZGZjE1VWdCWWhsekl4cjJzaUJ2U293WkpnMGdaUG83WFRESHJmYzVlSkU0cU5wU2pUWHNGLVdPOFk2b20wQXlMV09vTnFObkwzWFlnSWxadW1xZDZLWnF3eUlFV3FBaDlDekpUVHEySmZrRkZUUmpqY0xmNUJBNW9veVZsOGhmWHVQQVlxQTJaMnZfZlQwWDVv?oc=5",
-   "source": "Facebook",
-   "source_url": "https://www.facebook.com",
-   "date": "2026-12-21T21:15:36Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": true,
-   "u": true
-  },
-  {
-   "title": "Exitosa Noticias. . 🔴🔵 #ElArranque 🗣️⚽ | En El Arranque, nuestros panelistas Jorge Kieffer, José Chávarri, Vicente Cisneros y Óscar Paz analizaron los principales fichajes anunciados por Universitario de Deportes y otros clubes del fútbol peruano de cara a la próxima temporada. Durante el programa, comentaron las incorporaciones de Mathías Llontop y José Carabalí, dos opciones para el carril izquierdo del equipo crema, y compartieron sus impresiones sobre lo que pueden aportar al plantel.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS2RPSDZJXzZIWlR5aHZ3bTctdXFWQ1hZUzhUekVMRmRTNDU1cjFNVkNCQlVyUk9FX2RRT2tBZGdIMjEtSEl6VDQzU05VcDVYQ3pnalFfYU85VTRGcl9jSTNLTk1yQm42X1Z2TjFSNWFLQUw2cmJ1VlNidkh0VHRSdE5mOHd0S3RjZW5jRnRGOFVRbU14SUZMMXhoVFJ6R3RpMV9uUjZuMThNLVJsOUpZUWVLSXl2S1FBZjhRZlAyWTFTLWVqR1lKVUNBYW9KUWItcXFPNjhUX2xZZFdNTndpS2d3ZTBUMFZZR19DVg?oc=5",
-   "source": "Facebook",
-   "source_url": "https://www.facebook.com",
-   "date": "2026-12-21T21:14:19Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": true,
    "u": true
   },
   {
@@ -196,28 +259,6 @@
    "u": true
   },
   {
-   "title": "Arquero mundialista, que no es Pedro Gallese, se pronunció a rumores que lo acercan a Universitario de Deportes",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzV6aWo3UzUwRlBjYW5OdXVxdDhwNU5WcWowZEItNi05RWNYNTFnMDB3ZW9vcldBdEpnSGxVblZXZEZHOE0zNWdValh5RU1jYzFjdHNHa1V0ekRRTjFVRDBPNnVGbC10NExJNHlQcU1IWFcxaDAteE9EWWJ1SFFtZEhSV0tLMDJ1cWFUc0tWN2JFVTNtMlppb3A1QWV1RDVMRFRVLUxYWHR3eDhkX2FUVDZaazdZenJuTHk0ajh5TERTQXhiNGNYbHFB?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-21T18:34:40Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": true,
-   "u": true
-  },
-  {
-   "title": "Universitario renovó a Andy Polo hasta 2029: capitán seguirá en el equipo crema",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUpMeWhnQXJRWFUyYm9DaUJUcnN5b011eTJReWVCWkY0NGs3SUY5R0E2R1BFUzUxRC1BSkF0ZU1vQU1tcEVTN2RraU9oZGc5ZlU2YXNzM3ZtempiVTl2ODJySFlUUzZ5Y0U4LVRneTMtcXlrS19uYlplVEtqcS15bTNaREVrTF9hN3doS0NmZ1BFUVJBV2pUdTJCUklsRVRfQ2RkWE1kMVVQQWgzeV9JTDdwMA?oc=5",
-   "source": "DIARIO VIRAL",
-   "source_url": "https://diarioviral.pe",
-   "date": "2026-12-21T15:38:29Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Atención Alianza Lima y Universitario: Conmebol modifica el reglamento de la Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdjVrbEItb3Z5eEUwMUpfT19abHgzTzFqM244RTA4Rk1WRmVaM00yWHlvUEducU1mOVJXbjAxSmdvazRhczZLd3BzME9QcEMwMHlHTG1BTEk3TFVyYXNrYS1wRDF2ckxpOHdkRXNBMWJjSEZqOTBOV3owTFhSMkFxSEloZ1Y5XzRoSl9QaTlmSzBJX3hBbmxsQ3FiX0xocWJYekM3cG9fNG5Id0kxX1pkRG9NUEJ1cFR4SXltWmpHeWgyYkpjY2RoVTluMFEzQ1EtX0ZuNF9RUUMzN3VJb3pZdHFRSDc5V3AySTBkblJ6ekkzQXN1M0ZHU1d30gH_AUFVX3lxTE5ab2FfbHRYR09Ja3VMTGppV1pzaUJ1S0FwQzVpNUpBLUdHTXA3cnZnWjhCOVhGYXRuU2VRX2pVRkZ5UVkwRmozWm1RaE50UW5LQW45VjlLQVpWTGFhcWVOM2hRcXhmUXhpMzNha3VoM2xFcUNIQ3hOZEFaZWQ3cHI1WF9vMmZ6bjdwRTZWRk9TNHFJemJMWDRjc0EwVzNic0dacy1Ua3dteUUzZnVQXzVTNW5ESGxoZlNuSGZpU2RFRUVMM1ptcUFteFBxbXd2UXdvTVg1eFlTbW81QkdVelVZN1hlQmdEWDdQTHVKaTRpcmwwUHY2YnBoNE9WaVlTZw?oc=5",
    "source": "Diario Libero",
@@ -225,17 +266,6 @@
    "date": "2026-12-21T13:31:50Z",
    "section": "libertadores",
    "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Andy Polo renovó con Universitario y seguirá siendo parte del proyecto crema hasta 2029",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnowRzBCd2FZZTJrdnJkdVU0d1FWbzhfc0ZKQlRsanF3WUJFOHhjTmt6a3d3NkdPbVFUWUpmb08tenJ0WU1xcVRyTWxtSURydzJTNHZJblUwSlluWWphcElzeFRodkpXTzczU01yZFVUanlxNXN5ZzNsZFFHWHZiSnVKd0s4c01uVnFXOWJPZ3g5eTNGa0RLVXdGSTZxeEtFLWxkZGxyRHFlQ0gtRXNNaWpJaTMyV2FEazJNajNScWZJc3RkTG5oOG8yaEhXc2RrS1E?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-21T13:18:45Z",
-   "section": "mercado",
-   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -249,28 +279,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "EN VIVO: el mercado de pases de Universitario para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWJOQmFvNHltbVp5STFEQTdoZ3RxekVTVzVDQk9qU19XaDUyaDVfZzRNZHJsRl9kaXdXcmhtQXhHdUxPaXhxZUwydTlJNHBFTXBHa29iSXVFLUkyWkNEanN6OG5iYXZhMV9kVEc4dDRDZFJxb2hpV3h1TTBRdXRQYVVlVU1iODRySWFkRGNaWVVZSDdoa0xEZjZiVEIzUE5xejktVUxpUFFyQVVSQ0FuZw?oc=5",
-   "source": "espn.com.pe",
-   "source_url": "https://www.espn.com.pe",
-   "date": "2026-12-21T10:37:00Z",
-   "section": "mercado",
-   "type": "resumen",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Andy Polo renueva contrato con Universitario de Deportes hasta diciembre del año 2029",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1M4TXAtXzBhTEhDZkhKMDlIS1BaNUY0R3Zkby1YeFJuMnlWQkZka192cWx5bWkwLXpPYi1PcERIcV8xXzItQXdUeXVxbkZJa25NSTJkRWRwSlcxYUtnVG82SDFSZWZ2ZjhULUJZOXdVSnZoczB1eTBiQ2djTVA5aGJqcXM3ZW96ZWViaHdZZHpSdG8?oc=5",
-   "source": "Crónica Viva",
-   "source_url": "https://www.cronicaviva.com.pe",
-   "date": "2026-12-21T10:14:37Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
   },
   {
    "title": "Fichajes Universitario 2027: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores",
@@ -420,7 +428,7 @@
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWWFQNFNEN19zc2dXZHQwbDFnRlVUZ2h0dXhKNWYtVVlnV2NVY3JTMWFrc1psUGppWkxLWXpsazA3bjR1OTlGWG8zc29jU0tFWWM0RDVqMVlOYl9pQ1FsZTNMbTFqc1VDT0U5RDNQSzdPN0lpYUpPdXF5RHJYRWxQcjVmUmcyQkdyQ2Y4RExlRUw4ZXdYQ0gzQlEzUHd1eHdTZ1FSME9NZFBkdUxTNEFIZVJuN2JQUjEzMC1Qa2ZCQm5TOGplSk1aMHJiSjRPQ0xSdjU5QXpFTmlQeWsxaDllTHgyZnBVQ3kwMWNz0gH_AUFVX3lxTE03VUJLX2h2UDluMmMyRFAwYXVzb0JWZGxoX0hzRXpqZmd1a0xzSWtwaUF6RkpXRG96bENKMWNCQUNlNWFKOW93R0k0emZERmYzb0FuMTN0SE1iTkdYdmsxQ1FEbExjVTk5dVZOZVRpSC1LYVFQUWJqWVhwVVM3c1l6aGZTWWItcnVaQzVReXZtbzJWODVSY0IxVXR3eFJ2RUVJeVpXY0NHM1ZKdlNCWV95dkZRV1Y0UnJsR20wTmI2Mi1pOG4yalFXTTI0bEYyRkFrUnRYTVV4RnpKT2N4U2tVcWs0MVl1aEVrejFHcUx6WS1lczNyRTg3emwwX0lERQ?oc=5",
    "source": "Depor",
    "source_url": "https://depor.com",
-   "date": "2026-12-13T23:38:32Z",
+   "date": "2026-12-13T08:00:00Z",
    "section": "liga1",
    "type": "liga1",
    "rumor": false,
@@ -518,23 +526,23 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 0 anuncios nuevos"
+   "detalle": "33 notas leídas, 1 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "88 titulares 2027"
+   "detalle": "87 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "37 titulares 2027"
+   "detalle": "39 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "69 titulares 2027"
+   "detalle": "70 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -542,7 +550,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "33 titulares 2027"
+   "detalle": "35 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
