@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-22T22:07:36.097148+00:00",
+ "checked": "2026-12-22T22:20:00.351649+00:00",
  "changes": {
-  "checked": "2026-12-22T22:07:36.097148+00:00",
-  "baseline": "2026-12-22T21:23:56.232473+00:00",
+  "checked": "2026-12-22T22:20:00.351649+00:00",
+  "baseline": "2026-12-22T22:07:36.097148+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-22T22:07:36.097148+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-22T22:07:36.097148+00:00",
- "updated_lima": "22/12/2026 17:07",
+ "updated": "2026-12-22T22:20:00.351649+00:00",
+ "updated_lima": "22/12/2026 17:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "cepal",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 76
   },
   {
    "id": "normas-mundo",
@@ -2854,8 +2841,8 @@
    "topic": "uso"
   },
   {
-   "t": "Las grandes empresas lideran la adopción de IA",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
+   "t": "La brecha de adopción de IA con la OCDE se amplía",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
@@ -2865,8 +2852,8 @@
    "topic": "uso"
   },
   {
-   "t": "La brecha de adopción de IA con la OCDE se amplía",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
+   "t": "Las grandes empresas lideran la adopción de IA",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
