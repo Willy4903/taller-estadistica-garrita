@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-22T12:19:10Z",
+ "generado": "2026-12-22T14:19:30Z",
  "oficial": [
   {
    "title": "Un mundialista con ADN campeón: Ricardo Adé es nuevo refuerzo de Universitario",
@@ -60,6 +60,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Futbolista de Universitario dejará el club para firmar por campeón de Liga 1: “Contrato”",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR0tuZnBOS3pwV19BX25vZUVBNGVDMnlyMXZPS21PamRoVzFZQ2lhd1ZDMWZnWnhWVGZSNHpCbERGb09IWU96R3hkbUx2a3E4ZVFWV1dFbk1jb2IyZ1pjZHcyNTlKUlNBLS1URFJZSGdFYVBhOUFoTGEweVJ1THg3X19IVzVnU1dsMjItaVJlbk5Ud2dOX0lXU2k3VllyNmNZS1d1cHlkaHp1Slc5SjJ0clZsUkpBaGZaenZPWTNybVN6VVFnMjV3TXdPLTc2WHpSVks3ZWQtQjRON3B3U1Q5QzVB0gHnAUFVX3lxTFBFRUZid0c5MXpjNXNDQWVCNFNRZXB2aEgtQXNjdFcyZzVQUXpBWXJRaEUwM0pDOEdUMzBOVmhoU2ZVZVlmTG81TmU3UDJrVEFPUGkya0JWRllWMWduNlRRdFFjd3RZZ3R6X0pBS0N3S0Z6QXJkaWw3UHEyYUlXQXRnX3ZkQ3ZraWhtVzY5d2RFdmV2UmVVQ0lZRmFRblp6UWQyeXhPbmlUNWJQclVJZmVhOWJyWTJjUENPbG5ZTG1Cekx6OENHdzd2MWVEbXVyZXF5elp2ODRlU0tDcnRvWTF3UkhwUFhOcw?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-22T13:15:05Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Ricardo Adé, fichaje de Universitario, y la vez se refirió a un jugador de Alianza Lima | VIDEO",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZDZyVzUxY2lIaVI1aUs4WVF5OERKbFliMTJMeXRwRGUtRnZUSmpSXzh4MXpXNW5iU1NrbWhMY1dpY0s1UUM5SmxOdGh4Z2dlY2NvcWI3Z05FbnpVNC1YLXVGSmcyLUlRUXZOcElvVzAtb3dWNWs5ZW1raHcyM3ZEYWF6SkZ5UTRBdTZtVnBEUC00ZUZCV05aX0hsVEEtMERaRkdNbVItR2g4VWRQdklCS1N4cU5qRlA0ZE5idGZnUDRlbmFkaEdLNlpKN3dLRjQ?oc=5",
@@ -211,17 +222,6 @@
    "date": "2026-12-22T00:52:20Z",
    "section": "mercado",
    "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario anuncia el fichaje del haitiano Ricardo Adé",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1AzcHhyQ05UTGtiSlhsbEJyOGw0Qk5Hd1hidGlnbThjbDVPVno1SEdfVzFXUkRQTkJNNFo5N3FIdnp6Q3cxWE5fZ3JGTWJobFhVZ2NuVGk3TUtkSEV6azlXbGtic2h5S3ZoakZzeUl6R3RWZkI0UWw0ZWVVRjZIX3VnSHV1R0xwdXRnOHNB?oc=5",
-   "source": "Perú 21",
-   "source_url": "https://peru21.pe",
-   "date": "2026-12-22T00:51:53Z",
-   "section": "mercado",
-   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -538,7 +538,7 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "73 titulares 2027"
+   "detalle": "74 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -550,11 +550,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "37 titulares 2027"
+   "detalle": "34 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "25 titulares 2027"
+   "detalle": "29 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
