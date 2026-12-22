@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-22T10:07:15.114695+00:00",
+ "checked": "2026-12-22T10:20:15.493699+00:00",
  "changes": {
-  "checked": "2026-12-22T10:07:15.114695+00:00",
-  "baseline": "2026-12-22T08:52:06.964777+00:00",
+  "checked": "2026-12-22T10:20:15.493699+00:00",
+  "baseline": "2026-12-22T10:07:15.114695+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Proponen una ley para regular el despliegue de los modelos más avanzados de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcDFNRnZrSTNla0xXN3VWOEpOczVqVzVzTEY5RF9scHdCd01DMkx4VUFSRmZmV2tBNXRxLWhyeDBHOXJUYlhGbVpFTzdJT1YxdUNQamRrSzhiRm5mZ05hZ0I3Rm1YRkx4a056Tnc0NFJsRC1WTlhSUU5rYkREeXI0cEptTTJhYjNTbFdWT3N5S2xaZ09oSjJJR3hVREZDOWUtdDk1NmxGTG02UWpLNzhrZFZBRWFLeXdRRmJKSDdIbUpERzZsbjdDWjhZclFIb2dCT2dsVWlSbGfSAfMBQVVfeXFMT0NLVTh6ck5uTnczSUVILTlXQVlNdE9lV25NdDFCeVZkSXZJU1JzUW13eVdVVWFQWFBkN0NRUnB1UC1aRU56aGZxXzZYM212X0Q4ZExJNEFPYVNfMkxOXzhyZUpCRzJLUXVUckZnYmdXdHJwN2VWSFFsNjNxTEFiMkdlaklKODVJZVdSOF95cG4wSC1INFJXVFA0TDhqdEp4LWFxWm00ckNKWkI1UTlUQmUyUlRWS3hqWHRsVjhuVmVtaU1OcnRXTnBzZTlCRjZJOWNrOVZ1UEpKQ2FVQnJzUmQ5cklRRUZEWDFLOWFKYUo4Qk5z?oc=5",
-    "d": "2026-12-21T20:34:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-22T10:07:15.114695+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-22T10:07:15.114695+00:00",
- "updated_lima": "22/12/2026 05:07",
+ "updated": "2026-12-22T10:20:15.493699+00:00",
+ "updated_lima": "22/12/2026 05:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -113,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "infobae",
