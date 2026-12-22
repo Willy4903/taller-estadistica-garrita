@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-22T09:19-05:00",
+ "updated_at": "2026-12-22T11:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -456,12 +456,6 @@
      "date": "2026-12-20",
      "sources": [
       {
-       "title": "¡Seguirá siendo ‘blanquiazul’! Eryc Castillo renovó con Alianza Lima hasta el 2029",
-       "outlet": "El Comercio Perú",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTNNb2h1UTlfZHA3cjlhRWZna3ZUWjdUa2NfMFVnWGc4Z1R5cmJkdmlQOUlMTVFvV1l0Qi1TSHZIa2VsOGZrZEdsQ0F0R0p1a2c3d0VsNzk3dW9aMURYUHdKYWNyYUtxbGUteHg4TTlpbW96bHhGUDFGdHFTZXlTYy1UNG9oeHltemtCd1VlYTE1YTc0SktzcURsMWQ5eVhrNEU5VEV1ZUpoQ2d6cDgyMldnYldxQzR5WHBYbWszX1p6Vzk4YjZRc0dWaUE3UW1SQ3hJV9IB6AFBVV95cUxPZndZSEgtbEdXeEgySS1DTXBCU2MyNUZ1c3FkdDh5ZTFQbGt4a2NnbHVMZkdfbjNYTnlMS0dGaGpHaXlZeXItN21RTWEwclRnZjZ0Vk40MTlUVXpjVHJGamhXdEFyN1A0Y05ENTFWdDNiRUU4UUdSbjFJVFZFUUhYcFMtazZuX05NOTcyR0lnRVc1emt2SWxnZ3dfdnAybGZFLWtwUWVsenNzb3JqR0pKTV9IS29rV213djJsRzF6bERtVUszdDVuWGEyWU1sODl0NlIzNHRRY2FBbmNQVF9va2tDUjVva3VD?oc=5",
-       "date": "2026-12-20T19:50-05:00"
-      },
-      {
        "title": "¡Culebra para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
        "outlet": "Agencia Andina",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMDdlVHFtdVhlNjJlS2pZWHhPak5VSGNUdU1XdDhQQkNCMWZhSk9qci1kMW44dlVUa3h4SWxnU210ZVBzN3BHdktzNkh3Rl93SE1KR0R3MWdaRi0yQmdIWGEtLXVaUm01Vy1NVThUQXdpMVVGOEZ3cllETjRpWmx5YlNybVFiSG1USmRfQ3ZPUFRpWnN4TFo0YU84VWNhZGNKbUpmVldFRG5Wb2JCbEM3TVB3YXZiRkc5cVUzMzln?oc=5",
@@ -486,6 +480,12 @@
        "date": "2026-12-20T20:38-05:00"
       },
       {
+       "title": "¡Seguirá siendo ‘blanquiazul’! Eryc Castillo renovó con Alianza Lima hasta el 2029",
+       "outlet": "El Comercio Perú",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTNNb2h1UTlfZHA3cjlhRWZna3ZUWjdUa2NfMFVnWGc4Z1R5cmJkdmlQOUlMTVFvV1l0Qi1TSHZIa2VsOGZrZEdsQ0F0R0p1a2c3d0VsNzk3dW9aMURYUHdKYWNyYUtxbGUteHg4TTlpbW96bHhGUDFGdHFTZXlTYy1UNG9oeHltemtCd1VlYTE1YTc0SktzcURsMWQ5eVhrNEU5VEV1ZUpoQ2d6cDgyMldnYldxQzR5WHBYbWszX1p6Vzk4YjZRc0dWaUE3UW1SQ3hJV9IB6AFBVV95cUxPZndZSEgtbEdXeEgySS1DTXBCU2MyNUZ1c3FkdDh5ZTFQbGt4a2NnbHVMZkdfbjNYTnlMS0dGaGpHaXlZeXItN21RTWEwclRnZjZ0Vk40MTlUVXpjVHJGamhXdEFyN1A0Y05ENTFWdDNiRUU4UUdSbjFJVFZFUUhYcFMtazZuX05NOTcyR0lnRVc1emt2SWxnZ3dfdnAybGZFLWtwUWVsenNzb3JqR0pKTV9IS29rV213djJsRzF6bERtVUszdDVuWGEyWU1sODl0NlIzNHRRY2FBbmNQVF9va2tDUjVva3VD?oc=5",
+       "date": "2026-12-21T06:00-05:00"
+      },
+      {
        "title": "¡‘Culebra’ para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
        "outlet": "Depor",
        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
@@ -496,6 +496,12 @@
        "outlet": "DIARIO VIRAL",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEFtVmNvM3R6MW1fYl9xa0xIZXozMm5GcS00a0xobjZ3WE5taGhQelBkaENvbTFocjh0WnBhVnJDdG9nbFNxRVRwaGg3cGNMZW5iTUZFeHRNTE04NW9xQ0hJcEZuTGdPWWRqa2lDb3g1dm1idWlWaEJKaGNkRzQ2Vk9kWXlNT2p4MVI1d0JhS1R3LW1MZGdZX0ZweUNJV2NLa2tKcDJldjk3NXcwYzAydGtoM1k?oc=5",
        "date": "2026-12-21T11:15-05:00"
+      },
+      {
+       "title": "Goleador ecuatoriano Eryc Castillo renovó con ALianza Lima hasta el año 2029",
+       "outlet": "Diario UNO",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnFnZGtLa0wtMGdXa2RxTWtDajNLOXRwem1NV195dWpDOGRUbUhSUDVjYUg3cjl4OXBBTkRuOVhvRHRINWU1Rkg4bGJCRVRQZTg2OFlCYkZPLWxfSWxNdDRZeldSUEY2MUZUcnRqU3REdEZlZzBiZEpsaF9FNGU2R2dWMXF0SllwLUM1M0JFM05TR3BCeldTTWRBU21QT1VwLWRGalZ0SXRsSzFmN0HSAa4BQVVfeXFMUEZxZ2RrS2tMLTBnV2tkcU1rQ2ozSzl0cHptTVdfeXVqQzhkVG1IUlA1Y2FIN3I5eDlwQU5EbjlYb0R0SDVlNUZIOGxiQkVUUGU4NjhZQmJGTy1sX0lsTXQ0WXpXUlBGNjFGVHJ0alN0RHRGZWcwYmRKbGhfRTRlNkdnVjFxdEpZcC1DNTNCRTNOU0dwQnpXU01kQVNtUE9VcC1kRmpWdEl0bEsxZjdB?oc=5",
+       "date": "2026-12-21T17:51-05:00"
       }
      ],
      "auto": true
@@ -2724,92 +2730,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 61,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 60,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 74,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 46,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 45,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 63,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "items": 62,
+   "retrieved_at": "2026-12-22T11:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T09:19-05:00"
+   "retrieved_at": "2026-12-22T11:19-05:00"
   }
  }
 }
