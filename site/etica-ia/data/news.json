@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-22T00:19:58.226875+00:00",
+ "checked": "2026-12-22T02:07:10.881549+00:00",
  "changes": {
-  "checked": "2026-12-22T00:19:58.226875+00:00",
-  "baseline": "2026-12-22T00:07:13.316857+00:00",
+  "checked": "2026-12-22T02:07:10.881549+00:00",
+  "baseline": "2026-12-22T00:19:58.226875+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-21T21:43:49.401356+00:00",
-  "baseline": "2026-12-21T20:20:06.820447+00:00",
-  "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Timothée Chalamet y su advertencia sobre la IA: “No queremos morir todos”",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/timothee-chalamet-y-su-advertencia-sobre-la-ia-no-queremos-morir-todos-noticia/",
-    "d": "2026-12-21T21:11:00+00:00",
-    "f": "El Comercio",
+    "t": "El algoritmo no firma la historia clínica: responsabilidad del establecimiento de salud por el diagnóstico asistido por inteligencia artificial en el derecho peruano de protección al consumidor",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTjNhTlo1ZXlBdmpqbzVWenNuZTctVUNDelhBSUZabnNEQVU2RzV5OHVuOFViZElmc19CV1JpOE1LenFMdHdfTU5mclJkZzEyU1BJU2NDdDBMcUUtXzlpcUdFQm5LeUo3bDUtdEoxUjZVSGRSUThXNF9RanZKU1EzOE1BQVRlNlV2cGdJX0tkX1Z4SXJMTXdsLWMwLURZZVhjUlZJb0FLV1JyRDAtT011WGJTOXRRZDluZENkOE5pTzVPeS05b1ZScTJ0MG0wUUlPWlJVTThpb3R0QXdYaldQOTBvWGJIaVJtRUxYRnY5aGxYTjZHelBzeXpLeThfdVFXSG9ZaS1xbi1jQQ?oc=5",
+    "d": "2026-12-22T01:40:02+00:00",
+    "f": "LP | Pasión por el Derecho",
     "r": "Perú",
-    "s": "La estrella de “Duna” pidió “medidas de seguridad” para la inteligencia artificial en su aparición en el programa “Saturday Night Live”",
-    "src": "elcomercio",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro México",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
     "c": "etica",
-    "topic": "seguridad",
+    "topic": "gobernanza",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-22T00:19:58.226875+00:00",
- "updated_lima": "21/12/2026 19:19",
+ "last_changes": {
+  "checked": "2026-12-22T02:07:10.881549+00:00",
+  "baseline": "2026-12-22T00:19:58.226875+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "El algoritmo no firma la historia clínica: responsabilidad del establecimiento de salud por el diagnóstico asistido por inteligencia artificial en el derecho peruano de protección al consumidor",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTjNhTlo1ZXlBdmpqbzVWenNuZTctVUNDelhBSUZabnNEQVU2RzV5OHVuOFViZElmc19CV1JpOE1LenFMdHdfTU5mclJkZzEyU1BJU2NDdDBMcUUtXzlpcUdFQm5LeUo3bDUtdEoxUjZVSGRSUThXNF9RanZKU1EzOE1BQVRlNlV2cGdJX0tkX1Z4SXJMTXdsLWMwLURZZVhjUlZJb0FLV1JyRDAtT011WGJTOXRRZDluZENkOE5pTzVPeS05b1ZScTJ0MG0wUUlPWlJVTThpb3R0QXdYaldQOTBvWGJIaVJtRUxYRnY5aGxYTjZHelBzeXpLeThfdVFXSG9ZaS1xbi1jQQ?oc=5",
+    "d": "2026-12-22T01:40:02+00:00",
+    "f": "LP | Pasión por el Derecho",
+    "r": "Perú",
+    "s": "",
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro México",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "gobernanza",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-22T02:07:10.881549+00:00",
+ "updated_lima": "21/12/2026 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -126,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "cepal",
@@ -176,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -200,6 +237,17 @@
   }
  ],
  "items": [
+  {
+   "t": "El algoritmo no firma la historia clínica: responsabilidad del establecimiento de salud por el diagnóstico asistido por inteligencia artificial en el derecho peruano de protección al consumidor",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTjNhTlo1ZXlBdmpqbzVWenNuZTctVUNDelhBSUZabnNEQVU2RzV5OHVuOFViZElmc19CV1JpOE1LenFMdHdfTU5mclJkZzEyU1BJU2NDdDBMcUUtXzlpcUdFQm5LeUo3bDUtdEoxUjZVSGRSUThXNF9RanZKU1EzOE1BQVRlNlV2cGdJX0tkX1Z4SXJMTXdsLWMwLURZZVhjUlZJb0FLV1JyRDAtT011WGJTOXRRZDluZENkOE5pTzVPeS05b1ZScTJ0MG0wUUlPWlJVTThpb3R0QXdYaldQOTBvWGJIaVJtRUxYRnY5aGxYTjZHelBzeXpLeThfdVFXSG9ZaS1xbi1jQQ?oc=5",
+   "d": "2026-12-22T01:40:02+00:00",
+   "f": "LP | Pasión por el Derecho",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Timothée Chalamet y su advertencia sobre la IA: “No queremos morir todos”",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/timothee-chalamet-y-su-advertencia-sobre-la-ia-no-queremos-morir-todos-noticia/",
@@ -1159,9 +1207,9 @@
   },
   {
    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
    "d": "2026-12-14T21:45:27+00:00",
-   "f": "Publimetro",
+   "f": "Publimetro México",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
@@ -2742,17 +2790,6 @@
    "topic": "gobernanza"
   },
   {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T08:00:00+00:00",
-   "f": "RPP Noticias",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
    "t": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14eFdoTi1ZNVAxU1dsSmpkTU1mdVFrTUlzUUJDUmttYXY3ZGhxaEdlQU9KemR3eVRMdUkwOU5JZ1RRQzAzcHZtWEd1NV8zMktRNnJvRk1mMUx3clJ1QUhpblBKQS1UcXNqM0ZqOGhYUE5QcXdzN09qWA?oc=5",
    "d": "2026-11-26T08:00:00+00:00",
@@ -2773,6 +2810,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "f": "RPP Noticias",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
