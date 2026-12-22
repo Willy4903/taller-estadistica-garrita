@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-22T02:08:48Z",
+ "generado": "2026-12-22T02:19:13Z",
  "oficial": [
   {
    "title": "Un mundialista con ADN campeón: Ricardo Adé es nuevo refuerzo de Universitario",
@@ -101,6 +101,17 @@
    "date": "2026-12-22T00:40:10Z",
    "section": "mercado",
    "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Oficial: Universitario presentó a Ricardo Adé como su nuevo defensa para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUjFNT2ZBVWZYWG9iQmxjYU4wUlhnQVFoOFh3cnQ2eW9fVC1heHVEaHhRRG1ybkUwWFlucC1wYzZBUVVLMjN0TnhDYVR6dDZvOHhHUWJua2dSUWpYN1kzcEZXR205Q1doTTl5MmtKcFBjVEp6c3pLZHF1RDZOYVRLODRPZmQ2ZUxiTGVKSUpleWI4aHhEYXFLa2lRUm1rOG5tZnVraV82S1ZyTnViY3RIenI5TlVFcGhtRUJvcGN0cmw1SkJpVHZvNEpyQzdjdERjSmFTdmxTLUpwd9IB7gFBVV95cUxNUUh3MC1EM05JTDRBTzFWNFptR0FLRmhNZFVBNWFPYjFMTXFSYWJzR2ZtZTlRLVpjU2M3WGxoMUxTVGZJVEtGWktwMXYtRGVGamdpc0hEUW9lZjFlZEw2SS1lNk9YeEUtTGNpdUtpOGxObWE3WW9GcEp0UFNDLU80NW9jVHB6YU1oelhFb0I5cGtxUEQ4ZHFGOF80OW5fcDh4dkNTdU5iZEs5aHFIaTJGSkhUYm1HOHRsRzQ3T2ozSk1qVlFyd0FUYkpKd2tkb09oLWZXSVNTak91b1V1MzVaN2o5b3VzRTdkMDR5RjV3?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-22T00:31:10Z",
+   "section": "mercado",
+   "type": "general",
    "rumor": false,
    "u": true
   },
@@ -213,17 +224,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Jean Ferrari explota tras críticas por su salida de Universitario: \"Abandonaste el barco a medio proceso\"",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnJTZFJjelFkeDF6SjhtQ3dkSnZvZEI2b1ZXenZLblFsbXM2VTNYc3dLZW13YlZoT01OWXB0cXlpVTVBbWVJcW1WZ3ZWSFBTUlJhSU5fS3RYTXFzWHBRVGVyM3lRcl8zUGN6ejZKSnFhYmxScTBiQ0hvN2wtc0R4QkxOSF9VZE05UlJrWFB1Nmp0alkwQ2xj?oc=5",
-   "source": "Willax",
-   "source_url": "https://willax.pe",
-   "date": "2026-12-21T21:31:07Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
   },
   {
    "title": "Por qué Pablo Guede tiene a Rodrigo Vilca entre sus prioridades para llegar a Alianza Lima para Liga 1 y Copa Libertadores 2027",
@@ -526,15 +526,15 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 1 anuncios nuevos"
+   "detalle": "33 notas leídas, 0 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "87 titulares 2027"
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "39 titulares 2027"
+   "detalle": "41 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -542,7 +542,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "6 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -550,7 +550,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "35 titulares 2027"
+   "detalle": "33 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
