@@ -100,7 +100,7 @@
           <p class="ft-sm">IA Radar es una iniciativa educativa de WGIA. <a href="${CONFIG.wgia}" target="_blank" rel="noopener" data-track="clic_instructor">Conoce al instructor</a>.</p></div>
         <div><strong>Explora</strong><ul><li><a href="${href("#hoy")}">Hoy en IA</a></li><li><a href="${href("#modelos")}">Radar de modelos</a></li><li><a href="${ROOT}glosario.html">Glosario</a></li><li><a href="${ROOT}responsable.html">IA responsable y normativa</a></li><li><a href="${ROOT}etica-ia/">Guía interactiva: ética y gobernanza de la IA</a></li><li><a href="${ROOT}about.html">Acerca de IA Radar</a></li><li><a href="${href("#fuentes")}">Fuentes y metodología</a></li></ul></div>
         <div><strong>Guías</strong><ul id="ft-guides"></ul></div>
-        <div><strong>Privacidad</strong><p class="ft-sm">Sin cookies ni cuentas. Solo se guardan en tu navegador tu tema, tu progreso y contadores de uso anónimos de las herramientas.</p></div>
+        <div><strong>Privacidad</strong><p class="ft-sm">Sin cookies ni cuentas. Solo se guardan en tu navegador tu tema, tu progreso y contadores de uso anónimos de las herramientas. Las preguntas al asistente se responden en tu navegador y se borran al cerrar la pestaña.</p></div>
       </div>`;
       load("content/seo.json", { pages: [] }).then((d) => { const u = $("#ft-guides"); if (u) u.innerHTML = (d.pages || []).slice(0, 6).map((p) => `<li><a href="${ROOT}guias/${p.slug}.html">${esc(p.short || p.title)}</a></li>`).join(""); });
     }

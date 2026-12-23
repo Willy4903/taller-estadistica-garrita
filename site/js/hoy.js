@@ -36,9 +36,9 @@
   const catsOf = (t) => Object.keys(CATS).filter((c) => CATS[c].test(t));
   const ageDays = (iso) => (Date.now() - new Date(iso)) / 864e5;
 
-  function pick(D) {
-    const days = PERIODS[st.period];
-    const okCat = (cats) => st.cat === "Todas" || cats.includes(st.cat);
+  function pick(D, f = st) {
+    const days = PERIODS[f.period];
+    const okCat = (cats) => f.cat === "Todas" || cats.includes(f.cat);
     const pinned = ((D.frontier && D.frontier.hoy) || []).filter((p) => ageDays(p.date + "T12:00:00") <= days && okCat(p.cats)).map((p) => ({
       title: p.title, what: p.what, why: p.why, affects: p.affects, date: p.date, source: p.source, url: p.url, level: p.level, topic: "Modelos", editorial: true, score: 99 + new Date(p.date).getTime() / 1e13 }));
     const pool = ((D.news && D.news.items) || []).filter((n) => ageDays(n.published) <= days).map((n) => {
@@ -58,6 +58,8 @@
     const rest = pool.map((x) => x.n).filter((n) => !auto.some((a) => a.url === n.link)).slice(0, 12);
     return { items: pinned.concat(auto).slice(0, 5), rest };
   }
+  // El asistente (chat.js) usa la misma selección, sin los filtros que la persona tenga activos.
+  I.newsPick = (D) => pick(D, { period: "7D", cat: "Todas" });
   const LEVEL = { 1: "Fuente oficial", 2: "Publicación de investigación", 3: "Comparación independiente", 4: "Prensa especializada", 5: "Información preliminar" };
 
   function paint(D) {

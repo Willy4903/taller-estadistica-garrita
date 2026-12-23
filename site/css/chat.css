@@ -1,0 +1,61 @@
+/* Asistente de IA Radar: botón flotante y panel de conversación. */
+.ch-btn,.ch{--ch-blue:#1065dc;--ch-in:#fff;--ch-dot:#ffd166;--ch-bg:#fff;--ch-bot:#eef3fa;--ch-line:#d3deec}
+/* En modo oscuro --surface es translúcido; el panel necesita fondo opaco. */
+:root[data-theme="dark"] .ch{--ch-bg:#0f1a2c;--ch-bot:#1a2940;--ch-line:#33455f}
+.ch-btn{position:fixed;right:18px;bottom:18px;z-index:71;display:inline-flex;align-items:center;gap:10px;padding:9px 18px 9px 11px;border:0;border-radius:99px;background:var(--ch-blue);color:#fff;font:700 .95rem "Inter",system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 24px -8px rgba(6,40,95,.55)}
+.ch-btn:hover{background:#0b53b8}
+.ch-btn .ch-logo{color:#fff;--ch-in:#1065dc;--ch-dot:#e07a00}
+.ch-logo{width:38px;height:38px;flex:none}
+.ch-sweep{transform-origin:24px 22.7px}
+.ch-btn:hover .ch-sweep,.ch-btn:focus-visible .ch-sweep{animation:ch-sweep 1.6s linear infinite}
+@keyframes ch-sweep{to{transform:rotate(360deg)}}
+.has-chat .fab{bottom:88px}
+.chat-open .fab,.nav-open .ch-btn{display:none!important}
+
+.ch{position:fixed;right:18px;bottom:18px;z-index:75;display:flex;flex-direction:column;width:min(410px,calc(100vw - 36px));height:min(640px,calc(100vh - 110px));height:min(640px,calc(100dvh - 110px));overflow:hidden;border:1px solid var(--ch-line);border-radius:18px;background:var(--ch-bg);color:var(--ink);box-shadow:0 24px 60px -18px rgba(4,20,48,.5);font-size:.95rem;line-height:1.5}
+.ch-hd{display:flex;align-items:center;gap:11px;padding:12px 12px 12px 14px;background:var(--ch-blue);color:#fff}
+.ch-hd .ch-logo{color:#fff;--ch-in:#1065dc;--ch-dot:#e07a00}
+.ch-hd div{flex:1;min-width:0}
+.ch .ch-hd h2{margin:0;color:#fff;font:700 1rem/1.25 "Inter",system-ui,sans-serif;letter-spacing:0;text-shadow:none}
+.ch-hd p{margin:2px 0 0;color:#e3eeff;font-size:.8rem;line-height:1.3}
+.ch-ib{display:grid;place-items:center;width:40px;height:40px;flex:none;border:0;border-radius:10px;background:transparent;color:#fff;font-size:1.05rem;cursor:pointer}
+.ch-ib:hover{background:rgba(255,255,255,.16)}
+.ch-hd :focus-visible{outline-color:#fff}
+
+.ch-log{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 14px;display:flex;flex-direction:column;gap:12px}
+.ch-log>*{flex:none}
+.ch-log:focus-visible{outline-offset:-3px}
+.ch-b{overflow-wrap:anywhere}
+.ch-b p{margin:0 0 8px}
+.ch-b>:last-child{margin-bottom:0}
+.ch-b.me{align-self:flex-end;max-width:85%;padding:9px 14px;border-radius:16px 16px 4px 16px;background:var(--ch-blue);color:#fff}
+.ch-b.bot{align-self:stretch;padding:12px 14px;border-radius:4px 16px 16px 16px;background:var(--ch-bot)}
+.ch-b .ch-k{margin-bottom:4px;color:var(--muted);font-size:.8rem;font-weight:600}
+.ch-l{list-style:none;margin:2px 0 10px;padding:0}
+.ch-l li{padding:8px 0;border-top:1px solid var(--ch-line)}
+.ch-l li p{margin:2px 0 0;font-size:.88rem}
+.ch-it{font-weight:600}
+.ch-m{display:block;color:var(--muted);font-size:.82rem}
+.ch-ln{display:flex;flex-wrap:wrap;gap:4px 16px}
+.ch-ln a{padding:3px 0;font-weight:600}
+.ch-log .ch-s{color:var(--muted);font-size:.8rem;line-height:1.45}
+.ch-b .ch-tip{padding-top:8px;border-top:1px solid var(--ch-line)}
+.ch-c{margin:0 0 10px}
+.ch-c pre{max-height:230px;overflow:auto;margin:0 0 8px;padding:11px 12px;border:1px solid var(--ch-line);border-radius:10px;background:var(--ch-bg);color:var(--ink);font:.82rem/1.5 var(--mono);white-space:pre-wrap}
+.ch-c button,.ch-chips button{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--ch-line);border-radius:99px;background:var(--ch-bg);color:var(--accent);font:600 .86rem/1.3 "Inter",system-ui,sans-serif;text-align:left;cursor:pointer}
+.ch-c button:hover,.ch-chips button:hover{border-color:var(--accent)}
+.ch-chips{display:flex;flex-wrap:wrap;gap:8px}
+
+.ch-f{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--ch-line)}
+.ch-f input{flex:1;min-width:0;height:44px;padding:0 14px;border:1px solid var(--ch-line);border-radius:12px;background:var(--ch-bg);color:var(--ink);font:400 1rem "Inter",system-ui,sans-serif}
+.ch-f input::placeholder{color:var(--muted);opacity:1}
+.ch-f button{display:grid;place-items:center;width:44px;height:44px;flex:none;border:0;border-radius:12px;background:var(--ch-blue);color:#fff;font-size:1.1rem;cursor:pointer}
+.ch-f button:hover{background:#0b53b8}
+
+@media(max-width:760px){
+  .ch-btn{right:12px;bottom:12px;padding:9px}
+  .ch-btn span{display:none}
+  .has-chat .fab{bottom:80px}
+  .ch{left:0;right:0;bottom:0;width:auto;height:calc(100vh - 56px);height:calc(100dvh - 56px);border-width:1px 0 0;border-radius:18px 18px 0 0}
+}
+@media print{.ch,.ch-btn{display:none!important}}

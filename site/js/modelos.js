@@ -70,6 +70,7 @@
     const roles = f.cheapBias ? ["Opción más económica", "Opción intermedia", "Opción de mayor gama"] : ["Gama alta: el mayor precio, suele ser el más capaz", "Gama media: equilibrio entre costo y capacidad", "Gama económica: el menor precio entre los que cumplen"];
     return { opts: picked.map((m, i) => ({ m, prov: m.provider, name: nm(m), why: whyText(m, roles[i] || "Alternativa", p), url: "https://openrouter.ai/" + m.id })), note: relaxed ? `Ningún modelo declara "${f.tag}" de forma explícita; se muestran los que cumplen los demás requisitos.` : "" };
   }
+  Object.assign(I, { benchOf, current, optionsFor }); // también las usa el asistente (chat.js)
   function selector(D) {
     const R = D.recommender;
     if (!R) return "";

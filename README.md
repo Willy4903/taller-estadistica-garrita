@@ -36,6 +36,14 @@ OpenRouter (catálogo y actividad), Hugging Face, blogs de laboratorios y prensa
 2. En Settings > Pages, elegir Source: GitHub Actions.
 3. Ejecutar manualmente "Actualización diaria y despliegue" la primera vez. Luego lo mantiene el reloj (ver Programación).
 
+### Asistente (chatbot)
+
+Botón flotante de la portada. Responde en el navegador con los contenidos y datos del sitio, sin modelo de lenguaje, servidor ni clave de API.
+
+- `site/js/chat-motor.js`: consultas a los datos vigentes (noticias, precios, rankings, usuarios, recomendaciones) y búsqueda BM25 sobre `site/content/`. Si la coincidencia es baja, lo admite. Los sinónimos están en `SYN` y las palabras clave adicionales en `EXTRA`.
+- `site/js/chat.js` y `site/css/chat.css`: interfaz.
+- `node scripts/check_chat.cjs`: preguntas de referencia. Al agregar contenido, conviene sumar aquí las preguntas que debería responder.
+
 ### Desarrollo local
 
 ```
