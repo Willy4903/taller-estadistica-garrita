@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-23T14:20:10.554934+00:00",
+ "checked": "2026-12-23T16:07:13.087217+00:00",
  "changes": {
-  "checked": "2026-12-23T14:20:10.554934+00:00",
-  "baseline": "2026-12-23T14:07:13.950910+00:00",
+  "checked": "2026-12-23T16:07:13.087217+00:00",
+  "baseline": "2026-12-23T14:20:10.554934+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-23T11:22:10.235427+00:00",
-  "baseline": "2026-12-23T10:21:40.448345+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Educación inclusiva: cómo la inteligencia artificial y la tecnología ayudan a transformar las aulas",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamV3WjI3MUxGeDhEZWh2X2VNSWpUTGhETm9sQXFMUGNuNTNiR0JjUlRfRFc0ZC1zOGRtYk9zUGlPWmNTRUVjbGxRWUxpZEZJYlpIaE14Z1lwQzltWngxSGFCNFFRMWJFMWZHeVRkZ3hrTkx6bC1Eay1VVGdhc3BpbFBOMlpXNUU5ZU03MC1lNzRCNVZkRGg2cmNNMmdFQ1J4R19nWlpnR2lOYU5oQ3EtVUpwTFA0cTg?oc=5",
-    "d": "2026-11-26T18:45:21+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
+    "t": "Regulación de la IA en Chile: ACTI pide frenar nuevas regulaciones y el Senado debate cambios a la ley",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVpOZnZFR0VPZEtKYUNTLUhUU2VlU2RaUVRYbFJDM2tjeDhQY1d0UHVxYVBkWFlYVG5IQnJOSmFZRWhCTlBxUnFZcnAxYkVZYkVMdU8xN2s1QmxxNk92UE85WlRIdXZWZmdDRk1xWHlVWGNQcVNPM3Bwb3JGWVZfMGpqSy1oTmhyX3pRcnJudzhPQkNRd3ZYQVlRR3ltcWNjZlEyQUxzaGxBbHZlam5lY3dzUEdON0VyYWRTaXRENFpTWVdZRzdRVEM3dTVHMzdFR1poVXd2VnhZX0FRTmd3cGJUWGR2R1I3?oc=5",
+    "d": "2026-12-23T14:40:53+00:00",
+    "f": "ITSitio",
+    "r": "Latam",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-23T14:20:10.554934+00:00",
- "updated_lima": "23/12/2026 09:20",
+ "last_changes": {
+  "checked": "2026-12-23T16:07:13.087217+00:00",
+  "baseline": "2026-12-23T14:20:10.554934+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Regulación de la IA en Chile: ACTI pide frenar nuevas regulaciones y el Senado debate cambios a la ley",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVpOZnZFR0VPZEtKYUNTLUhUU2VlU2RaUVRYbFJDM2tjeDhQY1d0UHVxYVBkWFlYVG5IQnJOSmFZRWhCTlBxUnFZcnAxYkVZYkVMdU8xN2s1QmxxNk92UE85WlRIdXZWZmdDRk1xWHlVWGNQcVNPM3Bwb3JGWVZfMGpqSy1oTmhyX3pRcnJudzhPQkNRd3ZYQVlRR3ltcWNjZlEyQUxzaGxBbHZlam5lY3dzUEdON0VyYWRTaXRENFpTWVdZRzdRVEM3dTVHMzdFR1poVXd2VnhZX0FRTmd3cGJUWGR2R1I3?oc=5",
+    "d": "2026-12-23T14:40:53+00:00",
+    "f": "ITSitio",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-23T16:07:13.087217+00:00",
+ "updated_lima": "23/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "elperuano",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "gobpe",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "infobae",
@@ -125,8 +138,9 @@
    "site": "https://www.infobae.com/peru/",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cepal",
@@ -136,7 +150,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "unesco",
@@ -156,7 +170,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -165,8 +179,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 46
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +191,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -200,6 +215,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Regulación de la IA en Chile: ACTI pide frenar nuevas regulaciones y el Senado debate cambios a la ley",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVpOZnZFR0VPZEtKYUNTLUhUU2VlU2RaUVRYbFJDM2tjeDhQY1d0UHVxYVBkWFlYVG5IQnJOSmFZRWhCTlBxUnFZcnAxYkVZYkVMdU8xN2s1QmxxNk92UE85WlRIdXZWZmdDRk1xWHlVWGNQcVNPM3Bwb3JGWVZfMGpqSy1oTmhyX3pRcnJudzhPQkNRd3ZYQVlRR3ltcWNjZlEyQUxzaGxBbHZlam5lY3dzUEdON0VyYWRTaXRENFpTWVdZRzdRVEM3dTVHMzdFR1poVXd2VnhZX0FRTmd3cGJUWGR2R1I3?oc=5",
+   "d": "2026-12-23T14:40:53+00:00",
+   "f": "ITSitio",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "La votación de la regulación de la inteligencia artificial en Brasil se pospone hasta 2027",
    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS19FNzk2Ny14Z2p4QlAzR2gzNDZpM1RRbjVkempGWTFiMnFBaHZlbWx2OWVQZWY4SHRSekd5ajduWXhVVFJkaWEyTVlrU2hxQmZXc2ZmWDluWV93YnBvSGlmRV83QUJQcVNqdmZpRzhfYzR5SXVrLXdrN1NJSTRfeVo4MWNReTdzRXhsU3RpVVV6ZTVtV3NCUzk0eEx2cUZNQVR6TE1VSExncW10S0ZZS3hVbkFtejh6SWVXbU1qT0l5aUNTUjMwcDFONA?oc=5",
