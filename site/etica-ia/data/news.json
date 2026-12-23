@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T18:20:19.373443+00:00",
+ "checked": "2026-12-23T18:56:16.405248+00:00",
  "changes": {
-  "checked": "2026-12-23T18:20:19.373443+00:00",
-  "baseline": "2026-12-23T18:07:11.487848+00:00",
+  "checked": "2026-12-23T18:56:16.405248+00:00",
+  "baseline": "2026-12-23T18:20:19.373443+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-23T18:20:19.373443+00:00",
- "updated_lima": "23/12/2026 13:20",
+ "updated": "2026-12-23T18:56:16.405248+00:00",
+ "updated_lima": "23/12/2026 13:56",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "elcomercio",
@@ -96,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "infobae",
@@ -136,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -146,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 58
+   "count": 59
   },
   {
    "id": "regulacion-pe",
