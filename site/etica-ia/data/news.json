@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T00:20:01.077441+00:00",
+ "checked": "2026-12-23T02:07:11.772029+00:00",
  "changes": {
-  "checked": "2026-12-23T00:20:01.077441+00:00",
-  "baseline": "2026-12-23T00:07:13.361344+00:00",
+  "checked": "2026-12-23T02:07:11.772029+00:00",
+  "baseline": "2026-12-23T00:20:01.077441+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-23T00:20:01.077441+00:00",
- "updated_lima": "22/12/2026 19:20",
+ "updated": "2026-12-23T02:07:11.772029+00:00",
+ "updated_lima": "22/12/2026 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -108,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -128,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "infobae",
@@ -138,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "id": "cepal",
@@ -158,7 +158,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 58
+   "count": 59
   },
   {
    "id": "regulacion-pe",
@@ -168,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
@@ -2853,8 +2853,8 @@
    "topic": "uso"
   },
   {
-   "t": "Las grandes empresas lideran la adopción de IA",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
+   "t": "La brecha de adopción de IA con la OCDE se amplía",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
@@ -2864,8 +2864,8 @@
    "topic": "uso"
   },
   {
-   "t": "La brecha de adopción de IA con la OCDE se amplía",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
+   "t": "Las grandes empresas lideran la adopción de IA",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
