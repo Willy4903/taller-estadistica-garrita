@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T14:07:13.950910+00:00",
+ "checked": "2026-12-23T14:20:10.554934+00:00",
  "changes": {
-  "checked": "2026-12-23T14:07:13.950910+00:00",
-  "baseline": "2026-12-23T13:42:06.357486+00:00",
+  "checked": "2026-12-23T14:20:10.554934+00:00",
+  "baseline": "2026-12-23T14:07:13.950910+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-23T14:07:13.950910+00:00",
- "updated_lima": "23/12/2026 09:07",
+ "updated": "2026-12-23T14:20:10.554934+00:00",
+ "updated_lima": "23/12/2026 09:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "infobae",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 46
   },
   {
    "id": "privacidad-pe",
