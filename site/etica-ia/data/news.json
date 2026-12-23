@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T22:07:17.693810+00:00",
+ "checked": "2026-12-23T22:19:55.986581+00:00",
  "changes": {
-  "checked": "2026-12-23T22:07:17.693810+00:00",
-  "baseline": "2026-12-23T21:32:46.030343+00:00",
+  "checked": "2026-12-23T22:19:55.986581+00:00",
+  "baseline": "2026-12-23T22:07:17.693810+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-23T22:07:17.693810+00:00",
- "updated_lima": "23/12/2026 17:07",
+ "updated": "2026-12-23T22:19:55.986581+00:00",
+ "updated_lima": "23/12/2026 17:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "elperuano",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "id": "gobpe",
