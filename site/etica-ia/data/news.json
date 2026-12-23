@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-23T08:07:12.611635+00:00",
+ "checked": "2026-12-23T08:20:05.794241+00:00",
  "changes": {
-  "checked": "2026-12-23T08:07:12.611635+00:00",
-  "baseline": "2026-12-23T06:19:50.520269+00:00",
+  "checked": "2026-12-23T08:20:05.794241+00:00",
+  "baseline": "2026-12-23T08:07:12.611635+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Inteligencia artificial duplica avances en matemática y orienta el futuro de estudiantes de secundaria",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHN1aHY4a3ZGVFR3R2xDZmlyYW4xQk5lbUJxM2M0YkQ2c2VPNTRyaXlHT3Ytcm50aTlFNmNwY0lEbkdEU21nV0hyX1UxRlBON0VYdXNaaHdSdEVsMVBrWHBkTzY5T3luNDdmejhJTEtabmoxZDhVZEVxMUNaUkpYejN6OU1hbURGN3NqdXJtaW5RN1Z5d2hDY2NEVWlGaWpuenFic2hxZlU3WUxBOS1CNGFxSmZDYV9pU1ZSZnVxQzFUV2g4MUE3b1FUaHdIT05UYjV4b3NsTnJ0VUt0aUhUbEs3UW5xSS11OGRta1Nib0FEMXBmaUMzb3dPQQ?oc=5",
-    "d": "2026-12-17T10:18:00+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-23T08:07:12.611635+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-23T08:07:12.611635+00:00",
- "updated_lima": "23/12/2026 03:07",
+ "updated": "2026-12-23T08:20:05.794241+00:00",
+ "updated_lima": "23/12/2026 03:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,8 +75,9 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elcomercio",
@@ -118,9 +106,8 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "gobpe",
@@ -130,7 +117,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "infobae",
@@ -160,7 +147,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "id": "regulacion-pe",
@@ -169,9 +156,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 56
   },
   {
    "id": "uso-pe",
