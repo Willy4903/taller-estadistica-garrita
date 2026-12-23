@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-23T10:20:47Z",
+ "generado": "2026-12-23T12:19:12Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,17 @@
    "date": "2026-12-23T05:18:41Z",
    "section": "mercado",
    "type": "renovacion",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario anunció el fichaje de Hernán Lupu: “Nuevo baluarte crema”",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmE1NE9mOVFOM2ZKbnRJNUE3TkpzaVRHbi1DZUhUYTdpc3c1RjFyaWEycXJFa2oxcTc1d2ZQUnk5SnZYZVhUSU5wZTl5RldzLXZWV0JnN1B2MVVzZTFRcGlHNGRQcUk0UlVONmdsNW92c1hyZHQwRDVfdXByWncwVkZQMDYyelY2S0pqUXNZLXFYOWVtaVpnVGRPOU1EZkQ2OEhZUkNfamxSTHJrRjBhVDkySmtlSXRTT2Q0V2ZJNEViYmxEWXhBZEZBR2lLazdYOWRybNIB6AFBVV95cUxQUklZcWQtbkVZUUpjeS02UHBvbFZ3eHVMVGo5b1NhTDkyVU5janFtU25zallOem4xUzYtLVJQM0ZDVWJNS2Z2S3Faa0VmMHNGOURQWEtDcDI1N01nMFZlZ1QyMlQySVI4b3FSRnk3cWV0aXNhUmJXd2ZwLUhhSjVuanRtLWZzMXFlQnJEWm5NNzd4cmttbUcwcDl2UGdBeU1zYTNMMk1VanlIcjE5aVdxLUQzdFV4QkNBbkRxcGNQMXRnLUZLdnN5X3prckRIamx6azdoaE5OWkprZ0dVRUZmRFkyUzZQdzBT?oc=5",
+   "source": "Trome.com",
+   "source_url": "https://trome.com",
+   "date": "2026-12-23T04:01:38Z",
+   "section": "mercado",
+   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -220,17 +231,6 @@
    "section": "mercado",
    "type": "pretemporada",
    "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¿Cuánto cuestan las entradas para la 'Noche Crema 2027'?",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVjYxbGxkQ3AzeEN4UlRZMVRpVnhYRFRzR1hKMEVHTkFMUFp2MXlOcm4xVTJuWVkxXzJKY1JTT2ptMUxEYW9WdEdOYXdBdnk3bGtLeFRYZ0dlVmVWdVdPZGJ2QldBZ0ZZREJneTJuR1ROYV8xdFU2RUtuWVJOLXFqQmlQaFBoRDZEak4xbkd4NUF6ZGROS0xIYnFtZ0dHS2VtSlBxXzdDdlMzbzBET0s0Y2lYOEZ5dk8zSFVR?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-22T23:49:27Z",
-   "section": "mercado",
-   "type": "pretemporada",
-   "rumor": true,
    "u": true
   },
   {
@@ -538,7 +538,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "84 titulares 2027"
+   "detalle": "83 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -546,11 +546,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "73 titulares 2027"
+   "detalle": "74 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "8 titulares 2027"
+   "detalle": "9 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -558,11 +558,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "33 titulares 2027"
+   "detalle": "26 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "26 titulares 2027"
+   "detalle": "29 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
