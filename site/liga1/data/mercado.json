@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-22T21:19-05:00",
+ "updated_at": "2026-12-22T23:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -503,12 +503,6 @@
    ],
    "rumores": [
     {
-     "title": "Arley Rodríguez, excampeón con Alianza Lima, volvería a Perú: el equipo que lo tiene en la mira de cara a la Liga 1 2027",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWmhNeDV0dEJZYVEwU0NWdGdxZkpuVm1odmxjZUJCUHlvUGtUSEtYczlkVUNMaVdVOE9MS1g1SEM0UjdHWDIzV3BydGxrZktIOUE2NVpjcmhWamNial9DSEtVM1Y0TGNiTDA0TW1JUU9zOVExWkVURVV4RXVseVdLSHZwMTktMnRtQWJYRTUtTHJFNmhNT3d2QnFGbkp1UGdjWHhlbXpNTmNfclpZNENoM3hEcEp4UUMwZ0lyazBCb0FmU1cyVDRUeHhJZkNwbVJaRTFwb2RnYTFXSDhqRnpmNjdQRTVOR05wUURHRXl5Vm84eXlqeTRiOG92Y9IBlgJBVV95cUxNcVUwM2hRTWVBRC0xblNhZDVzYUhIMXZVdlZ2djdGN2dGMmZtdjV5SUVyQ1pjTFdoMEJhTy1HV1otOHVQLWtxR1ZnR0twN0Z3TGNNYzA4RmFXcDBKMHM1UjRxTUZQRFVzQVZ6dWEyclFyeUpmQlJyOWxfU2VmSzhmZUxZTkkwZ2RjSVhwNjNHRWFxZFpNWlBFSWlYYkFXN3o2ZEZOa2JPRUNmZi1DaHZpRV9TVHVTLVRLb0E3X05kVHZCM2ktVmtiT3N2bDhJNnFodW4yNklsZlMwUVBiZXF0eThsMkxuTVJxdU11UzVFQVhCWXEzSnZURFpDS2xBQ1dseExXUWVlQ0Y1OHB3Nkd0bXktVDVMQQ?oc=5",
-     "date": "2026-12-22T17:48-05:00"
-    },
-    {
      "title": "El regreso de Pedro Gallese en cancha de Alianza Lima: el monto que pide Deportivo Cali para dejarlo ir",
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcm1JWWFUTnZDSWtVblZZTmFZa3lzM3pHUGNiSEc2Q2Q1clp1c1R5c251VE56cnpPYm9aLUxxYmNHbDkxUWR0aXV4M2xnZ24tSWFMMzM5cU9jdmxtckNCT3lNUTcxV3YxanlMOFB0c3NEdlFwT2djNUNtaUEwWGtzVkNyWmE4bllyWWg2SzNPT3JVbjA3RUZjZmdmSzBCWnpwVFZHd2IzaUp3N2hMczJtN1VrN0hmd2lpNWFfbEVZb3ZLNEtTNmRnUGJGRVBzNUJCRkNTTVJ0RVNqT3lHMlhqRmpSYnpnNHltSVduOW96NTYtUnZtc3MwOEJSU2pnUdIBkgJBVV95cUxNbkFUZ2o3S3dtS3FYb0EzbGd3MTVSUlBjZ0ZPM0NiYmtPWVBxUG1hNzgzLWpTODhCSmZvdmprNUFKV0lFZzVkcU1NQ0dvN2NubG1zZ285TkVzX28zNjE1ZEluOTJPRFg2T3hIUWROVnIycjViMk9RVDZLWmNlUTJzSnBEc2puZkhGenFacnprZXZLV1I4dVVueVFhb0Q1cTBjSm9GLTVydjlUMEw3aUdNT2djLWJqak4yVnBCRnlWSVdGTjF4RUVHUVFfQ2p3RGllNDJNSGRsdk9aai1feEZXMnNZQW5BYkM1YzlILUVadHdYbGlNa0Q1b1dKbVdGVUwzc3BYcUZQejRYdkl2RWpTYkxR?oc=5",
@@ -549,6 +543,12 @@
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQjBicjdLdzVVWWhlcHphOHc1REs3NG41UWtJYkxRMjdPVzU0UUlYS0E5dmE3dHp0TnFzeFVWVjBKdEZ1RWJTVTVlRmExTG4wN2xCSE83V2R3a2NVTXQzbl9VeXJQQzQ4N0duX2NOdnlDZlhMdVZvUVdOUHdNUWZ6NjBwTTNEZV8xdVNsbXFTR192c3NraDVjUndkX2lSNVBSV184bmgzM3M5dVFHcFhJdUM2Yk8waURseXUwTnM0NGJubTVWSW1NdmV2d2QwZTdrV2hYaGF4MGJVV0dTcWp2d1BrYk0tNDdvQTduVUZSZ9IB9AFBVV95cUxQVlZGSmRZNFMzOGVSNENwY0hObWxHeWVwMG8tWWxmdXdtdjEwa0oxa2pIM1JwVW1xaU9vY21XMGd1aE4wSmhhcTJZSngwVUZqMkNxaVZZaEdjUDZ5aWJLLXRodVotaFBpbkgwbU5ZNmdENld4YjducEZHU3hGaTFabUIxS1J6TWZTYXJwYkZJeTUzRTBOYXdiYWJnOUktU0dpTnpUc3IzZTR6N2lleC0zdjhlMnl2anBFMVFTVG1YSzU2dUM0WGxGLVJ4bVI4aFNLZnhzZFdNRGtILVZ0aHlJc09xd1NjQ1o4S1RJQi02aXQydnNV?oc=5",
      "date": "2026-12-16T18:10-05:00"
+    },
+    {
+     "title": "¿Carlos Zambrano volverá a Alianza Lima en 2027? Se conoció la postura de Pablo Guede",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanhkRmpacUxRREphM3UxMTF6SUpWWkw3QXlDOU1URHFkRVU4Z2lhUjhacXdMT3FpNVZ5ZmR2YjdsbGdmMW83NlhaUW1heUJicUhBQXJCZ3U5REJFVlQzcWFuQnBGeEpYN1IyaWVvR2tyVkpCUGs1MVdKYXFhRGRrTVI3SFNYYUlWWm5LTXJCX2RlMExSajUxU0JRbFFRLTdZN2ZWcXh3V0lIUTkyRzhZUnVldEJKYi1Id2pxMnhJa1FQRUV0bFA4OGdEcmF4Yms1blBMNFNROA?oc=5",
+     "date": "2026-12-15T19:24-05:00"
     }
    ]
   },
@@ -732,28 +732,6 @@
     }
    ],
    "renovaciones": [
-    {
-     "player": "Agustín Álvarez Wallace",
-     "type": "renovacion",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-12-21",
-     "sources": [
-      {
-       "title": "Sporting Cristal anunció la renovación de Agustín Álvarez Wallace",
-       "outlet": "ovacion.pe",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2ZXNjZOWkN3ejdfQ29JZEZDNTlwZXhSc3Vtb0szZXJOenNhTExReEVTbm55T1dTQ1RJb3VaejhoY3RUcHJuLXdURThsSmxtR09MRmk3SkU0d044RWRYTUMzNzlvWmlBMUFVa3FZdF9QaWd5aXdzTl84WEswdWVkNlQ2MVI2MWxyUnRCb2xOR2p3am5SOG5vLXFVQkFQRU40RVpRMnl5NA?oc=5",
-       "date": "2026-12-21T18:09-05:00"
-      },
-      {
-       "title": "¡Compraron su pase! Sporting Cristal anunció la renovación de Agustín Álvarez Wallace hasta el 2028",
-       "outlet": "Depor",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNjEwSU5BdloxbFZKLVBPaEp5dEFoUDV4QXZuS0w4N01BTVA2V05GTUFDUzVMVTVlUmRvWkN5NmhXSFVNR0N4Y25MUUFfQno0d2JYWFVXMk5lWkUwNHZ1d0VFeHBJWUJ0ZnJuVHlkV3loM0NTX1ExZWgxVlZTQzBxbk1QcVUwT3ZPYkVvYmpWZnR3aWR5OVg3cmdKSUFCQzlLVjhiRzRQNGFFSHZhVUdKOTlBQk1FZ1NVVWFhMGY2Mm04cUVzenRlTG5RN0Z2OEdPbC1Dalp2akZfY1UzMnRjVjZmS3Q0ZmsyNTZ4VTJMQ2xvNXhvemtMNGhOWmVjZWJi0gGUAkFVX3lxTE9iSHNIQW1BbHhCRzlhRjRCZ3JxUFU0eHUxVTRnMHY1aEpRM25PN0RwTnBMYVFGb1ZjQW9kUFZFVlZmR25pakxvSGNnLTc2YlpLanI1dmhYWXlUNTdRQVcwX0JlZlJFNGFTSjZzTktQOHdWSkJRU0JldzRoQlRwUDZXbS1nUFhIbWtTSVo1WVg5OGpIZ2tZNHdKMjYyaXh2VDZtUjAwdF9uZFBuOV95Z21hLW15TXVIYkFCdUxuS3pKcVNYTUFsOXFQUWpxdTdlZHFDZmlKM3FTQWEyeFlBVmY2RkwyZWpjcGtnU3QyTGhqZExJVkc4NzdhQU9LMXkwbDNzTWI4TnA2cVNDUlFfMkpBc1dCcw?oc=5",
-       "date": "2026-12-21T19:11-05:00"
-      }
-     ],
-     "auto": true
-    },
     {
      "type": "renovacion",
      "player": "Hernán Barcos",
@@ -2256,12 +2234,6 @@
    ],
    "rumores": [
     {
-     "title": "Juan Pablo II habría sondeado a Diego Romero, arquero de Universitario, para 2027",
-     "outlet": "Diario Ahora",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmlqbDhfTUpkWFQ0cTBJaExtZmlwOVlVcGZRMUYtT0dIN0sxYTFjSkFqUGw1bHdmeWZZTWVDeHdTTktJOHg3c2oySjJlS3lMWFFVUGVvd3ZWWjV1Z29mQ3AzY0szTlR0TVVhb0NFdFR2a3dEWUpFRnhNdV83cXBkVg?oc=5",
-     "date": "2026-11-30T03:00-05:00"
-    },
-    {
      "title": "Sport Huancayo cayó 0-2 ante Juan Pablo II y podría perder la punta del Clausura: resumen y goles | Erinson Ramírez | Jack Durán",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMzliM1NHd0dTMk5SQkFMQmRuVHB1MHR3LXlMTlpIM3FWOE1KT0VVZnFrS3B0NndYOFRON0RCVGRLcGtEaWlDTHN0ZFBfOGVDWVJXRy1tNzJBSUo4QmRpMVZLT2Y1dlh3Z3ZRcUltdnlZRUZZdXNrbWdpSEVuUWZHdzlDWEJmUnNJdVFpWFhiaU1UcHZ4WnZJVFZkLXZkUFpIMThselFxeEZRSmdMbEk4dE43MVBoRFAxT0x2YkxVSWpmcUpwN3ZtY2lMTUFxbmdfWVFmZkVXR29Kbk54dk4xUk1wWGNIRC15aEMwZDltLWJENTFJMWo2c25NaFlrVHZwZ3BFYmRWOUXSAY4CQVVfeXFMTjZ2ZVZaSGllZ2lJbXFNb1RmeWRCdnVGc0NDU3BhNE5yR1dtdExkbUdGTHhTOWg3eTdhRm5JdnRUVE8wb3BlTk1CMkR4Qy1UOWF2RVRtdFk4M2ViOUkwUTIzWEYwdE9PZEZJdHJXRnRIdFZYV3RuM1kwanIwU3oyUXZZSGpFRFpxczY0aUdwLVZIdExUbzBNcE1EZUtBQjZ5MDc0SnprR2NCZHdPcUtqeTZMdHRoc2hhTFkzaGxuT2VOUmk4LW51QjJ2NFptOGRiMUhGNnB2LXlPQ3VHbDhZY19lU1FGZDUxa0pRWG4zc19vTXl1RE40NFZoWGJvdXFkNllMNmxlM0tKNHJPdHlR?oc=5",
@@ -2764,92 +2736,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 53,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "items": 54,
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-22T21:19-05:00"
+   "retrieved_at": "2026-12-22T23:19-05:00"
   }
  }
 }
