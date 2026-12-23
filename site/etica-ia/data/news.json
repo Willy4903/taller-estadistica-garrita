@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-23T10:07:32.321285+00:00",
+ "checked": "2026-12-23T10:21:40.448345+00:00",
  "changes": {
-  "checked": "2026-12-23T10:07:32.321285+00:00",
-  "baseline": "2026-12-23T08:20:05.794241+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-23T08:07:12.611635+00:00",
-  "baseline": "2026-12-23T06:19:50.520269+00:00",
+  "checked": "2026-12-23T10:21:40.448345+00:00",
+  "baseline": "2026-12-23T10:07:32.321285+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Inteligencia artificial duplica avances en matemática y orienta el futuro de estudiantes de secundaria",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHN1aHY4a3ZGVFR3R2xDZmlyYW4xQk5lbUJxM2M0YkQ2c2VPNTRyaXlHT3Ytcm50aTlFNmNwY0lEbkdEU21nV0hyX1UxRlBON0VYdXNaaHdSdEVsMVBrWHBkTzY5T3luNDdmejhJTEtabmoxZDhVZEVxMUNaUkpYejN6OU1hbURGN3NqdXJtaW5RN1Z5d2hDY2NEVWlGaWpuenFic2hxZlU3WUxBOS1CNGFxSmZDYV9pU1ZSZnVxQzFUV2g4MUE3b1FUaHdIT05UYjV4b3NsTnJ0VUt0aUhUbEs3UW5xSS11OGRta1Nib0FEMXBmaUMzb3dPQQ?oc=5",
-    "d": "2026-12-17T10:18:00+00:00",
-    "f": "Plataforma del Estado Peruano — gob.pe",
-    "r": "Perú",
+    "t": "La votación de la regulación de la inteligencia artificial en Brasil se pospone hasta 2027",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS19FNzk2Ny14Z2p4QlAzR2gzNDZpM1RRbjVkempGWTFiMnFBaHZlbWx2OWVQZWY4SHRSekd5ajduWXhVVFJkaWEyTVlrU2hxQmZXc2ZmWDluWV93YnBvSGlmRV83QUJQcVNqdmZpRzhfYzR5SXVrLXdrN1NJSTRfeVo4MWNReTdzRXhsU3RpVVV6ZTVtV3NCUzk0eEx2cUZNQVR6TE1VSExncW10S0ZZS3hVbkFtejh6SWVXbU1qT0l5aUNTUjMwcDFONA?oc=5",
+    "d": "2026-12-23T08:44:06+00:00",
+    "f": "Espacio Diario",
+    "r": "Latam",
     "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-23T10:07:32.321285+00:00",
- "updated_lima": "23/12/2026 05:07",
+ "last_changes": {
+  "checked": "2026-12-23T10:21:40.448345+00:00",
+  "baseline": "2026-12-23T10:07:32.321285+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "La votación de la regulación de la inteligencia artificial en Brasil se pospone hasta 2027",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS19FNzk2Ny14Z2p4QlAzR2gzNDZpM1RRbjVkempGWTFiMnFBaHZlbWx2OWVQZWY4SHRSekd5ajduWXhVVFJkaWEyTVlrU2hxQmZXc2ZmWDluWV93YnBvSGlmRV83QUJQcVNqdmZpRzhfYzR5SXVrLXdrN1NJSTRfeVo4MWNReTdzRXhsU3RpVVV6ZTVtV3NCUzk0eEx2cUZNQVR6TE1VSExncW10S0ZZS3hVbkFtejh6SWVXbU1qT0l5aUNTUjMwcDFONA?oc=5",
+    "d": "2026-12-23T08:44:06+00:00",
+    "f": "Espacio Diario",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-23T10:21:40.448345+00:00",
+ "updated_lima": "23/12/2026 05:21",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,9 +88,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "elcomercio",
@@ -96,9 +108,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -107,9 +118,8 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "gobpe",
@@ -118,9 +128,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 26
   },
   {
    "id": "infobae",
@@ -129,9 +138,8 @@
    "site": "https://www.infobae.com/peru/",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "cepal",
@@ -140,9 +148,8 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "unesco",
@@ -151,9 +158,8 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 58
   },
   {
    "id": "regulacion-pe",
@@ -162,9 +168,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -173,9 +178,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -184,9 +188,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -195,9 +198,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -206,12 +208,22 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "La votación de la regulación de la inteligencia artificial en Brasil se pospone hasta 2027",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS19FNzk2Ny14Z2p4QlAzR2gzNDZpM1RRbjVkempGWTFiMnFBaHZlbWx2OWVQZWY4SHRSekd5ajduWXhVVFJkaWEyTVlrU2hxQmZXc2ZmWDluWV93YnBvSGlmRV83QUJQcVNqdmZpRzhfYzR5SXVrLXdrN1NJSTRfeVo4MWNReTdzRXhsU3RpVVV6ZTVtV3NCUzk0eEx2cUZNQVR6TE1VSExncW10S0ZZS3hVbkFtejh6SWVXbU1qT0l5aUNTUjMwcDFONA?oc=5",
+   "d": "2026-12-23T08:44:06+00:00",
+   "f": "Espacio Diario",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Estudio: uso constante de chatbots de IA se asocia a menor bienestar mental en Perú",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpKRnNnUlBfZXVQOGUxai15VVp2cnZiRjE0ZUdnVzFxVWNiU25STE44cmZYWVhpUlBqSDdhTkZiNkJ2bVFqMm4xeEM0YzJOX0xkbXhwYkI5Mmc5djhnYzIxaC1CMXVuM0ZXMFNkLXIxaUpHdHdNMWVXNDhvbkU4MFNoY0w2My1HU3BEVXV1U0pOWEdxVFAzREswYkZIUXVKd0o3Y2RZYVlSNW0wSHJESnBuRm4?oc=5",
@@ -1830,17 +1842,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -1850,6 +1851,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
