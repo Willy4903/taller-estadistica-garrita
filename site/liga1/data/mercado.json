@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-23T15:19-05:00",
+ "updated_at": "2026-12-23T16:28-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -49,12 +49,6 @@
        "outlet": "RPP Noticias",
        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWxxXzRvM0UwZE5DMnhqT1N5R19aQUZFVmgzOEs4SzJvbV9tdDdiOEVSLVc4MGVEX0RwNUl1RzZQMVFFSDcyVWMydXdFUGxseTJ3d2tLS0dfT1VjSFF3d25ZYUMtSFZ1MndINE4xSWRuU0FQUnJtalZOSjAtaWlHV0ZlRDFYdm04V29MNV9OVDIteEtlX3pFb1JzTUp2Rm54WUlrVmNxcVpyaDNmdGFYbFFfX2R3Zk5zcmtZTUhoVzd5U2pw?oc=5",
        "date": "2026-12-21T18:27-05:00"
-      },
-      {
-       "title": "Oficial: Universitario presentó a Ricardo Adé como su nuevo defensa para el 2027",
-       "outlet": "Depor",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUjFNT2ZBVWZYWG9iQmxjYU4wUlhnQVFoOFh3cnQ2eW9fVC1heHVEaHhRRG1ybkUwWFlucC1wYzZBUVVLMjN0TnhDYVR6dDZvOHhHUWJua2dSUWpYN1kzcEZXR205Q1doTTl5MmtKcFBjVEp6c3pLZHF1RDZOYVRLODRPZmQ2ZUxiTGVKSUpleWI4aHhEYXFLa2lRUm1rOG5tZnVraV82S1ZyTnViY3RIenI5TlVFcGhtRUJvcGN0cmw1SkJpVHZvNEpyQzdjdERjSmFTdmxTLUpwd9IB7gFBVV95cUxNUUh3MC1EM05JTDRBTzFWNFptR0FLRmhNZFVBNWFPYjFMTXFSYWJzR2ZtZTlRLVpjU2M3WGxoMUxTVGZJVEtGWktwMXYtRGVGamdpc0hEUW9lZjFlZEw2SS1lNk9YeEUtTGNpdUtpOGxObWE3WW9GcEp0UFNDLU80NW9jVHB6YU1oelhFb0I5cGtxUEQ4ZHFGOF80OW5fcDh4dkNTdU5iZEs5aHFIaTJGSkhUYm1HOHRsRzQ3T2ozSk1qVlFyd0FUYkpKd2tkb09oLWZXSVNTak91b1V1MzVaN2o5b3VzRTdkMDR5RjV3?oc=5",
-       "date": "2026-12-21T19:31-05:00"
       },
       {
        "title": "Universitario fichó a Ricardo Adé, mundialista con Haití, para la temporada 2027 | Fabián Bustos | LDU | Mundial 2026 | Caín Fara",
@@ -497,6 +491,12 @@
    ],
    "rumores": [
     {
+     "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | Alianza Lima va en búsqueda de un nuevo arquero y quien se perfila como mayor candidato es Pedro Gallese. Al respecto, el panel de Exitosa Deportes opinó que en esta ocasión sí se concretará la llegada del 'Pulpo' en el eventual caso que el club íntimo ejecute la cláusula de salida de Deportivo Cali.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdE5vQ1FaUFVfcFlRVTc5dUZjSEd5ODNkcE1QRzk1M0ZaSl9tWmRkLTU1dEd4YnZPUF9fQjZBa254MnlvbmNYUWRfaDd5cEpZWkdQQjlodlY3WlEwS2FGZlBENTQ3aTB0d3VlbHdlZlR3N2N6dnlqS3J5aU9SSWVSMzVzd1kyZWVFWnJGYTlJZ3k3MDRBTWFLd1JxSWJRV0xScEk0WUhfY05DbWdyTTk0QWlIblhoMFBYZGljMmcyamJCU0tGVnQwT0dXX1RicjY4UExwSHFVSHVEMnkxV1FZYnV2cjhrUQ?oc=5",
+     "date": "2026-12-23T15:45-05:00"
+    },
+    {
      "title": "Alianza Lima Vóley busca nuevo técnico tras la salida del argentino Alejandro Schneider",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlndXhhNWk0QVpBSDZFai1VYmk0MERCNGgxMlgwRmZBcXcyejRHUUk5SUswRmdNRmZFQzFSZHluaWNYU25hbXdjLUVyREdaSzk5eDF4aHVGRk0yZWNuUktwWktUdEJJOFVHZXI1bFVpbDAtckR2MC1pOEZGSjhyU0ZmVF80SHZUVV9lcWk0MDR6MWlvRng5ZVBnTGg4QjFzeWZIVHU2MHZnYzVkVlRENWJSRmhTWUctOWE1V2RJRjhBNmNjSmxNTg?oc=5",
@@ -537,12 +537,6 @@
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEY0NTB0dnpYUExvdTJaTHlrclJLTEJSY1UxTjV1WU1QSjZ5RXFBTHhKYS1QU01tMDlCLVJibUx0SUhBaWVzVUZMM0puem13RjdKb2M5RzVqMzFHRllDWDFYdlFvUXNZS0t0ZUM0SjVKMmdITWdWZFpQcHNFVDJab2ExQjZZLUcwbjhTWDR2UWVWZ1dmdmR0SHVubzNJNno2dFpBWklERmRlaGJQYV9kYjRIdGNka1MzVHZfUGo3bWZMbXJYckcxN2tFZTdlak5FaWVXbDctUVo0UVkwVHVKZy1Ldk8wSDNk?oc=5",
      "date": "2026-12-20T13:08-05:00"
-    },
-    {
-     "title": "¿Cómo avanza la renovación de Pablo Guede en Alianza Lima? Franco Navarro Mandayo reveló detalles",
-     "outlet": "Depor",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOckpnblU1WkNCV3JrU3YtR09XTFlOTktQaW82S1pfdGdHbncwQ0hydk5QdTFRR01LZ1llNExJSnZ6NVhLYmp5eFlnWFZTSTl2TVFVU3BRbzczN2xKaDI3REtVLTRHZloxMjZxQkVHMmxEeGVOaDB3el9vS2JqVWVFclp6dEVMVUdRaFR4alBiV2FTRENjOFpfUXdVVlRnNW1LMV9wd2RZZEd2US02VlJiUDlaNklzWVkwaDJJNUtHemwycWY4VzhILVJ4Y3loWVR3cWVmWjZkMlhmT21icUQyME5ucTM1Sk5UZlJFeV96V2R2UjZCTDB3MGN4cEJ6M3BTODRiNkttengzeV9XLS1CdDJudzNObXVTQWwwVWl1Q3JwRjjSAbcCQVVfeXFMT2M2azNUa1BJV3l1bTBZMkMxdWVUS24wUHNreFJndlEzN09fZHViN2M3T1hvU1djcm5taXZaa3RXTEdKVUdVM2gyRTZURWhGSThVWGdpNkRZemprYzZ0NkFnbktkTk1NNlZNM085MXZFWTZkYWJ6dldVOS1veWJpVWlnS0RGWTRxLWp3bkRkN1RSQjlhX2NzQXZVNHFOMXREV2trdXNZRll0ZVo0SHBqTHFYXzY3MGlaU2pzWWw2OFFYekdjeGd2V0o5TkxIeXBMUUxDcXJCVU5UQWJlb0NxaDlqYXV4dm5YdXFteHh5Y1dMUWJwYXZnZnZLdW9aU3Zadms2dVhtYklNemM4YjZiWW9TOUdJTjdUS1U1Mi1LT3IzYTRVSjNhWTVqZmltc1FBWHY4OUhfTUk?oc=5",
-     "date": "2026-12-18T20:41-05:00"
     }
    ]
   },
@@ -1896,6 +1890,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "¿Quién es Nicolás Marotta, reciente refuerzo de Cusco FC?",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG5nenVnRkRyLWplQmdNNl90aTdOTF9WbUp2Wi1OblVjb3dFNUZGbmpnMnNZRG5POEdfRDlhSlBuQklLNDJERkV0ZzlSWlpyRExWSU9jMXYzdU8wb1JIMTBfZUhOcUlUTWNHaHJoYkRUUk81MHV2T0tBdk1RQVZ4bUpCQmN0cy1hUXJNd3gxTkw0ZXVVRGF1LUoxLVlNYzhfWE96NGQ1Z0FHM3g4eXJQemJjT1ZTNWFoRW5NaG10Y1hKQm5P?oc=5",
+     "date": "2026-12-17T14:55-05:00"
+    },
+    {
      "title": "¿Facundo Callejo jugará en alguno de los clásicos rivales de Cusco FC?",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYmZ5WTAyWGlnaTBDOW5MTGUyS1F5NG5yVFkxVUl0QnNQS1A2M2tkcW1zYjNtZ2doUEFDY1Z5YkNfaDBfUjlyRXdGUndJcmVhdWw1WVprWmFPTVFBMzhScktsVkdsdWRWZ3FSV1RIcUVTZzRzUlZIU2RXTUdVZFdvdUpfb1FxSUpaTE9GOWZlT2h5bHhRY0paZV9zUDg2NkRNdEpQVDdzMFJENVNUZUZCblAwbjQwNWJYME1mbUQ5NTFrZ0ZfT01vNDJYSHNleWVsekNKUl81OFRhQ2lSMkNB?oc=5",
@@ -2170,15 +2170,15 @@
      "date": "2026-11-29T03:00-05:00"
     },
     {
-     "title": "¿Y Alianza Lima? Edgar Lastre fue anunciado como nuevo jugador de Los Chankas",
-     "outlet": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFlSQnJNU3l4c3JTcWxVUUhnZ2Z2YkQ2U2xzRWNaUFctcXFqSXBxMEFyY1pfa2o0Zkd2LV9uZ1p3R0ZCNmdNN2dGeG5zNWcwVk1BTzFMcDRLa1o0RVFBSVdmeEQ2Xzloc2tiQmZ6bzJqUUFpM0l6TUdCWmJTcm05TjRhSzZnZ3l1Z21MRUZydW5WVEdEdTBQRVhGR1VmQlZ6aDAxZVM0bUdBZ2F3d1pvVk5aTjF3TVIyc1l3?oc=5",
-     "date": "2026-11-25T03:00-05:00"
-    },
-    {
      "title": "Édgar Lastre sorprende con su nuevo destino en Perú: fichó por Los Chankas pese al interés de Alianza Lima",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjN0MGx3bG1YNnkxYU5NQ1FqUzhHd3BUaldYTEFpa0RFbzhUUUJvbE5aa0FUeGVhSmYydE9aSU1zRTFZZWxLd0Rmclh3d2tjMDBrVWVjVUVBb3JIZld2ZkozSGw0UnhkN2h5YnIzb0JtbGxGZnc2TDYycVVlZDVCbENYUGNsSWZSU2FTMDIyNEstTUd5c2l1UlF2M0ZtRHhWR1VTcVdiVmJsQkVtc0Z2RWN4S2k3S1ZBeFBBY09taldLT2lLdXZTQ0JWMjZsdDFocnlZMzJ3WTdCNTRKU1lBTTlHakpTRDhsTnpn0gGGAkFVX3lxTE91MU1lN0RyM2JoNG1jM3hFWlpDVHVwUmNEdXN5Z2RUSEIzWDBtMU5PYkRiT0w3bk9XLUNwYjVLMjQyUmlQM0RDWTJjb0JzNXVvRGNDM3o0T050eENrdXJGTU5QZl82bVpEUzFvSWt3UXlqSDhGTzRLcXNrVkNGRzFoSGRTREdaSnBpd0tZWGlWUDVpeWtOV09ldGU0bUN2VmpDbHliNjdWQ3pYWF9DM0JCc0E4VFhVLThPajJuUG93TkpHeURtSzBvWU1HMzRpSkRlWklXR3FVaXVaOVM4bFEyWldtS3lfZDZkVkhLZVNFT3l2dTlPRG5la0lza21ObUNVLXFuZmc?oc=5",
+     "date": "2026-11-25T03:00-05:00"
+    },
+    {
+     "title": "¿Y Alianza Lima? Edgar Lastre fue anunciado como nuevo jugador de Los Chankas",
+     "outlet": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFlSQnJNU3l4c3JTcWxVUUhnZ2Z2YkQ2U2xzRWNaUFctcXFqSXBxMEFyY1pfa2o0Zkd2LV9uZ1p3R0ZCNmdNN2dGeG5zNWcwVk1BTzFMcDRLa1o0RVFBSVdmeEQ2Xzloc2tiQmZ6bzJqUUFpM0l6TUdCWmJTcm05TjRhSzZnZ3l1Z21MRUZydW5WVEdEdTBQRVhGR1VmQlZ6aDAxZVM0bUdBZ2F3d1pvVk5aTjF3TVIyc1l3?oc=5",
      "date": "2026-11-25T03:00-05:00"
     },
     {
@@ -2730,92 +2730,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "COM": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-23T16:28-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T15:19-05:00"
+   "retrieved_at": "2026-12-23T16:28-05:00"
   }
  }
 }

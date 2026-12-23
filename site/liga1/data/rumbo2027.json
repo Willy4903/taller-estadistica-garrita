@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-23T20:19:06Z",
+ "generado": "2026-12-23T21:28:12Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -97,17 +97,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "\"Nuevo baluarte crema\": Universitario anunció la incorporación de Hernán Lupú",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb09sM0E3VmpJWFZldXlzV2I0RlNHUVNBSWJVMTZZNHRiSGdsSXB5Z0JpNHA4Z0RsS1RiWG9lOGxzT2JLMUJ3Z3FXVjJEUlQ3WnVSN3haVVI0NG5ocURvSE9iUG9RNGo4SVFCRmpiMi1GTlk0UGJMbENzZnZBU1FVclVzM19uRTg1dHJFdUFKOVB3Mm5UYXk3VTNrZnBKS3dfSEpWVjdnVVoxR2RNUm84QmdKZmhQMHJGT3FRTUxQZWk?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-23T17:24:00Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
   },
   {
    "title": "Universitario retumba el mercado y firmó a seleccionado peruano para la Liga 1 2027",
@@ -209,6 +198,17 @@
    "u": true
   },
   {
+   "title": "Liga 1: Universitario de Deportes presentó a Hernán Lupú como su nuevo refuerzo para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXpwMFdBbWlzb2gwd1cxRnZCdlFoQTNaNU9Va0Q3bWZ0VDlwUVdVMHFOR2NLR3l1b1cxSzZWZEsyQVBKZktyd3Y3ZG4xM29Ed0M0RmdJcnVzbVBJMnNLNDNqcllVLXJycllET1RJbUlTSmdBS1o3MVhvT09RNWRWVm4zcUh0UkZIdXRhUWxUUE9FODVCSkdKd1BTdDJ0NFZFTVRRbi1nZWlSOTRC?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-23T12:50:57Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Universitario anunció la salida de Caín Fara, pese a que el jugador quería continuar",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGtJV1d6R2V5Z2pZQnNqa0k1R19oVEp2VkdiWGJTb1Vjc2VzRm9HeGRDbUNhRXVGeVF4T2tfekNKazRHU0RtLVdraXYwdldKSFRuM2lkbUctSWFtdzEtUFhtRF9MOUcwWi1lODJoUjc0amVYd0lTTXhJRk5iRzZyYjNWSVRiYnFSaFNldXl1Z0U2ZFc0N2NVdnZqdGF0VVUzMUVEdjQ3YXZGdkZVdzRsbFRJXzBvczRPZ2pQd19n?oc=5",
    "source": "Agencia Andina",
@@ -218,6 +218,17 @@
    "type": "renovacion",
    "rumor": false,
    "u": true
+  },
+  {
+   "title": "Alianza Lima confirmó la renovación de Pablo Guede y va por el 'Bi' en la Liga 1 2027 | Copa Libertadores | Paolo Guerrero | Eryc Castillo",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMllxdlZDRzFnTTc1ZTAtRWc5eXA0SG81akdKdlJnWGtyWFBGb0dIZVBVeExfUWFjOUVpQTNuNmpYakUwYktfR3BfdG11SlpDaFVWZEJ3Q0dRTlh2M0xYY1pQYTdjcTdFYmExQkhJQ1N4MjgtMmtQWVpibnZ0MWotSUJtU0ZuSkhFc3JpdXhUM01XWFZGMy0tdC1fZVBuZjVPX0JCTU1UUWFhQTAyS1pxZUhlWDZyXzZOOGtmV00tMHBnU2ozVEk3UGY0dFoyMmJ0Z0V5Ui1PSTIwNjAwTi1rcEItWXZsOHRCWWVhbG9LUmpTNlVKX01fWEhrSzZvcWU0Y0FnS9IBigJBVV95cUxNYUpWVHgyLXRBMWFIX2tnOEh2czJNR08xd3NUVHhPNTREWDJSeUY2aFdjMEI5NDJGcXZvSF9tdC1tcUFJS1JnUWdLbkpJZ0I4SkhSdWg4U2VFdnpKVXkwek1xVlBEd3RiZndDQm5ueE9vVkgyWUtLZVFMM2VKcUEwNmlIREphcFZhQjBibjRrVHZFbzJ6c3RST3NfaEdaNEpMaEJoYmVtWlYyUndzLVREbEtQc1I5SXRVRXYzdC0taDlEWWU2VnlVLTF6a3I3UV9xdmdBSnRSVkRDMTdpdXZmNkx6UzN1cDRHNjFXRTdTckdraVlkVnFCblpjeFd0Unc4R2ZDVkpoWHlDUQ?oc=5",
+   "source": "América TV",
+   "source_url": "https://www.americatv.com.pe",
+   "date": "2026-12-23T05:00:08Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
   },
   {
    "title": "Universitario anunció el fichaje de Hernán Lupu: “Nuevo baluarte crema”",
@@ -368,17 +379,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-20T12:46:23Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Fichajes Universitario: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZlo5a1plSmFSLU1KX21xMUNldmdVbDE0RWVuSUpRdGFEeWM0amdDdEl4ZHVmRkxTZkVJaGdfX2hDS2V0WklwNkk5Q1owSWJjYXFuZ0dSN1lPR2cyWk5nYkxHNGZHd25GNURRbUxvb1VHLUlfZTFmR0x2cTVjbmNqbnBUb21ESlVVdGkxM1FJSGJYVjlnTzhpaEg5ZWJyRnZtVDFuLWZaYjhQbVpJSjVFUXU5bkN1SmFzbXFuM21TZ3k1cXg2Uno1S3hSTGJlUFpfbjlORWdMbjRhSXN4enJjMFRfS0rSAeoBQVVfeXFMUGc1RUNmLVlNcnltU1IzdEtXdUxvNXRXckhwc1FsdFlZczdHbk41SFVYYWYzYnZ3Umd5OGZJMUJNbGNHXzFORDlCbFRKdG9ERmZ3M0lxSHQ1Zk1uM2pRa1FaR29oUnZkN3djdWxWOXBuQVExZFFCeVBTQk1sNGJ6amx0VW9LbmwwSXd2dll3OXJDWGY1X3haQWpYN1NWdkY0ZFUzSUxlajJsN0luTGpDSUdqRDFKOEhYZXNUZ0xDNnRsQXhNbnlWRUd5T0J3S2tqeHBpMjFEZTluVkhtNG5pOUExU25BUEViVW9B?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-19T16:26:51Z",
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
@@ -550,27 +550,27 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "52 titulares 2027"
+   "detalle": "51 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "78 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "6 titulares 2027"
+   "detalle": "7 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "0 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "29 titulares 2027"
+   "detalle": "34 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "28 titulares 2027"
+   "detalle": "26 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
