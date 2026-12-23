@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-23T11:20-05:00",
+ "updated_at": "2026-12-23T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -486,12 +486,6 @@
        "date": "2026-12-21T06:58-05:00"
       },
       {
-       "title": "Alianza Lima renovó a Eryc Castillo hasta 2029 tras ser goleador de la Liga 1",
-       "outlet": "DIARIO VIRAL",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEFtVmNvM3R6MW1fYl9xa0xIZXozMm5GcS00a0xobjZ3WE5taGhQelBkaENvbTFocjh0WnBhVnJDdG9nbFNxRVRwaGg3cGNMZW5iTUZFeHRNTE04NW9xQ0hJcEZuTGdPWWRqa2lDb3g1dm1idWlWaEJKaGNkRzQ2Vk9kWXlNT2p4MVI1d0JhS1R3LW1MZGdZX0ZweUNJV2NLa2tKcDJldjk3NXcwYzAydGtoM1k?oc=5",
-       "date": "2026-12-21T11:15-05:00"
-      },
-      {
        "title": "Goleador ecuatoriano Eryc Castillo renovó con ALianza Lima hasta el año 2029",
        "outlet": "Diario UNO",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnFnZGtLa0wtMGdXa2RxTWtDajNLOXRwem1NV195dWpDOGRUbUhSUDVjYUg3cjl4OXBBTkRuOVhvRHRINWU1Rkg4bGJCRVRQZTg2OFlCYkZPLWxfSWxNdDRZeldSUEY2MUZUcnRqU3REdEZlZzBiZEpsaF9FNGU2R2dWMXF0SllwLUM1M0JFM05TR3BCeldTTWRBU21QT1VwLWRGalZ0SXRsSzFmN0HSAa4BQVVfeXFMUEZxZ2RrS2tMLTBnV2tkcU1rQ2ozSzl0cHptTVdfeXVqQzhkVG1IUlA1Y2FIN3I5eDlwQU5EbjlYb0R0SDVlNUZIOGxiQkVUUGU4NjhZQmJGTy1sX0lsTXQ0WXpXUlBGNjFGVHJ0alN0RHRGZWcwYmRKbGhfRTRlNkdnVjFxdEpZcC1DNTNCRTNOU0dwQnpXU01kQVNtUE9VcC1kRmpWdEl0bEsxZjdB?oc=5",
@@ -502,6 +496,12 @@
     }
    ],
    "rumores": [
+    {
+     "title": "Alianza Lima Vóley busca nuevo técnico tras la salida del argentino Alejandro Schneider",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlndXhhNWk0QVpBSDZFai1VYmk0MERCNGgxMlgwRmZBcXcyejRHUUk5SUswRmdNRmZFQzFSZHluaWNYU25hbXdjLUVyREdaSzk5eDF4aHVGRk0yZWNuUktwWktUdEJJOFVHZXI1bFVpbDAtckR2MC1pOEZGSjhyU0ZmVF80SHZUVV9lcWk0MDR6MWlvRng5ZVBnTGg4QjFzeWZIVHU2MHZnYzVkVlRENWJSRmhTWUctOWE1V2RJRjhBNmNjSmxNTg?oc=5",
+     "date": "2026-12-23T12:48-05:00"
+    },
     {
      "title": "Alianza Lima busca nuevo DT tras decidir la salida del argentino Alejandro Schneider",
      "outlet": "ovacion.pe",
@@ -543,12 +543,6 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOckpnblU1WkNCV3JrU3YtR09XTFlOTktQaW82S1pfdGdHbncwQ0hydk5QdTFRR01LZ1llNExJSnZ6NVhLYmp5eFlnWFZTSTl2TVFVU3BRbzczN2xKaDI3REtVLTRHZloxMjZxQkVHMmxEeGVOaDB3el9vS2JqVWVFclp6dEVMVUdRaFR4alBiV2FTRENjOFpfUXdVVlRnNW1LMV9wd2RZZEd2US02VlJiUDlaNklzWVkwaDJJNUtHemwycWY4VzhILVJ4Y3loWVR3cWVmWjZkMlhmT21icUQyME5ucTM1Sk5UZlJFeV96V2R2UjZCTDB3MGN4cEJ6M3BTODRiNkttengzeV9XLS1CdDJudzNObXVTQWwwVWl1Q3JwRjjSAbcCQVVfeXFMT2M2azNUa1BJV3l1bTBZMkMxdWVUS24wUHNreFJndlEzN09fZHViN2M3T1hvU1djcm5taXZaa3RXTEdKVUdVM2gyRTZURWhGSThVWGdpNkRZemprYzZ0NkFnbktkTk1NNlZNM085MXZFWTZkYWJ6dldVOS1veWJpVWlnS0RGWTRxLWp3bkRkN1RSQjlhX2NzQXZVNHFOMXREV2trdXNZRll0ZVo0SHBqTHFYXzY3MGlaU2pzWWw2OFFYekdjeGd2V0o5TkxIeXBMUUxDcXJCVU5UQWJlb0NxaDlqYXV4dm5YdXFteHh5Y1dMUWJwYXZnZnZLdW9aU3Zadms2dVhtYklNemM4YjZiWW9TOUdJTjdUS1U1Mi1LT3IzYTRVSjNhWTVqZmltc1FBWHY4OUhfTUk?oc=5",
      "date": "2026-12-18T20:41-05:00"
-    },
-    {
-     "title": "Alianza Lima está cerca de concretar una importante incorporación para la temporada 2027: “Vuelve”",
-     "outlet": "Diario Líbero",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLVhZMEhtUElLbGEzZVhoejdLeWtfNTdFUDgzeEhVa01td3dmZ2xGdDY1U1Z5LW5tODM1V2VLS0hzRE5VVTBZTVpqMG9FTkI2WDZOdXBIbm9Gb3JnY29lbjFZY1M3V1JzS0FxYU51UWZaMTlXVEEtTEhzdWZZSjJDcVZUWDFRS19xZ1JELXRpTEhxaHA3czNwa0l4aVFqZzVDYnI5bVhoUnZkbXNfWFRxNEMzNHJYalFKb282T0wwelZESHlkNng5YVIxUWlnQnJYUVBnc2RnNWZjSDjSAeABQVVfeXFMUGwyTGhGYTRmUHFaSWtSTVdNVkNmVVFNV3djTzJRS1hKNjBZbmdkUFNvVE1nbk5wNG9fVGt5cTFBMTRlbk5jdWR4bzZGLVJSc1J5Q05XOVpRVllSQlVCc1JST0pQVTJ4RmVQZkMyenIzVWdFYlN6T2phRWZ3dFRHdUMwOG5xd05GRUY4OXJ4Znl0eUJHR1U0eFpLTWh4QzVObmxHdmNIa29QaUQ1NkxNVTQwRFFiVHdRaldpMzNYeHpqZzcwWHRsdGNXS2tPQjZ0YWtjMHhfYjNGYlZPdTZwVzY?oc=5",
-     "date": "2026-12-17T13:01-05:00"
     }
    ]
   },
@@ -1482,7 +1476,7 @@
     },
     {
      "title": "Horacio Melgarejo sueña con regresar a Universitario tras salida de Cienciano: \"Sé que voy a volver\"",
-     "outlet": "Diario Líbero",
+     "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzVoSEFhQm54QlhVSHQ4TngyX1FCcm9DZ2QwMzBsc1RrcUdfdGFRTnJlYUQzQ3NQZTR5MHVsVURDM0l5b2NGMXN3NHAzRmVUVXZDemgzYjJWT3ktMUFSU2NmRmZzQzlkYkdEMEpuMzAwSGZIN2xSdTZybVNzSUJScDIySlM5TWZJdVd5QzB1dF85VWl1MUZ2RkZWaVJNeWpoLXNMQzFZdC1WaVQ4ZHdtWVRTaFhLd0tYV0pRLVRiZkFNOGgtRFFucy1wbVdWWW5seGtzLWptSG1pXzU5S3Yw0gHkAUFVX3lxTE52UzU0dkJhSHJlMm1RQ01EVk1oOVJmRzdDeFd2V3JPUjVEZ0E0ZllWd2Y2bGVvd0h0REJCc05JMm1EZVIzNjZzODRlaTRvYUNTbzdYNzZRYmc3Y2UyLThGVkN4dm5iYWZLdWo1SHctbkRfVWdYOFlleHNzUXRva3labTNSRUxnaWpHOUlpWlpfWUJCS0llUnN6d3NVTTBjZkV2elFOWDlhVU1iOThSOWVuR296U1ZtaHRGb3BFR1gzVkZDV2d1Z0c4N2pYZDIxd0wtODRidDdpdnprQ2E0RFllek16ag?oc=5",
      "date": "2026-11-28T03:00-05:00"
     },
@@ -2430,7 +2424,7 @@
      "title": "Bicampeón con Alianza Lima suena fuerte para firmar por CD Moquegua: “Interesa”",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnN2N2pod24tVHRUVXZtbmZ6RjNuYjBRRmR5N0dlbDQ5QVBGU1czMFBHb280SjBFeFp4MzUxZ2EwVk1ZZ3lpX0VqdDJRNldBSnNMNUR3TGFHZ1JRQzJjNnp6YWE2NWNrM0hxOGJjbzlZNzctaHk5VEx0YnltSVlPZHVuYnB1eDB4QU80bnZPc2Y1V01MRnRiT242QTkzc3ZWdE5WOEJLVnpSemJRem02YngyanJJSDFtYVV1N0gwOHhVaEZ1ZHZkV25yVUkxMElCN0HSAdcBQVVfeXFMTnNXTHJPZXRDdnNkN2NEcWg3QXREaWpZX2VhdVYzMzNqOHByT2lfUXNieFVaaURBRWI0bVpVVGdWNmw2Qk5Nb2hBaWxrYU5yYTVBRkRWUUs0cnpSMHBXUGhXOERvZmItN0NLR3BmVG13TnlYVHh5bVpjOW5mZXRvZFNHN0l2NVZZUHVNdWlzTGc3dzNGRHFuNzZvRzJMdW5QUkhXUUFwWGwyZlJyM09MdkVxa3I4aVdNMDEwd3BZWG5EQmxYaExiUDJtXzBKbEpXRXJSZWQ5aGs?oc=5",
-     "date": "2026-12-04T23:09-05:00"
+     "date": "2026-12-04T03:00-05:00"
     },
     {
      "title": "CD Moquegua quiere dar el batacazo firmando a bicampeón con Alianza Lima: \"Interesa\"",
@@ -2758,92 +2752,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "items": 54,
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-23T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T11:20-05:00"
+   "retrieved_at": "2026-12-23T13:19-05:00"
   }
  }
 }
