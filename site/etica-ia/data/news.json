@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-23T06:19:50.520269+00:00",
+ "checked": "2026-12-23T08:07:12.611635+00:00",
  "changes": {
-  "checked": "2026-12-23T06:19:50.520269+00:00",
-  "baseline": "2026-12-23T06:07:32.079177+00:00",
+  "checked": "2026-12-23T08:07:12.611635+00:00",
+  "baseline": "2026-12-23T06:19:50.520269+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-23T06:07:32.079177+00:00",
-  "baseline": "2026-12-23T05:57:02.971906+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
+    "t": "Inteligencia artificial duplica avances en matemática y orienta el futuro de estudiantes de secundaria",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHN1aHY4a3ZGVFR3R2xDZmlyYW4xQk5lbUJxM2M0YkQ2c2VPNTRyaXlHT3Ytcm50aTlFNmNwY0lEbkdEU21nV0hyX1UxRlBON0VYdXNaaHdSdEVsMVBrWHBkTzY5T3luNDdmejhJTEtabmoxZDhVZEVxMUNaUkpYejN6OU1hbURGN3NqdXJtaW5RN1Z5d2hDY2NEVWlGaWpuenFic2hxZlU3WUxBOS1CNGFxSmZDYV9pU1ZSZnVxQzFUV2g4MUE3b1FUaHdIT05UYjV4b3NsTnJ0VUt0aUhUbEs3UW5xSS11OGRta1Nib0FEMXBmaUMzb3dPQQ?oc=5",
+    "d": "2026-12-17T10:18:00+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-23T06:19:50.520269+00:00",
- "updated_lima": "23/12/2026 01:19",
+ "last_changes": {
+  "checked": "2026-12-23T08:07:12.611635+00:00",
+  "baseline": "2026-12-23T06:19:50.520269+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Inteligencia artificial duplica avances en matemática y orienta el futuro de estudiantes de secundaria",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHN1aHY4a3ZGVFR3R2xDZmlyYW4xQk5lbUJxM2M0YkQ2c2VPNTRyaXlHT3Ytcm50aTlFNmNwY0lEbkdEU21nV0hyX1UxRlBON0VYdXNaaHdSdEVsMVBrWHBkTzY5T3luNDdmejhJTEtabmoxZDhVZEVxMUNaUkpYejN6OU1hbURGN3NqdXJtaW5RN1Z5d2hDY2NEVWlGaWpuenFic2hxZlU3WUxBOS1CNGFxSmZDYV9pU1ZSZnVxQzFUV2g4MUE3b1FUaHdIT05UYjV4b3NsTnJ0VUt0aUhUbEs3UW5xSS11OGRta1Nib0FEMXBmaUMzb3dPQQ?oc=5",
+    "d": "2026-12-17T10:18:00+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-23T08:07:12.611635+00:00",
+ "updated_lima": "23/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -105,8 +118,9 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gobpe",
@@ -116,7 +130,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -126,7 +140,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 6
   },
   {
    "id": "cepal",
@@ -146,7 +160,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 58
+   "count": 57
   },
   {
    "id": "regulacion-pe",
@@ -155,8 +169,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 56
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "uso-pe",
@@ -176,7 +191,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -595,6 +610,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Inteligencia artificial duplica avances en matemática y orienta el futuro de estudiantes de secundaria",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHN1aHY4a3ZGVFR3R2xDZmlyYW4xQk5lbUJxM2M0YkQ2c2VPNTRyaXlHT3Ytcm50aTlFNmNwY0lEbkdEU21nV0hyX1UxRlBON0VYdXNaaHdSdEVsMVBrWHBkTzY5T3luNDdmejhJTEtabmoxZDhVZEVxMUNaUkpYejN6OU1hbURGN3NqdXJtaW5RN1Z5d2hDY2NEVWlGaWpuenFic2hxZlU3WUxBOS1CNGFxSmZDYV9pU1ZSZnVxQzFUV2g4MUE3b1FUaHdIT05UYjV4b3NsTnJ0VUt0aUhUbEs3UW5xSS11OGRta1Nib0FEMXBmaUMzb3dPQQ?oc=5",
+   "d": "2026-12-17T10:18:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
@@ -2839,50 +2865,6 @@
    "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "La brecha de adopción de IA con la OCDE se amplía",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
-   "d": "2026-11-23T08:00:00+00:00",
-   "f": "Observatorio de Desarrollo Digital",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Las grandes empresas lideran la adopción de IA",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
-   "d": "2026-11-23T08:00:00+00:00",
-   "f": "Observatorio de Desarrollo Digital",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeUx3bzFqZ2VIaWZMQWlRYUpyandQdWZ0LXVzNk9qLWY2MUplRzJwUlNoemhUc0ZmNHpqSHMxZVp4XzVrTHM3dl83S29IRlkyVE1URW1FTm5HcHZBZVR5TnZhMUJvUGhSOWFVMkVwUnB1b1QzbmhlXzBtZWswM00xZmFXQjdNQUFvUVZCMnhDenBWWmlrOXZyWHBIdEJBVzdaUE1KbTNmTDhTdU1LTW5GdGZLTXpHXzlhY2tKUDdlV0ppSHZ6dHFIZUNyZm9aZ28tNHdaYmNLaXNCc0pQLUE0ZWlwT0RLWU56RmpsYXk5Ui1Xcnp6bl9ubWVHSQ?oc=5",
-   "d": "2026-11-23T08:00:00+00:00",
-   "f": "Enfoque Derecho",
-   "r": "Perú",
-   "s": "",
-   "src": "regulacion-pe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Gobernanza de datos en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaml0Y2RaZTBmc0xRSGdYN29wZldqU3daV2JVWGdXVkZxZDhtS0RvUWZScmVlV0I2OXFCYkxUa2xmSnlrbzRxMU9ob1Roa19Nem44SzlZV2ZlcHNYdmtwVUxiYi1QbHFjZVVwWnBPam1GbmlfOEc5TzFhc0s4V21GVnpGQWVibFJ0?oc=5",
-   "d": "2026-11-23T08:00:00+00:00",
-   "f": "Access Now",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "gobernanza"
   }
  ]
 }
