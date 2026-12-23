@@ -7,6 +7,7 @@ on:
       - site/css/**
       - site/js/**
       - scripts/check_home.py
+      - scripts/check_chat.cjs
       - scripts/fetch_ai_photos.py
       - site/visual/**
       - .github/workflows/daily-update.yml
@@ -18,6 +19,7 @@ on:
       - site/css/**
       - site/js/**
       - scripts/check_home.py
+      - scripts/check_chat.cjs
       - .github/workflows/daily-update.yml
   workflow_dispatch:
 
@@ -42,3 +44,7 @@ jobs:
           node --check site/js/hero.js
           node --check site/js/fuentes.js
           node --check site/js/region.js
+          node --check site/js/chat.js
+          node --check site/js/chat-motor.js
+      - name: Comprobar las respuestas del asistente
+        run: node scripts/check_chat.cjs
