@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-23T00:07:13.361344+00:00",
+ "checked": "2026-12-23T00:20:01.077441+00:00",
  "changes": {
-  "checked": "2026-12-23T00:07:13.361344+00:00",
-  "baseline": "2026-12-22T23:02:38.839671+00:00",
+  "checked": "2026-12-23T00:20:01.077441+00:00",
+  "baseline": "2026-12-23T00:07:13.361344+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   },
-   {
-    "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
-    "d": "2026-12-02T13:35:27+00:00",
-    "f": "Congreso",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-23T00:07:13.361344+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-23T00:07:13.361344+00:00",
- "updated_lima": "22/12/2026 19:07",
+ "updated": "2026-12-23T00:20:01.077441+00:00",
+ "updated_lima": "22/12/2026 19:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -133,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -153,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "id": "infobae",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "id": "cepal",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 55
   },
   {
    "id": "uso-pe",
