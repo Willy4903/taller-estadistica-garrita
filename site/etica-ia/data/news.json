@@ -1,49 +1,73 @@
 {
- "checked": "2026-12-22T23:02:38.839671+00:00",
+ "checked": "2026-12-23T00:07:13.361344+00:00",
  "changes": {
-  "checked": "2026-12-22T23:02:38.839671+00:00",
-  "baseline": "2026-12-22T22:20:00.351649+00:00",
+  "checked": "2026-12-23T00:07:13.361344+00:00",
+  "baseline": "2026-12-22T23:02:38.839671+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
+  "revised_count": 2,
   "items": [
    {
     "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
     "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
+    "f": "ALICIA (Concytec)",
     "r": "Perú",
     "s": "",
     "src": "gobpe",
     "c": "etica",
     "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
+    "d": "2026-12-02T13:35:27+00:00",
+    "f": "Congreso",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-22T23:02:38.839671+00:00",
-  "baseline": "2026-12-22T22:20:00.351649+00:00",
+  "checked": "2026-12-23T00:07:13.361344+00:00",
+  "baseline": "2026-12-22T23:02:38.839671+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
+  "revised_count": 2,
   "items": [
    {
     "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
     "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
+    "f": "ALICIA (Concytec)",
     "r": "Perú",
     "s": "",
     "src": "gobpe",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
+   },
+   {
+    "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
+    "d": "2026-12-02T13:35:27+00:00",
+    "f": "Congreso",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-22T23:02:38.839671+00:00",
- "updated_lima": "22/12/2026 18:02",
+ "updated": "2026-12-23T00:07:13.361344+00:00",
+ "updated_lima": "22/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -109,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -129,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -159,7 +183,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 58
   },
   {
    "id": "regulacion-pe",
@@ -169,7 +193,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -179,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -189,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -209,7 +233,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
@@ -1515,7 +1539,7 @@
    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
    "d": "2026-12-10T05:01:18+00:00",
-   "f": "Alicia",
+   "f": "ALICIA (Concytec)",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
@@ -2447,6 +2471,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
+   "d": "2026-12-02T13:35:27+00:00",
+   "f": "Congreso",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Las pymes españolas ante el AI Act: formar a sus equipos en inteligencia artificial ya no es opcional",
    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcDNhbVZ1Yl8wZ3RTWVhoLS1HRnJXazRkb1I4dnBrTk9xRHZYNUZHa3lUZUFWQTdJSzUyT0xfdUhzMHdXclpTUDRoazA2QnlPR0w1c1c2czNrd0RTRUNHWU1LV1ZnQUxjY2VKN1hKX3hVNlBhVGt5ZEVNTzRtRU5OWmRHXzRUdzJBSHNpYXluNXBnVlJTUTVudDVxeTVhLXpHYjNQbTR3RGFBc0p5aG1rbHBORVpUQVloLWE2bUVxVzY4YVZyX1ZvWkM3a29UWmVNZC1nLWNWSEJNaUpWcnAzY1ZUR2Y0bjlYNWRJ0gHwAUFVX3lxTE1BSzdsVDdJOFhvX2FkcnEycENpcXBWMkJnN3N0djJmdENmaFRHQjJoS0R6dWF6ZVBEa21FVGtMb3AzblFPYnpfQTBUOVVJMmw4Q3MyQ0dhTUlSbEhPR1JQZ3BtOHYtOV9PTnZxSDUyRGJVN1E2VkFGcWNSNzhEM2poSG9mMjZRZXdMcmZsa0k2ZlBpTHBBODFjckVJLVljMHhPWnRBcjAzZ0NNXzFYb2FwLXF4eE15STJiVWVDQ0pkNFo0MWI0NnZyMTF6SG82VUpmMzJPUWx6WXhLQ1RCOHFmRXNXcXQ5OWpCZk1yalB6ZA?oc=5",
    "d": "2026-12-02T12:32:04+00:00",
@@ -2500,17 +2535,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
-   "d": "2026-12-01T20:30:00+00:00",
-   "f": "Congreso",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Venezuela Fintech Forum 2026 impulsa el debate sobre inteligencia artificial, regulación y activos digitales en el país",
@@ -2854,8 +2878,8 @@
    "topic": "uso"
   },
   {
-   "t": "La brecha de adopción de IA con la OCDE se amplía",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
+   "t": "Las grandes empresas lideran la adopción de IA",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
@@ -2865,8 +2889,8 @@
    "topic": "uso"
   },
   {
-   "t": "Las grandes empresas lideran la adopción de IA",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkphWDZQNkxCYjhTVk5fUnpSNHhQTEpsdGpRWjA3UjVQS2l4UGpvSDNlWHQ3QXVWb1JOME4wd2JxVUFVWmdZRjlnTlNCbnBHc1NzMXZ2YXBHb0dZVHB5Uklqc1BnbDZpX2RFRHFQQUFBb2V2MmFRTTVNNEFKTFlBZE9mazZvNHk5Y2htMTFqMmxWaEFrQUpBRjhkWWNXSWFFd3c?oc=5",
+   "t": "La brecha de adopción de IA con la OCDE se amplía",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3p3ZjFRb3BLRFdhRXZpLUZDNjF4NHFoLTB4VkpOTnU2Um8wQVdjaDhkeFZpWmUyYzhEVWVpaU9ONWpnM3dIMWNzME1sa1J5ekZyRnVGczlXb0lER0JPeFJnNUpkM3E5UGVEWVVJOWs4VW5HOWRzdDhqUldmdmtRdmsyaG5mbnBHT0s3akxfX1J1amppeWpxN2oxenlISERqN2hBa3V3?oc=5",
    "d": "2026-11-23T08:00:00+00:00",
    "f": "Observatorio de Desarrollo Digital",
    "r": "Latam",
