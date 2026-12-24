@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-23T21:19-05:00",
+ "updated_at": "2026-12-23T23:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -395,6 +395,28 @@
    "status": "confirmado",
    "note": "",
    "altas": [
+    {
+     "player": "André Carrillo",
+     "type": "alta",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-22",
+     "sources": [
+      {
+       "title": "André Carrillo será nuevo refuerzo de Alianza Lima y se filtró su gran contrato | Liga 1 | Pablo Guede | Corinthians",
+       "outlet": "América TV",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQUJld2VKSkdKelRLN0pfOGNCNDk1QjdYZ05jMGlQdDN1U2l2ZktZS2V0OVJzQ0UxNm9BcDcyM2YxWnB1dlZtT2VkQlFXVWZ0ZmFJN19mUXdoaFRlMHIzY2JXWEVSYjIxUERUUDIzS21Ud21jdUZHTW1CclZjRzJlNldBV083YWdoWTBfbE1Kek9ySVl1WExTM2xDaXkySDh3QjN4am1OYnhsV3NXeDBGZGU4SjJhWmRBVzRVMGU0cFljVEtCellCTjE3VDNuMHBEMDhERkZYbFBZVFhMT0UxYXkxOHo5ME00TFBHS0R5VXRWcUhmOThLSmtkY9IB-wFBVV95cUxPQUJld2VKSkdKelRLN0pfOGNCNDk1QjdYZ05jMGlQdDN1U2l2ZktZS2V0OVJzQ0UxNm9BcDcyM2YxWnB1dlZtT2VkQlFXVWZ0ZmFJN19mUXdoaFRlMHIzY2JXWEVSYjIxUERUUDIzS21Ud21jdUZHTW1CclZjRzJlNldBV083YWdoWTBfbE1Kek9ySVl1WExTM2xDaXkySDh3QjN4am1OYnhsV3NXeDBGZGU4SjJhWmRBVzRVMGU0cFljVEtCellCTjE3VDNuMHBEMDhERkZYbFBZVFhMT0UxYXkxOHo5ME00TFBHS0R5VXRWcUhmOThLSmtkYw?oc=5",
+       "date": "2026-12-22T23:16-05:00"
+      },
+      {
+       "title": "André Carrillo será el flamante fichaje de Alianza Lima para la Liga 1 y Copa Libertadores: \"Dos años\"",
+       "outlet": "Diario Libero",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFFTOXFsYnZPdTZocjU3MkJwcVNjT1Qya0E3Z0p2ckM2dGtfRHJEYmlwS05Pdm53RUE0OHRwUkFFTHhEMDZLQTZOUlppY2VCbWVrTEcxRE95MUtWY2taMWhUdlN6eXhjakV5YUd1eHZGZ1YyRFNpdW1yMURrSEw5NVk5RGptOXhDck1YZGg3Z2FwcWwzTlNmWC1NV0pHZ1BydUFKc2g2dmh3cHlTNE9EOTBiNHFkS0otTmI5OERMNHF0X1l6eGFBVFJRSlNhaC1EdU1yYkI5MHRFRXpscldxSmZVcHFWQdIB6wFBVV95cUxNOWhobklxV2hiR3g1dFFmcEdtdHF5R2d4bFI2ZWgtX1haX2dodXN2TXFCX3NLM0ZleWtFSXpwUGUzbEw0WkJRdmExc2JjUFdMMGJXMVlxNHhzR1RLMzJ2VXFMcjVBbFE0bHVXNG9QQmVtbnBqblRfU3AtTmxYMU1CWVdyZlotSHZXeU44Z2J4YzlUTTdldE90RmI1S2hBMUlOV2VFR0prRm1oNUZ5czdvb2kzb1pqZ2htSlU2UWJyZllaeDZpRGJVVG9pNVE0N0o0aWtiLTVKbTlKNnI1ZE1EaFJsZVdyQXBwaTZZ?oc=5",
+       "date": "2026-12-23T22:36-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "type": "alta",
      "player": "Wilder Cartagena",
@@ -864,7 +886,7 @@
      "title": "¡Oficial! Sporting Cristal anunció la renovación de Hernán Barcos: ¿hasta cuándo jugará el 'Pirata'?",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDM3S1FCLWZCMXBUYTJEUjgzOGZ4NGRBVzJ5bnFSZ0J3SFhSOUZERG05eENTRTh3ODc1RFFoUlNFWGNuS3NLQnMyYVJZZFJDQTdfMjlfcnAyRFIyUzFXOHlFc3NxQmdoVXl4cmxIY0NKVGlYdl9ISnJpaUZFZ0czVkxTTHp5ZVVNelRUb0dOLTVXMG9TT0Z5RUhqdTFFZHdLSWxjVGZmVnRmQUowclhiUHAyVnBZOWpLLXlTSjd6RFRHUzU3YXBZbWtjNFJGU0FKNWdyNVJB?oc=5",
-     "date": "2026-12-15T20:00-05:00"
+     "date": "2026-12-15T03:00-05:00"
     },
     {
      "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
@@ -1221,12 +1243,6 @@
      "date": "2026-12-14T03:00-05:00"
     },
     {
-     "title": "Melgar confirma salida de Matías Sarue por nueva oferta laboral: iría al Racing Club",
-     "outlet": "Exitosa Noticias",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnZwUXpQZFFuc2RZTmdyWG96ZkxTZkJ5Z21ybjItZ2lrVlVONmFVVUpJbG9WYVlId0lQQ0tSNWFUdFhnZ01JNGFCNTZmTEJ2Y0JTakF5RV9EMjV3YVV2YTRZODJDVUJ5Tng5WUVzam9SQlRyX19tbTFaYjRNcVZHazh5LTNJUWNReGxuc3I0V1daZHJNbEtOd0xTOWhtaXZDZXAxVkJPZkQ5WEp5bXdFTXViSDVjNEs2T3g2eG13?oc=5",
-     "date": "2026-12-08T03:00-05:00"
-    },
-    {
      "title": "Piero Magallanes fichó por Melgar con un extenso contrato, pese a interés de Universitario y Alianza Lima para la Liga 1 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQmRMcWtfblhTMXk1bzZrU294bVpGMUZ0aEMyeVZkRm1MeVZkMF92OTFGa1JDVHNnWmFjWWd4NmJ3cU9kTFNzb2RNU0w1QnNtaV9mcDUtTUZDZXNWT3BFc3R0NXFoVWdxd0JUS0RWcDdKSU82QWxsM3lMcmM4M1FPMTg4M0hqMno3UjZaZEw1NEZnMGtxR2JTS1l3RFZncURTQ1h2OXY2Mm1rbTA2ZXM2Y3N1TWpMYnZUU29yQUN6RlpzZmZsc25QUk1BRDNCcmZBYWFnUWJuN3JfS0NtX01HNXVvcTkxYjZMbEtNQWxXdTI1Z1ZVaHhBM0tiYi1iZFF3MTR3bNIBnwJBVV95cUxOcFhlNll1ZndiTWk0dlhxZHlibERNb3p6Zmk1d2RKZ2dzN3E5OUtZZFN2MUtialZZNjEzcDBLOUh6S2QwcVdnVEdOekZRVkpqS3B0OUVBb28zZTRtci1JSUxuN21EdTVhUmhIVTN2RGVLa05OUkxqS0ZyOEFuUWRiU3BvTlk0TnVKN2cwMWdhUVZSNENMRkJ5RkxScWRMR3lxZmhDOUJObkpZV2FEVWVRMnhUam8yMWVMakxlT2d0Z2F5aTRGejBXSmdPbGdVdkFjai01N3dqVF9PeEdDdTRlT09uR0picW1kcl9PcWFQa3gtajRRaXp3NEI3eHVtZFJUR0dqMlNEZ0tGNlhzMjVuNXZ6eHJJSVpWb0Q0N0VJOA?oc=5",
@@ -1261,6 +1277,12 @@
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
      "date": "2026-11-20T03:00-05:00"
+    },
+    {
+     "title": "¿Bernardo Cuesta se va de Melgar? Revelan decisión sobre el futuro del ídolo rojinegro",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUU01N05peXdzZHdFSFU3bmRMeTNRQUxqUTZURWFMRDJBdlN6YnZ4WDhwMUJkZ1FTM3RXVEpVYkNra3dyUWM5TndwRm4wdEtPaVRwLVNMbWV6NURvNEFrbmg1VnQ4QzRZcldGb05WMzZTell1YURfS1NEVmttdFdJVUVMcFZFVUdzVk9rcHROYVFkRjJEMjdhN1BYc2JTbWswdk52RmVZRVlzcWFkRjZJazlJYklaVkdJQUxnWU8yN1JTUlNPR0lnT2VBVzdIYWd5dmNaNE9oYWNmNE9sOU5JVXBNeVhIWjZ1d2tEaFZqZw?oc=5",
+     "date": "2026-11-19T03:00-05:00"
     }
    ]
   },
@@ -2176,15 +2198,15 @@
      "date": "2026-11-29T03:00-05:00"
     },
     {
-     "title": "¿Y Alianza Lima? Edgar Lastre fue anunciado como nuevo jugador de Los Chankas",
-     "outlet": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFlSQnJNU3l4c3JTcWxVUUhnZ2Z2YkQ2U2xzRWNaUFctcXFqSXBxMEFyY1pfa2o0Zkd2LV9uZ1p3R0ZCNmdNN2dGeG5zNWcwVk1BTzFMcDRLa1o0RVFBSVdmeEQ2Xzloc2tiQmZ6bzJqUUFpM0l6TUdCWmJTcm05TjRhSzZnZ3l1Z21MRUZydW5WVEdEdTBQRVhGR1VmQlZ6aDAxZVM0bUdBZ2F3d1pvVk5aTjF3TVIyc1l3?oc=5",
-     "date": "2026-11-25T03:00-05:00"
-    },
-    {
      "title": "Édgar Lastre sorprende con su nuevo destino en Perú: fichó por Los Chankas pese al interés de Alianza Lima",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjN0MGx3bG1YNnkxYU5NQ1FqUzhHd3BUaldYTEFpa0RFbzhUUUJvbE5aa0FUeGVhSmYydE9aSU1zRTFZZWxLd0Rmclh3d2tjMDBrVWVjVUVBb3JIZld2ZkozSGw0UnhkN2h5YnIzb0JtbGxGZnc2TDYycVVlZDVCbENYUGNsSWZSU2FTMDIyNEstTUd5c2l1UlF2M0ZtRHhWR1VTcVdiVmJsQkVtc0Z2RWN4S2k3S1ZBeFBBY09taldLT2lLdXZTQ0JWMjZsdDFocnlZMzJ3WTdCNTRKU1lBTTlHakpTRDhsTnpn0gGGAkFVX3lxTE91MU1lN0RyM2JoNG1jM3hFWlpDVHVwUmNEdXN5Z2RUSEIzWDBtMU5PYkRiT0w3bk9XLUNwYjVLMjQyUmlQM0RDWTJjb0JzNXVvRGNDM3o0T050eENrdXJGTU5QZl82bVpEUzFvSWt3UXlqSDhGTzRLcXNrVkNGRzFoSGRTREdaSnBpd0tZWGlWUDVpeWtOV09ldGU0bUN2VmpDbHliNjdWQ3pYWF9DM0JCc0E4VFhVLThPajJuUG93TkpHeURtSzBvWU1HMzRpSkRlWklXR3FVaXVaOVM4bFEyWldtS3lfZDZkVkhLZVNFT3l2dTlPRG5la0lza21ObUNVLXFuZmc?oc=5",
+     "date": "2026-11-25T03:00-05:00"
+    },
+    {
+     "title": "¿Y Alianza Lima? Edgar Lastre fue anunciado como nuevo jugador de Los Chankas",
+     "outlet": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFlSQnJNU3l4c3JTcWxVUUhnZ2Z2YkQ2U2xzRWNaUFctcXFqSXBxMEFyY1pfa2o0Zkd2LV9uZ1p3R0ZCNmdNN2dGeG5zNWcwVk1BTzFMcDRLa1o0RVFBSVdmeEQ2Xzloc2tiQmZ6bzJqUUFpM0l6TUdCWmJTcm05TjRhSzZnZ3l1Z21MRUZydW5WVEdEdTBQRVhGR1VmQlZ6aDAxZVM0bUdBZ2F3d1pvVk5aTjF3TVIyc1l3?oc=5",
      "date": "2026-11-25T03:00-05:00"
     },
     {
@@ -2736,92 +2758,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 56,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "items": 74,
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T21:19-05:00"
+   "retrieved_at": "2026-12-23T23:19-05:00"
   }
  }
 }
