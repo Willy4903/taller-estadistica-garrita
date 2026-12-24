@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-24T06:19:57.646563+00:00",
+ "checked": "2026-12-24T08:07:13.550116+00:00",
  "changes": {
-  "checked": "2026-12-24T06:19:57.646563+00:00",
-  "baseline": "2026-12-24T06:09:15.795152+00:00",
+  "checked": "2026-12-24T08:07:13.550116+00:00",
+  "baseline": "2026-12-24T06:19:57.646563+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro México",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-24T06:19:57.646563+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-24T06:19:57.646563+00:00",
- "updated_lima": "24/12/2026 01:19",
+ "updated": "2026-12-24T08:07:13.550116+00:00",
+ "updated_lima": "24/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -109,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "infobae",
@@ -148,9 +135,8 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "unesco",
@@ -160,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 57
   },
   {
    "id": "regulacion-pe",
@@ -170,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -180,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -2884,17 +2870,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
-   "d": "2026-11-24T08:00:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
   }
