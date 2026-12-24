@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T12:20:05.460385+00:00",
+ "checked": "2026-12-24T13:47:28.104775+00:00",
  "changes": {
-  "checked": "2026-12-24T12:20:05.460385+00:00",
-  "baseline": "2026-12-24T12:07:11.971717+00:00",
+  "checked": "2026-12-24T13:47:28.104775+00:00",
+  "baseline": "2026-12-24T12:20:05.460385+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-24T12:20:05.460385+00:00",
- "updated_lima": "24/12/2026 07:20",
+ "updated": "2026-12-24T13:47:28.104775+00:00",
+ "updated_lima": "24/12/2026 08:47",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "gobpe",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 57
   },
   {
    "id": "uso-pe",
