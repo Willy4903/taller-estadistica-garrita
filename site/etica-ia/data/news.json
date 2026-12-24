@@ -1,49 +1,73 @@
 {
- "checked": "2026-12-24T14:07:12.488769+00:00",
+ "checked": "2026-12-24T14:19:36.372627+00:00",
  "changes": {
-  "checked": "2026-12-24T14:07:12.488769+00:00",
-  "baseline": "2026-12-24T13:47:28.104775+00:00",
+  "checked": "2026-12-24T14:19:36.372627+00:00",
+  "baseline": "2026-12-24T14:07:12.488769+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZsOGw4Q1otVnpULVd3M1ZiWU02Yk4tV2pONUFsSnhWTnF5bEN4azNlYkJXQUVxOEFibHhJd1ZWUzV5aUNsMXJTOEliQ0lUOHFhTU5TN2VqeTBDd25nYW9PU0xHUUZhbU8yN3lLSnZ0dXNzMEcyZ2FqVDJIS0V3OEJYYUhQQjBSRTEyRnFUOENUT3BkWXhaNDl5VkE3ZU03cVRMS2E0cHNrZ0I4MnpRbmVyN01YWlp2bDlMWjVIa9IB2gFBVV95cUxObzN5UVFTcERpdk03S0t0S2JMRExQVTlfaVZQN3cwZFFUUGZ2MFNuUGZMVXhMZXktVm5Kay01V194Z3FMRXdKMDRaNkxmTFg2ckJqRWlIcDU4VTd0cnpkeVhUTjRKWWowNzBUZ3hTcGNXbjZia1MxNHJEYkhTcFNHd191YnU5WGJHVVFhZVdXdnRVSEd4d3F6LXBOcEhNblkzM0tfZlBGUWtNeFNKTkZhdFFpemJJMEJZQ1B6V0dqenZOOTNMZGNyRlJrYXo3bkVmbEZWLUdQT1Qydw?oc=5",
-    "d": "2026-12-22T15:47:00+00:00",
-    "f": "Infobae",
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "gobernanza",
+    "change": "revised"
+   },
+   {
+    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
+    "d": "2026-12-10T05:01:18+00:00",
+    "f": "Alicia",
     "r": "Perú",
     "s": "",
-    "src": "infobae",
+    "src": "gobpe",
     "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-24T14:07:12.488769+00:00",
-  "baseline": "2026-12-24T13:47:28.104775+00:00",
+  "checked": "2026-12-24T14:19:36.372627+00:00",
+  "baseline": "2026-12-24T14:07:12.488769+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZsOGw4Q1otVnpULVd3M1ZiWU02Yk4tV2pONUFsSnhWTnF5bEN4azNlYkJXQUVxOEFibHhJd1ZWUzV5aUNsMXJTOEliQ0lUOHFhTU5TN2VqeTBDd25nYW9PU0xHUUZhbU8yN3lLSnZ0dXNzMEcyZ2FqVDJIS0V3OEJYYUhQQjBSRTEyRnFUOENUT3BkWXhaNDl5VkE3ZU03cVRMS2E0cHNrZ0I4MnpRbmVyN01YWlp2bDlMWjVIa9IB2gFBVV95cUxObzN5UVFTcERpdk03S0t0S2JMRExQVTlfaVZQN3cwZFFUUGZ2MFNuUGZMVXhMZXktVm5Kay01V194Z3FMRXdKMDRaNkxmTFg2ckJqRWlIcDU4VTd0cnpkeVhUTjRKWWowNzBUZ3hTcGNXbjZia1MxNHJEYkhTcFNHd191YnU5WGJHVVFhZVdXdnRVSEd4d3F6LXBOcEhNblkzM0tfZlBGUWtNeFNKTkZhdFFpemJJMEJZQ1B6V0dqenZOOTNMZGNyRlJrYXo3bkVmbEZWLUdQT1Qydw?oc=5",
-    "d": "2026-12-22T15:47:00+00:00",
-    "f": "Infobae",
+    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
+    "d": "2026-12-14T21:45:27+00:00",
+    "f": "Publimetro",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "gobernanza",
+    "change": "revised"
+   },
+   {
+    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
+    "d": "2026-12-10T05:01:18+00:00",
+    "f": "Alicia",
     "r": "Perú",
     "s": "",
-    "src": "infobae",
+    "src": "gobpe",
     "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-24T14:07:12.488769+00:00",
- "updated_lima": "24/12/2026 09:07",
+ "updated": "2026-12-24T14:19:36.372627+00:00",
+ "updated_lima": "24/12/2026 09:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
@@ -179,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -1271,9 +1295,9 @@
   },
   {
    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
    "d": "2026-12-14T21:45:27+00:00",
-   "f": "Publimetro México",
+   "f": "Publimetro",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
@@ -1570,7 +1594,7 @@
    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
    "d": "2026-12-10T05:01:18+00:00",
-   "f": "ALICIA (Concytec)",
+   "f": "Alicia",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
