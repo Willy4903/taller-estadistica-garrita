@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-24T22:20:02.806848+00:00",
+ "checked": "2026-12-24T22:45:11.903282+00:00",
  "changes": {
-  "checked": "2026-12-24T22:20:02.806848+00:00",
-  "baseline": "2026-12-24T22:07:14.949871+00:00",
+  "checked": "2026-12-24T22:45:11.903282+00:00",
+  "baseline": "2026-12-24T22:20:02.806848+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-24T17:11:22.553533+00:00",
-  "baseline": "2026-12-24T16:19:53.641161+00:00",
-  "comparable": true,
-  "added_count": 2,
+  "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
-    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTWhPUkwycVdUMVR2MkJkSWh1R05nVVlUSm1SY0wtV2xYWmJ1ME1SZ0Y1QVM1UDNZblRTb1U4bHhKLUVZV3hVZU5aUk9pX09qYnp5TE1IdGtTN2Q3a0FRbDRFVDBpSXZnY2l3bVJVYVVBUThmd2l3TUpGY08zZE04eHVFUVlleDkzUmFsTlNTbWVfVy1HSklzcFFGSTk0MERPbXQtTVNtZ2NVazFNdndDSkFNN2FOWmZGVXVfbVlxRG5SV0tRQnN2SWJ6UGQ0UFE0SklIcUs0M25tbnhGOW5wRy1QTEZVbFowMXJFVmZTUGJnYU5XTGFkWUhIVXRTRTdZSmppaFZJYzRFX0R2VFk2UXVHLTJWcXBNaC1yV0lwVFRPSVRsUkE2TWlSeTAzSzJvaVNocWhlRUR0eEtTa1ZB0gHaAkFVX3lxTE5tOEtRdUdhZnlZWDdPQTVGZDE2aU81VGVJME5zRS05dUp6X2otcmZvcURqYXppRlBFQXRCU2VYTS16Z3A0dWJhNTRQSmNvU1ZRb1FKTm0wNWgxa2VsbjNwNlpYWjVVcU1aNXh6MTFoMGJPQWhiQzFudDVLblNXZExOd3RfTHZvMTZxOXktZ0pneXVjZEdOcVo1UHRrN3N0cW1PbU1nYm5yTGVKM2tBZXA5eXIxRjdIbzZkbkVUaGNZUktpR20wZHhWUDVmVzdYeFpCN3NyaHg2aWpJcFVWTXZPSFJzeGhPdHRFWV9Xeno3Zlh3UTZUbHMzV2kzeFRJeUJYVUtpUXZaTFFpRlc1Y0dMQW1zTnVUMGcyWjg0Nzl0LUgzd0JoXzdkNUVRSnc4bzRSWXZlaVVxeEI5b1ZVT3pfQ0d3MmpFZ3RlRFpROE56QUVscU1vZF9VdGc?oc=5",
-    "d": "2026-12-24T12:53:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
+    "t": "La inteligencia artificial supera la capacidad de regulación y desata el vértigo en la sociedad",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdkRTMmp4YlJUbTNWUlJveXI3UGFLTHpXbHJSTTRtZDhJWmhmQ0l2TnRBTi1HNG1aQkd6dC1EWERqYUItVTdTZGs3b1hWbWd4eEltY0VTV0FhcHZ3Y010Tmo0dW5JdHdWSHhTOFBXa3NTbzRyNTNOQmE3UXJPbE5INXNQQkpia1RQRE9vRWVCbWlZWm1wVWI1VU1kWGVLc0pZTmMxQnM4T0kxMjVmSTAwa2QzV1ZIZVRaNldWbzQwVm1lNWZzLTQ2Q2YyYV9BTjEx?oc=5",
+    "d": "2026-12-24T10:23:23+00:00",
+    "f": "MIT Technology Review en español",
+    "r": "Mundo",
     "s": "",
-    "src": "infobae",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHZIV3VQMElUTWt3YWc4X2kwbGRZcFRYT1BUNDNJZ0Q2a0s1ODFTbXljdVJOejkzb3B3dVVDd0R4VThXdi1ZSzJCdDMwam1XN3FoNFZtRG5NZHloeXZpckQ2WDBvVHIwZVFXT3pjUy1kNFNoV2lWWGpOMnc2NTlBMFdYM0RJYkJiR00tVzFteXRUTndWc0ZqNVc2dDlCellORnluUkE4ZnBPUVVEZkxpTW12bjNYN3pCb3lOME5fMVhlNko4UUhmT28zS05Xd0xnWk96b0RydGlBUlF5X0xGUTduYjlyWEVWUnlhdE1WMEx2ZGRn0gGPAkFVX3lxTE8teENYRmx2ZFJsZmJyZ1BpSzZsQmlEdlNINi1jU1hqbF9Oa0JNbjAzVER2N01VUV9jMm5NeDR4OU5Oc2FRdzZSN1lNY1VxTENxUmJUSU40T3BNWEN1am8tdzlidFBXeWJESzVhbDZZUGRqUnNmUHFWNG5kai15UU9DSnd3M1FiQ2pYbUxXWnN4dU9HNFhncV80YW9IdGNSZlVfaWNUdWxnTnZma3d0OHpSLTBOcUY5WnMwdmFja3lTak9xZlVYRUpscG52LVR3YVF6bkg4UmlxbHZNYWUtTExLWlU5Y25Ubi1QWXlneGNhUFZSNlY1aDB4Z0RiM3ItWTc4R1EzXzFzWHI1VFpsams?oc=5",
-    "d": "2026-12-23T18:54:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-24T22:20:02.806848+00:00",
- "updated_lima": "24/12/2026 17:20",
+ "last_changes": {
+  "checked": "2026-12-24T22:45:11.903282+00:00",
+  "baseline": "2026-12-24T22:20:02.806848+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "La inteligencia artificial supera la capacidad de regulación y desata el vértigo en la sociedad",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdkRTMmp4YlJUbTNWUlJveXI3UGFLTHpXbHJSTTRtZDhJWmhmQ0l2TnRBTi1HNG1aQkd6dC1EWERqYUItVTdTZGs3b1hWbWd4eEltY0VTV0FhcHZ3Y010Tmo0dW5JdHdWSHhTOFBXa3NTbzRyNTNOQmE3UXJPbE5INXNQQkpia1RQRE9vRWVCbWlZWm1wVWI1VU1kWGVLc0pZTmMxQnM4T0kxMjVmSTAwa2QzV1ZIZVRaNldWbzQwVm1lNWZzLTQ2Q2YyYV9BTjEx?oc=5",
+    "d": "2026-12-24T10:23:23+00:00",
+    "f": "MIT Technology Review en español",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-24T22:45:11.903282+00:00",
+ "updated_lima": "24/12/2026 17:45",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "gobpe",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "cepal",
@@ -222,6 +223,17 @@
    "src": "infobae",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "La inteligencia artificial supera la capacidad de regulación y desata el vértigo en la sociedad",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdkRTMmp4YlJUbTNWUlJveXI3UGFLTHpXbHJSTTRtZDhJWmhmQ0l2TnRBTi1HNG1aQkd6dC1EWERqYUItVTdTZGs3b1hWbWd4eEltY0VTV0FhcHZ3Y010Tmo0dW5JdHdWSHhTOFBXa3NTbzRyNTNOQmE3UXJPbE5INXNQQkpia1RQRE9vRWVCbWlZWm1wVWI1VU1kWGVLc0pZTmMxQnM4T0kxMjVmSTAwa2QzV1ZIZVRaNldWbzQwVm1lNWZzLTQ2Q2YyYV9BTjEx?oc=5",
+   "d": "2026-12-24T10:23:23+00:00",
+   "f": "MIT Technology Review en español",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
