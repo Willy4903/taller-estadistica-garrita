@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T08:20:18.459276+00:00",
+ "checked": "2026-12-24T08:41:52.171233+00:00",
  "changes": {
-  "checked": "2026-12-24T08:20:18.459276+00:00",
-  "baseline": "2026-12-24T08:07:13.550116+00:00",
+  "checked": "2026-12-24T08:41:52.171233+00:00",
+  "baseline": "2026-12-24T08:20:18.459276+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-24T08:20:18.459276+00:00",
- "updated_lima": "24/12/2026 03:20",
+ "updated": "2026-12-24T08:41:52.171233+00:00",
+ "updated_lima": "24/12/2026 03:41",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -105,8 +105,9 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gobpe",
@@ -116,7 +117,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "infobae",
@@ -136,7 +137,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "unesco",
@@ -146,7 +147,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 57
   },
   {
    "id": "regulacion-pe",
@@ -166,7 +167,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "id": "normas-latam",
