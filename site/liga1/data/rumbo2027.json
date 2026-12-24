@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-24T14:18:55Z",
+ "generado": "2026-12-24T16:19:12Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -220,6 +220,17 @@
    "u": false
   },
   {
+   "title": "Gerardo Ameli destaca las condiciones de Hernán Lupú tras su fichaje por Universitario: “Es una fiera”",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYnY2RzVIQWEzVFhxZUpZVklDN09aMHV1TFQzZFFLWEJOcmRZOFltZGxNWVBPVHZFcllGd3ZPYkhvYS1qMDdoRHktTmpodjM2VmpGZUpuOTh5ODlYX2IxbUZ6Q1ViSjVWQ2Z0T210eXRTYXpwOGk0Qjl3TFl3M3FhT0hHazQ3clQ2b2t6VzFIZkc3dkpCTi10c29iRXptRTl2eDJFbFEtRmhTbk4xalJoWlVROGw2RTl3X1cyYllmUWwyaHRJRjZJWFFnS3ZBMnM4R3VuZ0hyWjBpYTUwTkFJRnRkbw?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-23T17:35:38Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Universitario retumba el mercado y firmó a seleccionado peruano para la Liga 1 2027",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkJOanMyNWZLWVAwWllWcG50SGdmYjVPYkZkV3RXaWVrUEhWUGZKWkY2N3JqZ094d3k3VG1VZWdCR0hlRTFpck1lUXBOZEdGMHliNVA0VXBjdElGOS1VdjFRN3I3dWY0MDl6RFBSNTZpZTBPakRpbE5rMlBrY1dLT2NGVGpDTXprOVZpUlVXYTZYUUpaWGVXWlc2TEtBcDRYU0l2NV9YYWM4N1c1QmsxM29kV1A0cFp1MHNaUHVsSUtFQjV6NUNqcXZmZ0FCUGFRellZWmw4dWhpd3fSAeABQVVfeXFMUHB0cWQzeWQ1LWNZVTRfdUVuRWVNRHhMZ0ZtV1JNeXpfX09ONFEwcVlfNjE5Y1o3VHJxeGM4WEpYWkM2S0tXaHlaaWp3Vm0zUlR2a2xiOHF6SGxzNFlLQlpYaUd0U2ZWeU43QkJwbTlrMlZ4bjZodm5CMGhaM3FULUZYX0J0elFsZ2EwYjB6LXE1QWhnY0ZyMHd3Nm1jLVN4ajRvUUNENmF4RVVITHJpQ0doeEV0SUZhLUJZWGNpWjIwY04xQ0E5UGhDcUh6R2R4MkFxMngzMHZHUzFLbm04UVE?oc=5",
    "source": "Diario Libero",
@@ -282,17 +293,6 @@
    "date": "2026-12-23T14:41:00Z",
    "section": "mercado",
    "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Francisco Arancibia, refuerzo de Sporting Cristal, reveló qué pasó con Alianza Lima y Universitario",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVng5TzBySnpLcjA5TmRUbUh3Z0l6RGhGMXpobWVZQjNkaG05bWV6eVZPLXJhdXNBc3cyRGlxQ0g5dVBJLS1PYzlBRUJCamlKOW5tbmpGSER4QkQxd1gzZklwSWVpcWw5VnpfNUZEWUdUUUlqTXk2SS04TE03MzZ6RTRwYW1EVmR2X25DWFBucE53cFNKM01lMTlYWFlKNHBKdkZ2SXc3Q1Q5SkZCUHZWMExtOGh0dEhwWTZkYnNreFhCV2syeDlsTUp6dXYtalpUdVQ0NHpFY1dTQnNCdUoyb1YwQVJsdw?oc=5",
-   "source": "América TV",
-   "source_url": "https://www.americatv.com.pe",
-   "date": "2026-12-23T14:21:37Z",
-   "section": "mercado",
-   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -546,7 +546,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "85 titulares 2027"
+   "detalle": "84 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -554,11 +554,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "78 titulares 2027"
+   "detalle": "77 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "7 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "28 titulares 2027"
+   "detalle": "30 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
