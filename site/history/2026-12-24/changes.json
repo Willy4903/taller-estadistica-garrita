@@ -1,1 +1,1 @@
-[]
+[{"date":"2026-12-24","model":"Meta: Llama 3.1 8B Instruct","id":"meta-llama/llama-3.1-8b-instruct","provider":"meta-llama","source_name":"OpenRouter","source_url":"https://openrouter.ai/meta-llama/llama-3.1-8b-instruct","kind":"precio_entrada","before":0.05,"after":0.02},{"date":"2026-12-24","model":"Meta: Llama 3.1 8B Instruct","id":"meta-llama/llama-3.1-8b-instruct","provider":"meta-llama","source_name":"OpenRouter","source_url":"https://openrouter.ai/meta-llama/llama-3.1-8b-instruct","kind":"precio_salida","before":0.08,"after":0.04}]

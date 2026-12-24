@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-24T06:19:14Z",
+ "generado": "2026-12-24T08:19:35Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -319,6 +319,17 @@
    "u": true
   },
   {
+   "title": "Atención Alianza Lima y Universitario: Conmebol modifica el reglamento de la Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdjVrbEItb3Z5eEUwMUpfT19abHgzTzFqM244RTA4Rk1WRmVaM00yWHlvUEducU1mOVJXbjAxSmdvazRhczZLd3BzME9QcEMwMHlHTG1BTEk3TFVyYXNrYS1wRDF2ckxpOHdkRXNBMWJjSEZqOTBOV3owTFhSMkFxSEloZ1Y5XzRoSl9QaTlmSzBJX3hBbmxsQ3FiX0xocWJYekM3cG9fNG5Id0kxX1pkRG9NUEJ1cFR4SXltWmpHeWgyYkpjY2RoVTluMFEzQ1EtX0ZuNF9RUUMzN3VJb3pZdHFRSDc5V3AySTBkblJ6ekkzQXN1M0ZHU1d30gH_AUFVX3lxTE5ab2FfbHRYR09Ja3VMTGppV1pzaUJ1S0FwQzVpNUpBLUdHTXA3cnZnWjhCOVhGYXRuU2VRX2pVRkZ5UVkwRmozWm1RaE50UW5LQW45VjlLQVpWTGFhcWVOM2hRcXhmUXhpMzNha3VoM2xFcUNIQ3hOZEFaZWQ3cHI1WF9vMmZ6bjdwRTZWRk9TNHFJemJMWDRjc0EwVzNic0dacy1Ua3dteUUzZnVQXzVTNW5ESGxoZlNuSGZpU2RFRUVMM1ptcUFteFBxbXd2UXdvTVg1eFlTbW81QkdVelVZN1hlQmdEWDdQTHVKaTRpcmwwUHY2YnBoNE9WaVlTZw?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-22T12:24:58Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "¡Atención hinchas de Alianza Lima y Universitario! HBO Max transmitirá la Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeHVDaC00MjZ1XzJweTJYbmdHZzJuS0c3dGUyMmpxWDFaZFFhUHR6NHczREc5M0ZGei1ScUlyWjdwbnk3WURiZHo0OFFPQ2NKWHE5TU95RmNYTFBOR3gtTmd5czUyQWl3cHNMZTFReHJkRXJTbzQxdGxKR2RXUXJnTlJ4QjFHR1FGaTg0S3VjMnlWdGJ3cDJNTTV2VTZBQVc1aW9WZkl3aW5BQ0JMaHRaT0xpemgyLUFlR1VrTTNUY1FmY1RiVUh4V9IB3AFBVV95cUxNdWdLWjhpRU5xbEE0cV9UUllTNkxEZm9IRTlvcEJHLUdPVE5TY3pnYllyY0lBT3lSNTItMHg2NTUzcnRGVFJOODJ2YXhrb2dHY1FLTjFyNzJreS1JSlUzc19KVmlzeGJka1ZVUmx6YjU1RGhiUGxadF9iYkVGU05fOElud2pXTWtLVjhPbEFRYi0yY0hDUTNPRzFXNy1pa04zUkswMS1UZ0tobnlVR1d4SXE1Vnc2QWFoOERLYWlwS202NXlzNDNhODFWdkQtSE1JWURqV0tJMG9aaXAx?oc=5",
    "source": "Trome.com",
@@ -379,17 +390,6 @@
    "source": "El Futbolero Perú",
    "source_url": "https://www.elfutbolero.com.pe",
    "date": "2026-12-21T20:19:58Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Ojo Alianza Lima y Universitario: Conmebol modifica reglamento para la Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcUNCdHEwNEg2UjZQNk1xeVJLU1R5eEY2X1BsLXFEUEpFVC1IbGV0MVFsOE5Ic2JlSURDbmFPQ1dLbGJVYm1mR3Znd1JsQnhQUU14VkhDOGZKZDNZQWxDR0ZBWDBfR01GakV6QWlrUmlfMzV0Ym00VGRBZFpGU0FtTzNubFdvNjJORDNlcGhROWVsVHJuV2lTNG9vZnRPZ2FybHlfLXJCV2V6Ry1pbDZXSDhHeGxvMHVkd3Jid05XUmdLYk90Z3ZlVmlqenZBMGhiajN1Yl84cS1teFVNaFc2bjdxOA?oc=5",
-   "source": "América TV",
-   "source_url": "https://www.americatv.com.pe",
-   "date": "2026-12-21T19:06:46Z",
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
@@ -550,7 +550,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "48 titulares 2027"
+   "detalle": "49 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
