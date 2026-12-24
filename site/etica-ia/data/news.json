@@ -1,73 +1,73 @@
 {
- "checked": "2026-12-24T16:19:53.641161+00:00",
+ "checked": "2026-12-24T17:11:22.553533+00:00",
  "changes": {
-  "checked": "2026-12-24T16:19:53.641161+00:00",
-  "baseline": "2026-12-24T16:07:15.138435+00:00",
+  "checked": "2026-12-24T17:11:22.553533+00:00",
+  "baseline": "2026-12-24T16:19:53.641161+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 2,
+  "added_count": 2,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "Diario Altavoz",
-    "r": "Latam",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
+    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
+    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTWhPUkwycVdUMVR2MkJkSWh1R05nVVlUSm1SY0wtV2xYWmJ1ME1SZ0Y1QVM1UDNZblRTb1U4bHhKLUVZV3hVZU5aUk9pX09qYnp5TE1IdGtTN2Q3a0FRbDRFVDBpSXZnY2l3bVJVYVVBUThmd2l3TUpGY08zZE04eHVFUVlleDkzUmFsTlNTbWVfVy1HSklzcFFGSTk0MERPbXQtTVNtZ2NVazFNdndDSkFNN2FOWmZGVXVfbVlxRG5SV0tRQnN2SWJ6UGQ0UFE0SklIcUs0M25tbnhGOW5wRy1QTEZVbFowMXJFVmZTUGJnYU5XTGFkWUhIVXRTRTdZSmppaFZJYzRFX0R2VFk2UXVHLTJWcXBNaC1yV0lwVFRPSVRsUkE2TWlSeTAzSzJvaVNocWhlRUR0eEtTa1ZB0gHaAkFVX3lxTE5tOEtRdUdhZnlZWDdPQTVGZDE2aU81VGVJME5zRS05dUp6X2otcmZvcURqYXppRlBFQXRCU2VYTS16Z3A0dWJhNTRQSmNvU1ZRb1FKTm0wNWgxa2VsbjNwNlpYWjVVcU1aNXh6MTFoMGJPQWhiQzFudDVLblNXZExOd3RfTHZvMTZxOXktZ0pneXVjZEdOcVo1UHRrN3N0cW1PbU1nYm5yTGVKM2tBZXA5eXIxRjdIbzZkbkVUaGNZUktpR20wZHhWUDVmVzdYeFpCN3NyaHg2aWpJcFVWTXZPSFJzeGhPdHRFWV9Xeno3Zlh3UTZUbHMzV2kzeFRJeUJYVUtpUXZaTFFpRlc1Y0dMQW1zTnVUMGcyWjg0Nzl0LUgzd0JoXzdkNUVRSnc4bzRSWXZlaVVxeEI5b1ZVT3pfQ0d3MmpFZ3RlRFpROE56QUVscU1vZF9VdGc?oc=5",
+    "d": "2026-12-24T12:53:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "infobae",
     "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHZIV3VQMElUTWt3YWc4X2kwbGRZcFRYT1BUNDNJZ0Q2a0s1ODFTbXljdVJOejkzb3B3dVVDd0R4VThXdi1ZSzJCdDMwam1XN3FoNFZtRG5NZHloeXZpckQ2WDBvVHIwZVFXT3pjUy1kNFNoV2lWWGpOMnc2NTlBMFdYM0RJYkJiR00tVzFteXRUTndWc0ZqNVc2dDlCellORnluUkE4ZnBPUVVEZkxpTW12bjNYN3pCb3lOME5fMVhlNko4UUhmT28zS05Xd0xnWk96b0RydGlBUlF5X0xGUTduYjlyWEVWUnlhdE1WMEx2ZGRn0gGPAkFVX3lxTE8teENYRmx2ZFJsZmJyZ1BpSzZsQmlEdlNINi1jU1hqbF9Oa0JNbjAzVER2N01VUV9jMm5NeDR4OU5Oc2FRdzZSN1lNY1VxTENxUmJUSU40T3BNWEN1am8tdzlidFBXeWJESzVhbDZZUGRqUnNmUHFWNG5kai15UU9DSnd3M1FiQ2pYbUxXWnN4dU9HNFhncV80YW9IdGNSZlVfaWNUdWxnTnZma3d0OHpSLTBOcUY5WnMwdmFja3lTak9xZlVYRUpscG52LVR3YVF6bkg4UmlxbHZNYWUtTExLWlU5Y25Ubi1QWXlneGNhUFZSNlY1aDB4Z0RiM3ItWTc4R1EzXzFzWHI1VFpsams?oc=5",
+    "d": "2026-12-23T18:54:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-24T16:19:53.641161+00:00",
-  "baseline": "2026-12-24T16:07:15.138435+00:00",
+  "checked": "2026-12-24T17:11:22.553533+00:00",
+  "baseline": "2026-12-24T16:19:53.641161+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 2,
+  "added_count": 2,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "Diario Altavoz",
-    "r": "Latam",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
+    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
+    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTWhPUkwycVdUMVR2MkJkSWh1R05nVVlUSm1SY0wtV2xYWmJ1ME1SZ0Y1QVM1UDNZblRTb1U4bHhKLUVZV3hVZU5aUk9pX09qYnp5TE1IdGtTN2Q3a0FRbDRFVDBpSXZnY2l3bVJVYVVBUThmd2l3TUpGY08zZE04eHVFUVlleDkzUmFsTlNTbWVfVy1HSklzcFFGSTk0MERPbXQtTVNtZ2NVazFNdndDSkFNN2FOWmZGVXVfbVlxRG5SV0tRQnN2SWJ6UGQ0UFE0SklIcUs0M25tbnhGOW5wRy1QTEZVbFowMXJFVmZTUGJnYU5XTGFkWUhIVXRTRTdZSmppaFZJYzRFX0R2VFk2UXVHLTJWcXBNaC1yV0lwVFRPSVRsUkE2TWlSeTAzSzJvaVNocWhlRUR0eEtTa1ZB0gHaAkFVX3lxTE5tOEtRdUdhZnlZWDdPQTVGZDE2aU81VGVJME5zRS05dUp6X2otcmZvcURqYXppRlBFQXRCU2VYTS16Z3A0dWJhNTRQSmNvU1ZRb1FKTm0wNWgxa2VsbjNwNlpYWjVVcU1aNXh6MTFoMGJPQWhiQzFudDVLblNXZExOd3RfTHZvMTZxOXktZ0pneXVjZEdOcVo1UHRrN3N0cW1PbU1nYm5yTGVKM2tBZXA5eXIxRjdIbzZkbkVUaGNZUktpR20wZHhWUDVmVzdYeFpCN3NyaHg2aWpJcFVWTXZPSFJzeGhPdHRFWV9Xeno3Zlh3UTZUbHMzV2kzeFRJeUJYVUtpUXZaTFFpRlc1Y0dMQW1zTnVUMGcyWjg0Nzl0LUgzd0JoXzdkNUVRSnc4bzRSWXZlaVVxeEI5b1ZVT3pfQ0d3MmpFZ3RlRFpROE56QUVscU1vZF9VdGc?oc=5",
+    "d": "2026-12-24T12:53:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
+    "src": "infobae",
     "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHZIV3VQMElUTWt3YWc4X2kwbGRZcFRYT1BUNDNJZ0Q2a0s1ODFTbXljdVJOejkzb3B3dVVDd0R4VThXdi1ZSzJCdDMwam1XN3FoNFZtRG5NZHloeXZpckQ2WDBvVHIwZVFXT3pjUy1kNFNoV2lWWGpOMnc2NTlBMFdYM0RJYkJiR00tVzFteXRUTndWc0ZqNVc2dDlCellORnluUkE4ZnBPUVVEZkxpTW12bjNYN3pCb3lOME5fMVhlNko4UUhmT28zS05Xd0xnWk96b0RydGlBUlF5X0xGUTduYjlyWEVWUnlhdE1WMEx2ZGRn0gGPAkFVX3lxTE8teENYRmx2ZFJsZmJyZ1BpSzZsQmlEdlNINi1jU1hqbF9Oa0JNbjAzVER2N01VUV9jMm5NeDR4OU5Oc2FRdzZSN1lNY1VxTENxUmJUSU40T3BNWEN1am8tdzlidFBXeWJESzVhbDZZUGRqUnNmUHFWNG5kai15UU9DSnd3M1FiQ2pYbUxXWnN4dU9HNFhncV80YW9IdGNSZlVfaWNUdWxnTnZma3d0OHpSLTBOcUY5WnMwdmFja3lTak9xZlVYRUpscG52LVR3YVF6bkg4UmlxbHZNYWUtTExLWlU5Y25Ubi1QWXlneGNhUFZSNlY1aDB4Z0RiM3ItWTc4R1EzXzFzWHI1VFpsams?oc=5",
+    "d": "2026-12-23T18:54:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-24T16:19:53.641161+00:00",
- "updated_lima": "24/12/2026 11:19",
+ "updated": "2026-12-24T17:11:22.553533+00:00",
+ "updated_lima": "24/12/2026 12:11",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -133,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -163,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "id": "cepal",
@@ -238,6 +238,17 @@
  ],
  "items": [
   {
+   "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
+   "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTWhPUkwycVdUMVR2MkJkSWh1R05nVVlUSm1SY0wtV2xYWmJ1ME1SZ0Y1QVM1UDNZblRTb1U4bHhKLUVZV3hVZU5aUk9pX09qYnp5TE1IdGtTN2Q3a0FRbDRFVDBpSXZnY2l3bVJVYVVBUThmd2l3TUpGY08zZE04eHVFUVlleDkzUmFsTlNTbWVfVy1HSklzcFFGSTk0MERPbXQtTVNtZ2NVazFNdndDSkFNN2FOWmZGVXVfbVlxRG5SV0tRQnN2SWJ6UGQ0UFE0SklIcUs0M25tbnhGOW5wRy1QTEZVbFowMXJFVmZTUGJnYU5XTGFkWUhIVXRTRTdZSmppaFZJYzRFX0R2VFk2UXVHLTJWcXBNaC1yV0lwVFRPSVRsUkE2TWlSeTAzSzJvaVNocWhlRUR0eEtTa1ZB0gHaAkFVX3lxTE5tOEtRdUdhZnlZWDdPQTVGZDE2aU81VGVJME5zRS05dUp6X2otcmZvcURqYXppRlBFQXRCU2VYTS16Z3A0dWJhNTRQSmNvU1ZRb1FKTm0wNWgxa2VsbjNwNlpYWjVVcU1aNXh6MTFoMGJPQWhiQzFudDVLblNXZExOd3RfTHZvMTZxOXktZ0pneXVjZEdOcVo1UHRrN3N0cW1PbU1nYm5yTGVKM2tBZXA5eXIxRjdIbzZkbkVUaGNZUktpR20wZHhWUDVmVzdYeFpCN3NyaHg2aWpJcFVWTXZPSFJzeGhPdHRFWV9Xeno3Zlh3UTZUbHMzV2kzeFRJeUJYVUtpUXZaTFFpRlc1Y0dMQW1zTnVUMGcyWjg0Nzl0LUgzd0JoXzdkNUVRSnc4bzRSWXZlaVVxeEI5b1ZVT3pfQ0d3MmpFZ3RlRFpROE56QUVscU1vZF9VdGc?oc=5",
+   "d": "2026-12-24T12:53:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
    "d": "2026-12-23T22:46:14+00:00",
@@ -247,6 +258,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHZIV3VQMElUTWt3YWc4X2kwbGRZcFRYT1BUNDNJZ0Q2a0s1ODFTbXljdVJOejkzb3B3dVVDd0R4VThXdi1ZSzJCdDMwam1XN3FoNFZtRG5NZHloeXZpckQ2WDBvVHIwZVFXT3pjUy1kNFNoV2lWWGpOMnc2NTlBMFdYM0RJYkJiR00tVzFteXRUTndWc0ZqNVc2dDlCellORnluUkE4ZnBPUVVEZkxpTW12bjNYN3pCb3lOME5fMVhlNko4UUhmT28zS05Xd0xnWk96b0RydGlBUlF5X0xGUTduYjlyWEVWUnlhdE1WMEx2ZGRn0gGPAkFVX3lxTE8teENYRmx2ZFJsZmJyZ1BpSzZsQmlEdlNINi1jU1hqbF9Oa0JNbjAzVER2N01VUV9jMm5NeDR4OU5Oc2FRdzZSN1lNY1VxTENxUmJUSU40T3BNWEN1am8tdzlidFBXeWJESzVhbDZZUGRqUnNmUHFWNG5kai15UU9DSnd3M1FiQ2pYbUxXWnN4dU9HNFhncV80YW9IdGNSZlVfaWNUdWxnTnZma3d0OHpSLTBOcUY5WnMwdmFja3lTak9xZlVYRUpscG52LVR3YVF6bkg4UmlxbHZNYWUtTExLWlU5Y25Ubi1QWXlneGNhUFZSNlY1aDB4Z0RiM3ItWTc4R1EzXzFzWHI1VFpsams?oc=5",
+   "d": "2026-12-23T18:54:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "Regulación de la IA en Chile: ACTI pide frenar nuevas regulaciones y el Senado debate cambios a la ley",
