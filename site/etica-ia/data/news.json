@@ -1,49 +1,49 @@
 {
- "checked": "2026-12-24T00:07:12.010012+00:00",
+ "checked": "2026-12-24T00:10:49.482416+00:00",
  "changes": {
-  "checked": "2026-12-24T00:07:12.010012+00:00",
-  "baseline": "2026-12-23T22:19:55.986581+00:00",
+  "checked": "2026-12-24T00:10:49.482416+00:00",
+  "baseline": "2026-12-24T00:07:12.010012+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
-    "d": "2026-12-23T22:46:14+00:00",
-    "f": "Araucanía Noticias Temuco",
-    "r": "Latam",
+    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+    "d": "2026-12-22T08:30:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-24T00:07:12.010012+00:00",
-  "baseline": "2026-12-23T22:19:55.986581+00:00",
+  "checked": "2026-12-24T00:10:49.482416+00:00",
+  "baseline": "2026-12-24T00:07:12.010012+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
-    "d": "2026-12-23T22:46:14+00:00",
-    "f": "Araucanía Noticias Temuco",
-    "r": "Latam",
+    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+    "d": "2026-12-22T08:30:00+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-24T00:07:12.010012+00:00",
- "updated_lima": "23/12/2026 19:07",
+ "updated": "2026-12-24T00:10:49.482416+00:00",
+ "updated_lima": "23/12/2026 19:10",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "infobae",
@@ -179,9 +179,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -253,6 +252,17 @@
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpKRnNnUlBfZXVQOGUxai15VVp2cnZiRjE0ZUdnVzFxVWNiU25STE44cmZYWVhpUlBqSDdhTkZiNkJ2bVFqMm4xeEM0YzJOX0xkbXhwYkI5Mmc5djhnYzIxaC1CMXVuM0ZXMFNkLXIxaUpHdHdNMWVXNDhvbkU4MFNoY0w2My1HU3BEVXV1U0pOWEdxVFAzREswYkZIUXVKd0o3Y2RZYVlSNW0wSHJESnBuRm4?oc=5",
    "d": "2026-12-22T16:10:03+00:00",
    "f": "Serperuano",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
+   "d": "2026-12-22T08:30:00+00:00",
+   "f": "El Comercio Perú",
    "r": "Perú",
    "s": "",
    "src": "uso-pe",
@@ -487,17 +497,6 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
-   "d": "2026-12-18T19:19:51+00:00",
-   "f": "El Comercio Perú",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   },
