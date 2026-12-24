@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-24T19:59:12Z",
+ "generado": "2026-12-24T20:19:04Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "La fecha límite que el TAS fijó para definir el futuro de Sport Boys en la Liga 1 2027: ¿Cuándo se decide todo?",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzVQcm4wdHl2cGtiYmdISm9halJVMXZ0NDlFUUg2cW03SE1jQzBrWXdtMld5bzJfRWloVnExeXVhb3pZeDhHS0tHMi1OcVJsVGFtUW9mUFVCTkhKM1dPcGVmektUOUZwaVVjTmFNS0Z3ZGFkeXl0SGJqbVkwa1ZDdU91VnFMcTUwd1FzYTVPWEV0dWg0clFxTDZaTFZJcXRSYmtXNkpZV20zbVY5WnVsNWNzV09nODRhUFdmbG5iT2M0OEpIdjRkT25odEZwMUJVX0tlck5MUURmSGE2SDROUjFSb3JJd2M5eWNmUHl6d9IBigJBVV95cUxQa01OTDdXUkwzcjFjdDV3Y2RWZlliUUhlbGJxUEl4M29xSGowN2ZzTDcyU0lCUndSVmdNQlFid1o0bkJSOEoxSTdyNndFQlJUQndGeERyRGJUbk5lNmZROFVSRWNOcFFxd0lHa2pPbmd6cjRyRjh0dTZLMzNnVHBTUEJXLWZUVUE2aXRfdVR4LW8wNU1RdmpQdnlTSEJoRVN6aFp0TC1kS21MNWdqQ0ljcWtQR2FGNk5jcVY5UlpYTkdFTXliRm8ybUZnbm9Xc1lpeVIxMXo3d0xjQkk5NXZyelllS3kzbWJWc05LMGYyVXVsTHMxdmc4Z1FwZmhSYzk1TG1GbnJXVHRYUQ?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-24T19:58:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "🔴🔵 #ExitosaDeportes⚽⚽ | Alianza Lima anunció el fichaje del mediocampista nacional por tres temporadas de cara a la Liga 1 2027. Respecto a ello, Jean Rodríguez consideró \"importante\" la incorporación del futbolista debido a que el elenco blanquiazul disputará el próximo año Copa Libertadores y el torneo local. Por su parte, Juan Pablo Torres señaló que pese a su llegada, quien será titular es Esteban Pavez.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnYtUm5CS042TDBnUExQdVVQTkdDcDU1WDVnWGlTRndyUUNYSGU0S21IZmt4MzhCa3V5TGtrN1djX283cE9wZm10cnhvZ2tsRG4yZ3VZOGY4NDFPS1N4a2dDUXZrcHI3TWxNVktnbXRSYkJzVXd0NGl2M0RxQXFGREZUcjZfUkF6NFhOdEJfOHVCajRmaWpTVjA3aDFBdnduMzNwSjBKR2haSDI3d29ydUR2eWhzMkR2S2FVTXVqSDhibTZEN0ZqVG0yZW8wQXh3aUJzYXRjTkxXbDFBTXdsS0RTWjY?oc=5",
@@ -526,17 +537,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Con San Martín: los equipos confirmados que disputarán la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckxJTGxQZHBCQVEyOE4yVFR5OTJtcmpiX2dzbThKVEdueVhVdXVRa0xHQXFFbHRSU1BUejRycmhtVGxQM3U5eVpCaTFmOXZxMDd2em9mY2h5MUlfU0hGVnNObS1XNG1mLWxDclBJVWFtVENmSXRwRldLUG9GOVhRQzlxeENBODQ4Q3UwX2FudDhNblgwYThaM3ZVaXBwNkpsdDlkZldLc9IBrAFBVV95cUxNaGdtVERyUzRUeU1OeGdZMjFiZDVrUGlDb2FaQ1ZSZXQ5ZjZkNldyTTF4ZmxGc0s5T1ZEc2ZPVEs4NkZQYlQ3RWNtVnpRd29ZWGxnZ0ZWUTVzSzctTmk4cEVMWU1tcF94cW5XTTQtR3o2UkRyRzNuUkFCVmdsem8tU09UbjVEUWpYbGhtNkZGbl9jc2hxenZ0VkVZMWcybExiRlRiSElUakhkQnVp?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-07T08:00:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -546,11 +546,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "87 titulares 2027"
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "47 titulares 2027"
+   "detalle": "46 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -558,11 +558,11 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "5 titulares 2027"
+   "detalle": "4 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "0 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
