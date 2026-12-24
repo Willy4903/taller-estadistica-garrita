@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-24T13:47:28.104775+00:00",
+ "checked": "2026-12-24T14:07:12.488769+00:00",
  "changes": {
-  "checked": "2026-12-24T13:47:28.104775+00:00",
-  "baseline": "2026-12-24T12:20:05.460385+00:00",
+  "checked": "2026-12-24T14:07:12.488769+00:00",
+  "baseline": "2026-12-24T13:47:28.104775+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-24T06:19:57.646563+00:00",
-  "baseline": "2026-12-24T06:09:15.795152+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro México",
-    "r": "Latam",
+    "t": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZsOGw4Q1otVnpULVd3M1ZiWU02Yk4tV2pONUFsSnhWTnF5bEN4azNlYkJXQUVxOEFibHhJd1ZWUzV5aUNsMXJTOEliQ0lUOHFhTU5TN2VqeTBDd25nYW9PU0xHUUZhbU8yN3lLSnZ0dXNzMEcyZ2FqVDJIS0V3OEJYYUhQQjBSRTEyRnFUOENUT3BkWXhaNDl5VkE3ZU03cVRMS2E0cHNrZ0I4MnpRbmVyN01YWlp2bDlMWjVIa9IB2gFBVV95cUxObzN5UVFTcERpdk03S0t0S2JMRExQVTlfaVZQN3cwZFFUUGZ2MFNuUGZMVXhMZXktVm5Kay01V194Z3FMRXdKMDRaNkxmTFg2ckJqRWlIcDU4VTd0cnpkeVhUTjRKWWowNzBUZ3hTcGNXbjZia1MxNHJEYkhTcFNHd191YnU5WGJHVVFhZVdXdnRVSEd4d3F6LXBOcEhNblkzM0tfZlBGUWtNeFNKTkZhdFFpemJJMEJZQ1B6V0dqenZOOTNMZGNyRlJrYXo3bkVmbEZWLUdQT1Qydw?oc=5",
+    "d": "2026-12-22T15:47:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
+    "src": "infobae",
     "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
+    "topic": "seguridad",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-24T13:47:28.104775+00:00",
- "updated_lima": "24/12/2026 08:47",
+ "last_changes": {
+  "checked": "2026-12-24T14:07:12.488769+00:00",
+  "baseline": "2026-12-24T13:47:28.104775+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZsOGw4Q1otVnpULVd3M1ZiWU02Yk4tV2pONUFsSnhWTnF5bEN4azNlYkJXQUVxOEFibHhJd1ZWUzV5aUNsMXJTOEliQ0lUOHFhTU5TN2VqeTBDd25nYW9PU0xHUUZhbU8yN3lLSnZ0dXNzMEcyZ2FqVDJIS0V3OEJYYUhQQjBSRTEyRnFUOENUT3BkWXhaNDl5VkE3ZU03cVRMS2E0cHNrZ0I4MnpRbmVyN01YWlp2bDlMWjVIa9IB2gFBVV95cUxObzN5UVFTcERpdk03S0t0S2JMRExQVTlfaVZQN3cwZFFUUGZ2MFNuUGZMVXhMZXktVm5Kay01V194Z3FMRXdKMDRaNkxmTFg2ckJqRWlIcDU4VTd0cnpkeVhUTjRKWWowNzBUZ3hTcGNXbjZia1MxNHJEYkhTcFNHd191YnU5WGJHVVFhZVdXdnRVSEd4d3F6LXBOcEhNblkzM0tfZlBGUWtNeFNKTkZhdFFpemJJMEJZQ1B6V0dqenZOOTNMZGNyRlJrYXo3bkVmbEZWLUdQT1Qydw?oc=5",
+    "d": "2026-12-22T15:47:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-24T14:07:12.488769+00:00",
+ "updated_lima": "24/12/2026 09:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "gobpe",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 26
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cepal",
@@ -136,7 +149,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "unesco",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -243,6 +256,17 @@
    "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGZsOGw4Q1otVnpULVd3M1ZiWU02Yk4tV2pONUFsSnhWTnF5bEN4azNlYkJXQUVxOEFibHhJd1ZWUzV5aUNsMXJTOEliQ0lUOHFhTU5TN2VqeTBDd25nYW9PU0xHUUZhbU8yN3lLSnZ0dXNzMEcyZ2FqVDJIS0V3OEJYYUhQQjBSRTEyRnFUOENUT3BkWXhaNDl5VkE3ZU03cVRMS2E0cHNrZ0I4MnpRbmVyN01YWlp2bDlMWjVIa9IB2gFBVV95cUxObzN5UVFTcERpdk03S0t0S2JMRExQVTlfaVZQN3cwZFFUUGZ2MFNuUGZMVXhMZXktVm5Kay01V194Z3FMRXdKMDRaNkxmTFg2ckJqRWlIcDU4VTd0cnpkeVhUTjRKWWowNzBUZ3hTcGNXbjZia1MxNHJEYkhTcFNHd191YnU5WGJHVVFhZVdXdnRVSEd4d3F6LXBOcEhNblkzM0tfZlBGUWtNeFNKTkZhdFFpemJJMEJZQ1B6V0dqenZOOTNMZGNyRlJrYXo3bkVmbEZWLUdQT1Qydw?oc=5",
+   "d": "2026-12-22T15:47:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "seguridad"
   },
   {
    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
