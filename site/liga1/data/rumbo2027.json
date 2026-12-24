@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-24T08:19:35Z",
+ "generado": "2026-12-24T10:19:55Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -97,6 +97,17 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
+  },
+  {
+   "title": "Las razones por las que Ricardo Adé llegó a Universitario como flamante refuerzo: “Lo había querido”",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdk81Qlhoa0FiQ0dtckpJNnhlLV9DYVRpdnNvT1pyUXhKTXRwS29Ha1pqNmRtSmFlRWUtNHJZa2FEM292MXVNYmdZQXBMMjJta1huUmxhdlNWOTRuOFBQSlNQU0dLV2JoMzN2X3AzSllKeXR3UnVFYVhWd3plRkY4emhncU9TLVRTXzh1UW1vUkFhYVJaQTVxX3lWWUl5Q2szZ1lNY195WmRETmlBNXdqelFZLXo0ekVFYzBSRTFJMUJ3aDJENnFlXzFKQkpZcnRzUExXWUFUS0dxUdIB3wFBVV95cUxNTnp3b0dRYndVMXg2SXFmZURrMzdHQjJ2YkFGWjhwRXRFUWhNajQ5VlBvcDlDVHRGYm9sVG5mQUsxM2pGeUxXQURVNTVzcDdYd1BYeUc3LW5wV3V4T2h2LXY4dEFQUDBWdGxiblpKWGxnSWdlaDFQMEdTRkRPX0Nlbmc3cHhBdjljSjEyUnZfNUtoZGdaUnhjTHhJREZTLTNUbjhoa0liRklvanFLYVFnWW1NNnVSMmQyR1hyWHFCdVRMMDh5SGFuaW8ySDVvd0tqdnkzdUhKN3UyTzRkUUJB?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-24T00:46:43Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
   },
   {
    "title": "Pablo Guede cuestiona arrancar la Liga 1 2027 el 22 de enero y detalla la pretemporada",
@@ -280,17 +291,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-23T14:12:53Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Hernán Lupu por su fichaje a Universitario: \"Un paso muy importante en este camino\"",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXdlNWcyVlR5WF84S3FKSzdpb3ByTU5TZU5iaW1NNE9uSVpSZWpBTGhIX2dmdlJBVlRFNldhOXROc0FFd0hRbzZ1UVg1UVVwVWRNRDYyRHducG5mRFktWUVnSVVlUFBZUWxCOTlmbWkxSE91QlJOU2h5MVhwTXhOY2lRdVh2Ql9tZXV3TVU0N3dRU3Ewbk9aZ3FIdzliQXZxeDdYNjZYN0wxUGw2Q0NvODNyVFc4em5zMHRLM3REVzRZUWJXN0RfSGxoSXVjR0dib0UzN21oVQ?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-23T13:00:06Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -550,11 +550,11 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "49 titulares 2027"
+   "detalle": "50 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "81 titulares 2027"
+   "detalle": "80 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -566,11 +566,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "32 titulares 2027"
+   "detalle": "28 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "29 titulares 2027"
+   "detalle": "28 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
