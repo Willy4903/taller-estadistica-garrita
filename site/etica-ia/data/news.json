@@ -1,17 +1,29 @@
 {
- "checked": "2026-12-25T16:19:43.884784+00:00",
+ "checked": "2026-12-25T18:07:10.822533+00:00",
  "changes": {
-  "checked": "2026-12-25T16:19:43.884784+00:00",
-  "baseline": "2026-12-25T16:07:19.418441+00:00",
+  "checked": "2026-12-25T18:07:10.822533+00:00",
+  "baseline": "2026-12-25T16:19:43.884784+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
+   {
+    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-25T16:40:46+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
    {
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -22,17 +34,29 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-25T16:19:43.884784+00:00",
-  "baseline": "2026-12-25T16:07:19.418441+00:00",
+  "checked": "2026-12-25T18:07:10.822533+00:00",
+  "baseline": "2026-12-25T16:19:43.884784+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
+   {
+    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-25T16:40:46+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
    {
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -42,8 +66,8 @@
    }
   ]
  },
- "updated": "2026-12-25T16:19:43.884784+00:00",
- "updated_lima": "25/12/2026 11:19",
+ "updated": "2026-12-25T18:07:10.822533+00:00",
+ "updated_lima": "25/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -99,7 +123,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "andina",
@@ -109,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -209,10 +233,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
+  {
+   "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+   "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+   "d": "2026-12-25T16:40:46+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsbE0wZGJmZ1BoUFI4QloyTjR6RVRqYVVkaEZGWE5DalZ3OFU1RXVQNjJFU19PSUJqbTJNVGkyUXFiNDVreElaaHFBVlJrTkpBUEpwb0l2QjNqblVPcXc2OWo0SmM2VXl5cGljRDcxQmxyMVJZVHRaSNIBeEFVX3lxTFA5ZlhQN29ZWXFzV3BlUUZxUl8zYVN4QzhJQlE2R0x6NWZEZGFPMENJYjhaR3R0U1FzR1FUZjhDNTNWeGZEWllyaV9QN0puMUNtRklZTzJjYTd5OU9pNEUxemtoaU1OWXVBMm84a0tic1hBakI3MzkzcQ?oc=5",
@@ -1537,7 +1572,7 @@
    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
    "d": "2026-12-11T14:31:21+00:00",
-   "f": "altavoz.pe",
+   "f": "Diario Altavoz",
    "r": "Latam",
    "s": "",
    "src": "uso-pe",
