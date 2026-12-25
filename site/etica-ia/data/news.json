@@ -1,41 +1,17 @@
 {
- "checked": "2026-12-25T13:32:52.933965+00:00",
+ "checked": "2026-12-25T13:40:36.487896+00:00",
  "changes": {
-  "checked": "2026-12-25T13:32:52.933965+00:00",
-  "baseline": "2026-12-25T12:20:54.331492+00:00",
+  "checked": "2026-12-25T13:40:36.487896+00:00",
+  "baseline": "2026-12-25T13:32:52.933965+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
-   {
-    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsbE0wZGJmZ1BoUFI4QloyTjR6RVRqYVVkaEZGWE5DalZ3OFU1RXVQNjJFU19PSUJqbTJNVGkyUXFiNDVreElaaHFBVlJrTkpBUEpwb0l2QjNqblVPcXc2OWo0SmM2VXl5cGljRDcxQmxyMVJZVHRaSNIBeEFVX3lxTFA5ZlhQN29ZWXFzV3BlUUZxUl8zYVN4QzhJQlE2R0x6NWZEZGFPMENJYjhaR3R0U1FzR1FUZjhDNTNWeGZEWllyaV9QN0puMUNtRklZTzJjYTd5OU9pNEUxemtoaU1OWXVBMm84a0tic1hBakI3MzkzcQ?oc=5",
-    "d": "2026-12-25T09:49:46+00:00",
-    "f": "El Mundo",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Cuando los prompts ya no alcanzan: la nueva demanda de las empresas peruanas para capacitar en IA a sus trabajadores",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWtLeEtSa3h6WmpVemlIaFFxSTJ3OEUxeHFkaGhoalltYzBfdHliZXlPTUYzRG5oSGdicUhTQy1jVUpYd0RuZmF5ZlptQzZsVDFmb2lpV3VyZW5tRWlCNUtRd1d5NnpscVlaNFlkYjV5cnBPMmMyRXZyZm9tdUk0QXdpMGotMVhUOWstY3U5QlpnTHo0N1prai1sa2RQaWlYd0wtWHl3WUtMRkZoMWxKSWVrNllZd1p1NHhVWUpMY2pmU3c0SFQwd19JOE56N1U3UVdYVEo3MUF3TlZlMlFKNHpMWlRpS3p6LW1yS9IBhwJBVV95cUxPNnE1OGpBVHpBOVhyVTUzOXhyTjAtcmdfTHY0RzdXYk0tbFNhWF9uNFNmSGl5ZUM4YUxJRE5WSUNsOFlqX2ZaSmFBN2g5ZkxWVUhUNndEbEppcllqbXV1U3oxTVZLZGpnUmVKWGw4UUxQWEZVajMtUGVwWnVlTm9PVVRpOEQxQkE3WXZWQmkzZzYxa0hsaGlBTEY3ejEyT1ZkYndQdlByZFhyNzh4RUxFRUpUQUxGSUJHWW9EeTdNZTQ3bDl4ZVIwRVNfdHltdDFKZXN6VndaV1BRc1dwWlVEY0JYQVM1RGZZM2JNclRVVmpyMnZ2NXRISGVEZi12UzJCUUg4Mm40QQ?oc=5",
-    "d": "2026-12-22T18:38:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
    {
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -46,41 +22,17 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-25T13:32:52.933965+00:00",
-  "baseline": "2026-12-25T12:20:54.331492+00:00",
+  "checked": "2026-12-25T13:40:36.487896+00:00",
+  "baseline": "2026-12-25T13:32:52.933965+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
-   {
-    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsbE0wZGJmZ1BoUFI4QloyTjR6RVRqYVVkaEZGWE5DalZ3OFU1RXVQNjJFU19PSUJqbTJNVGkyUXFiNDVreElaaHFBVlJrTkpBUEpwb0l2QjNqblVPcXc2OWo0SmM2VXl5cGljRDcxQmxyMVJZVHRaSNIBeEFVX3lxTFA5ZlhQN29ZWXFzV3BlUUZxUl8zYVN4QzhJQlE2R0x6NWZEZGFPMENJYjhaR3R0U1FzR1FUZjhDNTNWeGZEWllyaV9QN0puMUNtRklZTzJjYTd5OU9pNEUxemtoaU1OWXVBMm84a0tic1hBakI3MzkzcQ?oc=5",
-    "d": "2026-12-25T09:49:46+00:00",
-    "f": "El Mundo",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Cuando los prompts ya no alcanzan: la nueva demanda de las empresas peruanas para capacitar en IA a sus trabajadores",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWtLeEtSa3h6WmpVemlIaFFxSTJ3OEUxeHFkaGhoalltYzBfdHliZXlPTUYzRG5oSGdicUhTQy1jVUpYd0RuZmF5ZlptQzZsVDFmb2lpV3VyZW5tRWlCNUtRd1d5NnpscVlaNFlkYjV5cnBPMmMyRXZyZm9tdUk0QXdpMGotMVhUOWstY3U5QlpnTHo0N1prai1sa2RQaWlYd0wtWHl3WUtMRkZoMWxKSWVrNllZd1p1NHhVWUpMY2pmU3c0SFQwd19JOE56N1U3UVdYVEo3MUF3TlZlMlFKNHpMWlRpS3p6LW1yS9IBhwJBVV95cUxPNnE1OGpBVHpBOVhyVTUzOXhyTjAtcmdfTHY0RzdXYk0tbFNhWF9uNFNmSGl5ZUM4YUxJRE5WSUNsOFlqX2ZaSmFBN2g5ZkxWVUhUNndEbEppcllqbXV1U3oxTVZLZGpnUmVKWGw4UUxQWEZVajMtUGVwWnVlTm9PVVRpOEQxQkE3WXZWQmkzZzYxa0hsaGlBTEY3ejEyT1ZkYndQdlByZFhyNzh4RUxFRUpUQUxGSUJHWW9EeTdNZTQ3bDl4ZVIwRVNfdHltdDFKZXN6VndaV1BRc1dwWlVEY0JYQVM1RGZZM2JNclRVVmpyMnZ2NXRISGVEZi12UzJCUUg4Mm40QQ?oc=5",
-    "d": "2026-12-22T18:38:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
    {
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -90,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-25T13:32:52.933965+00:00",
- "updated_lima": "25/12/2026 08:32",
+ "updated": "2026-12-25T13:40:36.487896+00:00",
+ "updated_lima": "25/12/2026 08:40",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -177,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
@@ -237,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -1585,7 +1537,7 @@
    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
    "d": "2026-12-11T14:31:21+00:00",
-   "f": "altavoz.pe",
+   "f": "Diario Altavoz",
    "r": "Latam",
    "s": "",
    "src": "uso-pe",
