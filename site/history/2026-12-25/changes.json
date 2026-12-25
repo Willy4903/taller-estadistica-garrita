@@ -1,1 +1,1 @@
-[]
+[{"date":"2026-12-25","model":"Google: Gemma 4 31B","id":"google/gemma-4-31b-it","provider":"google","source_name":"OpenRouter","source_url":"https://openrouter.ai/google/gemma-4-31b-it","kind":"precio_entrada","before":0.069,"after":0.089},{"date":"2026-12-25","model":"Google: Gemma 4 31B","id":"google/gemma-4-31b-it","provider":"google","source_name":"OpenRouter","source_url":"https://openrouter.ai/google/gemma-4-31b-it","kind":"precio_salida","before":0.115,"after":0.148}]

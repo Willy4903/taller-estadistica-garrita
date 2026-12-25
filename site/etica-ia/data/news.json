@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-25T22:07:13.871191+00:00",
+ "checked": "2026-12-25T22:20:03.614378+00:00",
  "changes": {
-  "checked": "2026-12-25T22:07:13.871191+00:00",
-  "baseline": "2026-12-25T20:19:46.663872+00:00",
+  "checked": "2026-12-25T22:20:03.614378+00:00",
+  "baseline": "2026-12-25T22:07:13.871191+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFZDNGJTeXlfdjVfcVpDVkhQYV9BZUtnS2VCbHRFQjA1RzRVRFJ5cFhYbjcxLVowR252SUowQkVyLVBHZGw2YTlqVU9kclU2YVdqTFpmU1VsMW5ZTURVci1HcTJWVlBJN3loVWZyRHFlejM0XzNlRkNmQlB5VUN6TFE1b3BpdUlzeW16Z0RfQnR5NzdBSVkwbHZuQkhoY0U5am5ZbGQ0bjJrV0lvRHBzbnk0YU1LbFplcnA5T1ZRTzI4a29jREZuVUtyTmFERXfSAeoBQVVfeXFMUG5XRDd5MlExZGc0RkpPMnYwUkxBWUZTRUliNFJrVFk0bTBNNUVBdGlnU2NaS0wtUVEwbU90SDRyMlBuTUwzbHJTZFdWYVFrc3pSYUxKXzJyWXFBZi1QTWxnQ1Y2aENsZ21JNEJiUTh3YTA1OGxjdlBtMWdEYXpUMkl1ZjFzQ3dTQ2QzblhheEg5OEVmLUxrUVVaTUN5Q3lWMHFoblB1M0FBU2xXdm5NeEJNRHczeXVBbmZucEtDb1gzX3A0cmFiSmd3WmJFUWJMSnR2X3o5NXB0TWltVzUzQnU4T3g5Vi1aNm9R?oc=5",
-    "d": "2026-12-24T14:06:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
-    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-25T20:40:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-25T22:07:13.871191+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-25T22:07:13.871191+00:00",
- "updated_lima": "25/12/2026 17:07",
+ "updated": "2026-12-25T22:20:03.614378+00:00",
+ "updated_lima": "25/12/2026 17:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -113,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "elcomercio",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 55
   },
   {
    "id": "uso-pe",
@@ -223,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "id": "normas-mundo",

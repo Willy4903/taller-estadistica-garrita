@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-25T15:19-05:00",
+ "updated_at": "2026-12-25T17:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -862,7 +862,7 @@
      "title": "Sporting Cristal tendría en la mira a Ricardo Adé, defensor de LDU de Quito y Haití",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBIYnRTTndPY2RQc3p3U0lZdEgtT1VmeTV1ZjJKVEZ1bjl2U2s4VTZ1Mm5mdUc2T21PSjAxT3lhTFVid1dHNVh1c2xhS2djNWZmemZibk9BQTY1SmpWcW9BLW9yUi1XTUY4ZzhQb1ppQ0xqV0NPd0t4YXZyeUR6a203aGhNcGRtbWQ0c1hrSlhhajJhY1JZaE1VNXMzdEcxc2NLTDF3NDlnbWVaSURhcExLb0VvcmM?oc=5",
-     "date": "2026-12-17T14:05-05:00"
+     "date": "2026-12-17T03:00-05:00"
     },
     {
      "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
@@ -1601,6 +1601,12 @@
      "date": "2026-11-24T03:00-05:00"
     },
     {
+     "title": "Francisco Arancibia podría abandonar Deportivo Garcilaso para jugar al otro lado del mundo: las ofertas que evalúa el extremo chileno",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQb2Jnb2xIbnA3NmFDODNaOFI0cC13cHRDM20takR1TUVvWlBrODFYckN0OFljSXgtNm5wQVA4eTdxRUkwNTJUSW1fb1pONDFQZTJ2OHR0aTdxN2lYTjJTb1Jha21PM2U2cGpUVjNSZk5DQmx4MzhOU0xxTWVXX1hJV1BMaVBVN1Y0eXpRNXFiQ2dPcmJrNGpEZC0xcFZES1BfMk5MZGRQRUZ4Vng3YW1aVFY3VEZTc09zemIwbWNsNnhzSkhjNXZZZV9MV3hEUUwxZDZmelptMkR5ZEVwaGxzTWh5RGpCSjkzMy1ON3Zlc0VIajUwZGd4MEZ0dzExNU5pcDM5M1MtY2UyWUpIM3cw0gGqAkFVX3lxTE9CWDM0U0EzS2xnNFRQTUxsbks2N0hGWExNX2RkNUdwR0ZuaUZQay1NdURvNmh3MGZVRmdhS2V4N2k3d2tCTDE4SjVQOGZvbGI4Y2NJX1BZSXZlMnhRSk5kWlBhNnBMMlV6c3hvTnJvM2U2RGRSSENocndtMER3ZWcybDdYYXVYYmNJVlhtNzkyQXgtbWh5VkhhM0pneTEtc2RBejNEWkJPaDNKdUZfSFBDOWhwaGg4alZmcHVxM1kzNTRoZEhPSGktU3IyVHZWdUEwMk5hdFducTdxajBxSjM5djhhU2E2bFdodHpIcjlyMFhqWS10S19xU3pFZEZTSS1kVUlZblRYczJ3S014d3pRTVoxaDUxZ1lYVHp5QzExdzlYZ2xxVVE1T1E?oc=5",
+     "date": "2026-11-24T03:00-05:00"
+    },
+    {
      "title": "Universitario quiere arrebatarle su gran figura a Deportivo Garcilaso",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3BxSTVER3pTa1Q0RVVBR3RhWlp6bTI0VkVqR2Jld3FweE1OcVdxTkhTUTBlZ2M0bEdYb1g4a25wdE1nbkF0LUxLY3pGQWQ2eVh1Z1g2QV9wUDVraFRmVUgwa09pSy1ndFJoS1hrRmRWamVnb1dWMXZpT3BLNzZELTlwTkpyenhEUVF6ekVsYmRmU0NFd2hHTjE4aUJpZFdZX2pleXdXMTV0aEtFaWFiRi02d2xJVjNwNGY0em1XVUJXalpwWTBYbGFhSVVSd3R4aklTcmlNNTA1SDFxZGs0?oc=5",
@@ -1916,12 +1922,6 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWng5M0dORGsxUGVWX3lVbXE2dmRYYnBmeWtnWW43c1dsM3JlMjFkOHJzTlF3M19rM21VZmZrNTJVazZIcXg0SjdTUDFabk5ZbFY0SEhMdnhkd2hSM2JLSml3RjQteUxpbWNEVUh2QlVCYXBiUDNON0FVVkJUdWh2Z1Y0X25rWEs5VGQ1TktJTzJiUXFLYTRpbU55M3Z6S3M5Y2RVRGcwTlo5N2xrdEJ2TW1MeWk2eXpldlZIWFJUX1VRRk9wTVpmV2w2MzJxWkl6dmdEaHRBZDc3Vk5IYzR1cklGWWhmNEc4Zm1Ic1k1bUtiRVJRNW1ObTN2WXo3OHBL?oc=5",
      "date": "2026-12-01T03:00-05:00"
-    },
-    {
-     "title": "Javier Rabanal busca armar un nuevo Cusco FC y reveló detalles",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjlnQlFZTTl2VjJ5QVd3SnUyTkhKSTEwZ2RCNzI1S0lTUnpOckZJUXh4a3N4ZUpuSDAta3VMa3ZFNUs2WEJIR3VXdHJmeXhmZ0F5TFlUbTBzT2s0UkJEWnZNX241RHhtYVYyeFQ4SVJESDN5TWFybTJSelRUYUh3dGNid0tjTFJWaGppMW93Vy1qWElleS10WWRyZWRmMmhVZVIxUEZCdXdfNklQZGFNUDNGV081OVRONkstVVpnVTFjTURq?oc=5",
-     "date": "2026-11-18T03:00-05:00"
     }
    ]
   },
@@ -2716,92 +2716,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "items": 57,
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 58,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 48,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 61,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T15:19-05:00"
+   "retrieved_at": "2026-12-25T17:19-05:00"
   }
  }
 }
