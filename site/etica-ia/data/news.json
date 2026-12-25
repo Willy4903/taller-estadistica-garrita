@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-24T22:45:11.903282+00:00",
+ "checked": "2026-12-25T00:07:12.755086+00:00",
  "changes": {
-  "checked": "2026-12-24T22:45:11.903282+00:00",
-  "baseline": "2026-12-24T22:20:02.806848+00:00",
+  "checked": "2026-12-25T00:07:12.755086+00:00",
+  "baseline": "2026-12-24T22:45:11.903282+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "La inteligencia artificial supera la capacidad de regulación y desata el vértigo en la sociedad",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdkRTMmp4YlJUbTNWUlJveXI3UGFLTHpXbHJSTTRtZDhJWmhmQ0l2TnRBTi1HNG1aQkd6dC1EWERqYUItVTdTZGs3b1hWbWd4eEltY0VTV0FhcHZ3Y010Tmo0dW5JdHdWSHhTOFBXa3NTbzRyNTNOQmE3UXJPbE5INXNQQkpia1RQRE9vRWVCbWlZWm1wVWI1VU1kWGVLc0pZTmMxQnM4T0kxMjVmSTAwa2QzV1ZIZVRaNldWbzQwVm1lNWZzLTQ2Q2YyYV9BTjEx?oc=5",
-    "d": "2026-12-24T10:23:23+00:00",
-    "f": "MIT Technology Review en español",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-24T22:45:11.903282+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-24T22:45:11.903282+00:00",
- "updated_lima": "24/12/2026 17:45",
+ "updated": "2026-12-25T00:07:12.755086+00:00",
+ "updated_lima": "24/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "elcomercio",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "infobae",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "cepal",
@@ -209,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
