@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-25T00:55-05:00",
+ "updated_at": "2026-12-25T01:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -1411,6 +1411,28 @@
       }
      ],
      "auto": false
+    },
+    {
+     "player": "Carlos Garcés",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-10-29",
+     "sources": [
+      {
+       "title": "¡Le pusieron candado! Garcés renovó con Cienciano por todo el 2027",
+       "outlet": "ovacion.pe",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV1V5YjFZcmhJYnRXWWpwTkdYODFuX3J0RE9NRTg4czdKTTQtVlhVNjJtSHVOd1BFbmViM3dqQ2tQbHdxUHlFQnI5ODNwdTdTN01BdXBqcHFJa0xjbktvWnhFekpreGZqNmRBclpiTmpXRXc1c3k0ZWZyQ19zN29tT0NwWGpkMjJhdFhrMUhTNGZ1eldtQ3c?oc=5",
+       "date": "2026-10-29T02:00-05:00"
+      },
+      {
+       "title": "Carlos Garcés renueva con Cienciano tras anotar un triplete en la liga de Perú",
+       "outlet": "El Universo",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjFkZlQ5SXNLZEVHcUo2bThvcE9OMXY2cmxYMzc3UFktQXpUbHhDSjZDb3NMbEk3d0R6aEt5ZER4Q19aM3ZPSEFjWkZVbUJMbEJWMHRzeC1tc20zQWM0NFRWbktQdGF5aHVBYXZLVFdRT2hWdndLOHpST2pTcEpIMWFtdWJYY25oMWhSeHMxempZS0FndzFJZnNuTm1DNUFReEhISkthLUFzRFpjTkw3OURUbjlwSDJZRkhpYXJtMmUwTWctYVdr0gHbAUFVX3lxTE5JaWhWajhvRmZaN0NReThmT1lQUTZEazVULXAtbV81QmhmanFsdnViVkZTUDN6dlRuSkJPNnZkTWNpd1pIc1JMSTA5QmlENTNMUDB0Nl9nZk1GS1EtLWRzVy1uUGhmNXJoTy03dTBJT1lwaHhDZmk0aEFEcS1QNzFGcnJqb25XT19NMUo2S0tVYmRQNnhYaU1YZ0FOSEM4d2dRbDZFczZUTmhEb25rWktfMmxVVjRkNWk2WGdmU0o1OGlPVE5MRy1LS2hwOU9VVDBmenBEbGRuZUhJNA?oc=5",
+       "date": "2026-10-29T02:00-05:00"
+      }
+     ],
+     "auto": true
     }
    ],
    "rumores": [
@@ -1419,12 +1441,6 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnN1bVQ5aU5mUG5jV2dJUHEtX3VoTWJ1WWhXakFpaFhPZVlQbHVXWnpReE1CUWlSZ2M5XzRnbDBCaGR2eWhRU3dmYURiVTduOFpBQUR5bE9Qb2VFVUVNcjFiZTBfMDVFN2ZxX3dNUWw0ZTMwbWo1Q0VqX3c0aUFrUUtNMEwtOGhNdmJUOExJWmF1M3dhbnJZanFEeU5BQ3hjUFJRdjVrekJBNldoN2Zvc0h2WHpoSWdXQlE?oc=5",
      "date": "2026-12-17T11:30-05:00"
-    },
-    {
-     "title": "Jugó contra Perú y ahora podría fichar por Cienciano para la Liga 1 2027",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOejdLRWJycWpJMXJhalFpMDRGUFoxRVZYclE4RVpjTGtUSTc4bHZGSzVabVh0cW5hdjFPalFKTk9uNW1DOU5lYnB0QXdENF90MU53aVlnZUVjdUEwR2ZSc3NZbUlneS13MVhpUmNfQzlUMW5iZjVqSEMwN2lidHZKRHAydWdGcUdQQmRUMVFha2lKd0dsY1VnT3ZCd1N0OFBLTGtFQzhTMmU2R0p3MENsTlpoS3pMRW9uc1lzeWcwbnVuRHdTWDdHNDdHeXVGc0FBc1YzZ0pNZURjNnZVUFpDN1RoVndwZw?oc=5",
-     "date": "2026-12-10T03:00-05:00"
     },
     {
      "title": "Cienciano fichó a lateral peruano que destacó en la Liga 1 y apunta a la temporada 2027",
@@ -1461,6 +1477,12 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWGJFeFhudy03WlNrZzVOWlVZTWJlZjdZU1h6aFJTSnpqWXBKQl85ZG1jLXNIVzlHeTBWdkpPcy1udV9COWxPZnU2aDQ5ZW9Pd1ZneHVBR21zbm9xZndYSXJQSTNoLTdQNDZ5RDZGN2RfUGZHb21IVU92VzRUa25pODdmM0Y1emRKMU40YzY1SlppNFQtR3BEeGo4d2NIU2dXcXduR3BTX3N1U2FfRVhBQk5tRDJKZDRDR01XS0ptOVFqSFlHVm1zckNUTzVrWkNlZ1loZFJpRy1pRWl1VGwzVXJXaS1QUnBvOHVMeW50ZGd6dTdTT3hoYmNHTDN5ZERVVEVlR0FKVHJjTVF2eHllZ2pockvSAagCQVVfeXFMUDFvM19DYTZEX1J3cGRKY05fTGZFRmNjQUZsTzQ5ajZEUjc3SERsRWs1UlcxZHJXZC1pcmhKalZBd1dicWRCQkdLQmJXZnZXcVNlbGpaSU9LMm5nd29LUzZPb2Z1bzNPS09fa2h2NU1qQXgwa0hRckY1YmZBQ1NFMnNGRGRkMER0aEVZcU1wTXU5Y2tuRC1vZWNfYU9MYjJZX1lOV0kwRTBULTRiTUI2RG91anEzdU1JZS1nMThGRkxsdEpOMGRYdkNwUFJ1UWFZek9OMDMzdUxJMnhWY0xuZU83eEV2c2ZDc19VRmI2YlZsYkJndHJVaW9UNkVPX2RsYTVJUUVuYVZLNnpmaERNUTRmOTdQNUY4Y2c1amNnODJpOFhicWNIMXA?oc=5",
      "date": "2026-11-26T03:00-05:00"
+    },
+    {
+     "title": "Cienciano pasó página tras salida de Horacio Melgarejo: Claudio Biaggio sería el nuevo director técnico para 2027",
+     "outlet": "Evidencia.pe",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
+     "date": "2026-11-25T03:00-05:00"
     }
    ]
   },
@@ -1604,12 +1626,6 @@
      "title": "Francisco Arancibia cada vez más cerca de dejar Deportivo Garcilaso",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGpWOTZKcnpVcmhhSkNLVjdYY0Y5UHU3UEtBZHRlTmY4RFh4Q3pxaC05dXktMzAySnhBZXlLb3dpYXpZMFFtY2Exei0zbmdBUFc5SUpFZzEtel9lbjk2b2hXblg0VmppUzVsalNEc3E3OE1EV1BOZGhXQmktbkZSRnhFVzZPNURvZUhRdXFtQmhvQWFQTXJHdlhyLW9MX0dPYjFPQi0zMTBxX3ZCdEVUaHRtU3N0dl9neGlERGNnUjBJWWZhdHd3ZDlxcGJibnlNMHRn?oc=5",
-     "date": "2026-11-24T03:00-05:00"
-    },
-    {
-     "title": "Francisco Arancibia podría abandonar Deportivo Garcilaso para jugar al otro lado del mundo: las ofertas que evalúa el extremo chileno",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQb2Jnb2xIbnA3NmFDODNaOFI0cC13cHRDM20takR1TUVvWlBrODFYckN0OFljSXgtNm5wQVA4eTdxRUkwNTJUSW1fb1pONDFQZTJ2OHR0aTdxN2lYTjJTb1Jha21PM2U2cGpUVjNSZk5DQmx4MzhOU0xxTWVXX1hJV1BMaVBVN1Y0eXpRNXFiQ2dPcmJrNGpEZC0xcFZES1BfMk5MZGRQRUZ4Vng3YW1aVFY3VEZTc09zemIwbWNsNnhzSkhjNXZZZV9MV3hEUUwxZDZmelptMkR5ZEVwaGxzTWh5RGpCSjkzMy1ON3Zlc0VIajUwZGd4MEZ0dzExNU5pcDM5M1MtY2UyWUpIM3cw0gGqAkFVX3lxTE9CWDM0U0EzS2xnNFRQTUxsbks2N0hGWExNX2RkNUdwR0ZuaUZQay1NdURvNmh3MGZVRmdhS2V4N2k3d2tCTDE4SjVQOGZvbGI4Y2NJX1BZSXZlMnhRSk5kWlBhNnBMMlV6c3hvTnJvM2U2RGRSSENocndtMER3ZWcybDdYYXVYYmNJVlhtNzkyQXgtbWh5VkhhM0pneTEtc2RBejNEWkJPaDNKdUZfSFBDOWhwaGg4alZmcHVxM1kzNTRoZEhPSGktU3IyVHZWdUEwMk5hdFducTdxajBxSjM5djhhU2E2bFdodHpIcjlyMFhqWS10S19xU3pFZEZTSS1kVUlZblRYczJ3S014d3pRTVoxaDUxZ1lYVHp5QzExdzlYZ2xxVVE1T1E?oc=5",
      "date": "2026-11-24T03:00-05:00"
     },
     {
@@ -2722,92 +2738,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 55,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "items": 54,
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 48,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 64,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "items": 63,
+   "retrieved_at": "2026-12-25T01:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T00:55-05:00"
+   "retrieved_at": "2026-12-25T01:19-05:00"
   }
  }
 }
