@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-25T19:43:30.565437+00:00",
+ "checked": "2026-12-25T19:50:32.572402+00:00",
  "changes": {
-  "checked": "2026-12-25T19:43:30.565437+00:00",
-  "baseline": "2026-12-25T18:20:11.749459+00:00",
+  "checked": "2026-12-25T19:50:32.572402+00:00",
+  "baseline": "2026-12-25T19:43:30.565437+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Jalisco apuntala liderazgo en América Latina en IA ética con estrategia construida de forma participativa con apoyo técnico de la UNESCO",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYWszQnY1ZEx2TXpmRnpoOGJ2ckpha3pnOEtzVjd6elEyWTdWRjdsWDQzVU5wTWtzM0JaTWpQNU5pV2VQaVZ5ZFFqTUx6TFN2dnFtOUhfWmlZdjR4T0xNcEJqN3pxVTV1WklyazhBNzVqenZRZGxkdzM3YXYteGpJWmdVWmpYajlhWFRjU3pRbGFNZmJVZ2NZaFVoNGwzMFBhXzJuZ0tibjdEUnVNUWMzWGlyaURlbnh2VER6b3dXMHpjblV5WnBzZVdzWjBUZDNwYnVlM2xlWEVjUlNNdVgtZ29rLVhZWUx3bTdHM2hiMThMN2pFd1RUU0lTRF9uWXE3RllISVQ0dDBVbmFLMGc?oc=5",
-    "d": "2026-12-25T18:02:38+00:00",
-    "f": "Alcaldes de México",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "etica",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-25T19:43:30.565437+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-25T19:43:30.565437+00:00",
- "updated_lima": "25/12/2026 14:43",
+ "updated": "2026-12-25T19:50:32.572402+00:00",
+ "updated_lima": "25/12/2026 14:50",
  "schedule_lima": [
   "01:07",
   "03:07",
