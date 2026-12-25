@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-25T10:07:17.688613+00:00",
+ "checked": "2026-12-25T10:20:04.391175+00:00",
  "changes": {
-  "checked": "2026-12-25T10:07:17.688613+00:00",
-  "baseline": "2026-12-25T08:20:22.273089+00:00",
+  "checked": "2026-12-25T10:20:04.391175+00:00",
+  "baseline": "2026-12-25T10:07:17.688613+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-25T10:07:17.688613+00:00",
- "updated_lima": "25/12/2026 05:07",
+ "updated": "2026-12-25T10:20:04.391175+00:00",
+ "updated_lima": "25/12/2026 05:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "elcomercio",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "gobpe",
@@ -155,9 +155,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 55
   },
   {
    "id": "uso-pe",
@@ -187,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "id": "normas-mundo",
