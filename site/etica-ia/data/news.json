@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-25T06:20:12.106901+00:00",
+ "checked": "2026-12-25T08:07:16.216825+00:00",
  "changes": {
-  "checked": "2026-12-25T06:20:12.106901+00:00",
-  "baseline": "2026-12-25T06:07:29.824052+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-25T05:45:03.440069+00:00",
-  "baseline": "2026-12-25T04:20:14.928717+00:00",
+  "checked": "2026-12-25T08:07:16.216825+00:00",
+  "baseline": "2026-12-25T06:20:12.106901+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "El sobrino del Rey del Pop niega el uso de IA para alterar diálogos en 'Michael'",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0g0MVVjNHdZeUduOURFUzlKZ2d3ZXNMdHR0RFczTEdSUm85bVpwNklfQnZWVWRwczRibFlzaVA1TUQycDRRX1pjS1BqMWI4bjF4NkRLcWZjTUFKaGZEem5oMm5FbzYwRWtpazlrSFg5S3dIUGowV21kZDFOek9PSUlLajdOZHBsQnZQUmZOWG1hYXc1akdSbjlFNnBQbHdKRzJmWHh6bnpudE04eU9ydFRRMENIRTZWVDdFRUVHVHBOVnd3S1lnZ2ZB0gHkAUFVX3lxTE81aHpTVWw4eDRPS3FkSWhDUlhWQU94QUZTZUJFVmxzaWlZRFNUcC15MDRBM1Rja2VyRDlseXpYZkthbGZiRXJacTQwQks5UWZ2S1dxQ2NONnZLa0UwQU9fdGo3c1lrckhxQ1B6Q2hjRDRMZ241M1lyNXJHUzdudW5RQ2ZzeFIwbHN0MUtJakFEQjBUaExzNVJuUHJISGtzV00zVUVTdmZPdzRkTWlISktKT0xpUjBRR0g5UkhLeFBZd2lrMHFZVzZ6RnNxLXpIbDBRQTE5UmNIQlJYXzQzbWxxMHAzRQ?oc=5",
-    "d": "2026-12-24T19:10:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-25T02:30:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
     "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-25T06:20:12.106901+00:00",
- "updated_lima": "25/12/2026 01:20",
+ "last_changes": {
+  "checked": "2026-12-25T08:07:16.216825+00:00",
+  "baseline": "2026-12-25T06:20:12.106901+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-25T02:30:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-25T08:07:16.216825+00:00",
+ "updated_lima": "25/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cepal",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+   "d": "2026-12-25T02:30:00+00:00",
+   "f": "El Vocero de Puerto Rico",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "El sobrino del Rey del Pop niega el uso de IA para alterar diálogos en 'Michael'",
    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0g0MVVjNHdZeUduOURFUzlKZ2d3ZXNMdHR0RFczTEdSUm85bVpwNklfQnZWVWRwczRibFlzaVA1TUQycDRRX1pjS1BqMWI4bjF4NkRLcWZjTUFKaGZEem5oMm5FbzYwRWtpazlrSFg5S3dIUGowV21kZDFOek9PSUlLajdOZHBsQnZQUmZOWG1hYXc1akdSbjlFNnBQbHdKRzJmWHh6bnpudE04eU9ydFRRMENIRTZWVDdFRUVHVHBOVnd3S1lnZ2ZB0gHkAUFVX3lxTE81aHpTVWw4eDRPS3FkSWhDUlhWQU94QUZTZUJFVmxzaWlZRFNUcC15MDRBM1Rja2VyRDlseXpYZkthbGZiRXJacTQwQks5UWZ2S1dxQ2NONnZLa0UwQU9fdGo3c1lrckhxQ1B6Q2hjRDRMZ241M1lyNXJHUzdudW5RQ2ZzeFIwbHN0MUtJakFEQjBUaExzNVJuUHJISGtzV00zVUVTdmZPdzRkTWlISktKT0xpUjBRR0g5UkhLeFBZd2lrMHFZVzZ6RnNxLXpIbDBRQTE5UmNIQlJYXzQzbWxxMHAzRQ?oc=5",
