@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-25T10:20:04.391175+00:00",
+ "checked": "2026-12-25T12:07:13.725142+00:00",
  "changes": {
-  "checked": "2026-12-25T10:20:04.391175+00:00",
-  "baseline": "2026-12-25T10:07:17.688613+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-25T08:07:16.216825+00:00",
-  "baseline": "2026-12-25T06:20:12.106901+00:00",
+  "checked": "2026-12-25T12:07:13.725142+00:00",
+  "baseline": "2026-12-25T10:20:04.391175+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-    "d": "2026-12-25T02:30:00+00:00",
-    "f": "El Vocero de Puerto Rico",
+    "t": "Senadora Elizabeth Warren critica regulación de la IA",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+    "d": "2026-12-10T08:00:00+00:00",
+    "f": "Enfoque Digital TV",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas.mx",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-25T10:20:04.391175+00:00",
- "updated_lima": "25/12/2026 05:20",
+ "last_changes": {
+  "checked": "2026-12-25T12:07:13.725142+00:00",
+  "baseline": "2026-12-25T10:20:04.391175+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Senadora Elizabeth Warren critica regulación de la IA",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+    "d": "2026-12-10T08:00:00+00:00",
+    "f": "Enfoque Digital TV",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T02:47:17+00:00",
+    "f": "24-horas.mx",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-25T12:07:13.725142+00:00",
+ "updated_lima": "25/12/2026 07:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +113,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "elcomercio",
@@ -96,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -116,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "infobae",
@@ -126,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cepal",
@@ -156,7 +193,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -974,7 +1011,7 @@
    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
    "d": "2026-12-16T02:47:17+00:00",
-   "f": "24-horas",
+   "f": "24-horas.mx",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
@@ -1607,6 +1644,17 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Senadora Elizabeth Warren critica regulación de la IA",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
+   "d": "2026-12-10T08:00:00+00:00",
+   "f": "Enfoque Digital TV",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
