@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-25T12:07:13.725142+00:00",
+ "checked": "2026-12-25T12:20:54.331492+00:00",
  "changes": {
-  "checked": "2026-12-25T12:07:13.725142+00:00",
-  "baseline": "2026-12-25T10:20:04.391175+00:00",
+  "checked": "2026-12-25T12:20:54.331492+00:00",
+  "baseline": "2026-12-25T12:07:13.725142+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Senadora Elizabeth Warren critica regulación de la IA",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHVYWkx3ZTl5Tk1oZVA5bXpmN3RjeVBZNHU2Q3VDcmptTzlrNW1zMVpEZlpVSXI0ZmxfUjlOUms2V1lXcWt0R1dIc1JSYzhzT0ZSZjNuM3BtMUVHYm9MUDhEMWpTcGtmMW5LaEJ3LXhMOVVvOElCX0hhNUxKbTdUU05aSHJPZnJYaEpjUzZmeFpsQk5sdTQ3OWFsaWhVMm43N2ZBb2NHTnp3blFyVmxBVnRCNGZkeFRFMzBF?oc=5",
-    "d": "2026-12-10T08:00:00+00:00",
-    "f": "Enfoque Digital TV",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-    "d": "2026-12-16T02:47:17+00:00",
-    "f": "24-horas.mx",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-25T12:07:13.725142+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-25T12:07:13.725142+00:00",
- "updated_lima": "25/12/2026 07:07",
+ "updated": "2026-12-25T12:20:54.331492+00:00",
+ "updated_lima": "25/12/2026 07:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cepal",
@@ -213,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
