@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-25T04:20:14.928717+00:00",
+ "checked": "2026-12-25T05:45:03.440069+00:00",
  "changes": {
-  "checked": "2026-12-25T04:20:14.928717+00:00",
-  "baseline": "2026-12-25T04:07:13.216639+00:00",
+  "checked": "2026-12-25T05:45:03.440069+00:00",
+  "baseline": "2026-12-25T04:20:14.928717+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-25T04:07:13.216639+00:00",
-  "baseline": "2026-12-25T02:20:06.164893+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
-    "d": "2026-12-21T17:28:00+00:00",
-    "f": "Uniradio Informa",
-    "r": "Mundo",
+    "t": "El sobrino del Rey del Pop niega el uso de IA para alterar diálogos en 'Michael'",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0g0MVVjNHdZeUduOURFUzlKZ2d3ZXNMdHR0RFczTEdSUm85bVpwNklfQnZWVWRwczRibFlzaVA1TUQycDRRX1pjS1BqMWI4bjF4NkRLcWZjTUFKaGZEem5oMm5FbzYwRWtpazlrSFg5S3dIUGowV21kZDFOek9PSUlLajdOZHBsQnZQUmZOWG1hYXc1akdSbjlFNnBQbHdKRzJmWHh6bnpudE04eU9ydFRRMENIRTZWVDdFRUVHVHBOVnd3S1lnZ2ZB0gHkAUFVX3lxTE81aHpTVWw4eDRPS3FkSWhDUlhWQU94QUZTZUJFVmxzaWlZRFNUcC15MDRBM1Rja2VyRDlseXpYZkthbGZiRXJacTQwQks5UWZ2S1dxQ2NONnZLa0UwQU9fdGo3c1lrckhxQ1B6Q2hjRDRMZ241M1lyNXJHUzdudW5RQ2ZzeFIwbHN0MUtJakFEQjBUaExzNVJuUHJISGtzV00zVUVTdmZPdzRkTWlISktKT0xpUjBRR0g5UkhLeFBZd2lrMHFZVzZ6RnNxLXpIbDBRQTE5UmNIQlJYXzQzbWxxMHAzRQ?oc=5",
+    "d": "2026-12-24T19:10:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-25T04:20:14.928717+00:00",
- "updated_lima": "24/12/2026 23:20",
+ "last_changes": {
+  "checked": "2026-12-25T05:45:03.440069+00:00",
+  "baseline": "2026-12-25T04:20:14.928717+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "El sobrino del Rey del Pop niega el uso de IA para alterar diálogos en 'Michael'",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0g0MVVjNHdZeUduOURFUzlKZ2d3ZXNMdHR0RFczTEdSUm85bVpwNklfQnZWVWRwczRibFlzaVA1TUQycDRRX1pjS1BqMWI4bjF4NkRLcWZjTUFKaGZEem5oMm5FbzYwRWtpazlrSFg5S3dIUGowV21kZDFOek9PSUlLajdOZHBsQnZQUmZOWG1hYXc1akdSbjlFNnBQbHdKRzJmWHh6bnpudE04eU9ydFRRMENIRTZWVDdFRUVHVHBOVnd3S1lnZ2ZB0gHkAUFVX3lxTE81aHpTVWw4eDRPS3FkSWhDUlhWQU94QUZTZUJFVmxzaWlZRFNUcC15MDRBM1Rja2VyRDlseXpYZkthbGZiRXJacTQwQks5UWZ2S1dxQ2NONnZLa0UwQU9fdGo3c1lrckhxQ1B6Q2hjRDRMZ241M1lyNXJHUzdudW5RQ2ZzeFIwbHN0MUtJakFEQjBUaExzNVJuUHJISGtzV00zVUVTdmZPdzRkTWlISktKT0xpUjBRR0g5UkhLeFBZd2lrMHFZVzZ6RnNxLXpIbDBRQTE5UmNIQlJYXzQzbWxxMHAzRQ?oc=5",
+    "d": "2026-12-24T19:10:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-25T05:45:03.440069+00:00",
+ "updated_lima": "25/12/2026 00:45",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "cepal",
@@ -136,7 +149,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "unesco",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 58
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "El sobrino del Rey del Pop niega el uso de IA para alterar diálogos en 'Michael'",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0g0MVVjNHdZeUduOURFUzlKZ2d3ZXNMdHR0RFczTEdSUm85bVpwNklfQnZWVWRwczRibFlzaVA1TUQycDRRX1pjS1BqMWI4bjF4NkRLcWZjTUFKaGZEem5oMm5FbzYwRWtpazlrSFg5S3dIUGowV21kZDFOek9PSUlLajdOZHBsQnZQUmZOWG1hYXc1akdSbjlFNnBQbHdKRzJmWHh6bnpudE04eU9ydFRRMENIRTZWVDdFRUVHVHBOVnd3S1lnZ2ZB0gHkAUFVX3lxTE81aHpTVWw4eDRPS3FkSWhDUlhWQU94QUZTZUJFVmxzaWlZRFNUcC15MDRBM1Rja2VyRDlseXpYZkthbGZiRXJacTQwQks5UWZ2S1dxQ2NONnZLa0UwQU9fdGo3c1lrckhxQ1B6Q2hjRDRMZ241M1lyNXJHUzdudW5RQ2ZzeFIwbHN0MUtJakFEQjBUaExzNVJuUHJISGtzV00zVUVTdmZPdzRkTWlISktKT0xpUjBRR0g5UkhLeFBZd2lrMHFZVzZ6RnNxLXpIbDBRQTE5UmNIQlJYXzQzbWxxMHAzRQ?oc=5",
+   "d": "2026-12-24T19:10:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTWhPUkwycVdUMVR2MkJkSWh1R05nVVlUSm1SY0wtV2xYWmJ1ME1SZ0Y1QVM1UDNZblRTb1U4bHhKLUVZV3hVZU5aUk9pX09qYnp5TE1IdGtTN2Q3a0FRbDRFVDBpSXZnY2l3bVJVYVVBUThmd2l3TUpGY08zZE04eHVFUVlleDkzUmFsTlNTbWVfVy1HSklzcFFGSTk0MERPbXQtTVNtZ2NVazFNdndDSkFNN2FOWmZGVXVfbVlxRG5SV0tRQnN2SWJ6UGQ0UFE0SklIcUs0M25tbnhGOW5wRy1QTEZVbFowMXJFVmZTUGJnYU5XTGFkWUhIVXRTRTdZSmppaFZJYzRFX0R2VFk2UXVHLTJWcXBNaC1yV0lwVFRPSVRsUkE2TWlSeTAzSzJvaVNocWhlRUR0eEtTa1ZB0gHaAkFVX3lxTE5tOEtRdUdhZnlZWDdPQTVGZDE2aU81VGVJME5zRS05dUp6X2otcmZvcURqYXppRlBFQXRCU2VYTS16Z3A0dWJhNTRQSmNvU1ZRb1FKTm0wNWgxa2VsbjNwNlpYWjVVcU1aNXh6MTFoMGJPQWhiQzFudDVLblNXZExOd3RfTHZvMTZxOXktZ0pneXVjZEdOcVo1UHRrN3N0cW1PbU1nYm5yTGVKM2tBZXA5eXIxRjdIbzZkbkVUaGNZUktpR20wZHhWUDVmVzdYeFpCN3NyaHg2aWpJcFVWTXZPSFJzeGhPdHRFWV9Xeno3Zlh3UTZUbHMzV2kzeFRJeUJYVUtpUXZaTFFpRlc1Y0dMQW1zTnVUMGcyWjg0Nzl0LUgzd0JoXzdkNUVRSnc4bzRSWXZlaVVxeEI5b1ZVT3pfQ0d3MmpFZ3RlRFpROE56QUVscU1vZF9VdGc?oc=5",
