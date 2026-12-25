@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-25T00:20:01.454846+00:00",
+ "checked": "2026-12-25T02:07:13.779917+00:00",
  "changes": {
-  "checked": "2026-12-25T00:20:01.454846+00:00",
-  "baseline": "2026-12-25T00:13:21.473344+00:00",
+  "checked": "2026-12-25T02:07:13.779917+00:00",
+  "baseline": "2026-12-25T00:20:01.454846+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-25T00:20:01.454846+00:00",
- "updated_lima": "24/12/2026 19:20",
+ "updated": "2026-12-25T02:07:13.779917+00:00",
+ "updated_lima": "24/12/2026 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "id": "elcomercio",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "id": "cepal",
@@ -136,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "unesco",
