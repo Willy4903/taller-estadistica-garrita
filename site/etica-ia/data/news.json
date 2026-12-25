@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-25T19:50:32.572402+00:00",
+ "checked": "2026-12-25T20:07:13.623441+00:00",
  "changes": {
-  "checked": "2026-12-25T19:50:32.572402+00:00",
-  "baseline": "2026-12-25T19:43:30.565437+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-25T19:43:30.565437+00:00",
-  "baseline": "2026-12-25T18:20:11.749459+00:00",
+  "checked": "2026-12-25T20:07:13.623441+00:00",
+  "baseline": "2026-12-25T19:50:32.572402+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Jalisco apuntala liderazgo en América Latina en IA ética con estrategia construida de forma participativa con apoyo técnico de la UNESCO",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYWszQnY1ZEx2TXpmRnpoOGJ2ckpha3pnOEtzVjd6elEyWTdWRjdsWDQzVU5wTWtzM0JaTWpQNU5pV2VQaVZ5ZFFqTUx6TFN2dnFtOUhfWmlZdjR4T0xNcEJqN3pxVTV1WklyazhBNzVqenZRZGxkdzM3YXYteGpJWmdVWmpYajlhWFRjU3pRbGFNZmJVZ2NZaFVoNGwzMFBhXzJuZ0tibjdEUnVNUWMzWGlyaURlbnh2VER6b3dXMHpjblV5WnBzZVdzWjBUZDNwYnVlM2xlWEVjUlNNdVgtZ29rLVhZWUx3bTdHM2hiMThMN2pFd1RUU0lTRF9uWXE3RllISVQ0dDBVbmFLMGc?oc=5",
-    "d": "2026-12-25T18:02:38+00:00",
-    "f": "Alcaldes de México",
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T08:00:00+00:00",
+    "f": "24-horas.mx",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
     "c": "etica",
-    "topic": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-25T19:50:32.572402+00:00",
- "updated_lima": "25/12/2026 14:50",
+ "last_changes": {
+  "checked": "2026-12-25T20:07:13.623441+00:00",
+  "baseline": "2026-12-25T19:50:32.572402+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T08:00:00+00:00",
+    "f": "24-horas.mx",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-25T20:07:13.623441+00:00",
+ "updated_lima": "25/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cepal",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -938,6 +951,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+   "d": "2026-12-16T08:00:00+00:00",
+   "f": "24-horas.mx",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
    "d": "2026-12-16T07:32:13+00:00",
@@ -1011,17 +1035,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-   "d": "2026-12-16T02:47:17+00:00",
-   "f": "24-horas.mx",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
