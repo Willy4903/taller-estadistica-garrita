@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-25T20:19:46.663872+00:00",
+ "checked": "2026-12-25T22:07:13.871191+00:00",
  "changes": {
-  "checked": "2026-12-25T20:19:46.663872+00:00",
-  "baseline": "2026-12-25T20:07:13.623441+00:00",
+  "checked": "2026-12-25T22:07:13.871191+00:00",
+  "baseline": "2026-12-25T20:19:46.663872+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-25T20:07:13.623441+00:00",
-  "baseline": "2026-12-25T19:50:32.572402+00:00",
-  "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-    "d": "2026-12-16T08:00:00+00:00",
-    "f": "24-horas.mx",
-    "r": "Latam",
+    "t": "ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFZDNGJTeXlfdjVfcVpDVkhQYV9BZUtnS2VCbHRFQjA1RzRVRFJ5cFhYbjcxLVowR252SUowQkVyLVBHZGw2YTlqVU9kclU2YVdqTFpmU1VsMW5ZTURVci1HcTJWVlBJN3loVWZyRHFlejM0XzNlRkNmQlB5VUN6TFE1b3BpdUlzeW16Z0RfQnR5NzdBSVkwbHZuQkhoY0U5am5ZbGQ0bjJrV0lvRHBzbnk0YU1LbFplcnA5T1ZRTzI4a29jREZuVUtyTmFERXfSAeoBQVVfeXFMUG5XRDd5MlExZGc0RkpPMnYwUkxBWUZTRUliNFJrVFk0bTBNNUVBdGlnU2NaS0wtUVEwbU90SDRyMlBuTUwzbHJTZFdWYVFrc3pSYUxKXzJyWXFBZi1QTWxnQ1Y2aENsZ21JNEJiUTh3YTA1OGxjdlBtMWdEYXpUMkl1ZjFzQ3dTQ2QzblhheEg5OEVmLUxrUVVaTUN5Q3lWMHFoblB1M0FBU2xXdm5NeEJNRHczeXVBbmZucEtDb1gzX3A0cmFiSmd3WmJFUWJMSnR2X3o5NXB0TWltVzUzQnU4T3g5Vi1aNm9R?oc=5",
+    "d": "2026-12-24T14:06:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
+    "src": "infobae",
     "c": "etica",
-    "topic": "normativa",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-25T20:40:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-25T20:19:46.663872+00:00",
- "updated_lima": "25/12/2026 15:19",
+ "last_changes": {
+  "checked": "2026-12-25T22:07:13.871191+00:00",
+  "baseline": "2026-12-25T20:19:46.663872+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFZDNGJTeXlfdjVfcVpDVkhQYV9BZUtnS2VCbHRFQjA1RzRVRFJ5cFhYbjcxLVowR252SUowQkVyLVBHZGw2YTlqVU9kclU2YVdqTFpmU1VsMW5ZTURVci1HcTJWVlBJN3loVWZyRHFlejM0XzNlRkNmQlB5VUN6TFE1b3BpdUlzeW16Z0RfQnR5NzdBSVkwbHZuQkhoY0U5am5ZbGQ0bjJrV0lvRHBzbnk0YU1LbFplcnA5T1ZRTzI4a29jREZuVUtyTmFERXfSAeoBQVVfeXFMUG5XRDd5MlExZGc0RkpPMnYwUkxBWUZTRUliNFJrVFk0bTBNNUVBdGlnU2NaS0wtUVEwbU90SDRyMlBuTUwzbHJTZFdWYVFrc3pSYUxKXzJyWXFBZi1QTWxnQ1Y2aENsZ21JNEJiUTh3YTA1OGxjdlBtMWdEYXpUMkl1ZjFzQ3dTQ2QzblhheEg5OEVmLUxrUVVaTUN5Q3lWMHFoblB1M0FBU2xXdm5NeEJNRHczeXVBbmZucEtDb1gzX3A0cmFiSmd3WmJFUWJMSnR2X3o5NXB0TWltVzUzQnU4T3g5Vi1aNm9R?oc=5",
+    "d": "2026-12-24T14:06:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-25T20:40:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-25T22:07:13.871191+00:00",
+ "updated_lima": "25/12/2026 17:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -126,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cepal",
@@ -136,7 +173,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "unesco",
@@ -201,6 +238,17 @@
  ],
  "items": [
   {
+   "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+   "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+   "d": "2026-12-25T20:40:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
    "t": "Jalisco apuntala liderazgo en América Latina en IA ética con estrategia construida de forma participativa con apoyo técnico de la UNESCO",
    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYWszQnY1ZEx2TXpmRnpoOGJ2ckpha3pnOEtzVjd6elEyWTdWRjdsWDQzVU5wTWtzM0JaTWpQNU5pV2VQaVZ5ZFFqTUx6TFN2dnFtOUhfWmlZdjR4T0xNcEJqN3pxVTV1WklyazhBNzVqenZRZGxkdzM3YXYteGpJWmdVWmpYajlhWFRjU3pRbGFNZmJVZ2NZaFVoNGwzMFBhXzJuZ0tibjdEUnVNUWMzWGlyaURlbnh2VER6b3dXMHpjblV5WnBzZVdzWjBUZDNwYnVlM2xlWEVjUlNNdVgtZ29rLVhZWUx3bTdHM2hiMThMN2pFd1RUU0lTRF9uWXE3RllISVQ0dDBVbmFLMGc?oc=5",
    "d": "2026-12-25T18:02:38+00:00",
@@ -210,17 +258,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "etica"
-  },
-  {
-   "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
-   "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
-   "d": "2026-12-25T16:40:46+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
@@ -254,6 +291,17 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFZDNGJTeXlfdjVfcVpDVkhQYV9BZUtnS2VCbHRFQjA1RzRVRFJ5cFhYbjcxLVowR252SUowQkVyLVBHZGw2YTlqVU9kclU2YVdqTFpmU1VsMW5ZTURVci1HcTJWVlBJN3loVWZyRHFlejM0XzNlRkNmQlB5VUN6TFE1b3BpdUlzeW16Z0RfQnR5NzdBSVkwbHZuQkhoY0U5am5ZbGQ0bjJrV0lvRHBzbnk0YU1LbFplcnA5T1ZRTzI4a29jREZuVUtyTmFERXfSAeoBQVVfeXFMUG5XRDd5MlExZGc0RkpPMnYwUkxBWUZTRUliNFJrVFk0bTBNNUVBdGlnU2NaS0wtUVEwbU90SDRyMlBuTUwzbHJTZFdWYVFrc3pSYUxKXzJyWXFBZi1QTWxnQ1Y2aENsZ21JNEJiUTh3YTA1OGxjdlBtMWdEYXpUMkl1ZjFzQ3dTQ2QzblhheEg5OEVmLUxrUVVaTUN5Q3lWMHFoblB1M0FBU2xXdm5NeEJNRHczeXVBbmZucEtDb1gzX3A0cmFiSmd3WmJFUWJMSnR2X3o5NXB0TWltVzUzQnU4T3g5Vi1aNm9R?oc=5",
+   "d": "2026-12-24T14:06:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
@@ -2971,17 +3019,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
-   "d": "2026-11-25T21:56:00+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
