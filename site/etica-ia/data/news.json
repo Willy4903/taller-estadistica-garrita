@@ -1,73 +1,49 @@
 {
- "checked": "2026-12-25T18:07:10.822533+00:00",
+ "checked": "2026-12-25T18:20:11.749459+00:00",
  "changes": {
-  "checked": "2026-12-25T18:07:10.822533+00:00",
-  "baseline": "2026-12-25T16:19:43.884784+00:00",
+  "checked": "2026-12-25T18:20:11.749459+00:00",
+  "baseline": "2026-12-25T18:07:10.822533+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
-    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-25T16:40:46+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "Diario Altavoz",
-    "r": "Latam",
+    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
+    "d": "2026-12-09T08:12:45+00:00",
+    "f": "Reason Why",
+    "r": "Mundo",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-25T18:07:10.822533+00:00",
-  "baseline": "2026-12-25T16:19:43.884784+00:00",
+  "checked": "2026-12-25T18:20:11.749459+00:00",
+  "baseline": "2026-12-25T18:07:10.822533+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
-    "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-25T16:40:46+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "Diario Altavoz",
-    "r": "Latam",
+    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
+    "d": "2026-12-09T08:12:45+00:00",
+    "f": "Reason Why",
+    "r": "Mundo",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-25T18:07:10.822533+00:00",
- "updated_lima": "25/12/2026 13:07",
+ "updated": "2026-12-25T18:20:11.749459+00:00",
+ "updated_lima": "25/12/2026 13:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -193,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -233,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
@@ -1769,7 +1745,7 @@
   {
    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
-   "d": "2026-12-09T08:08:00+00:00",
+   "d": "2026-12-09T08:12:45+00:00",
    "f": "Reason Why",
    "r": "Mundo",
    "s": "",
