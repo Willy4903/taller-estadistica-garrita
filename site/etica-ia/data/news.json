@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-25T04:07:13.216639+00:00",
+ "checked": "2026-12-25T04:20:14.928717+00:00",
  "changes": {
-  "checked": "2026-12-25T04:07:13.216639+00:00",
-  "baseline": "2026-12-25T02:20:06.164893+00:00",
+  "checked": "2026-12-25T04:20:14.928717+00:00",
+  "baseline": "2026-12-25T04:07:13.216639+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Destaca Sheinbaum postura del Papa sobre regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktMHFrWkc0bG9lemZncGZKd1l5ZHhZZVhKengzU1F3ZEhGQ3IxSGxkd2xsZExSeFhEa2daSkNkUlcwZWt5WUNaQlZUOE1QejE4Slcwc2FZWkQzNG5rUkUxcDJjV1VsSzFaVWJqbTlnaWdFWE84bnhTUUxYTExqaF81NjdBTVRNdVZjaEhLVW96dFRKS3c5WkVzWWtWd0xaRFJyMWlJa216MVgyaU9NVHF0Y1lXdElTb01MUtIBwgFBVV95cUxNQm9UaGNYT0tMNHhhWU9pUlJmbm9ZYlNZZzBUU1RRbGg5cS13SWU0Nm90MUNRZ0tKbkFpUVZjWXp4V2RQZzBDWmpGUDM0SWFFRUhMNjhoSkd2eGp2TXFfZ2M5V1B6VzRQUEFMTktYOW9VX3dhMmNGSXFkU1NYOVB0bm1UVHVFMzFDblgtaHZ4WDBQOEVBQzhyM1ZveDg0Nm8zMkRsMmx6WnhvUjhjem9Pa3RzTjVGY2RQdzFTZ2hBNXl6UQ?oc=5",
-    "d": "2026-12-21T17:28:00+00:00",
-    "f": "Uniradio Informa",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-25T04:07:13.216639+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-25T04:07:13.216639+00:00",
- "updated_lima": "24/12/2026 23:07",
+ "updated": "2026-12-25T04:20:14.928717+00:00",
+ "updated_lima": "24/12/2026 23:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -209,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
