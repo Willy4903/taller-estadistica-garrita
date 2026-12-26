@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-26T07:19-05:00",
+ "updated_at": "2026-12-26T07:56-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -493,8 +493,14 @@
      "type": "renovacion",
      "status": "prensa",
      "detail": "",
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "sources": [
+      {
+       "title": "Alianza Lima confirmó la renovación de Eryc Castillo hasta 2029",
+       "outlet": "ESPN Argentina",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnpmbW9jcFpmQlRXTEs3SGYyc3Z5dUNCMDZMWHBkNjB2ZDFrRVZmd1kyNFlpUjdmRDFzVTViQkc1YkFfWm04ME51ZmpiZ0c1Y3Z4VXlvbkhlN1VOTFZfUUViSV9CRG94RzR4XzBELWVuRjl0YkZ5ZFVTNGctVjhmTzVnelZ4MzItZWxEWVV1QmpacHBmaTZOMmNGQU10c2Y2aC1vR0JQWWpHakg4Wm5n?oc=5",
+       "date": "2026-12-20T20:38-05:00"
+      },
       {
        "title": "¡Seguirá siendo ‘blanquiazul’! Eryc Castillo renovó con Alianza Lima hasta el 2029",
        "outlet": "El Comercio Perú",
@@ -2497,6 +2503,12 @@
      "date": "2026-11-11T03:00-05:00"
     },
     {
+     "title": "Se salvó Sporting Cristal: ADT estuvo cerca de anotar tras error en salida de Diego Enríquez [VIDEO]",
+     "outlet": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVVCODk1Mk0xQ2dWemhTUjRrQXNZNFNoMmozdlkwOEJNenNReWJCbFI5RG5EZW5hd0pEV1pkTUo5a1g5b01FLW95T3hxeW1MalBQTllhb2xoLVhJZUh3SkRldjM4RG1JVFpBWjUwQ0FxZTJ0ZHJMV19JcDBzYjBvQ19ORmxwLUhiUjlXbm5xZXFhQi1MVURHRDVpVTJiRkd6T2R3bVVEMC1VM3pBaFF6ZFVTazkxVGVldWZOaUFkMXNKZGh2OFdWTnIzVkVsRkhRQmc?oc=5",
+     "date": "2026-11-07T03:00-05:00"
+    },
+    {
      "title": "¿A qué hora juegan ADT vs. Sporting Cristal? El duelo que define la punta del Clausura",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWxvQ1I4dVMzSU9rMXlYVWR0d3JxYjdQY2lOeDY1TkU4Z0VUM0VrY2x4TzBEeW5ESGpCdHJaSVRxaWltRk04WTVacVk4eGtSNGF6QndNc0lEblpLaTF4X2JNUEMyUWtWSk9qSlN1M2FuamxQS3NrQzdYUF9TbXRzd2I0NVdxZHNhX2tLYWFOU1hWZmJlNlRjVUlmODU4X2VkTjBiRHFmNHFxZ3B0aVR6el9n?oc=5",
@@ -2722,92 +2734,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 56,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 47,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "items": 48,
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "USM": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T07:19-05:00"
+   "retrieved_at": "2026-12-26T07:56-05:00"
   }
  }
 }

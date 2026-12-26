@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-26T12:19:54Z",
+ "generado": "2026-12-26T12:56:46Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "¿Qué canal de TV pasará la Noche Crema 2027 de Universitario vs. Barcelona BSC de Ecuador?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjBNYThLMndfRXhsaEtYdF80c1ZPem5NbWVBYTg0eS1EVUYyTUZyemk5WVNUZS1RRUF6eVp3dkdvZnBXdDREZG5zQkJERWxCMUhJMGcwRXAyazNLaGVHODZXWmc0YlJrTTI5elRIUGhNRHhvcWFmQXhLYmk4U2FPb3ZGUUppZUtkbURRYmtTM2hsOW0zS2R4MzlId1hQS3luMVJIZU1pa2J3UzkxbElqdlRkM3piZEQtMFhOaXVWVTVLTzN5UEVLVlczcWNzT3p0MC1FYVYxUFJxYjjSAe8BQVVfeXFMTWh1TU1RX2lLanZFOUFvMi1XMUx2RldtSm5KbXdiOEprVlJMTW1lNEthcmV4N3g5cnhzN04tYTB1Y2NjU3V5aXl6bFdxbUszSzg2V0hrbUZiZjE3QTlPT0RfdkxCOXVMa2ktRmZuVnpFMVN1ODU5UTYwaVZPSkVncmNhY2Y0TXF3dVZWLUE3bGV0SnBDT1JseWpwTFJnSTYxOGNja1plTFVpdGhYQUNIek5rQTJOd2NSVXYxTHNGWnhfRjh6c051TnNDMHBxMEozS0Q3dlRoR3pCc0JqRnBaN3pYbzZRcUtDRkVPWU5fcm8?oc=5",
+   "source": "El Comercio Perú",
+   "source_url": "https://elcomercio.pe",
+   "date": "2026-12-26T11:00:00Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": true,
+   "u": true
+  },
   {
    "title": "Libertadores y Sudamericana 2027: el calendario que espera a los clubes peruanos %",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFNteVBXVUxUNTliVlFqVnVjMXJfaW5BRVZ1cDFXVU1TT0NJY3BhdDlld0RSLUhsSzF1V1pOWXpmSW4zS0pnT19kODhEd2VvdHQyVFY2TjMyR1dVb05xMTJlZ09aRFR6bm5DWnpiVEhYalRHTzZSMTVlNl92NktRZGxCWkt0UTNZTWJPUW9UX1pIemt5ejZudkdXbnRtX3Zl?oc=5",
@@ -280,17 +291,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-24T19:22:08Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario retumba el mercado y firmó a seleccionado peruano para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkJOanMyNWZLWVAwWllWcG50SGdmYjVPYkZkV3RXaWVrUEhWUGZKWkY2N3JqZ094d3k3VG1VZWdCR0hlRTFpck1lUXBOZEdGMHliNVA0VXBjdElGOS1VdjFRN3I3dWY0MDl6RFBSNTZpZTBPakRpbE5rMlBrY1dLT2NGVGpDTXprOVZpUlVXYTZYUUpaWGVXWlc2TEtBcDRYU0l2NV9YYWM4N1c1QmsxM29kV1A0cFp1MHNaUHVsSUtFQjV6NUNqcXZmZ0FCUGFRellZWmw4dWhpd3fSAeABQVVfeXFMUHB0cWQzeWQ1LWNZVTRfdUVuRWVNRHhMZ0ZtV1JNeXpfX09ONFEwcVlfNjE5Y1o3VHJxeGM4WEpYWkM2S0tXaHlaaWp3Vm0zUlR2a2xiOHF6SGxzNFlLQlpYaUd0U2ZWeU43QkJwbTlrMlZ4bjZodm5CMGhaM3FULUZYX0J0elFsZ2EwYjB6LXE1QWhnY0ZyMHd3Nm1jLVN4ajRvUUNENmF4RVVITHJpQ0doeEV0SUZhLUJZWGNpWjIwY04xQ0E5UGhDcUh6R2R4MkFxMngzMHZHUzFLbm04UVE?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-24T18:09:36Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -546,15 +546,15 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "89 titulares 2027"
+   "detalle": "88 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "47 titulares 2027"
+   "detalle": "46 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "80 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "34 titulares 2027"
+   "detalle": "33 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
