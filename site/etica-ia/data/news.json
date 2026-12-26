@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-26T18:45:52.933283+00:00",
+ "checked": "2026-12-26T18:52:31.016833+00:00",
  "changes": {
-  "checked": "2026-12-26T18:45:52.933283+00:00",
-  "baseline": "2026-12-26T18:20:09.629235+00:00",
+  "checked": "2026-12-26T18:52:31.016833+00:00",
+  "baseline": "2026-12-26T18:45:52.933283+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
-    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
-    "d": "2026-12-26T18:40:54+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-26T18:45:52.933283+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T18:45:52.933283+00:00",
- "updated_lima": "26/12/2026 13:45",
+ "updated": "2026-12-26T18:52:31.016833+00:00",
+ "updated_lima": "26/12/2026 13:52",
  "schedule_lima": [
   "01:07",
   "03:07",
