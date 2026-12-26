@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-26T02:19:53.174738+00:00",
+ "checked": "2026-12-26T04:07:15.284617+00:00",
  "changes": {
-  "checked": "2026-12-26T02:19:53.174738+00:00",
-  "baseline": "2026-12-26T02:07:12.785665+00:00",
+  "checked": "2026-12-26T04:07:15.284617+00:00",
+  "baseline": "2026-12-26T02:19:53.174738+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Inteligencia artificial: los demócratas impulsarán su regulación en EEUU",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGYzdk11b19mMkFqazRiZmRkVVFPV2JYMXBtWkowcGJ1WWJEbWpUckJjT1k5WDRuc0p4WG9FdnJLY0I5a3ZNMS1idlBiY25xUnlQbWozVm1BRENDWU0zOXNRc3Z1R291N0tHZTBnd0tmMmR5aW5QV3RCQWlycWhROHRWRlh4QUtTVmNTSnFiSzlpeUNJMG1ZRTNDWlRwVUl2YWxfSFU3Z3B0NENTUmlDeUdzR213S1Q2Z0lCVlI1Y1ZZQnA4akN3?oc=5",
-    "d": "2026-12-26T02:14:58+00:00",
-    "f": "Política Argentina",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-26T02:19:53.174738+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T02:19:53.174738+00:00",
- "updated_lima": "25/12/2026 21:19",
+ "updated": "2026-12-26T04:07:15.284617+00:00",
+ "updated_lima": "25/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,8 +75,9 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elcomercio",
@@ -109,7 +97,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -139,7 +127,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cepal",
