@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-25T23:59:59.069125+00:00",
+ "checked": "2026-12-26T00:07:12.494404+00:00",
  "changes": {
-  "checked": "2026-12-25T23:59:59.069125+00:00",
-  "baseline": "2026-12-25T23:52:37.639417+00:00",
+  "checked": "2026-12-26T00:07:12.494404+00:00",
+  "baseline": "2026-12-25T23:59:59.069125+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-25T23:59:59.069125+00:00",
- "updated_lima": "25/12/2026 18:59",
+ "updated": "2026-12-26T00:07:12.494404+00:00",
+ "updated_lima": "25/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "elcomercio",
@@ -128,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "infobae",
