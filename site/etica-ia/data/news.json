@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-26T05:39:37.553411+00:00",
+ "checked": "2026-12-26T05:48:32.809149+00:00",
  "changes": {
-  "checked": "2026-12-26T05:39:37.553411+00:00",
-  "baseline": "2026-12-26T04:19:38.098906+00:00",
+  "checked": "2026-12-26T05:48:32.809149+00:00",
+  "baseline": "2026-12-26T05:39:37.553411+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Chile aprobó en el Senado su ley de IA, pero sin niveles de riesgo, usos prohibidos ni multas propias",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTmx6WnloaGdfRnVMY3FFRmlpWWVSdGtJeXMzYUlZVk5sMUxfdTMydEl3cGU5MUVsNlBhOHFST0NOV3VVeTliNUpURms2c292UTN5dFFLZEI1OFZDS284V3Q1d2Z0SlQ2WnFQR2tpOXFNQTREZGZTNFI4YzdvUlNmZHgwYXdBOVctVU56WURPWFJlSGRVbGtrYVQ2Z3NrN1pkYjdIUlEtdDNZd2NDa1dRRVlFaW94SWRnaUx3aDdPdlJtMzQ5Q1F0Zno1YnlTcHhKWmZ4Y01rNVfSAfMBQVVfeXFMTnJvXzloVkwwYXNIdlZkRGRtTmNqdkhnUkFhb016V01yLUd3M1Y1ZmhieHlRY0ZoMENvdHhtbmFzbmMwNU5XbDlNMFU2NUJOek4yUklhOWhTRnNmV1hsTDhnTEJkRkZrd1pVZV93VTRDeW1IWTAxZ21Qam8zSk9fMVVuR1RMWmVuS2VCdHliQXdmVTZCRWZFaVE3Wk90X3czSGFSNU5lSkJmUXQwZ1pyM09KckhkdzAyajktREVxYUlIeTVhWnI0OFRPUnhZa3JNQ3IyU2Z1c0VzMUhLdXhqdjdsR0o2Znc5Mm1qY1RLTTZzdU9R?oc=5",
-    "d": "2026-12-23T11:42:00+00:00",
-    "f": "Infobae",
-    "r": "Latam",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-26T05:39:37.553411+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T05:39:37.553411+00:00",
- "updated_lima": "26/12/2026 00:39",
+ "updated": "2026-12-26T05:48:32.809149+00:00",
+ "updated_lima": "26/12/2026 00:48",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",
