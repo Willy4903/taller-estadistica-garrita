@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-26T02:19:11Z",
+ "generado": "2026-12-26T04:18:59Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Alianza Lima aseguró a campeón chileno para la Liga 1 y Libertadores: \"Hasta 2027\"",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGdpeWdwakduU1JuY3JGVU9CVFVBVnVLeDAxM04zclZFTGpuektXT3pFdG15Yzg2bHhlUWI1ZXBtdkpxYzBpZUlvN3JpUVJDTzhJSUY3VzA0cFh4MmJTaHhqc28yZ0Q1UFNDalh1S3YyTTJZanQwNTBoSVBFYnBMLXowYkVYekp2dUpKYTE5bmp4QjNNNVF5Y3U3YUlNeFVoZjRFZ2lFREtkUUd4Z0FfN2dvRm9rNHItZjVVUjdDdzktejcwMTlvbDdXONIB0AFBVV95cUxPY1Yxa1FMYmNUc0VYYlBOUUJNd0NjZThtYUlGb1ZfWGpwNnVGLXR3aWp1Y1VVVkF5MVlSR1lqVmF2Z0pqV2FLMGNqNlRMOG96YlowQ19fSmtub09SSzFUOHFyZU9MS2lkSjZfd29KS3NTM0tmMGhZUzc4MHd2bTV6NzFMZkg2UmNCMUpweUk0NEhXNTZrc2NzbDJHeURvajZCTzJBejA0di1BUENhS1pNbUNWXzNpTmtIUkJsaFFKQzIyZUNZeVczbi1oN19KcS1U?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-25T23:08:54Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "Alianza Lima anunció la renovación de Esteban Pavez para la Liga 1 y Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSU9qMFFOSGNBNGpnLTNsd1BvbGxITHNnU3pYUXN5dThCVlRfeENacm5UdEZpVjhoTWlkUExObVdkSEpHZWdlMUpHSHpGNmw4MndkelhicndIMi1UdWFXLUN2MHpMcVlhUHpjZzVDVUg3THpaanZMdE15OUFDU3lBSTlNWkZUeVQ1UU9pdXJ0WWl6ZDg2NGg2aERZeHlzbFlQM0VScDBfbU5BUGcxakZmOTdJYkJiT3NfbmJfVFZWaUpySUM0N3RIRllELTVPOG9GYXpLdUxmX1_SAfMBQVVfeXFMT2NjNVdWV2VLRXR1X3gweUxjdmtjNmV4RUkwVkFZVENNbXRjUjVmYWZVVm1WYk5jSWRRb2lIRmZwYmJfaGJJNUd3TXFlSnFyTjc0clA1MFVNNUlIWjJWWmNOMUxyWVJEZnp3ZU53aXYxZkNHMGNhX2hxOFhLZFBCQlRWNGxhYlR5RDQ3Z29UWl9ZTWNMYURjSWZScmtXUFB2dkRTYl9MdXpLSzFQVkxWcHh0R211RkNTRjZTMnNrNXFYYk5RYWhjSVBLUXpaWDNQdHdPUmRCRTU5aURaNnZYeXlmZllBMUhFVzdqLWtwTHRCOE5v?oc=5",
@@ -418,17 +429,6 @@
    "u": true
   },
   {
-   "title": "Fichajes Alianza Lima 2027: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTUtnaWxkYWkwOHdFX01OY3hsZWM2VzlYV0wyS25iZlhEUmljdlpVSFl6dnhmYTZlR19RVW5BTWQ0WENPOWZFS1dhRTNmLWZGeGZnM3A0NC1fcWdNbVI5RVBoTzFYUjNHeDVJN2ZkdXR0WGE2MTRlcU5tdWdZNUlYRUpBRXNMc3Zzak1SaGpUd1BnUUtzaXBnNU1hdkFrekpVMW5wOTVtclpfVTVPQTFoc0wwR1l1ei1aMVdMOWp4a0owdE84TGQ3VWREblZBUlR1ODNoVDdjbVRpNDVkNG5hT2thWdIB6AFBVV95cUxPWkFuU2U2cEVKMXJDUlZlaVNrbTFKNDZUbGlQOEdHX0hDVjRBbVNDQm1veng0QWFvNmdBcndMeDhMSWtSSGdFR05qamE4ZmJnZmlpTWMtR1p0OGxMRkZ0Yzg0cUMyNGFOb3E2SlJVSzdidFNKeVNVWWJYb0ZxU2V6QVRuc3VpV2EtVlFzcTRhSUg3RWNIWkpJZXV1WUFVeVJCellhb1Bna3ZhN09weG83LWNYa1RTUkE3QTM0dF9WeHBJLWd4QTNfRlQzZjYyT3lObmtUUWVmOFNYWEV6dU9ObjVPaTVMbF9z?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-21T22:34:07Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Liga 1 2027: Deportivo Binacional y otros 18 clubes figuran en una…",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFN1OTdXdzREYkRUVkZtcTlCbXlPbS05SVBka3RrVktCbUQ5dkVQVmRlQ0FrVXdPRVI3UUdWaFpSZVE4OVh0MXdQT0laaDhNU01sSHhVYzF6Q01USU1KMHNRelNKLTF6TmJHMlQ5bVhvOVRMaUVsaGxzT21fNl8tM2FYWi1nbHlTbVVRRkFDc3RUY1VvQjF5eUJyUHUtcnJ1cFJPZzhHc3RiT2ZBaWo2U29lVF9ub3NMcXdwNWtEX1VBSjJzRGRSMXRseElsWlJOc3N0cmVnZkk3aUZOTzZteExWTzd4T0RZUmFabFZBSkFOQ0hGY1E?oc=5",
    "source": "La Decana Radio Juliaca",
@@ -558,7 +558,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "5 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,

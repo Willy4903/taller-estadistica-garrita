@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-25T21:19-05:00",
+ "updated_at": "2026-12-25T23:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -1437,12 +1437,6 @@
    ],
    "rumores": [
     {
-     "title": "Cienciano busca darle mayor peso su ataque con delantero argentino, pedido expreso de Claudio Biaggio",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnN1bVQ5aU5mUG5jV2dJUHEtX3VoTWJ1WWhXakFpaFhPZVlQbHVXWnpReE1CUWlSZ2M5XzRnbDBCaGR2eWhRU3dmYURiVTduOFpBQUR5bE9Qb2VFVUVNcjFiZTBfMDVFN2ZxX3dNUWw0ZTMwbWo1Q0VqX3c0aUFrUUtNMEwtOGhNdmJUOExJWmF1M3dhbnJZanFEeU5BQ3hjUFJRdjVrekJBNldoN2Zvc0h2WHpoSWdXQlE?oc=5",
-     "date": "2026-12-17T11:30-05:00"
-    },
-    {
      "title": "Jugó contra Perú y ahora podría fichar por Cienciano para la Liga 1 2027",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOejdLRWJycWpJMXJhalFpMDRGUFoxRVZYclE4RVpjTGtUSTc4bHZGSzVabVh0cW5hdjFPalFKTk9uNW1DOU5lYnB0QXdENF90MU53aVlnZUVjdUEwR2ZSc3NZbUlneS13MVhpUmNfQzlUMW5iZjVqSEMwN2lidHZKRHAydWdGcUdQQmRUMVFha2lKd0dsY1VnT3ZCd1N0OFBLTGtFQzhTMmU2R0p3MENsTlpoS3pMRW9uc1lzeWcwbnVuRHdTWDdHNDdHeXVGc0FBc1YzZ0pNZURjNnZVUFpDN1RoVndwZw?oc=5",
@@ -1483,6 +1477,12 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWGJFeFhudy03WlNrZzVOWlVZTWJlZjdZU1h6aFJTSnpqWXBKQl85ZG1jLXNIVzlHeTBWdkpPcy1udV9COWxPZnU2aDQ5ZW9Pd1ZneHVBR21zbm9xZndYSXJQSTNoLTdQNDZ5RDZGN2RfUGZHb21IVU92VzRUa25pODdmM0Y1emRKMU40YzY1SlppNFQtR3BEeGo4d2NIU2dXcXduR3BTX3N1U2FfRVhBQk5tRDJKZDRDR01XS0ptOVFqSFlHVm1zckNUTzVrWkNlZ1loZFJpRy1pRWl1VGwzVXJXaS1QUnBvOHVMeW50ZGd6dTdTT3hoYmNHTDN5ZERVVEVlR0FKVHJjTVF2eHllZ2pockvSAagCQVVfeXFMUDFvM19DYTZEX1J3cGRKY05fTGZFRmNjQUZsTzQ5ajZEUjc3SERsRWs1UlcxZHJXZC1pcmhKalZBd1dicWRCQkdLQmJXZnZXcVNlbGpaSU9LMm5nd29LUzZPb2Z1bzNPS09fa2h2NU1qQXgwa0hRckY1YmZBQ1NFMnNGRGRkMER0aEVZcU1wTXU5Y2tuRC1vZWNfYU9MYjJZX1lOV0kwRTBULTRiTUI2RG91anEzdU1JZS1nMThGRkxsdEpOMGRYdkNwUFJ1UWFZek9OMDMzdUxJMnhWY0xuZU83eEV2c2ZDc19VRmI2YlZsYkJndHJVaW9UNkVPX2RsYTVJUUVuYVZLNnpmaERNUTRmOTdQNUY4Y2c1amNnODJpOFhicWNIMXA?oc=5",
      "date": "2026-11-26T03:00-05:00"
+    },
+    {
+     "title": "Cienciano pasó página tras salida de Horacio Melgarejo: Claudio Biaggio sería el nuevo director técnico para 2027",
+     "outlet": "Evidencia.pe",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
+     "date": "2026-11-25T03:00-05:00"
     }
    ]
   },
@@ -1761,6 +1761,12 @@
      "date": "2026-11-30T03:00-05:00"
     },
     {
+     "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes mencionó cuál podría ser la oncena con la que Sport Huancayo se mida ante Universitario en el estadio Monumental el próximo viernes 4 de diciembre. Ello, tras perder a dos jugadores claves como Daniel Porozo y Piero Magallanes ayer en el empate 0-0 por la semifinal de ida de la Liga 1.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUlJkMS0tbXdsWUNoM1FMQTY3cDZTX0JfNDlMVWdDbl9RRlg2RlFiRWNyeDhBOFV5VFVaNzB5TnQ2VzlpN29ON1lWN3NOX3MtSWEyUXpLZ2otZTZaSkFkbFh0YnR3QUFCZGZBVTN3djViZ1Z3clJva1BSRmtUUFNUS1dab1JWOU1RYzJpNGpvbzVNZGRybUVKMVJyQ1l1NjdOV3lkQldHYnM5VV9lNkN2YWdhS3BQcVljNkIzOHV3NmlHdW9zR3k0SEpqT3dhS0hXZC1DUkdjdmN6VUNRaklCdVdTNkQwYWUxSGxzeGlpcUllQQ?oc=5",
+     "date": "2026-11-30T03:00-05:00"
+    },
+    {
      "title": "Sport Huancayo se quedaría sin estadio si clasifica a la final de la Liga 1 2026: ¿Dónde jugaría como local ante Alianza Lima?",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZExUYU4tcFZieDFaV3liajJyVGlEdXdDOGJPenptVmZKWk1jNmFNOGFBbjk5MHhzOHVtQTZpbThqZWVuUWFQblllMGdTQnM3TExwR0R6a0JyLXBFVmF5UGZROEd1ejFBTm04THU5ZG9BNGhDYnFILXFoV0FJX0RSWFJtdTNBVmttWjZQOFZhVFUwNE1tLWZkTEhRcXp1QnpIWnVqX1VJbDB1VmwwM2lDcDNtalVXZzdtV2ltdWU1ZVcyY09EN2dBck14NDFVdVlDaDhjMzBmLWpEbi0tVUpsZ1ExRzR1QmQzLWxNMndWenp2N2h3MVhxUWdQUFRrR3BqV2JB0gGeAkFVX3lxTE5LZEc5UkE3MG0zdFRadjB0VEo3YWhtQmxyOTBuT3RCbDh2NDZKMTZaZ2V6ekEycTkzN3h4a2psazgtTm03Yk9odFBkWm9EQUVFVFItdGl3YXFWV2hJLWZDbnF3dG5nVWVySmM2U2tJR1dnNHRjRU56U2cycE52YmRFSkFJVjBOdkwteG9KcDQwQmNuWG1ibHFRQzlEZEJYb0xlcVFYRHA4eVhoaFdNNmVVZXVhM19ZY0tOaThtRWlRUmd2Z0ZKNjY4NUFKTERHOFlTaGJLdUJNdWJsckptS1dIb2RGaXpuVHdsQk4tblJWa1ZvOFVNczNiN0MwMGFpR1Q0TE5pRjV6dTNSSDZ0S1RBRGlVMlRBN0NsZHl1ekE?oc=5",
@@ -1771,12 +1777,6 @@
      "outlet": "Diario Ahora",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xS3daTjI3Z0tpdUVVRnBMaW44VmhQQmFoUWNXTV9lTEpJejc3ZEJabnhrY1Jla0pCemxwSkpvMmtGdG0tNzBiZ1AwOG1QSmRfNFdSSUl4ZWlJQS1tRkh1NzZ6bk9hREl1aUJEaXBhY3dLQzB2XzZTX1ZyZE5rUEU?oc=5",
      "date": "2026-11-27T03:00-05:00"
-    },
-    {
-     "title": "La gran duda de Fabián Bustos para Universitario vs Sport Huancayo: ¿Horacio Calcaterra llega a la semifinal ida por Liga 1 2026?",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUUdqLURhSGo2RG84Q1dtNXBtU0RYVndhZldzUWpjMzhfSl9odUlESTFHd1htVFRyaVQ1ZGNYZDNQak05SnpGRlFWZnUzbFBoM3J4eHVKYUo2aXJ6Sm1pYndlUXM3MTk0NFpXelViWEFrNkNmQkF2SXAtOWZfbEI4d3h1czRRS0x4NXlNUmh3cDRJREVWY0xDUmVkYm80cWVCREh1b1MxdldtTkVQemJUZm5TZ0UxZFl1NmRLWU1jTk1ZWlpPVTE5WHdMV3RXbXVYekZEWW41d0sxVlBlYWs0NlZGNUViZTRRWkdwRWh6ZjdvYnVRMzJiYUcxTXBGZ0gtYWpmemVTSdIBogJBVV95cUxNenB5Z1R3dkZwMnhLM3QxQ2FaRUd6OFE3QlJpVG1ucVBxLVZocW9WT2xURmdObC1RSTFmWmJIenl0bTJ0VXctYUdHNkNXSEVZSVh5WmtIVi1UUFBrMUJfek83a0VpemFTaThzQkpGblFRUFhJMFBFQ0N1azFMc0VDWTJ2SUI5Nmg1Q05wbDBQS3ozUkw4ME1OS29reDIxTmJRejVDUllKY3pFQVZhSWJCRC1pdi00Wm8ydFVMdVh2dUZCOVd1RjY3cEJwOUoxeFF5UVJJdUdOSzY1eFNnZHdncXdEVHBLb09fMUZlMlcxZWtkRnRxa05ha1hOcFlMVWxlcEtMWVF6RkEwVGl6QXFYdWFzSDFfeE41MW9sNjVIYmtDdw?oc=5",
-     "date": "2026-11-26T03:00-05:00"
     }
    ]
   },
@@ -2202,15 +2202,15 @@
      "date": "2026-11-29T03:00-05:00"
     },
     {
-     "title": "Édgar Lastre sorprende con su nuevo destino en Perú: fichó por Los Chankas pese al interés de Alianza Lima",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjN0MGx3bG1YNnkxYU5NQ1FqUzhHd3BUaldYTEFpa0RFbzhUUUJvbE5aa0FUeGVhSmYydE9aSU1zRTFZZWxLd0Rmclh3d2tjMDBrVWVjVUVBb3JIZld2ZkozSGw0UnhkN2h5YnIzb0JtbGxGZnc2TDYycVVlZDVCbENYUGNsSWZSU2FTMDIyNEstTUd5c2l1UlF2M0ZtRHhWR1VTcVdiVmJsQkVtc0Z2RWN4S2k3S1ZBeFBBY09taldLT2lLdXZTQ0JWMjZsdDFocnlZMzJ3WTdCNTRKU1lBTTlHakpTRDhsTnpn0gGGAkFVX3lxTE91MU1lN0RyM2JoNG1jM3hFWlpDVHVwUmNEdXN5Z2RUSEIzWDBtMU5PYkRiT0w3bk9XLUNwYjVLMjQyUmlQM0RDWTJjb0JzNXVvRGNDM3o0T050eENrdXJGTU5QZl82bVpEUzFvSWt3UXlqSDhGTzRLcXNrVkNGRzFoSGRTREdaSnBpd0tZWGlWUDVpeWtOV09ldGU0bUN2VmpDbHliNjdWQ3pYWF9DM0JCc0E4VFhVLThPajJuUG93TkpHeURtSzBvWU1HMzRpSkRlWklXR3FVaXVaOVM4bFEyWldtS3lfZDZkVkhLZVNFT3l2dTlPRG5la0lza21ObUNVLXFuZmc?oc=5",
-     "date": "2026-11-25T03:00-05:00"
-    },
-    {
      "title": "¿Y Alianza Lima? Edgar Lastre fue anunciado como nuevo jugador de Los Chankas",
      "outlet": "Agencia Andina",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFlSQnJNU3l4c3JTcWxVUUhnZ2Z2YkQ2U2xzRWNaUFctcXFqSXBxMEFyY1pfa2o0Zkd2LV9uZ1p3R0ZCNmdNN2dGeG5zNWcwVk1BTzFMcDRLa1o0RVFBSVdmeEQ2Xzloc2tiQmZ6bzJqUUFpM0l6TUdCWmJTcm05TjRhSzZnZ3l1Z21MRUZydW5WVEdEdTBQRVhGR1VmQlZ6aDAxZVM0bUdBZ2F3d1pvVk5aTjF3TVIyc1l3?oc=5",
+     "date": "2026-11-25T03:00-05:00"
+    },
+    {
+     "title": "Édgar Lastre sorprende con su nuevo destino en Perú: fichó por Los Chankas pese al interés de Alianza Lima",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjN0MGx3bG1YNnkxYU5NQ1FqUzhHd3BUaldYTEFpa0RFbzhUUUJvbE5aa0FUeGVhSmYydE9aSU1zRTFZZWxLd0Rmclh3d2tjMDBrVWVjVUVBb3JIZld2ZkozSGw0UnhkN2h5YnIzb0JtbGxGZnc2TDYycVVlZDVCbENYUGNsSWZSU2FTMDIyNEstTUd5c2l1UlF2M0ZtRHhWR1VTcVdiVmJsQkVtc0Z2RWN4S2k3S1ZBeFBBY09taldLT2lLdXZTQ0JWMjZsdDFocnlZMzJ3WTdCNTRKU1lBTTlHakpTRDhsTnpn0gGGAkFVX3lxTE91MU1lN0RyM2JoNG1jM3hFWlpDVHVwUmNEdXN5Z2RUSEIzWDBtMU5PYkRiT0w3bk9XLUNwYjVLMjQyUmlQM0RDWTJjb0JzNXVvRGNDM3o0T050eENrdXJGTU5QZl82bVpEUzFvSWt3UXlqSDhGTzRLcXNrVkNGRzFoSGRTREdaSnBpd0tZWGlWUDVpeWtOV09ldGU0bUN2VmpDbHliNjdWQ3pYWF9DM0JCc0E4VFhVLThPajJuUG93TkpHeURtSzBvWU1HMzRpSkRlWklXR3FVaXVaOVM4bFEyWldtS3lfZDZkVkhLZVNFT3l2dTlPRG5la0lza21ObUNVLXFuZmc?oc=5",
      "date": "2026-11-25T03:00-05:00"
     },
     {
@@ -2576,6 +2576,12 @@
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGh6U19jRjBiUXFzaG9teXE0VzFhRURDZHptNE1FUVBkSUt1TlhURHgtRTAzWmNXX2dnR0lqNFZlNExQTGtUSE12TWl4RVdVYmJ5SWIzUHZoZWVTdWRuek1OS1JBU0l0a2IySEFhNEhPaEpqTm8zMUItd1RRUDhyOGZnVWFVXzNYLUJjV0JLemF2YVl2djIwZWFZRVkyT1ZvVVZILUxKQmVpRndVT1E?oc=5",
      "date": "2026-11-23T03:00-05:00"
+    },
+    {
+     "title": "Liga 2: ¿Qué días se jugará la final entre San Martín y ADA Jaén?",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOHkzQUdnVmpLNU9BS2M3clNrcWlKaldXU2ZrbUlpRHBtQmg2UWp2MHJFcVhRRE5ldkNhYlR6Z0taSTlNY2dSU283ZmhsS1Nzb3dmRVpiRjl5SElzbE1vWWs2ZkxlNlhZVkM2Q1RpMnNSZ3paMjJfNEc0WjVCMHZheUl2ZHBfN1l6R3U4d2RxOXhLd3dydktCRGZSMXlOX1RSNUZncUNDUWRQZzJnSHBzdWhacFhEc1Z4RXZSWGRxSkJ0MDNzYURrVElDQlhxWlplV0E1WDc0a1NxRU1sbnJHNFQ5akRJRmVLOUhKemJKb1BLMldjQU1BTQ?oc=5",
+     "date": "2026-11-22T03:00-05:00"
     }
    ]
   },
@@ -2744,92 +2750,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 56,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 48,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 61,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-25T21:19-05:00"
+   "retrieved_at": "2026-12-25T23:19-05:00"
   }
  }
 }
