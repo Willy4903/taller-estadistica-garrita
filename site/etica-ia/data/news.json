@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-26T18:20:09.629235+00:00",
+ "checked": "2026-12-26T18:45:52.933283+00:00",
  "changes": {
-  "checked": "2026-12-26T18:20:09.629235+00:00",
-  "baseline": "2026-12-26T18:07:24.259868+00:00",
+  "checked": "2026-12-26T18:45:52.933283+00:00",
+  "baseline": "2026-12-26T18:20:09.629235+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-26T14:19:48.407823+00:00",
-  "baseline": "2026-12-26T14:07:12.440256+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
-    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
-    "d": "2026-12-25T14:56:34+00:00",
-    "f": "El Nuevo Día",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-26T18:40:54+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
     "c": "etica",
     "topic": "normativa",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-26T18:20:09.629235+00:00",
- "updated_lima": "26/12/2026 13:20",
+ "last_changes": {
+  "checked": "2026-12-26T18:45:52.933283+00:00",
+  "baseline": "2026-12-26T18:20:09.629235+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-26T18:40:54+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-26T18:45:52.933283+00:00",
+ "updated_lima": "26/12/2026 13:45",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -196,10 +209,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+   "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+   "d": "2026-12-26T18:40:54+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlBNUWR3RnlZVEJDMWRVYlBzR1FwS0NjVzBXaTNMZEJEcGFiSTJxb19DWEk3M2g3X2VMMUh2QVhOT2xpdHdtRmE1LWlidGhWX0VNMXVTbEl6ay1wemlobnhwajAyVzFHSkVjRHQweVhNbWhWUXNjZUs2aGxVRzNBeWRhSkxhZFE?oc=5",
@@ -208,17 +232,6 @@
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
-   "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
-   "d": "2026-12-26T11:44:31+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
-   "src": "elcomercio",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2947,28 +2960,6 @@
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Educación inclusiva: cómo la inteligencia artificial y la tecnología ayudan a transformar las aulas",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamV3WjI3MUxGeDhEZWh2X2VNSWpUTGhETm9sQXFMUGNuNTNiR0JjUlRfRFc0ZC1zOGRtYk9zUGlPWmNTRUVjbGxRWUxpZEZJYlpIaE14Z1lwQzltWngxSGFCNFFRMWJFMWZHeVRkZ3hrTkx6bC1Eay1VVGdhc3BpbFBOMlpXNUU5ZU03MC1lNzRCNVZkRGg2cmNNMmdFQ1J4R19nWlpnR2lOYU5oQ3EtVUpwTFA0cTg?oc=5",
-   "d": "2026-11-26T18:45:21+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Hochul firmó una ley que frenará la fabricación y venta de juguetes con IA en Nueva York por 5 años: ¿desde cuándo y qué productos estarán prohibidos?",
-   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQRFJ2aG5tTFpwdlJjRnpSRGhSay01aWw4M05RcFZEakZ4WGdBeGxwaXp1LWJKdzRWT0hydmRfa3Z4UU80NWlvNE9PdEJ1cHhTdkN0RlhPc284WjdIakdTNWRhNFZGek5UbG5rWXdhRnA1RlB6a1hhdWl6RTE0dDBCVGNZUFRPRTRvRzl6cVhXX0JWRndycEtJWERhaWdzc1lraFduX2JkaGl6aFRoTFZQMmF3b1l1UXFJS1lTeHZ2NnVqbjUwaDN1VmNWQkt6Yzh6czRhWERjWGlJekJnRUN3am00cEsySzVtT3NhTVVsTkgybXdRQlJJYTFCSzRRcUUwOHVsNDN0YzIyZS1UOF85UHpSNGtYRFlvZTZDWDBUaDktQ0QzNHlKZW80SDFxUk8zSk9wckpybnRNT1ZTMzR4NnFHbldQYlJCU1Z5TWxGQXVJM005S1B4X3l3?oc=5",
-   "d": "2026-11-26T18:38:06+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
    "c": "etica",
    "topic": "normativa"
   }
