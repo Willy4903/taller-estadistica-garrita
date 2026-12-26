@@ -1,20 +1,20 @@
 {
- "checked": "2026-12-26T14:07:12.440256+00:00",
+ "checked": "2026-12-26T14:19:48.407823+00:00",
  "changes": {
-  "checked": "2026-12-26T14:07:12.440256+00:00",
-  "baseline": "2026-12-26T12:57:26.757222+00:00",
+  "checked": "2026-12-26T14:19:48.407823+00:00",
+  "baseline": "2026-12-26T14:07:12.440256+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlBNUWR3RnlZVEJDMWRVYlBzR1FwS0NjVzBXaTNMZEJEcGFiSTJxb19DWEk3M2g3X2VMMUh2QVhOT2xpdHdtRmE1LWlidGhWX0VNMXVTbEl6ay1wemlobnhwajAyVzFHSkVjRHQweVhNbWhWUXNjZUs2aGxVRzNBeWRhSkxhZFE?oc=5",
-    "d": "2026-12-26T13:34:41+00:00",
-    "f": "Alerta Noticias Temuco.cl",
-    "r": "Latam",
+    "t": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
+    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
+    "d": "2026-12-25T14:56:34+00:00",
+    "f": "El Nuevo Día",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
@@ -22,28 +22,28 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-26T14:07:12.440256+00:00",
-  "baseline": "2026-12-26T12:57:26.757222+00:00",
+  "checked": "2026-12-26T14:19:48.407823+00:00",
+  "baseline": "2026-12-26T14:07:12.440256+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlBNUWR3RnlZVEJDMWRVYlBzR1FwS0NjVzBXaTNMZEJEcGFiSTJxb19DWEk3M2g3X2VMMUh2QVhOT2xpdHdtRmE1LWlidGhWX0VNMXVTbEl6ay1wemlobnhwajAyVzFHSkVjRHQweVhNbWhWUXNjZUs2aGxVRzNBeWRhSkxhZFE?oc=5",
-    "d": "2026-12-26T13:34:41+00:00",
-    "f": "Alerta Noticias Temuco.cl",
-    "r": "Latam",
+    "t": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
+    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
+    "d": "2026-12-25T14:56:34+00:00",
+    "f": "El Nuevo Día",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-26T14:07:12.440256+00:00",
- "updated_lima": "26/12/2026 09:07",
+ "updated": "2026-12-26T14:19:48.407823+00:00",
+ "updated_lima": "26/12/2026 09:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -128,9 +128,8 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "infobae",
@@ -140,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "cepal",
@@ -170,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -268,6 +267,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "etica"
+  },
+  {
+   "t": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
+   "d": "2026-12-25T14:56:34+00:00",
+   "f": "El Nuevo Día",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
@@ -2041,17 +2051,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
    "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -2061,6 +2060,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",

@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-26T12:56:46Z",
+ "generado": "2026-12-26T14:19:09Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -187,6 +187,17 @@
    "u": true
   },
   {
+   "title": "Universitario retumba el mercado y firmó a seleccionado peruano para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkJOanMyNWZLWVAwWllWcG50SGdmYjVPYkZkV3RXaWVrUEhWUGZKWkY2N3JqZ094d3k3VG1VZWdCR0hlRTFpck1lUXBOZEdGMHliNVA0VXBjdElGOS1VdjFRN3I3dWY0MDl6RFBSNTZpZTBPakRpbE5rMlBrY1dLT2NGVGpDTXprOVZpUlVXYTZYUUpaWGVXWlc2TEtBcDRYU0l2NV9YYWM4N1c1QmsxM29kV1A0cFp1MHNaUHVsSUtFQjV6NUNqcXZmZ0FCUGFRellZWmw4dWhpd3fSAeABQVVfeXFMUHB0cWQzeWQ1LWNZVTRfdUVuRWVNRHhMZ0ZtV1JNeXpfX09ONFEwcVlfNjE5Y1o3VHJxeGM4WEpYWkM2S0tXaHlaaWp3Vm0zUlR2a2xiOHF6SGxzNFlLQlpYaUd0U2ZWeU43QkJwbTlrMlZ4bjZodm5CMGhaM3FULUZYX0J0elFsZ2EwYjB6LXE1QWhnY0ZyMHd3Nm1jLVN4ajRvUUNENmF4RVVITHJpQ0doeEV0SUZhLUJZWGNpWjIwY04xQ0E5UGhDcUh6R2R4MkFxMngzMHZHUzFLbm04UVE?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-25T14:13:24Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Liga 1 2027: formato, cómo se jugará el torneo y cuándo empieza el fútbol peruano",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0pEUk5VOXJpdExOTFRVQkk3eFdpWkFHUnpKUmVHOXVGTnNNdnhUSmFDSHJNR29pWUZwbWlZc0hkSWdYUnpNSUJrQ2x1cENLMGhoVDBRWURLS1dkOFNUU0tVUTZGWGNOTG5kRk1Xb2tybzdQMVFwd3ZZRTZzSUJpbGF2c3Jld1RaMmhCSmdrSWNWbmlkUVoxa3kzbDVjZFJheHRkWUVaT09zT01iXzRYMS1ESE55VjdQZ1FhWjZrZHdxa2E1ZjhacHpn0gHPAUFVX3lxTE91NVlEbDYxZE03Qy1NV3E0WHNzcG1iVkZMUFFhNG9rcnpqOUlMNXJMcWJCVGZRd3ZuZXR3eU9LTzE3TVBzekRZT0dTak91TGJ4Wk9wMG9TaWllUEh0cmRscEtfbEkxcDQzeXpRLVQxWjc5U2xuNjBxdXpNVUtjR2J6RG5VeVV0VlVsQlBKc1Q5dDVPb3dJcVpvZlFlZEFMSE5FR2dvOU5JbjdBMmdLRlozTl9YTlNRNU90T0FlSTlnQ2h1UFI0ZkRFcE9rOS14RQ?oc=5",
    "source": "Diario Libero",
@@ -280,17 +291,6 @@
    "source": "Perú 21",
    "source_url": "https://peru21.pe",
    "date": "2026-12-24T19:27:35Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Se fue sin pena ni gloria de Universitario y ahora firmó por Comerciantes Unidos para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdFFvQXFCOXIyRi05TTc1amRXSnZDVmViMEJrNTJhOGtVallhaGZUaGlZSkF4bE1zRmlmVTM3LW5zTW1Kd2lKVnlidWdZRWNMWlJjTWpaNEJSbjZybVNDMWt1aDJaSU1nOS10a3FmcWpCWWJSZ3JzckdNRXpqenE3VXgwVTBya0VMX3hScFVGdjdvcU0tdExIcVZQZkFkWGlib2I0U0N6RW04ZXozUkNFTGhpRVQ2UHBuVTIwYXNZVmEtWC1oRVhhUGRjRV95emJkR0NlYUFIYnViTEMwTUZWQVo4dXBNYmJubVE4NWln0gHzAUFVX3lxTE5Nck82QkxUUTczUGdjb1Utei1JUnhzc3BjZ2JfSHk3OWtWeHpXWi1NNGVqVXMtNDhwakxaTC1XNS1RVUxBQm5XeFlNRmY2eV9BQWR3dVhSLVdFYk1zaVlsTVVfOXFuY2JTczR4MFE1UzBUd2t2LWtQQTZKQWlONHNULVBKNndOOExKOTBqclNpRkZsSnN0TzNaODVwRnE1RE5NVlZJaG94c1RzdU52ai0wMUlCYlBzc1NuZkZhcFdDS0Z0MlNUTjlFcTFzQ3dfQkFJRUgwWkpxWHVGbE5nNHlnOEpWMEpOQXdtU2h3Z3M1TVl3dw?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-24T19:22:08Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -546,11 +546,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "88 titulares 2027"
+   "detalle": "87 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "46 titulares 2027"
+   "detalle": "47 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -558,7 +558,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "7 titulares 2027"
+   "detalle": "8 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -570,7 +570,7 @@
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "24 titulares 2027"
+   "detalle": "23 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
