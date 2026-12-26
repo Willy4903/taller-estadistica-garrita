@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-26T00:18:59Z",
+ "generado": "2026-12-26T02:19:11Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -95,6 +95,17 @@
    "date": "2026-12-25T22:14:16Z",
    "section": "mercado",
    "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Mercado de fichajes Liga 1 2027: altas, bajas y renovaciones de Alianza, Universitario y Cristal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFNoT2lZblJZN1FuZzI1Vi1TNFVLZEduQjNSX0x2VUx3ODFzdmxucFEyTkowVHJiaWRBNkQxcHZNdUQzTnBabHFSY3VtY05PeTlJRTN2NEFERi14OVdjTExqVDlnaXdfQURXREg5ME1RaTY4d2JtaTZtTjlCcnZETGZHcV9ja3ZlekdReFM5NTNoSUMwUzBwRm14Q2ctbkk?oc=5",
+   "source": "Willax",
+   "source_url": "https://willax.pe",
+   "date": "2026-12-25T22:00:52Z",
+   "section": "mercado",
+   "type": "resumen",
    "rumor": false,
    "u": true
   },
@@ -261,17 +272,6 @@
    "section": "mercado",
    "type": "general",
    "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Alexander Domínguez aparece como opción en Universitario para el 2027",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVUtLNkp4WXFTREI1N1JieGgxbnZMM1lOd095OC1TRXlFb3lPSTU2QWJGQ3hlNDRscnFSdVNaelBXN3A4eWFCTjY2WVZGRnl4MWFnQzJ3Mmp0VGNDUkJ2Z0pZSjZISWxhUzAtcGhPSEZIZzh3OGU5eU0yU1d5Q3hpQVVDWkFCaXdZMDVtOElHY3d3Q1h1R2U0OFdMQURJQloxbWxRVEhSUGRzekxPZnk0OThGMnZ2d0poTUx2aGJUTzB1RFZLMkF5Tjh4SGVWeUtITFlwY01id0xlcUpHMkRyMg?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-24T17:36:36Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": true,
    "u": true
   },
   {
@@ -546,11 +546,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "87 titulares 2027"
+   "detalle": "89 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "48 titulares 2027"
+   "detalle": "45 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
