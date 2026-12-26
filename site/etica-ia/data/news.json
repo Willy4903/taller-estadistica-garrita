@@ -1,49 +1,49 @@
 {
- "checked": "2026-12-26T10:19:54.282210+00:00",
+ "checked": "2026-12-26T12:07:13.219269+00:00",
  "changes": {
-  "checked": "2026-12-26T10:19:54.282210+00:00",
-  "baseline": "2026-12-26T10:07:15.659060+00:00",
+  "checked": "2026-12-26T12:07:13.219269+00:00",
+  "baseline": "2026-12-26T10:19:54.282210+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-26T11:44:31+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
     "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-26T10:19:54.282210+00:00",
-  "baseline": "2026-12-26T10:07:15.659060+00:00",
+  "checked": "2026-12-26T12:07:13.219269+00:00",
+  "baseline": "2026-12-26T10:19:54.282210+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
-    "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-26T11:44:31+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
     "c": "etica",
-    "topic": "gobernanza",
-    "change": "revised"
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-26T10:19:54.282210+00:00",
- "updated_lima": "26/12/2026 05:19",
+ "updated": "2026-12-26T12:07:13.219269+00:00",
+ "updated_lima": "26/12/2026 07:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -99,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "andina",
@@ -129,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "infobae",
@@ -139,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "id": "cepal",
@@ -189,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -209,10 +209,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+   "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+   "d": "2026-12-26T11:44:31+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Inteligencia artificial: los demócratas impulsarán su regulación en EEUU",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGYzdk11b19mMkFqazRiZmRkVVFPV2JYMXBtWkowcGJ1WWJEbWpUckJjT1k5WDRuc0p4WG9FdnJLY0I5a3ZNMS1idlBiY25xUnlQbWozVm1BRENDWU0zOXNRc3Z1R291N0tHZTBnd0tmMmR5aW5QV3RCQWlycWhROHRWRlh4QUtTVmNTSnFiSzlpeUNJMG1ZRTNDWlRwVUl2YWxfSFU3Z3B0NENTUmlDeUdzR213S1Q2Z0lCVlI1Y1ZZQnA4akN3?oc=5",
