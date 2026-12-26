@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-26T00:07:12.494404+00:00",
+ "checked": "2026-12-26T00:19:39.006451+00:00",
  "changes": {
-  "checked": "2026-12-26T00:07:12.494404+00:00",
-  "baseline": "2026-12-25T23:59:59.069125+00:00",
+  "checked": "2026-12-26T00:19:39.006451+00:00",
+  "baseline": "2026-12-26T00:07:12.494404+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-26T00:07:12.494404+00:00",
- "updated_lima": "25/12/2026 19:07",
+ "updated": "2026-12-26T00:19:39.006451+00:00",
+ "updated_lima": "25/12/2026 19:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "elcomercio",
@@ -128,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
@@ -198,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 73
   },
   {
    "id": "normas-mundo",
