@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-26T05:48:32.809149+00:00",
+ "checked": "2026-12-26T06:07:12.102257+00:00",
  "changes": {
-  "checked": "2026-12-26T05:48:32.809149+00:00",
-  "baseline": "2026-12-26T05:39:37.553411+00:00",
+  "checked": "2026-12-26T06:07:12.102257+00:00",
+  "baseline": "2026-12-26T05:48:32.809149+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T05:48:32.809149+00:00",
- "updated_lima": "26/12/2026 00:48",
+ "updated": "2026-12-26T06:07:12.102257+00:00",
+ "updated_lima": "26/12/2026 01:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "elcomercio",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "cepal",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 51
   },
   {
    "id": "normas-latam",
