@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-25T22:19:20Z",
+ "generado": "2026-12-25T23:59:17Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,28 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Alianza Lima anunció la renovación de Esteban Pavez para la Liga 1 y Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSU9qMFFOSGNBNGpnLTNsd1BvbGxITHNnU3pYUXN5dThCVlRfeENacm5UdEZpVjhoTWlkUExObVdkSEpHZWdlMUpHSHpGNmw4MndkelhicndIMi1UdWFXLUN2MHpMcVlhUHpjZzVDVUg3THpaanZMdE15OUFDU3lBSTlNWkZUeVQ1UU9pdXJ0WWl6ZDg2NGg2aERZeHlzbFlQM0VScDBfbU5BUGcxakZmOTdJYkJiT3NfbmJfVFZWaUpySUM0N3RIRllELTVPOG9GYXpLdUxmX1_SAfMBQVVfeXFMT2NjNVdWV2VLRXR1X3gweUxjdmtjNmV4RUkwVkFZVENNbXRjUjVmYWZVVm1WYk5jSWRRb2lIRmZwYmJfaGJJNUd3TXFlSnFyTjc0clA1MFVNNUlIWjJWWmNOMUxyWVJEZnp3ZU53aXYxZkNHMGNhX2hxOFhLZFBCQlRWNGxhYlR5RDQ3Z29UWl9ZTWNMYURjSWZScmtXUFB2dkRTYl9MdXpLSzFQVkxWcHh0R211RkNTRjZTMnNrNXFYYk5RYWhjSVBLUXpaWDNQdHdPUmRCRTU5aURaNnZYeXlmZllBMUhFVzdqLWtwTHRCOE5v?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-25T22:57:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Se va de Universitario para la temporada 2027 y ahora reforzará a rival directo de la Liga 1",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbHFJSUdRNEczVjhyQ25pNF9OWDY1UXZKdzA2Yy1mQVE5RWo0MEpTQU9DX3JmWXo0emE4Q2V1YkxaLW5zVE5WVFlHaFVmQXVuZm01WG9xNTc3cHVaUk0tYWE0OFZEZldKbERyZTI1ZldZbjJNRno0THl4MExqbzBGNzZCRzNLT2Z1cjNHenpLYjlpX1BnTENyTFR6X1d1SFFiekdET28wc3hEM05Mb2tDdkZEb05ucDNXMXhjemZlZC1VczVLQ1FmclRWX05uTDVRLURHQ1hjaVRKUdIB3wFBVV95cUxOaVNibnF0R09rRGRic0ZtZTVQdDd6RkRhX2I5UC1iUGNmSGZ1enZTU0J3UTVOcDdvTlRKMUhhMXQ2MkpCM2lySzB1NGYwc3BfbDdfUWJvOEJtN0tlZkNOOHRJQ3FEVFAxRzBNbE83MkdDb2xZbkxCVGJMTl96S21oN3dILWJHSGI2cENpZldSMkZndFNBLUhyTnlIczF5Y1RmbXFGLXAtSGxGcThuc25lLXB6bklsQldEMnR4dmRWY2RwX2FjNExXcjZfanJ0T1pfZjlCa3hsS2l3Y0tZRWFr?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-25T22:14:16Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Bryan Reyna regresa a Belgrano: ¿se quedará o continuará en Universitario?",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQVF4UUktRHZKN2J4a2pCakMyaUhZeDhTM3hHU0E5X3pDcEhZS3dLTl85eTVNRHZRLThUNDNZYXNBWFhUZmtMY1dHaGxUR1Yta2RjYm1yQUhtTmk5N3U3WklDeEdqRm9ydEVPbEJMcHpNMUgwN2pRMEd5YVBmdE93aTVHRTVSODY5dWVnd3RmanViSDhVVFg5dDBXWjdmMGJOT2tnSldfMHlRaFgxQ0lKZGhfNlBwTFVFdnBYaFV2VlNwclZSRUtvcThkU01aUEZuTkl1X3N5cTY1X24zV1RMbg?oc=5",
@@ -253,17 +275,6 @@
    "u": true
   },
   {
-   "title": "Club del Brasileirao mostró interés en fichar a futbolista de Universitario: \"Exigencias\"",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWFltRFdDWVlrOGg1cnZvenk5ekk1TTRLcjhFaVY2dVRndm9FT1ZtWkxKWUY2Z1l1UTF6ZnZza01qSjJQd3ZnVTc1YVcwZEtORDN2cS1fWXhBNG1fNWVscW5BQ2tHNTRvOXVzUFV5U1Z2cEdJMVM1ZlptdW1DbVlOYUZ2djlkejdQd0g4dTJFVmNTZ3B2a0FRYkd2bTJrRGc5ckpVM1FHclo1Vm41bjRoVTB1d3NnZ1FqTDhWamxMQUdBUTJNY3J0Q1VsMVVUVy13eXQxemtERWFhcTRkTUZNNnRSM1AyNVRaclc0TVh4RkvSAfYBQVVfeXFMTlpqclc5d2w4TGhQMUx4THVXVkJkdlJuaWV1amhRdXFtMnNvN0prUDBXV2dPZmlod3gxUGt1cXVDaGVXNjZsNUdxRmhUWl9OS3VVMG9rM05KeHhKdlVOclVnd0Itc3BoYU1jMzNMYk5LdkVIaUVFTmY2dkxiQUZ0N2p0WDRKT3lNTjdPWGRuUGVmTkdreV9oek1PT1JyQ0RYWDVLT0xoUnptTV9WNVAtVDBqU3g4MTNVMjlVcDRlb3dZTUw1bUF6ZFhycGpKaEw3S2NfOThwbHg5Z3c1REk0VFlTNHFFNGlpdDlrRkwxQk9odWRfQ2ZR?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-24T16:55:09Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": true,
-   "u": true
-  },
-  {
    "title": "Fichajes Universitario 2027: altas, bajas, rumores y renovaciones para la Liga 1 y Copa Libertadores",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGVoX193WEF2TGVYSTRETXJJYW91QmdlWktWZ3d2TVZzdHB2b1hSbWYyd3E5OGdlR29nc1UwaEVhN0tMbjNHa1VXTjc4Zk50VFdwczY3bVh4aFQ2SXAxNEIyTjFjODJWLXZTY2dWWEdCVl9pYlRMZXhuazBNOXZlQ0pSMDNuTmxXejBBT0xBenRzb1hPa1BtdW1UOEdacV95OEJFcDBFZjNxWW9kYVpBb21wM0tXR0NlMTNHYnREVzIzMHZlcUx1WFpETDNDd9IB0wFBVV95cUxOYnl3OF8yTDZGVlVrV3kwZnZhOVc1eHpNYndwbHdNa25MWUhRbkFDLVJrMkRzTDNwbkktRTloY0VJOW5NUTJxT0R0MXotRHk4OWhqWVlvWndlM2pFYzRDcERDVFhHanI5SV9pWS11OHRjYXR3Q2pGbS1IUGR5OFdTVHU3NGFEcmQtd2FlcG5la0lndGdFa2tTamRKUXh1NnU5dVBfV1JfUlZDSHk3akQ5dXl5X1VMQkxIb1RhclhFMkNvRjl5TTB2OXRWM3VSOWZMSGJ3?oc=5",
    "source": "Diario Libero",
@@ -273,6 +284,17 @@
    "type": "libertadores",
    "rumor": false,
    "u": true
+  },
+  {
+   "title": "Liga 1 2027: ¿cuándo inicia el certamen nacional y cuáles son las nuevas bases?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm5WX2VhYXVidk5TZWJtY2UzWUJ5WWNtTmpFeHEtTGJtMjVFVnFPMTJKRXV5dGVRVzh5NHREVm0xX0M3NDg0ZURXdkpWUWhQeEs3OGhWS0RQbEQ0OGJQMl9kY3cxcDNadkdIejNpT2FreGM2OHNnU0F5NlVaREJjdkdsQkJqZFoxQkhud2VRVWdtV0FZ?oc=5",
+   "source": "Willax",
+   "source_url": "https://willax.pe",
+   "date": "2026-12-24T10:17:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
   },
   {
    "title": "El objetivo de Oswaldo Valenzuela con Melgar para la Liga 1 y la Copa Libertadores 2027: “Son los retos que tenemos por delante”",
@@ -324,6 +346,17 @@
    "source": "Diario Deportivo El Diez",
    "source_url": "https://www.eldiez.com.pe",
    "date": "2026-12-23T21:17:44Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Wilder Cartagena regresa a casa: volante refuerza a Alianza Lima para la Liga 1 y Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1N6UDYxcVZEU2tHV3hodFRmcHRJdUYzc3ZOTzVhWXhXODh4YmJDZnhpYkxXZEpuTEU1X0t6Zms2bzRGSGhZSmpPY2NhWHo4U29YdS1XT2ZqM1hFZWlDOVZiSW9ucUNlS3REMzdVYXZaT0xsR3FPUnpwTG5QUmtZZm5Ud3V5YjJQcC12SW9Zb05VRTB2UDh2Ynlka1R6ZTNOYWdfQ3RtUTFRdkxMVV81SC1PeVZBM0V0cHhaTS1FbjdfZnRNY0l0dXlpejhPRXdZWUktdFl1MzlzRlNUeFVUcFFNVmlMSWhL0gHuAUFVX3lxTFB4ZXFfNjkzdVlncDR6a2t6SGY1T3packZ5MjBuWk4tQWFzWW91VFFXT0JjZ3FpMW1jNTFvUWhfcTZNWXN3bzdOeE9yVmNPS1pidWNqSThhMEZCZUhJTVNZeVp5TDVVZ29qdWFYdHdvT25fTEI3ZE96dFhYUmlDdlRYd3h6NEhYTzl6MWJETF9WY0pZbTNBcHM2QnpZbXNSaGdaMHVHN3RsbER6VDhlVUFXcGprQms0N2pMSk82Um1fYXkwZl9qUXk3elN4NnZMNjJUdTNELUdzZXREOFM3SHNKRTVibWlsa0ItcnVicFE?oc=5",
+   "source": "La República",
+   "source_url": "https://larepublica.pe",
+   "date": "2026-12-23T20:50:01Z",
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
@@ -390,28 +423,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-21T22:34:07Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Fichajes Universitario 2027: altas, bajas, renovaciones y rumores para la Liga 1 y Copa Libertadores",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZlo5a1plSmFSLU1KX21xMUNldmdVbDE0RWVuSUpRdGFEeWM0amdDdEl4ZHVmRkxTZkVJaGdfX2hDS2V0WklwNkk5Q1owSWJjYXFuZ0dSN1lPR2cyWk5nYkxHNGZHd25GNURRbUxvb1VHLUlfZTFmR0x2cTVjbmNqbnBUb21ESlVVdGkxM1FJSGJYVjlnTzhpaEg5ZWJyRnZtVDFuLWZaYjhQbVpJSjVFUXU5bkN1SmFzbXFuM21TZ3k1cXg2Uno1S3hSTGJlUFpfbjlORWdMbjRhSXN4enJjMFRfS0rSAeoBQVVfeXFMUGc1RUNmLVlNcnltU1IzdEtXdUxvNXRXckhwc1FsdFlZczdHbk41SFVYYWYzYnZ3Umd5OGZJMUJNbGNHXzFORDlCbFRKdG9ERmZ3M0lxSHQ1Zk1uM2pRa1FaR29oUnZkN3djdWxWOXBuQVExZFFCeVBTQk1sNGJ6amx0VW9LbmwwSXd2dll3OXJDWGY1X3haQWpYN1NWdkY0ZFUzSUxlajJsN0luTGpDSUdqRDFKOEhYZXNUZ0xDNnRsQXhNbnlWRUd5T0J3S2tqeHBpMjFEZTluVkhtNG5pOUExU25BUEViVW9B?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-21T22:33:44Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ |  La Conmebol cerró un acuerdo con HBO Max para transmitir la Copa Libertadores desde el 2027. Este campeonato tendrá como participantes a los equipos peruanos Melgar y Sport Huancayo.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWTIwY1lsSWZwNXd4LU5XSlV3TXBSdzZJM3JuZEZEQTRkRWNITlFOT0JWX2ZrWWJKbWU0d0tWRkM1ZDQ0alFBZG5jMmV1UzN6dmdCdUsyT2xQMmc0Ny1UMFBYOURwemRsRU1nYjZiZ2w4eUNWRGl6QVB0SHJKUTVzM1lFMXQtQ0tHVFpOM1dQR3pNdm8xVlp5YUlnVHM5cnlORjIxUTVKTlhBZHNMemR3U1NScHdzbzFPWEhnUmJaU3NUR2lKaDRiNmdYTDBfdFVIYmhvTXFUOHBGeUxxSnZya2VNeW9vdw?oc=5",
-   "source": "Facebook",
-   "source_url": "https://www.facebook.com",
-   "date": "2026-12-21T21:49:12Z",
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
@@ -526,17 +537,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Fecha confirmada para el ADA Jaén vs Carlos Mannucci por un lugar en la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjZoV0otdUJZRnpNTUlkU1VpZXZ2UUpsWG5vSVRHNkNYbVRMbHNWU1ZwZ1d0a3U3N0paS3czN1ZwaGdZRWx1SU1hOXJuV19yRzJFLXVzSzdEemxUdlpHRXF5ZXlxLUhwMU9mb3BETWZDclRHV01WM2JiYk5CeFZ5Q3RlbTZJYThiRmxKdlF2Vi10WlpQVzhnSVhBbDBsOFk2SlhMWTIxM1JqWDJHblFHaTJzV3IwRE85ZC1HTDlqTWpfRUFFY1RfZkZuY2oyUTFUVVpOR0stamgzdDA?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-08T08:00:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -550,7 +550,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "49 titulares 2027"
+   "detalle": "47 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -558,15 +558,15 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "5 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "0 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "35 titulares 2027"
+   "detalle": "36 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
