@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-26T20:19:07Z",
+ "generado": "2026-12-26T22:19:25Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -117,6 +117,17 @@
    "date": "2026-12-26T14:15:12Z",
    "section": "mercado",
    "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¡Batacazo! Universitario pone la mirada en futbolista mundialista para su flamante fichaje 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHU5bC1JZFZ1a0Fma0JEcjdqMEpSd2thNXZxV1dkY1VnRzExZjRPajhBcUpGUkRSNHZjcE1BdnBWRXp4X0UyRF9jQThRenVYUkhRNDdjempPR21lQVlfaUh4em8yWHhSbnExNXNaN3BjVnVSaVhNazl5UmNLTHdOSHNNYWFtY205ZHFfOEVXVnJicS1vSlRPaHd4aHlXUUJlVmZnTXhxYVowYmI2WUtjbFFIT3Z3WG9OeVZ4QkNaSFdsTWpzbHNrUFRQZXhaY2g5TEROaUVLZUNSZlV3S3BWeThBcHbSAeoBQVVfeXFMTkl4ekZRTzhQTF9fNE1BWGNVWnFvZ0QzMU11cTlBWkhYY2FfNGpZaW1uMGFDSzdIdFRsZmVIbEdoSWdER3BfTS1nUmxiWHB3X2FoMzJuMVMzbGtUQnl5UV9iTF9ZS2JDZFliVUJySFQ0YlEtSjRpZlNnaHNaRS1kM3dBWUxoajlvblNCSFpHYU84dkVMZHA1dVVXR1E5Q1lGY1Baeml5UFBfcGFuRnlQemNYb1hrZG11LTFWaVBHQl9ZT3dmVW9MdjlFVWZxYjEwYjE2cmtRRXk3eUVPcnJOYWxkTExGWWlybnBR?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-26T13:40:43Z",
+   "section": "mercado",
+   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -283,17 +294,6 @@
    "section": "mercado",
    "type": "resumen",
    "rumor": true,
-   "u": true
-  },
-  {
-   "title": "Bryan Reyna se perfila a salir de Universitario y jugar por club de Argentina: \"Préstamo\"",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0p6SGVsVXdnNkZGSzVEZUxrLUx1bXhGQ1VXcmhlOGMxSDllNU5RaU9MM05NaHVEd3VUTjRTRWs2TElfYmxkSEpRQ2NuNGVrYkdJakkxX2d1UXl1dVZlZkFKWlUtdzNHREhGZzZBN3pWdnhhMy1hUlFFbkpkVHg0TE02eFBYVXZXYjBRdkRORDJreGYxcWdIVWZfZ3dMRkI2bmctV0ZmMEg2LVdoRXE1ckNXTW1KSlNGMHczZEJPTVpzU2RTTEoyYUV3LWhKcWN5UU5MTmdlM1RzampoLVExa2QydFV2QXhq0gHuAUFVX3lxTE03NWZoNTd0ckh1VGktd0R3TFZmSHZmTmZaTzRyNHJuSlBUVF9wcHJMR2I3MkRLbDcwd0VrRlZPT1EwSUJiUWNFS0ZhdDRTNEtkaVgyNjlTX3VJMFFoVVE1VlY1UkJ3MFkxYl9IZkVRY1Y0OThYMmd2MGM3SnZac09MMXNMT2pBRHE4RDhLSFlnWFoxMVFPQ3laVUxkWmpWa1ZaWkdmMHJjd3FvX1BtV2ZDanhGS2lCczdlcExLU3Jaa0FmckVEX0dfa0xYTUJyWlN2c2h0T2t1OXNReWtWOEg4cTdBYmtWMWVfdk1DMWc?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-24T20:20:12Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
    "u": true
   },
   {
@@ -546,7 +546,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "88 titulares 2027"
+   "detalle": "87 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -558,7 +558,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "8 titulares 2027"
+   "detalle": "7 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -566,11 +566,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "33 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "26 titulares 2027"
+   "detalle": "25 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
