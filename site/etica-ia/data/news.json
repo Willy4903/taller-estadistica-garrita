@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-26T16:07:11.217976+00:00",
+ "checked": "2026-12-26T16:20:19.585251+00:00",
  "changes": {
-  "checked": "2026-12-26T16:07:11.217976+00:00",
-  "baseline": "2026-12-26T14:19:48.407823+00:00",
+  "checked": "2026-12-26T16:20:19.585251+00:00",
+  "baseline": "2026-12-26T16:07:11.217976+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T16:07:11.217976+00:00",
- "updated_lima": "26/12/2026 11:07",
+ "updated": "2026-12-26T16:20:19.585251+00:00",
+ "updated_lima": "26/12/2026 11:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,8 +75,9 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elcomercio",
@@ -196,7 +197,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
