@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-26T14:19:48.407823+00:00",
+ "checked": "2026-12-26T16:07:11.217976+00:00",
  "changes": {
-  "checked": "2026-12-26T14:19:48.407823+00:00",
-  "baseline": "2026-12-26T14:07:12.440256+00:00",
+  "checked": "2026-12-26T16:07:11.217976+00:00",
+  "baseline": "2026-12-26T14:19:48.407823+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
-    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
-    "d": "2026-12-25T14:56:34+00:00",
-    "f": "El Nuevo Día",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-26T14:19:48.407823+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-26T14:19:48.407823+00:00",
- "updated_lima": "26/12/2026 09:19",
+ "updated": "2026-12-26T16:07:11.217976+00:00",
+ "updated_lima": "26/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -109,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   {
    "id": "privacidad-pe",
@@ -2993,17 +2980,6 @@
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
-   "t": "Ministros de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeENVcUNCNkZoQTdvblN1dDhuekRVR0w2MnFZUGttTklHWVJDVWlrbHYxa3o3T0FnVHA2emlJcWJydHNpX0ZmWkNLTzFUd0JoLVpkOFVLQ1pzRUs0TWUxdlBVQ2pJR0tmOFhRaVRtYXBEVzJ0Q2JsMFowNURFRjlILUpFaXZtbjZ2VElWVm1CaGNLWjlGUkloMjRqT1lGMXNjZ3hfUjg0SDZrNEdpVm05QnJyYVhjN1k0VnJ6SGpYY3E?oc=5",
-   "d": "2026-11-26T14:32:50+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
    "c": "etica",
    "topic": "gobernanza"
   }
