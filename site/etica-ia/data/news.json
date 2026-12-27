@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-27T20:07:13.399630+00:00",
+ "checked": "2026-12-27T20:20:14.390043+00:00",
  "changes": {
-  "checked": "2026-12-27T20:07:13.399630+00:00",
-  "baseline": "2026-12-27T18:54:42.690266+00:00",
+  "checked": "2026-12-27T20:20:14.390043+00:00",
+  "baseline": "2026-12-27T20:07:13.399630+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-27T20:07:13.399630+00:00",
- "updated_lima": "27/12/2026 15:07",
+ "updated": "2026-12-27T20:20:14.390043+00:00",
+ "updated_lima": "27/12/2026 15:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "cepal",
@@ -2969,17 +2969,6 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Adopción de la inteligencia artificial en empresas de América Latina: análisis comparativo regional e internacional",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE9id01hYXVtZDZxQ180V1YwQ0hQbkYycDhQWS1TM3VHSi1zSk1MNlpqWFJtLU93TEJWZXJNMl9NdUk4UWE0Sk1WU1oxS2ZMQjJOMmhfNlZYSDh6aERSaXJsb2VzRTdCTC1DREctb21hUTd1cC1TTFhvYzdEM1FHVWZJVXEwV0N0OHFyMUY4SXM4Wk95NVAwU3p1N0FRWU40QTVZNEtBV29FbUh1MWljSjRtU0J4MUFpSVFiODY2TVFxZWs?oc=5",
-   "d": "2026-11-27T20:13:59+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
    "c": "uso",
    "topic": "uso"
   }

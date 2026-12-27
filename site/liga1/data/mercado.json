@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-27T13:54-05:00",
+ "updated_at": "2026-12-27T15:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -1761,6 +1761,12 @@
    ],
    "rumores": [
     {
+     "title": "Lucas Cano vuelve a Sport Huancayo para disputar la Liga 1 y la Copa Libertadores 2027: ¿Hasta cuándo se queda?",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbVNLOUIyR2dvaVd1X2lIRFVrRFJjVGlfZ1IwZUplazF6YUlEVVcwLU1OalAzWktCNG1JYmRFN212WVBkNl95dS1uMks5R3VLVjZzOGtERG54ZFhFQVc0N09XWmhBOEI2Um9mVW5aNTBmZVZtUzBjRDQ3RVlkOGVleG56U19tZlI2eFlVcVZsWThDOVFIMDdoYjhNM2JRRnVwNGJxR3pmXzEtSG9HdlRBWUk2eE55UHdwNzBKQ2N0S2xPa204aWpjRE5XVEVEVlY2VDhJMndnV21hSzRlbkZmZmlEcXR6ZnpWRkVSTUZZa9IBigJBVV95cUxQZlRGTlpDZGdudmRpcmwtS19mS1RXTk9RRldrcUljUnNQSHQxMThlTFhYTXFiNloxWFVmdDB3OTBfUEtrU1E1NmZnVlJXUDFLcFFWa3F4Y3RMd3dCcEJMaFI2TVFVRTlGc2hwdzhNb2JYNHE5QWRSSHFabmhrUTIzNGxnTDNja1RNNFBSQ1phNS1xa0xjMFV3NXhfV0QzTzdRRjU4NWxnWU9iVXhXb2ZEcHUtcHc1QzdGWlVKMXR4YUdYVnZGcGNyR2xoUlZqY0xjRXVIN1lWM2RTaTViRGZJSzJNNjZvTkxnT3g4SDItLUF4VnhEMHJFdEkxZ29ILXBPTEVXVU91MHFZZw?oc=5",
+     "date": "2026-12-27T14:17-05:00"
+    },
+    {
      "title": "Richard Pellejero renovó con Sport Huancayo y disputará la Copa Libertadores 2027: ¿Hasta qué año firmó el DT uruguayo?",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUWk3bGd2aE5RZXlmZHVGaERtRHhsT1FLZXBWdXRqMFROVW5XYU5fTWV5YjYzY2lMODhSZXA1SVctNlN2OUpjbE91TTYxUFd0aU5tOXVXbnhSX1k4ZktZWWdDRzJvalNQSHlPOE43aFpKeW1idHBzYU51SWMydVNyNUkyUVp4b3N1OWNPVUhmc2JwU21DLVNqb3hrZ2ktZTdleEJOZl9RVUZqZXZQc3hnRDB0V2dtaEkxU1dsblZUeHhSZ0JVRnQ0T1BvcnZOSFRwbHNMakhVOWhQZUVzcVRHQnd6RzlRRU9aTHhkS05SbTMxbHdzcnZaUG530gGUAkFVX3lxTE5uckFWdmRBVlR3VGdsbGpDdHBGV1FmeHhjTXlpOG5pSVZ5bGdjQ3JxVU1VdzF2aGNTT3ZMZnN0c1c5OEFPSzlBMkd5R2E0NGJpWmxQMEUzSjk4S01aSVE4Y2xMdmY1UXM1MVgzME5pX2NIaTlEZXZWcncxaDUxdTRHUy1BWmlpUW1XUk50RGFfMEttbmM1eFlGb0VfTExWRDB0R2hZT2FxeXJpZ1FGc2xRSWhXcnVGUy1ZcUFzMXYxelN0MVRPTm04dG5iWTBkdFRkX3RVNlc3OVNfNUh2ZGMyQWxhWkRuQVA0MTd0dENiMXdIdi1uOEo5Vk4yd2FuQTVWOW0yeTItZUJMcURHUjZKdlNjNQ?oc=5",
@@ -1800,12 +1806,6 @@
      "title": "Sport Huancayo se quedaría sin estadio si clasifica a la final de la Liga 1 2026: ¿Dónde jugaría como local ante Alianza Lima?",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZExUYU4tcFZieDFaV3liajJyVGlEdXdDOGJPenptVmZKWk1jNmFNOGFBbjk5MHhzOHVtQTZpbThqZWVuUWFQblllMGdTQnM3TExwR0R6a0JyLXBFVmF5UGZROEd1ejFBTm04THU5ZG9BNGhDYnFILXFoV0FJX0RSWFJtdTNBVmttWjZQOFZhVFUwNE1tLWZkTEhRcXp1QnpIWnVqX1VJbDB1VmwwM2lDcDNtalVXZzdtV2ltdWU1ZVcyY09EN2dBck14NDFVdVlDaDhjMzBmLWpEbi0tVUpsZ1ExRzR1QmQzLWxNMndWenp2N2h3MVhxUWdQUFRrR3BqV2JB0gGeAkFVX3lxTE5LZEc5UkE3MG0zdFRadjB0VEo3YWhtQmxyOTBuT3RCbDh2NDZKMTZaZ2V6ekEycTkzN3h4a2psazgtTm03Yk9odFBkWm9EQUVFVFItdGl3YXFWV2hJLWZDbnF3dG5nVWVySmM2U2tJR1dnNHRjRU56U2cycE52YmRFSkFJVjBOdkwteG9KcDQwQmNuWG1ibHFRQzlEZEJYb0xlcVFYRHA4eVhoaFdNNmVVZXVhM19ZY0tOaThtRWlRUmd2Z0ZKNjY4NUFKTERHOFlTaGJLdUJNdWJsckptS1dIb2RGaXpuVHdsQk4tblJWa1ZvOFVNczNiN0MwMGFpR1Q0TE5pRjV6dTNSSDZ0S1RBRGlVMlRBN0NsZHl1ekE?oc=5",
-     "date": "2026-11-27T03:00-05:00"
-    },
-    {
-     "title": "Sport Huancayo no podría usar el IPD si llega a la final ante Alianza Lima",
-     "outlet": "Diario Ahora",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xS3daTjI3Z0tpdUVVRnBMaW44VmhQQmFoUWNXTV9lTEpJejc3ZEJabnhrY1Jla0pCemxwSkpvMmtGdG0tNzBiZ1AwOG1QSmRfNFdSSUl4ZWlJQS1tRkh1NzZ6bk9hREl1aUJEaXBhY3dLQzB2XzZTX1ZyZE5rUEU?oc=5",
      "date": "2026-11-27T03:00-05:00"
     }
    ]
@@ -2461,12 +2461,6 @@
      "date": "2026-12-04T03:00-05:00"
     },
     {
-     "title": "CD Moquegua quiere dar el batacazo firmando a bicampeón con Alianza Lima: \"Interesa\"",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1F3OGtqbFBRTERReElxZmlUWmltd19zdlBTczhjb0kyMWlFUXRuZzhnbUtnZVA3b2ZrbUZuS21wT3BOZS1OLUtKWUwxYmE5ajJaaGlTcERVcWEyYWhGMVFfM1Nyb1h0TmJzQ2tjNU5NLXN2cXF2VTVUeDhOdGt6SzFqaWlnbG1SWWtSdDV2RVNpZDhJMThoM1A1VS04MU9zRFJCMlhGLTFiSV80YzFaY2dWZkNjZ0RPQkpScWE5NUI4eFFGVE91bG1PNNIB0AFBVV95cUxQVWhXZ1ZNdWVPTWp1ZVlGTWExa29qRVVZVVFSLXA1OTZmZTNzbUJueHhBVmd5TGt3ZWFzZHpkSUNDQlBkczNGSlc0ZzhWZzhwWTBKSWRHdnJjODJ5VDZqcklrNERJZkYtMTdSaHMzdEFJWmRBVUFidWo5bkhSQUFkMlNPZ2ZZaEdHei1YUF9GbllVT1FUeTVKUUdNV005MlFOWkxUTmRPaDJuUkhlZXZwUFlWM2pxaVcyWUE4T0pJcHhDa01GbEtTMHFXQ2ZrcGdY?oc=5",
-     "date": "2026-11-28T03:00-05:00"
-    },
-    {
      "title": "🚨 ¡Atención! 🚨\n\nSporting Cristal tuvo una reunión con un futbolista de Deportivo Moquegua para ficharlo en el 2027 😳 ¿Quién es? 👇🏼 - Facebook",
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZDBVSkFReWlaQlRmOE52NFZYOEdxSU1JVFdESHItaFNiSnNWM3FyRENLcGQyeDZ0OWxDMFdMN1k3Wm1ZTU9GZ1ZmTzA2YWhGbllxNENsRkgwY2JLRUZ5TGxlWUpNUVVOLVlTVnpoUTUxa050STZ1NnBZQU5fVnZUMjNwWlh3dWZsUjFvZVAwMk51SVVJamJRdm5JX0h0bFlRSmpoRWhhSVBydE5SNGgtb3F2aDFVQmczZHBSSGs3NDBUZElCVTd6WUx1T2xlYXVQa2tFcTdTUzk3dXlsaTBCVEo0WllNeEhHZUE?oc=5",
@@ -2774,92 +2768,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "items": 55,
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 76,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "items": 78,
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 59,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T13:54-05:00"
+   "retrieved_at": "2026-12-27T15:19-05:00"
   }
  }
 }
