@@ -1,73 +1,73 @@
 {
- "checked": "2026-12-27T10:20:19.504639+00:00",
+ "checked": "2026-12-27T12:07:12.799944+00:00",
  "changes": {
-  "checked": "2026-12-27T10:20:19.504639+00:00",
-  "baseline": "2026-12-27T10:07:14.612408+00:00",
+  "checked": "2026-12-27T12:07:12.799944+00:00",
+  "baseline": "2026-12-27T10:20:19.504639+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
-    "d": "2026-12-27T05:19:00+00:00",
-    "f": "Infobae",
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-27T12:04:34+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
     "c": "etica",
     "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-27T11:39:33+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-27T10:20:19.504639+00:00",
-  "baseline": "2026-12-27T10:07:14.612408+00:00",
+  "checked": "2026-12-27T12:07:12.799944+00:00",
+  "baseline": "2026-12-27T10:20:19.504639+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
-    "d": "2026-12-27T05:19:00+00:00",
-    "f": "Infobae",
+    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+    "d": "2026-12-27T12:04:34+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "ALICIA (Concytec)",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
+    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+    "src": "elcomercio",
     "c": "etica",
     "topic": "normativa",
+    "change": "revised"
+   },
+   {
+    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-27T11:39:33+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-27T10:20:19.504639+00:00",
- "updated_lima": "27/12/2026 05:20",
+ "updated": "2026-12-27T12:07:12.799944+00:00",
+ "updated_lima": "27/12/2026 07:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -143,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -203,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 46
   },
   {
    "id": "privacidad-pe",
@@ -213,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -233,10 +233,32 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 91
   }
  ],
  "items": [
+  {
+   "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
+   "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
+   "d": "2026-12-27T12:04:34+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+   "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+   "d": "2026-12-27T11:39:33+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
@@ -247,28 +269,6 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
-   "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
-   "d": "2026-12-27T05:05:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
-   "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
-   "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
-   "d": "2026-12-26T22:40:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "normativa"
   },
   {
    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
