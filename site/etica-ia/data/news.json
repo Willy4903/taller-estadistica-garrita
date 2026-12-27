@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-27T05:30:17.325636+00:00",
+ "checked": "2026-12-27T05:39:51.090604+00:00",
  "changes": {
-  "checked": "2026-12-27T05:30:17.325636+00:00",
-  "baseline": "2026-12-27T04:19:46.851838+00:00",
+  "checked": "2026-12-27T05:39:51.090604+00:00",
+  "baseline": "2026-12-27T05:30:17.325636+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
-    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-27T05:05:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-27T05:30:17.325636+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-27T05:30:17.325636+00:00",
- "updated_lima": "27/12/2026 00:30",
+ "updated": "2026-12-27T05:39:51.090604+00:00",
+ "updated_lima": "27/12/2026 00:39",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "infobae",
@@ -159,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 62
+   "count": 59
   },
   {
    "id": "regulacion-pe",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 49
   },
   {
    "id": "normas-latam",
