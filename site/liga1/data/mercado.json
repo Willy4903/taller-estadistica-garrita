@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-27T11:20-05:00",
+ "updated_at": "2026-12-27T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -352,12 +352,6 @@
      "date": "2026-12-23T07:59-05:00"
     },
     {
-     "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El futbolista haitiano Ricardo Adé fue anunciado como el nuevo fichaje de Universitario de cara a la Liga 1 2027 tras su paso por LDU Quito. Jean Rodríguez destacó que el centroamericano tiene un juego simple y consideró que sería titular por encima de Williams Riveros. Por su parte, Óscar Paz, señaló que con esta contratación queda claro que la 'U' seguirá apostando por el sistema 3-5-2. \n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-     "outlet": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNazRRdDNRNC1jQTViem1FbUM0R2NCSUdRQTJWbDYyTTBoYmdUTDNudy12TWdNSzU0cTFid2tqeWplcl9zYUxoeVNGUEdfQ29DeWdXSS10V094NDNPSWktMjlmUVlYMHVXRks5R0V0Ymc1cWZfUnBfVG9FeTRLbW1ueGs3eTE4NTZEQXczUTVQSXl1YTVweGZ1LS1pbDZrNFVaN0QtZENTcF9jRzE4WGgyX1k1UW8xUmFLNmgwU08yeEljQlNDRnIzSmVSMjFhYU5YSm94TF9mSVBReWt1eUY5LWZZZDVRZw?oc=5",
-     "date": "2026-12-22T15:56-05:00"
-    },
-    {
      "title": "Universitario anunció renovación de Andy Polo: ¿Hasta qué año firmó la 'Joya'? | Liga 1 | Copa Libertadores | Fabián Bustos",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZVc2dDVzVVdlQVZGMllYaEh5elRod3FET2NrSy0ydE9XYmlkWmxfbWVyWXE4dnBLR0FaWFZTMlFWd18tRWVjYmcyWFRHRjU5anBhMFd3QmU2WXh3SlhjbV8yMnJkM1JPNFk0NGRsM1lKaUt3SGVyYVplMEtKMVNMcldjMHZfV19hMTNabV9QWEExM1N2SzJTWlFpa0UzTzFvWWh4WXp2cGpFenNIMHlWUFRQdUQtdkVWR1B4dC1UaEc3Y1dhX3B0MHBaaDl0amNmZ1RaSHBmTjNyM0R1X3FuLWY0em85dDlPWTJOMEJVYlVmcmI1RnRUOHRkQdIBgAJBVV95cUxOaUl0NUJDMHV0VklYRWpwcC0xS0V0ZEJlWTVVV2cwUDUybGhSMHMzbk1mVWtXYXlHRlhyY3htN2g0b3k5dl9IMEM3Nm1lcW02QmRGMkNYS3NfdXpSNzgtSjhSaG1jR1kxSW9tNnAweDRZdklsVFFUdHNWNlAwX0YzOHZIYmFXc3FIb0hERnI5WUlDT3piazlBZDJKOVNwSG9kOUVKZ0NuNXF0QWpjWm5saFJvc2MwNmNaR284ZjF1dFNkUWJsVW92b3RodXFnQnRuend3b1ZIUGw2U1VRSTFFdzRJVzNXTG93MGxwNWVUNDhfbkRBb1R2dFNkYWZtdnRl?oc=5",
@@ -380,6 +374,12 @@
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzBKZ2pQUWtQa3ROWE9NTmxzUzZxWXl6VGZrQkw2YUp3YVBlenNpWW1TZmZDckJScU83Qkt6a0ZzaEdyRjEzX0VUeFhJbW05c1ZWbTZWZFZOSzVDR3VmY0tRQXJEeUEwYjdwOG8wR0Q4OWZVZm96SnZlcnNJUjd3VW1RTjJDNTRkUW9iMWNPOTlTR3cydHRaaWp6SW5vdElzSXNKdk9jVkxjVUdmUktVZy1fT19QcVh4cTVtcTNyTmNMOUc4ckFOS0JBdVBCb2lTaEcw0gHYAUFVX3lxTE9IcGwtWkEzVG4xcHp2NkV6eTZtSE9lSkFkWENaLVdCd0pmcEIzekFTNDlrWk5zMmhuNXJIZGV0QlBHVENWOTR0dlBfMEFZcUQ2ZmU2cU4tNktyaFdzaWhUVFludlVBLXhBaV9NVGVMT29RdU5aU2F5SjhUdmdPZmNFS0g4ZjRHeXZvX2ZOWlpSaXFEaDdQTzd5ZzBrZlN1ZmI5Y0drbmlnNlRXSld2MnROTTVnN2VOekxCb25ZdW0zVW9PUF9EQ1FvdzFTbVBzTl9FU2JaNmpHUw?oc=5",
      "date": "2026-12-15T11:04-05:00"
+    },
+    {
+     "title": "😯 ¿Qué pasará con el 'Rayo'? ⚡\n\nHéctor Fértoli 🇦🇷 termina su préstamo con Universitario luego de la final de Liga 1, y en el club crema tomaron una decisión sobre la opción de compra de 1,8 millones de dólares 😱 - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMFVxU3RWRzJMcDMtSTdEZ3ZTSDFaNG9LY0xuQ2ZoMEt3RHNtS1dJc2ZNRjVJSlFSOE80UWpEdm9IMkU3OUprcTJEY21tVDhGQm5qR2ozVzFia2JCYTFxd1R3Zk5uZEtuTVJXVVI2Q1hvaEdEczVVS3JXcjdQbk5FR2JuWkxWZlQwOWFoYUluaFBMMDliX2ZMNWs1QzNEd2c2TWxxd2c3cnBGb04wTkJvX0V2dFhRT2dPeGJmUjI5YjFFMjZtTmxZdjZzVHkwZmxQQkJJaXM1RkxTS2h3a1ZoNnQ0ay11clJYSGRRVkt5Q2F2MDRJR0tuN2JENjNDQQ?oc=5",
+     "date": "2026-12-15T09:30-05:00"
     },
     {
      "title": "¿Qué resultados necesita hoy Universitario para ser campeón nacional de Liga 1 ante Alianza Lima?",
@@ -1473,6 +1473,12 @@
    ],
    "rumores": [
     {
+     "title": "Cienciano busca darle mayor peso su ataque con delantero argentino, pedido expreso de Claudio Biaggio",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnN1bVQ5aU5mUG5jV2dJUHEtX3VoTWJ1WWhXakFpaFhPZVlQbHVXWnpReE1CUWlSZ2M5XzRnbDBCaGR2eWhRU3dmYURiVTduOFpBQUR5bE9Qb2VFVUVNcjFiZTBfMDVFN2ZxX3dNUWw0ZTMwbWo1Q0VqX3c0aUFrUUtNMEwtOGhNdmJUOExJWmF1M3dhbnJZanFEeU5BQ3hjUFJRdjVrekJBNldoN2Zvc0h2WHpoSWdXQlE?oc=5",
+     "date": "2026-12-17T11:30-05:00"
+    },
+    {
      "title": "Cienciano fichó a lateral peruano que destacó en la Liga 1 y apunta a la temporada 2027",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlg1cTFVRDJyamFEb3I0dm1sVjBwVEMycVJvbkl6OEpJMjVwSWJvcmNKX0gzaWRSVWhoTTIwQTRfaFRMX2FYZ0lUQjRkZ0JFdy1DWVM2RE4zT1VQQnFFZHQ2cjBITEFQdndGYjNIZGk0SmZvODV3bHYzM2ptWDc1cEQ5dDRCMHBHdVlJc3J1b0VJaTY4bFRvc05CanVBUHRzUXBXa0xiNUI4bEFkQVZReXJZdlNNTzFSUl91LTVKbFpYMzVuaGc?oc=5",
@@ -1513,12 +1519,6 @@
      "outlet": "Evidencia.pe",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
      "date": "2026-11-25T03:00-05:00"
-    },
-    {
-     "title": "Atención, hincha de Cristal: ¿por qué Yoshimar Yotún no será titular en partido clave ante Cienciano?",
-     "outlet": "RPP Noticias",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0ljQ2lZSjNBZEZzT3NaQldtaEFLLXU0ZUQ3Nmp1b0dPMnozaFQwbkxDSm1nY3ZLb1BVUDFFVU5rUWJNLVY1OFdqa0QyaHltek1BN2Q5OWItT180a2NNLVVCM19ZUnN3clcwWlFGV2xBZGctRHAxRkZDSkIya2FLTnB6aXVRX2NZdlRJZjJMangwVDBNU0Vja1pjT2N1eFZnY0lKVzlEdlFNUm5uajh1LTJEdXFvbFljcGcyOTgwZnNweklydDBlTjR6a2RvMGx2NkNXWC1R?oc=5",
-     "date": "2026-11-22T03:00-05:00"
     }
    ]
   },
@@ -2768,92 +2768,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 76,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "items": 66,
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 53,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "items": 56,
+   "retrieved_at": "2026-12-27T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-27T11:20-05:00"
+   "retrieved_at": "2026-12-27T13:19-05:00"
   }
  }
 }
