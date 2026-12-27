@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-27T14:20:56.063556+00:00",
+ "checked": "2026-12-27T16:07:12.023318+00:00",
  "changes": {
-  "checked": "2026-12-27T14:20:56.063556+00:00",
-  "baseline": "2026-12-27T14:07:12.521464+00:00",
+  "checked": "2026-12-27T16:07:12.023318+00:00",
+  "baseline": "2026-12-27T14:20:56.063556+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-27T14:07:12.521464+00:00",
-  "baseline": "2026-12-27T13:08:49.634468+00:00",
-  "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "Diario Altavoz",
-    "r": "Latam",
+    "t": "China agilizará regulación para el uso de datos en inteligencia artificial durante 2027",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVJfcWdFVzlVMEdfelV2UkxyZnNkcTU3UkZNcEg5YXFxSlRZcWI4U2ZxZjJ0dkFsdlNNVEI5VnZ4dEZYR1o3SGMxRFNXd1hhUUhJYVByRzBKanVoSWttUnN2X2JXTkhUSVFrVGZoX0tsOFpmclhWSjlFZ25iMmFmbjJ2SmZ1eHlqYmNQYklvMV9UQzRNd3ZwQl9zZlJXOTdrTG9VNUpfQW5DWWdqX0FCSmdmUC05ZWc?oc=5",
+    "d": "2026-12-27T15:10:12+00:00",
+    "f": "IFM Noticias",
+    "r": "Mundo",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1pLcnprbjZSTV9SOEpwemxPLWRGTjNjZXdYcHhfck1feFh2dWhyMGxUMThzQWY4a1AyMG55cHpubzV1TFQ0WjVLTm9YS0t1V0VfTXlNcWpHQ2pkcUd6WG44WEwyNHF2Skk1ZFBHVGJ0RmxoaldRWmpnOVNIWXYzQU9R?oc=5",
+    "d": "2026-12-22T14:41:05+00:00",
+    "f": "La Tercera",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-27T14:20:56.063556+00:00",
- "updated_lima": "27/12/2026 09:20",
+ "last_changes": {
+  "checked": "2026-12-27T16:07:12.023318+00:00",
+  "baseline": "2026-12-27T14:20:56.063556+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "China agilizará regulación para el uso de datos en inteligencia artificial durante 2027",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVJfcWdFVzlVMEdfelV2UkxyZnNkcTU3UkZNcEg5YXFxSlRZcWI4U2ZxZjJ0dkFsdlNNVEI5VnZ4dEZYR1o3SGMxRFNXd1hhUUhJYVByRzBKanVoSWttUnN2X2JXTkhUSVFrVGZoX0tsOFpmclhWSjlFZ25iMmFmbjJ2SmZ1eHlqYmNQYklvMV9UQzRNd3ZwQl9zZlJXOTdrTG9VNUpfQW5DWWdqX0FCSmdmUC05ZWc?oc=5",
+    "d": "2026-12-27T15:10:12+00:00",
+    "f": "IFM Noticias",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1pLcnprbjZSTV9SOEpwemxPLWRGTjNjZXdYcHhfck1feFh2dWhyMGxUMThzQWY4a1AyMG55cHpubzV1TFQ0WjVLTm9YS0t1V0VfTXlNcWpHQ2pkcUd6WG44WEwyNHF2Skk1ZFBHVGJ0RmxoaldRWmpnOVNIWXYzQU9R?oc=5",
+    "d": "2026-12-22T14:41:05+00:00",
+    "f": "La Tercera",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-27T16:07:12.023318+00:00",
+ "updated_lima": "27/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -75,9 +112,8 @@
    "site": "https://gestion.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "elcomercio",
@@ -96,9 +132,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -108,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -118,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "infobae",
@@ -128,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "id": "cepal",
@@ -137,9 +172,8 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "unesco",
@@ -168,8 +202,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 46
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "privacidad-pe",
@@ -179,7 +214,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 47
   },
   {
    "id": "normas-latam",
@@ -203,6 +238,17 @@
   }
  ],
  "items": [
+  {
+   "t": "China agilizará regulación para el uso de datos en inteligencia artificial durante 2027",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVJfcWdFVzlVMEdfelV2UkxyZnNkcTU3UkZNcEg5YXFxSlRZcWI4U2ZxZjJ0dkFsdlNNVEI5VnZ4dEZYR1o3SGMxRFNXd1hhUUhJYVByRzBKanVoSWttUnN2X2JXTkhUSVFrVGZoX0tsOFpmclhWSjlFZ25iMmFmbjJ2SmZ1eHlqYmNQYklvMV9UQzRNd3ZwQl9zZlJXOTdrTG9VNUpfQW5DWWdqX0FCSmdmUC05ZWc?oc=5",
+   "d": "2026-12-27T15:10:12+00:00",
+   "f": "IFM Noticias",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
@@ -466,6 +512,17 @@
    "src": "infobae",
    "c": "etica",
    "topic": "seguridad"
+  },
+  {
+   "t": "regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1pLcnprbjZSTV9SOEpwemxPLWRGTjNjZXdYcHhfck1feFh2dWhyMGxUMThzQWY4a1AyMG55cHpubzV1TFQ0WjVLTm9YS0t1V0VfTXlNcWpHQ2pkcUd6WG44WEwyNHF2Skk1ZFBHVGJ0RmxoaldRWmpnOVNIWXYzQU9R?oc=5",
+   "d": "2026-12-22T14:41:05+00:00",
+   "f": "La Tercera",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
@@ -1975,17 +2032,6 @@
    "topic": "uso"
   },
   {
-   "t": "regulación de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdzFQNm5CekNaeUttZnBqY1Y4WWJabVhJeV9tbnV4RjBicm5VS1pnVW9WVWRkNW95SkEtZVpvNDBMU3FLUC0xMUlsX2FXeVp4MHpPWnhZQlVfX2Jod1h3alNnMmlhT1lRSDhTQnBKODdSM01GS3RMUjJITTZxdw?oc=5",
-   "d": "2026-12-07T21:44:56+00:00",
-   "f": "El Momento Yucatán",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZmdZRmZma3RWVVlBbUQ4bUU2UHczSXIyS1RJZmhUTEJEY1hoT1RoRU9nbkUwbEZRb0g4eXJwMHJnbC1ZTzBYc00zXzZiMVhzVTdZSndqY0NleUtGQkNrRzMtX2s0OUlpMjE0QVhLLUF4bDg4bWFxUU1XR0M1QQ?oc=5",
    "d": "2026-12-07T21:04:25+00:00",
@@ -2963,28 +3009,6 @@
    "src": "cepal",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Colombia | Regulación de IA y concesiones flexibles para atraer inversión a centros de datos: Indra",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0NNaTN6Z2g1LVdhRXBnMm5wZGgyUXVLT0RjVUxYSURFaG9xMkgwSGdkYnVkSkNBck5WenRIa3F0QWJSQ1VsWjFQVkhvZGE5MXh3WGZ3ZGFSRHVGei1ObEJRS1IzeERlN0stN181TGJ0UWxjYW9HLWVPVlEyXzNLckgxYVlLbWhvME11Mkg3dDlpU1RRX2ZGVnY1eUZRMk9YYmlGZlFLNHNSUjM3WGNlRWE2ZmVUekh0?oc=5",
-   "d": "2026-11-27T15:41:00+00:00",
-   "f": "DPL News",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "La diplomacia de la inteligencia artificial: ética, política exterior y gobernanza global",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0lPbkJPT09jNmhUSjVvS2ZZYjNyVEtaaU1vd2J6SVgwRG1HcjhpYXlwQndzeUtSQlJXbFJhZ2RHUjlKVHczVDN3RThJTndTYzVtUjFGZ1dBU1YzMU0wS05iYUlmckVuVFlER1g1cjRFY0s0WHRrQ1VwM3h4aVFXdGppcw?oc=5",
-   "d": "2026-11-27T15:29:50+00:00",
-   "f": "Universidad de Chile",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "gobernanza"
   }
  ]
 }
