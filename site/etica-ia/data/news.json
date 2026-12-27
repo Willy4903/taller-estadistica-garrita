@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-27T13:08:49.634468+00:00",
+ "checked": "2026-12-27T14:07:12.521464+00:00",
  "changes": {
-  "checked": "2026-12-27T13:08:49.634468+00:00",
-  "baseline": "2026-12-27T13:00:18.392424+00:00",
+  "checked": "2026-12-27T14:07:12.521464+00:00",
+  "baseline": "2026-12-27T13:08:49.634468+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -11,7 +11,7 @@
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -22,8 +22,8 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-27T13:08:49.634468+00:00",
-  "baseline": "2026-12-27T13:00:18.392424+00:00",
+  "checked": "2026-12-27T14:07:12.521464+00:00",
+  "baseline": "2026-12-27T13:08:49.634468+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -32,7 +32,7 @@
     "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
     "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "f": "Diario Altavoz",
     "r": "Latam",
     "s": "",
     "src": "uso-pe",
@@ -42,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-27T13:08:49.634468+00:00",
- "updated_lima": "27/12/2026 08:08",
+ "updated": "2026-12-27T14:07:12.521464+00:00",
+ "updated_lima": "27/12/2026 09:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cepal",
@@ -159,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -179,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 46
   },
   {
    "id": "privacidad-pe",
@@ -1669,7 +1669,7 @@
    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
    "d": "2026-12-11T14:31:21+00:00",
-   "f": "altavoz.pe",
+   "f": "Diario Altavoz",
    "r": "Latam",
    "s": "",
    "src": "uso-pe",
