@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-27T00:07:11.457613+00:00",
+ "checked": "2026-12-27T00:20:16.027796+00:00",
  "changes": {
-  "checked": "2026-12-27T00:07:11.457613+00:00",
-  "baseline": "2026-12-26T23:41:56.630303+00:00",
+  "checked": "2026-12-27T00:20:16.027796+00:00",
+  "baseline": "2026-12-27T00:07:11.457613+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 2,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-26T23:34:03.287598+00:00",
-  "baseline": "2026-12-26T22:20:07.459734+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
-    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
-    "d": "2026-12-26T22:40:00+00:00",
-    "f": "El Comercio",
+    "t": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUpJRU1IOFEzZlRTZFJqb001QncyZ2R3ck1QSjJnRVBmU0tyYnRYZHJwS3lNRWhYc25URjgxZURydVdnWlptZWY3aHFGNGpEU3ZJN3BwZnN6RG40aWE2cUxLWjlCenBZaGh4UzB4X2U5VWlVSk4zZEp4RDlyNzNFdzFUd1d4SW5zUGR4MFZDRjR4eksxRmhZQWs4RDFkWjVhZmVPTTVDeEc3Q292dUNDZThZb0ZxTGJwazhuU1dqblhiRndtUTNaY09lX21EUnBkMFdfZ1h5ZlXSAfMBQVVfeXFMTldUZ2pMU08yTF9mam51a2ZhU1NlbG9XWkotSHptQ1NNbHBHQ0hES3pUdFZoa2t2N3JUcWlNS21WYk9Sa0dKTmx3eVlsYnctQTF3TERDdDM3ZWZtNnhTdWhNUjNkbzUwcGdDeVB0cjRTd091WW1JWFVjdFVIRVRvS2NuQ1BwdGRpMFhMdkMtMFFQUThjd2FjeWlyRTRxSkZNU1Y4QU1aVXdvaWNsY2RSMmhJX3dHa1N6cEZtSWI0TktUamFfQWtUVlFZM2pOUi1GaFU2TFZkQWh6b1Zza3ZWY0FITlJSdnhxQ01yWERudVdFbXBV?oc=5",
+    "d": "2026-12-25T06:15:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
-    "src": "elcomercio",
+    "s": "",
+    "src": "infobae",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
+   },
+   {
+    "t": "AI Act para empresas: obligaciones y plazos en España",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWNpNUdPWTJyeW5udUtBcm10dGFmV2JobnI4LTNWN3E5YWxQN21FZDZjcmRrbHJyUFV3czJBLWxGdml6VjNuYklSLVJzcVFVNlVWdlhpSmNEazJBalR5X0t1VWVUNlR2WnFiZlRaaFBXR2phbWhKaTJ2VmpXcjBfSWRYU1Q?oc=5",
+    "d": "2026-12-24T13:01:13+00:00",
+    "f": "Bankinter",
+    "r": "Europa",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-27T00:07:11.457613+00:00",
- "updated_lima": "26/12/2026 19:07",
+ "last_changes": {
+  "checked": "2026-12-27T00:20:16.027796+00:00",
+  "baseline": "2026-12-27T00:07:11.457613+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUpJRU1IOFEzZlRTZFJqb001QncyZ2R3ck1QSjJnRVBmU0tyYnRYZHJwS3lNRWhYc25URjgxZURydVdnWlptZWY3aHFGNGpEU3ZJN3BwZnN6RG40aWE2cUxLWjlCenBZaGh4UzB4X2U5VWlVSk4zZEp4RDlyNzNFdzFUd1d4SW5zUGR4MFZDRjR4eksxRmhZQWs4RDFkWjVhZmVPTTVDeEc3Q292dUNDZThZb0ZxTGJwazhuU1dqblhiRndtUTNaY09lX21EUnBkMFdfZ1h5ZlXSAfMBQVVfeXFMTldUZ2pMU08yTF9mam51a2ZhU1NlbG9XWkotSHptQ1NNbHBHQ0hES3pUdFZoa2t2N3JUcWlNS21WYk9Sa0dKTmx3eVlsYnctQTF3TERDdDM3ZWZtNnhTdWhNUjNkbzUwcGdDeVB0cjRTd091WW1JWFVjdFVIRVRvS2NuQ1BwdGRpMFhMdkMtMFFQUThjd2FjeWlyRTRxSkZNU1Y4QU1aVXdvaWNsY2RSMmhJX3dHa1N6cEZtSWI0TktUamFfQWtUVlFZM2pOUi1GaFU2TFZkQWh6b1Zza3ZWY0FITlJSdnhxQ01yWERudVdFbXBV?oc=5",
+    "d": "2026-12-25T06:15:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "AI Act para empresas: obligaciones y plazos en España",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWNpNUdPWTJyeW5udUtBcm10dGFmV2JobnI4LTNWN3E5YWxQN21FZDZjcmRrbHJyUFV3czJBLWxGdml6VjNuYklSLVJzcVFVNlVWdlhpSmNEazJBalR5X0t1VWVUNlR2WnFiZlRaaFBXR2phbWhKaTJ2VmpXcjBfSWRYU1Q?oc=5",
+    "d": "2026-12-24T13:01:13+00:00",
+    "f": "Bankinter",
+    "r": "Europa",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-27T00:20:16.027796+00:00",
+ "updated_lima": "26/12/2026 19:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +113,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "elcomercio",
@@ -176,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -186,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -278,6 +315,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUpJRU1IOFEzZlRTZFJqb001QncyZ2R3ck1QSjJnRVBmU0tyYnRYZHJwS3lNRWhYc25URjgxZURydVdnWlptZWY3aHFGNGpEU3ZJN3BwZnN6RG40aWE2cUxLWjlCenBZaGh4UzB4X2U5VWlVSk4zZEp4RDlyNzNFdzFUd1d4SW5zUGR4MFZDRjR4eksxRmhZQWs4RDFkWjVhZmVPTTVDeEc3Q292dUNDZThZb0ZxTGJwazhuU1dqblhiRndtUTNaY09lX21EUnBkMFdfZ1h5ZlXSAfMBQVVfeXFMTldUZ2pMU08yTF9mam51a2ZhU1NlbG9XWkotSHptQ1NNbHBHQ0hES3pUdFZoa2t2N3JUcWlNS21WYk9Sa0dKTmx3eVlsYnctQTF3TERDdDM3ZWZtNnhTdWhNUjNkbzUwcGdDeVB0cjRTd091WW1JWFVjdFVIRVRvS2NuQ1BwdGRpMFhMdkMtMFFQUThjd2FjeWlyRTRxSkZNU1Y4QU1aVXdvaWNsY2RSMmhJX3dHa1N6cEZtSWI0TktUamFfQWtUVlFZM2pOUi1GaFU2TFZkQWh6b1Zza3ZWY0FITlJSdnhxQ01yWERudVdFbXBV?oc=5",
+   "d": "2026-12-25T06:15:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
    "d": "2026-12-25T02:30:00+00:00",
@@ -309,6 +357,17 @@
    "src": "infobae",
    "c": "etica",
    "topic": "etica"
+  },
+  {
+   "t": "AI Act para empresas: obligaciones y plazos en España",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWNpNUdPWTJyeW5udUtBcm10dGFmV2JobnI4LTNWN3E5YWxQN21FZDZjcmRrbHJyUFV3czJBLWxGdml6VjNuYklSLVJzcVFVNlVWdlhpSmNEazJBalR5X0t1VWVUNlR2WnFiZlRaaFBXR2phbWhKaTJ2VmpXcjBfSWRYU1Q?oc=5",
+   "d": "2026-12-24T13:01:13+00:00",
+   "f": "Bankinter",
+   "r": "Europa",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA “implacables e imparables” que explican el aumento de ataques exitosos",
