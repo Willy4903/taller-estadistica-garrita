@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-26T19:19-05:00",
+ "updated_at": "2026-12-26T21:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -453,7 +453,13 @@
        "title": "No se mueve de La Victoria: Fernando Gaibor renovó con Alianza Lima hasta 2027",
        "outlet": "RPP Noticias",
        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWk1OYXBxdXVNSFdZUldic09RU29OakdvSUtvV0hDWFllZTdjTmtiMTU1ZkFoZjV1aExzMHN0R0Q5T2VrZXBEZEcxQ3BXR1B1Tmpzclplc1doTTd1NzA0a0tDWFo1QVdxZVl2NjlNQ3FsSy1MQlNQMU1qbW4wb2VpeTRKcjVrd0lBUW5neDlzNzFCRjUyYk5wZW81V3JZUlVZNV9aYzFzeUZ4MXFGaUVuYVg2LW5oVDZpWXdSZk1GTkFGSTdNcjYtM2Q5bWV1WGlHWFJR?oc=5",
-       "date": "2026-12-26T18:37-05:00"
+       "date": "2026-12-26T19:14-05:00"
+      },
+      {
+       "title": "Fundamental para Guede: Gaibor renovó con Alianza Lima para la temporada 2027",
+       "outlet": "ESPN México",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU9TX0p2d2hlUjNNWlUtZlEtV2Q4UzJiMndiTUZaMHpGMG5jQ21vR0ZoVXF5ZUpZZ3l3SjdpZ0hQby1jOTdqclFOUG5FVzZLZ1dyU2NsMXJyWUpnRXd1R0Vzdm1JcU5ZWTh2M1Bpb0EzMWZVc0FnOEdKZEZzTE04OGw5MS1TbTFqaHJ6TW5FV3NnNU1IUldXY0hDZzloZHFEcUlfWmtTT0hSeFM4?oc=5",
+       "date": "2026-12-26T20:01-05:00"
       }
      ],
      "auto": true
@@ -1443,12 +1449,6 @@
    ],
    "rumores": [
     {
-     "title": "Cienciano busca darle mayor peso su ataque con delantero argentino, pedido expreso de Claudio Biaggio",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnN1bVQ5aU5mUG5jV2dJUHEtX3VoTWJ1WWhXakFpaFhPZVlQbHVXWnpReE1CUWlSZ2M5XzRnbDBCaGR2eWhRU3dmYURiVTduOFpBQUR5bE9Qb2VFVUVNcjFiZTBfMDVFN2ZxX3dNUWw0ZTMwbWo1Q0VqX3c0aUFrUUtNMEwtOGhNdmJUOExJWmF1M3dhbnJZanFEeU5BQ3hjUFJRdjVrekJBNldoN2Zvc0h2WHpoSWdXQlE?oc=5",
-     "date": "2026-12-17T11:30-05:00"
-    },
-    {
      "title": "Cienciano fichó a lateral peruano que destacó en la Liga 1 y apunta a la temporada 2027",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlg1cTFVRDJyamFEb3I0dm1sVjBwVEMycVJvbkl6OEpJMjVwSWJvcmNKX0gzaWRSVWhoTTIwQTRfaFRMX2FYZ0lUQjRkZ0JFdy1DWVM2RE4zT1VQQnFFZHQ2cjBITEFQdndGYjNIZGk0SmZvODV3bHYzM2ptWDc1cEQ5dDRCMHBHdVlJc3J1b0VJaTY4bFRvc05CanVBUHRzUXBXa0xiNUI4bEFkQVZReXJZdlNNTzFSUl91LTVKbFpYMzVuaGc?oc=5",
@@ -1489,6 +1489,12 @@
      "outlet": "Evidencia.pe",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
      "date": "2026-11-25T03:00-05:00"
+    },
+    {
+     "title": "Atención, hincha de Cristal: ¿por qué Yoshimar Yotún no será titular en partido clave ante Cienciano?",
+     "outlet": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0ljQ2lZSjNBZEZzT3NaQldtaEFLLXU0ZUQ3Nmp1b0dPMnozaFQwbkxDSm1nY3ZLb1BVUDFFVU5rUWJNLVY1OFdqa0QyaHltek1BN2Q5OWItT180a2NNLVVCM19ZUnN3clcwWlFGV2xBZGctRHAxRkZDSkIya2FLTnB6aXVRX2NZdlRJZjJMangwVDBNU0Vja1pjT2N1eFZnY0lKVzlEdlFNUm5uajh1LTJEdXFvbFljcGcyOTgwZnNweklydDBlTjR6a2RvMGx2NkNXWC1R?oc=5",
+     "date": "2026-11-22T03:00-05:00"
     }
    ]
   },
@@ -2548,12 +2554,6 @@
      "date": "2026-12-19T10:41-05:00"
     },
     {
-     "title": "San Martín quiere dar la sorpresa del mercado de pases fichando a jugador del Barcelona",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa01WOGo5QWlTaUFtUW1zaUhSTVR0VTlUZHJTdmFDZ25LbERNcU44bThGWjVIX25scTA5RlZsLVZfYjdKWG5kb2ZKU3lsZm1URzgyU29ZNDZDNzNHdnMwNFdTc1pZbzBlXzdZQVhaZGxLYXpuZmFWUVBvbEFqYTFDNnZSLTFzX0Rxd1hOZXg3N0cyc1d2U2FKclU0WThZQ3AwNlNHakQ0TzRmS0JKSzZQNFRObjR6NkZpX3BnQUdzMA?oc=5",
-     "date": "2026-12-18T10:54-05:00"
-    },
-    {
      "title": "Liga 2 2026: ¿cuándo se jugará la final entre San Martín y ADA Jaén?",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGh6U19jRjBiUXFzaG9teXE0VzFhRURDZHptNE1FUVBkSUt1TlhURHgtRTAzWmNXX2dnR0lqNFZlNExQTGtUSE12TWl4RVdVYmJ5SWIzUHZoZWVTdWRuek1OS1JBU0l0a2IySEFhNEhPaEpqTm8zMUItd1RRUDhyOGZnVWFVXzNYLUJjV0JLemF2YVl2djIwZWFZRVkyT1ZvVVZILUxKQmVpRndVT1E?oc=5",
@@ -2732,92 +2732,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 76,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "items": 68,
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-26T21:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-26T19:19-05:00"
+   "retrieved_at": "2026-12-26T21:19-05:00"
   }
  }
 }
