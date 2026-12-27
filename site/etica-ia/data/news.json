@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-27T04:19:46.851838+00:00",
+ "checked": "2026-12-27T05:30:17.325636+00:00",
  "changes": {
-  "checked": "2026-12-27T04:19:46.851838+00:00",
-  "baseline": "2026-12-27T04:07:29.089923+00:00",
+  "checked": "2026-12-27T05:30:17.325636+00:00",
+  "baseline": "2026-12-27T04:19:46.851838+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-27T00:20:16.027796+00:00",
-  "baseline": "2026-12-27T00:07:11.457613+00:00",
-  "comparable": true,
-  "added_count": 2,
+  "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUpJRU1IOFEzZlRTZFJqb001QncyZ2R3ck1QSjJnRVBmU0tyYnRYZHJwS3lNRWhYc25URjgxZURydVdnWlptZWY3aHFGNGpEU3ZJN3BwZnN6RG40aWE2cUxLWjlCenBZaGh4UzB4X2U5VWlVSk4zZEp4RDlyNzNFdzFUd1d4SW5zUGR4MFZDRjR4eksxRmhZQWs4RDFkWjVhZmVPTTVDeEc3Q292dUNDZThZb0ZxTGJwazhuU1dqblhiRndtUTNaY09lX21EUnBkMFdfZ1h5ZlXSAfMBQVVfeXFMTldUZ2pMU08yTF9mam51a2ZhU1NlbG9XWkotSHptQ1NNbHBHQ0hES3pUdFZoa2t2N3JUcWlNS21WYk9Sa0dKTmx3eVlsYnctQTF3TERDdDM3ZWZtNnhTdWhNUjNkbzUwcGdDeVB0cjRTd091WW1JWFVjdFVIRVRvS2NuQ1BwdGRpMFhMdkMtMFFQUThjd2FjeWlyRTRxSkZNU1Y4QU1aVXdvaWNsY2RSMmhJX3dHa1N6cEZtSWI0TktUamFfQWtUVlFZM2pOUi1GaFU2TFZkQWh6b1Zza3ZWY0FITlJSdnhxQ01yWERudVdFbXBV?oc=5",
-    "d": "2026-12-25T06:15:00+00:00",
-    "f": "Infobae",
+    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-27T05:05:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "AI Act para empresas: obligaciones y plazos en España",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWNpNUdPWTJyeW5udUtBcm10dGFmV2JobnI4LTNWN3E5YWxQN21FZDZjcmRrbHJyUFV3czJBLWxGdml6VjNuYklSLVJzcVFVNlVWdlhpSmNEazJBalR5X0t1VWVUNlR2WnFiZlRaaFBXR2phbWhKaTJ2VmpXcjBfSWRYU1Q?oc=5",
-    "d": "2026-12-24T13:01:13+00:00",
-    "f": "Bankinter",
-    "r": "Europa",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
+    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-27T04:19:46.851838+00:00",
- "updated_lima": "26/12/2026 23:19",
+ "last_changes": {
+  "checked": "2026-12-27T05:30:17.325636+00:00",
+  "baseline": "2026-12-27T04:19:46.851838+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+    "d": "2026-12-27T05:05:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-27T05:30:17.325636+00:00",
+ "updated_lima": "27/12/2026 00:30",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -98,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
@@ -158,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 62
   },
   {
    "id": "regulacion-pe",
@@ -168,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -212,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
+   "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
+   "d": "2026-12-27T05:05:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
