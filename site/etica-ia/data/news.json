@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-27T16:20:35.207865+00:00",
+ "checked": "2026-12-27T18:07:12.554526+00:00",
  "changes": {
-  "checked": "2026-12-27T16:20:35.207865+00:00",
-  "baseline": "2026-12-27T16:07:12.023318+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-27T16:07:12.023318+00:00",
-  "baseline": "2026-12-27T14:20:56.063556+00:00",
+  "checked": "2026-12-27T18:07:12.554526+00:00",
+  "baseline": "2026-12-27T16:20:35.207865+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "China agilizará regulación para el uso de datos en inteligencia artificial durante 2027",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVJfcWdFVzlVMEdfelV2UkxyZnNkcTU3UkZNcEg5YXFxSlRZcWI4U2ZxZjJ0dkFsdlNNVEI5VnZ4dEZYR1o3SGMxRFNXd1hhUUhJYVByRzBKanVoSWttUnN2X2JXTkhUSVFrVGZoX0tsOFpmclhWSjlFZ25iMmFmbjJ2SmZ1eHlqYmNQYklvMV9UQzRNd3ZwQl9zZlJXOTdrTG9VNUpfQW5DWWdqX0FCSmdmUC05ZWc?oc=5",
-    "d": "2026-12-27T15:10:12+00:00",
-    "f": "IFM Noticias",
+    "t": "Marruecos prepara una nueva regulación para proteger los datos personales frente a la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclVyMi1QNl9ORmF1eXNZV254MFRHQnlZenprS2FTODJBTk9aMkVSeHZDLVY3LVFzSTF2Z0FXOWtpOXRNVUxLOC0xMnpMUDlyX0MxVUQ4YUlfVDltVmNWT0dueUFySDl0M3JET0ZIRTI2VUNtTjdzTlQyRmpFNDNLSFBhYVpHc2d0SGJhdWd1SEFpV1hSdGl2RlZQWW10VFRVSGZUSTRfdzJjTHhDbFlrODdDYmI4cTRYWGV5djZlU3JSaGFGM20zQ1QxTkZBTkRWVFJqMVM1eFlpN2c?oc=5",
+    "d": "2026-12-27T15:47:40+00:00",
+    "f": "Marruecom",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
-   },
+   }
+  ]
+ },
+ "last_changes": {
+  "checked": "2026-12-27T18:07:12.554526+00:00",
+  "baseline": "2026-12-27T16:20:35.207865+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
    {
-    "t": "regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1pLcnprbjZSTV9SOEpwemxPLWRGTjNjZXdYcHhfck1feFh2dWhyMGxUMThzQWY4a1AyMG55cHpubzV1TFQ0WjVLTm9YS0t1V0VfTXlNcWpHQ2pkcUd6WG44WEwyNHF2Skk1ZFBHVGJ0RmxoaldRWmpnOVNIWXYzQU9R?oc=5",
-    "d": "2026-12-22T14:41:05+00:00",
-    "f": "La Tercera",
+    "t": "Marruecos prepara una nueva regulación para proteger los datos personales frente a la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclVyMi1QNl9ORmF1eXNZV254MFRHQnlZenprS2FTODJBTk9aMkVSeHZDLVY3LVFzSTF2Z0FXOWtpOXRNVUxLOC0xMnpMUDlyX0MxVUQ4YUlfVDltVmNWT0dueUFySDl0M3JET0ZIRTI2VUNtTjdzTlQyRmpFNDNLSFBhYVpHc2d0SGJhdWd1SEFpV1hSdGl2RlZQWW10VFRVSGZUSTRfdzJjTHhDbFlrODdDYmI4cTRYWGV5djZlU3JSaGFGM20zQ1QxTkZBTkRWVFJqMVM1eFlpN2c?oc=5",
+    "d": "2026-12-27T15:47:40+00:00",
+    "f": "Marruecom",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-27T16:20:35.207865+00:00",
- "updated_lima": "27/12/2026 11:20",
+ "updated": "2026-12-27T18:07:12.554526+00:00",
+ "updated_lima": "27/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -108,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -118,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "infobae",
@@ -178,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 46
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -212,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Marruecos prepara una nueva regulación para proteger los datos personales frente a la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclVyMi1QNl9ORmF1eXNZV254MFRHQnlZenprS2FTODJBTk9aMkVSeHZDLVY3LVFzSTF2Z0FXOWtpOXRNVUxLOC0xMnpMUDlyX0MxVUQ4YUlfVDltVmNWT0dueUFySDl0M3JET0ZIRTI2VUNtTjdzTlQyRmpFNDNLSFBhYVpHc2d0SGJhdWd1SEFpV1hSdGl2RlZQWW10VFRVSGZUSTRfdzJjTHhDbFlrODdDYmI4cTRYWGV5djZlU3JSaGFGM20zQ1QxTkZBTkRWVFJqMVM1eFlpN2c?oc=5",
+   "d": "2026-12-27T15:47:40+00:00",
+   "f": "Marruecom",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "China agilizará regulación para el uso de datos en inteligencia artificial durante 2027",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVJfcWdFVzlVMEdfelV2UkxyZnNkcTU3UkZNcEg5YXFxSlRZcWI4U2ZxZjJ0dkFsdlNNVEI5VnZ4dEZYR1o3SGMxRFNXd1hhUUhJYVByRzBKanVoSWttUnN2X2JXTkhUSVFrVGZoX0tsOFpmclhWSjlFZ25iMmFmbjJ2SmZ1eHlqYmNQYklvMV9UQzRNd3ZwQl9zZlJXOTdrTG9VNUpfQW5DWWdqX0FCSmdmUC05ZWc?oc=5",
