@@ -1,49 +1,49 @@
 {
- "checked": "2026-12-28T20:07:14.518030+00:00",
+ "checked": "2026-12-28T20:20:03.645701+00:00",
  "changes": {
-  "checked": "2026-12-28T20:07:14.518030+00:00",
-  "baseline": "2026-12-28T18:20:00.668099+00:00",
+  "checked": "2026-12-28T20:20:03.645701+00:00",
+  "baseline": "2026-12-28T20:07:14.518030+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Acelerar el uso de IA, una decisión estratégica para el crecimiento",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRIZUxQdmNkeW5DVC12REg2NHh2M2hZc1ZyOXdfRWpJNm8ySXBaR1VaMnVON2JlTzlELXVvZXF4b1dnVnI5aEVPRzFXZ1ltZlVJbW91NWsyLUFUYzBwQ1R3UTB2SVM1aktMVzNJeUNfQXdxM2lEaXU2Z0JXTnJ3SzFmX0g3eTF0R2t1OWFYT0hpSzRES2dfY205UHZKQ0t6N2U4REthbDkxSnVSQnBR0gHKAUFVX3lxTE5hbW9odDVGdUtaRW52bzFlNEoyTTdaWFZHSUUyVG16TEppanB0Ym9GdENJTE80NmYzbFlJbjkzcGRGXzlCWXBfcUN6TGZYLS02X2NQSnFwTjJzd2Qxd3dmSkViS05LVXJEZ2NmODlUNk9JYWQxa2JEaERaanpnRDBmb24tcnRGYTk2cDAxRE5xTU5KVjA2OEZHN2hDSEFJQmNlVGJ5dE9PSnZqYlIxWnI3UHlpNlRJbnQ2aDhqVG9QcTNJQkw1VlBEVHc?oc=5",
-    "d": "2026-12-26T05:00:00+00:00",
-    "f": "Infobae",
+    "t": "El ‘TikTok chino’ limita el número de microdramas generados por IA “muy homogéneos”",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-tiktok-chino-limita-el-numero-de-microdramas-generados-por-ia-muy-homogeneos-noticia/",
+    "d": "2026-12-28T20:15:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
+    "s": "La compañía dará un cupo para los usuarios de su plataforma que una vez alcanzado bloqueará la posibilidad de subir más videos. También advirtieron que intentos de evadir la norma cambiando de cuenta conllevará a sanciones",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-28T20:07:14.518030+00:00",
-  "baseline": "2026-12-28T18:20:00.668099+00:00",
+  "checked": "2026-12-28T20:20:03.645701+00:00",
+  "baseline": "2026-12-28T20:07:14.518030+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "Acelerar el uso de IA, una decisión estratégica para el crecimiento",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRIZUxQdmNkeW5DVC12REg2NHh2M2hZc1ZyOXdfRWpJNm8ySXBaR1VaMnVON2JlTzlELXVvZXF4b1dnVnI5aEVPRzFXZ1ltZlVJbW91NWsyLUFUYzBwQ1R3UTB2SVM1aktMVzNJeUNfQXdxM2lEaXU2Z0JXTnJ3SzFmX0g3eTF0R2t1OWFYT0hpSzRES2dfY205UHZKQ0t6N2U4REthbDkxSnVSQnBR0gHKAUFVX3lxTE5hbW9odDVGdUtaRW52bzFlNEoyTTdaWFZHSUUyVG16TEppanB0Ym9GdENJTE80NmYzbFlJbjkzcGRGXzlCWXBfcUN6TGZYLS02X2NQSnFwTjJzd2Qxd3dmSkViS05LVXJEZ2NmODlUNk9JYWQxa2JEaERaanpnRDBmb24tcnRGYTk2cDAxRE5xTU5KVjA2OEZHN2hDSEFJQmNlVGJ5dE9PSnZqYlIxWnI3UHlpNlRJbnQ2aDhqVG9QcTNJQkw1VlBEVHc?oc=5",
-    "d": "2026-12-26T05:00:00+00:00",
-    "f": "Infobae",
+    "t": "El ‘TikTok chino’ limita el número de microdramas generados por IA “muy homogéneos”",
+    "u": "https://elcomercio.pe/tecnologia/actualidad/el-tiktok-chino-limita-el-numero-de-microdramas-generados-por-ia-muy-homogeneos-noticia/",
+    "d": "2026-12-28T20:15:00+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
+    "s": "La compañía dará un cupo para los usuarios de su plataforma que una vez alcanzado bloqueará la posibilidad de subir más videos. También advirtieron que intentos de evadir la norma cambiando de cuenta conllevará a sanciones",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-28T20:07:14.518030+00:00",
- "updated_lima": "28/12/2026 15:07",
+ "updated": "2026-12-28T20:20:03.645701+00:00",
+ "updated_lima": "28/12/2026 15:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -99,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "andina",
@@ -119,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "gobpe",
@@ -213,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "El ‘TikTok chino’ limita el número de microdramas generados por IA “muy homogéneos”",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/el-tiktok-chino-limita-el-numero-de-microdramas-generados-por-ia-muy-homogeneos-noticia/",
+   "d": "2026-12-28T20:15:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La compañía dará un cupo para los usuarios de su plataforma que una vez alcanzado bloqueará la posibilidad de subir más videos. También advirtieron que intentos de evadir la norma cambiando de cuenta conllevará a sanciones",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
