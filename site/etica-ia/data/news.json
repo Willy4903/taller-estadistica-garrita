@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-28T12:07:13.971258+00:00",
+ "checked": "2026-12-28T12:19:53.486955+00:00",
  "changes": {
-  "checked": "2026-12-28T12:07:13.971258+00:00",
-  "baseline": "2026-12-28T10:19:54.919715+00:00",
+  "checked": "2026-12-28T12:19:53.486955+00:00",
+  "baseline": "2026-12-28T12:07:13.971258+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-28T12:07:13.971258+00:00",
- "updated_lima": "28/12/2026 07:07",
+ "updated": "2026-12-28T12:19:53.486955+00:00",
+ "updated_lima": "28/12/2026 07:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "gobpe",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "infobae",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "cepal",
@@ -196,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
@@ -427,7 +427,7 @@
    "f": "ITSitio",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
