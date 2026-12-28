@@ -1,49 +1,73 @@
 {
- "checked": "2026-12-28T18:07:12.063113+00:00",
+ "checked": "2026-12-28T18:20:00.668099+00:00",
  "changes": {
-  "checked": "2026-12-28T18:07:12.063113+00:00",
-  "baseline": "2026-12-28T16:40:54.945964+00:00",
+  "checked": "2026-12-28T18:20:00.668099+00:00",
+  "baseline": "2026-12-28T18:07:12.063113+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
-    "d": "2026-12-28T17:42:00+00:00",
-    "f": "El Comercio",
+    "t": "Robots marchan exigiendo regulación de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FzSVJTWEJZckExN0NHQWxTak1XdUEycGJsVWN0SUFrMHRRSE5fZ1hMZzMtWTVPU0c5NnV6VDZoOTFKR19ncXVDTWJ4VkNxNVJEOEVDajBPYkVRek9lR1Z4ZHRyRHFEMXVjUTJmQVhPM2IxRDJKU3M3LUpkZnRJUnhSZ2Zpa0tyc2tnb0ZBSTFMZlR3?oc=5",
+    "d": "2026-12-26T22:00:26+00:00",
+    "f": "Diario EP",
     "r": "Perú",
-    "s": "La compañía sigue el ejemplo de sus rivales Anthropic y OpenAi en restringir ciertas habilidades de sus modelos que ponen en riesgo la ciberseguridad",
-    "src": "elcomercio",
+    "s": "",
+    "src": "regulacion-pe",
     "c": "etica",
-    "topic": "seguridad",
+    "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
+    "d": "2026-12-23T22:46:14+00:00",
+    "f": "araucanianoticias.cl",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-28T18:07:12.063113+00:00",
-  "baseline": "2026-12-28T16:40:54.945964+00:00",
+  "checked": "2026-12-28T18:20:00.668099+00:00",
+  "baseline": "2026-12-28T18:07:12.063113+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
-    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
-    "d": "2026-12-28T17:42:00+00:00",
-    "f": "El Comercio",
+    "t": "Robots marchan exigiendo regulación de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FzSVJTWEJZckExN0NHQWxTak1XdUEycGJsVWN0SUFrMHRRSE5fZ1hMZzMtWTVPU0c5NnV6VDZoOTFKR19ncXVDTWJ4VkNxNVJEOEVDajBPYkVRek9lR1Z4ZHRyRHFEMXVjUTJmQVhPM2IxRDJKU3M3LUpkZnRJUnhSZ2Zpa0tyc2tnb0ZBSTFMZlR3?oc=5",
+    "d": "2026-12-26T22:00:26+00:00",
+    "f": "Diario EP",
     "r": "Perú",
-    "s": "La compañía sigue el ejemplo de sus rivales Anthropic y OpenAi en restringir ciertas habilidades de sus modelos que ponen en riesgo la ciberseguridad",
-    "src": "elcomercio",
+    "s": "",
+    "src": "regulacion-pe",
     "c": "etica",
-    "topic": "seguridad",
+    "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
+    "d": "2026-12-23T22:46:14+00:00",
+    "f": "araucanianoticias.cl",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-28T18:07:12.063113+00:00",
- "updated_lima": "28/12/2026 13:07",
+ "updated": "2026-12-28T18:20:00.668099+00:00",
+ "updated_lima": "28/12/2026 13:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cepal",
@@ -199,7 +223,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 68
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -289,6 +313,17 @@
    "src": "infobae",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Robots marchan exigiendo regulación de inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FzSVJTWEJZckExN0NHQWxTak1XdUEycGJsVWN0SUFrMHRRSE5fZ1hMZzMtWTVPU0c5NnV6VDZoOTFKR19ncXVDTWJ4VkNxNVJEOEVDajBPYkVRek9lR1Z4ZHRyRHFEMXVjUTJmQVhPM2IxRDJKU3M3LUpkZnRJUnhSZ2Zpa0tyc2tnb0ZBSTFMZlR3?oc=5",
+   "d": "2026-12-26T22:00:26+00:00",
+   "f": "Diario EP",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
@@ -426,10 +461,10 @@
    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
    "d": "2026-12-23T22:46:14+00:00",
-   "f": "Araucanía Noticias Temuco",
-   "r": "Mundo",
+   "f": "araucanianoticias.cl",
+   "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },

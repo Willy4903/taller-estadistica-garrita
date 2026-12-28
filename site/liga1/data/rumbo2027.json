@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-28T16:40:13Z",
+ "generado": "2026-12-28T18:19:18Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -77,11 +77,55 @@
  ],
  "prensa": [
   {
+   "title": "Universitario anunció la salida de Adrián Quiroz: jugará a préstamo en Juan Pablo II",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLW9jLUlRZ3g5N0FKUm9hcUNJMDRhYjJhbUpaMUhqc3poTklvN3VlcFJZYkpkUWVoMzBXOWdBRW1KVldWaW14anRNckJoTy1lcDAxTjNYRk9tdHhEX3R3VnVFUjF6bmR4eXVkOHVEN3lxVllMdFpnR3RxR096UzFDSElINlctTW00eGZWdlFYWHhiRnZCMUdMUmlUYkcxN2E3cHIzLVp2U1FZVXNrRzd4UmJ2R2Y?oc=5",
+   "source": "ovacion.pe",
+   "source_url": "https://ovacion.pe",
+   "date": "2026-12-28T17:42:07Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario da el golpe en el mercado: Jhonny Vidales es nuevo refuerzo crema para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3JxX0pmTTVJa0pQMi10OWc0STBBeFJVSUZVVUpoTFlybW5CaHEzRFVnUHlKNG53eEFrVTRwUTFGVjF4OWwxNWJjd2JvV1ZWeFBac3lESGRNMTBiVHprTloyeXY5MnNWZjRVZjZBekRTYjh4bDFkQzY2QzJpMlByN2M3eGVQcEVxYmthUVJjcmd4NGEwUExvTnMzdmlvU2VOYnJOWFhHY2RpOUpsUlcyZ2EwV3NuOE1rR0R3QUthdUvSAcYBQVVfeXFMTm5Ddm1VT05hejRxTm9YdHlvbWhrdW9Ob3VoSHk2c09IUUhyX2VacFI1ZFJ1Y1JjdE1NUkFGSGVvaVJaVU4tYmZibzd5VXpGMXIwUEJndWFMM2JlWlZmTU9McVVuX2lKN0MzcmlEU3F2X3Rvb2xOYV80cm4tY1h2RHdCeVZfWGNGREYwSmhBVVNjanNUWmQ0MjlnSXN1V0k4bG9FSk5POU11Tmpad3lGdi1sbWlmRUFkSV9GaUtEeVVPOUktTS1B?oc=5",
+   "source": "Evidencia.pe",
+   "source_url": "https://evidencia.pe",
+   "date": "2026-12-28T17:30:53Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Se pone a punto: Alex Valera se entrena en solitario previo a la pretemporada 2027 de Universitario",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbVhBbEJHcjFFSzlEbmhKbVY5NWR0c3l6bWthelgyS08wVmQxU1BCamlKSnh0ME5yNHFDWmJ4VE9xXy1KcVdNbVA4Ul94R3hPdHJreURlTUpGNlA4R1F3cEFfVW9rRUo3dDJzaVd0c3psYWpwWVAza2V1Vnh4Nmp0WGtHOUhjZHk3OWp6anJkRUZ6V0IzOVlTQ0RIemJEMWxoLWFSTDFtVG1OandCemVDX3lxZUl4LUdmQlVlRlNJU01FU0JCY25uTlpaYUwwUG96UUhEOG94ZWNYTzhER1F2c2FqT0NYekE?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-28T16:47:07Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "“En Millonarios no saben nada de su salida”: periodista colombiano fue rotundo sobre Rodrigo Ureña y su posible regreso a Universitario",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlE4aUZHRUpqNHhwSFN1a0d0RDM5QjJRMFVQZUhOTmVJVzk1ZUZuQ29LVEV5ZF9wN1FNTV92LU01WDI4YjlDV1RxR3dRVE40ZjFyOEZ4a3pkSWs1UVQ0a1BDRHZXTXVsVG01ZTFUZUs1T2dlWGExMUtzRkJsVE1IaU1KZmI5MHZudXBxZVdWSlZfWTUtbGZWc0ZHSG1TWkNEei10RFJoaWo4NlVmQUt2YUJsTG5ETGpJV0h6WVFxRW11VnFZQ1hDYXhySGJDVDRxZ2pLV0JjaFFPd1RQbS1oazBGbVVBZGx4ajE0Y2hLSmFybW9Rc3VHbXBlZWNGR2RxaU90NmhtanJ3bVI2eHd30gGqAkFVX3lxTE1qcDN6eXU1MkEyRi1fUHhUOU1iZVJsbE1jMm91U2QwUVdoUzlaMUdrUFlqYy0yUXpZN19wMURWZllkNl9tYzVRMFZHaE51TjZCenpYallVZXFjSzFFcU1TbERPYUhZY05xM3p4Tno1SzM3XzE5R3JzM3Z0N0FMZm5xRVhYeFRLSnhsaURlLV9CMlFZOHN5OXloY2RGWWFiWDBFMW9ZczhtOXhkNjV6d2pHQl9nZzU3OWhSbldwaGVZQUJjN0c0MzhjQXRhVDNfM0ZYVmhjSTJpNjlzenJwQnJTSUFtNWdiS0pBa2wxc2tLSDRaalh0Yi1fUTNObTVRanEzY1VBcXRfajFwVGh0bVdtNUNNbFNCR2VDLWFmdV9aU3JtX3ROMnFBbEE?oc=5",
    "source": "Infobae",
    "source_url": "https://www.infobae.com",
    "date": "2026-12-28T14:51:00Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Caín Fara dedicó conmovedor mensaje a Universitario tras confirmarse su salida",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTlfblJTVGVMTUxDTTNaZklyamhrekNmNTd0Q3B4d1dad1hBYi1JSUIzVzJLWURfUXo2OFpxVjd4OFZGZ3dXTDVGQnpta0MyR1FzSkoxdjhCU2NMbXNEbjI2NFNvT0pWeWFjYjZlMVF0Y0h3Rk5BVmtkUkhMR01FOVlSTlFzRXFsMHIwNDVmc2g1bWhMS3NmNGtRTThPbFR6d0Z0Q2RzQ0J2b25tLWNLQ2EyQWhuZ0s0UE9yNDZn?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-28T14:15:51Z",
    "section": "mercado",
    "type": "salida",
    "rumor": false,
@@ -216,50 +260,6 @@
    "date": "2026-12-28T00:57:45Z",
    "section": "mercado",
    "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Caín Fara se pronunció con conmovedor mensaje tras su salida de Universitario | Liga 1 | Fabián Bustos | USMP",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1E1blI2LW5KbkYwdWRsU0NtazJpQWNIQ1JlcXBDd29kLW42QU5odGVBbVdZREJUYUdNbWJySEFiRmg3NUtrNFhaQlJ6cXV6WXV6SlhXbEhyMnhrMXJXMkVYWVhFMVJ4aWdhdS1vZ0c0a1VkcUcwZ1dtcVZ2a0ZQSG1mVi11c3hkbmRsaktEWG5zUXB1Sm45aS1jcFhCcFlWQm1pRWJtOURXVUdod2h6dGtDR2NFT2xMWGhPblM5Q3NYR2ZYM3lHWHc3aWxrVFBtVHdwQ3JQSzlSYTdUNEpNeF9CTjZ1ZmfSAewBQVVfeXFMTjlFRzJFcElKRWN4VVJGM3VHeGdQX1ljMzlSSmRZZ0VtSk9nUTFfNEMzWDNSUmNwNml0R2RzeGZxeHZPcnlzWkZ2LUY3T2llckFyY2RsSkZpWHFJSU5WOHRaS0dpelRodnQ2VnhKUTlSNFF4ei0zUmllRDhFVWxDYTY0LVVpR2pIeW9PQ3BJeE9kSDUwalNIN1BTcGVDRlNrZTFBWHBDUGZycDkydVdWR0pwTUxGMnBfVEJpOGJqRklwZjNUZzlqbU1YTS02UU00SWViNDlzUmJiTmIzZlIwQzVGaGNHSDhKWXlTcGg?oc=5",
-   "source": "América TV",
-   "source_url": "https://www.americatv.com.pe",
-   "date": "2026-12-27T23:05:47Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Caín Fara dedicó un sentido mensaje a Universitario tras su salida",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNkRpbXZKZEcxZzdSNHVscnNCNW4xX0ZRY09HZldyRjYwNGZnS1pDeWdWa1czQ0M5VUxSTVJRNllRTTh1dzk3bGRwMVZTelBvLW5SdVgzbmdRUVVKZ1FXcDNyZ3BmOWpsSU1pbXI5MmpTUEdDQXlrbzNuYjREekJYdVkzMGZER3pNODNmWjhXQ3VJRE84N1VLMzlEaExYQUs0NHJEM1l4YTFDc1R2bU5mYVc4eENXQQ?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-27T22:31:43Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Arquero de Elche FC de España se perfila como nueva figura de Universitario para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV0NXSERhMVVZTDdmSTFMUkFCdVNvaGxOTnRXdVdzTTNuX19JRHByOHM2aEozM21uemMzN1FMM0l0VlJSLVJ4bXkyWHNlQkFjbzRqN1MyQ2FxbHdlSms2bXdVYXNLY25WMXFUVUNtekFmNUliWENXcmJRcm90M3kxYjQ4QkJjMmI4T3B6am5wTnpUdDBJT21qOVhCZEk3cGFZWE9SbnlzcS1NN251VktFYlBIVEFDUVpvZkJfZjZmZTMydEhMUkxMNmlRWi1kM0NGX1l1MVh1UUh5OUF2S0psY3hIRXh4RUxSUDF6dUp2a3lSbno10gH6AUFVX3lxTFA2d00zVk9PenREQkJ2TFZmbUZoWnk5elo5VkM3VGprTUJzTlZfaF93aDc5Y2ZlOU1MY3ZWekFlRW1NSUtHTDVEWEFPcndEbU4tMlBXLUVFZmY3YXNlRWJteTBZRTlBRDBGQi03TlNqdGNVTXhiSmRiOWQ3SUhZTktMZmUwWUN6dURjbGpQN085RkZ5bUtDTzl1emlsTktyTDNkSEFwMlc0RWdONFpZZ0p5NjNHQWU4WVdLXy1tV3dmSjRoVXRsZjZvMmViTkdDaHpGTXRzSDl1ODNxN3ZBeW1hTHpCdWxkOWFxZ1NSUDZJU2lJVUZzb1llRHc?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-27T22:04:25Z",
-   "section": "mercado",
-   "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "¡Sorpresa en Ate! Universitario oficaliza renovación de Jorge Murrugarra hasta 2028",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeERCeGtucGU0VkZEUm15WWFwUVFXSUgzRDN3aXN2QnhuM0tybDBJN0Q3dUJ6a0RtbTRaTXFJSlZ3VWpvWVhyeFBUNW1kcWE3Q2VGVU1ta0htNDE3V2FfLTdzTXpMOXBpUWF2RXFzUXY3VUdiaVNhbWZxOHpaczJRZjh4MVd2WmhKOGlQQkFDQ0p4Y0huVjQ0N1NtczNGTDYtNFZTbUlPb1kxWC1ZVmRFTkZiMjFMRklELXd1QjZ4YU9zTU93bnd2VnlCY1pIMFQ3cHJGLWFMMW0wZG91ckxFONIB9AFBVV95cUxOOVhMWl91WGdhYTJXREJHcmQ5VERSaG9MUnVpR2swVlA3VldOZFd6R3l3MjZZLW5PWWEzTWVrd0luQ2JkY3pOWVFfaWNwb09sQk51RmZqdG5EOF8zOVVlTGZuRlQ2ejBrOXVWZW9NbzZRT3RMTUNpclpMUVkyTTREMTU2ZjZIN0tQcHlUMnVZOW1ZcDhNcnppSkl0ZGs5TWZRXzJmN3htRTQwNUYwSHpJTEF5U2xMU0hkcE1RMG01NWRaQVowVlNBYUswR1ViUVRJeWpaZ3hUVjdlUk1VS3VzckFYc2ZoMGN2OEJualYxMnBuenFV?oc=5",
-   "source": "Trome.com",
-   "source_url": "https://trome.com",
-   "date": "2026-12-27T21:05:39Z",
-   "section": "mercado",
-   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -546,19 +546,19 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "90 titulares 2027"
+   "detalle": "91 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "48 titulares 2027"
+   "detalle": "49 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "75 titulares 2027"
+   "detalle": "76 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "4 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "32 titulares 2027"
+   "detalle": "31 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
