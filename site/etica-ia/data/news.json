@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-28T16:40:54.945964+00:00",
+ "checked": "2026-12-28T18:07:12.063113+00:00",
  "changes": {
-  "checked": "2026-12-28T16:40:54.945964+00:00",
-  "baseline": "2026-12-28T16:19:56.772834+00:00",
+  "checked": "2026-12-28T18:07:12.063113+00:00",
+  "baseline": "2026-12-28T16:40:54.945964+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-28T14:19:54.393296+00:00",
-  "baseline": "2026-12-28T14:07:13.053631+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
-    "d": "2026-12-23T22:46:14+00:00",
-    "f": "Araucanía Noticias Temuco",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
+    "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
+    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
+    "d": "2026-12-28T17:42:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "La compañía sigue el ejemplo de sus rivales Anthropic y OpenAi en restringir ciertas habilidades de sus modelos que ponen en riesgo la ciberseguridad",
+    "src": "elcomercio",
     "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "topic": "seguridad",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-28T16:40:54.945964+00:00",
- "updated_lima": "28/12/2026 11:40",
+ "last_changes": {
+  "checked": "2026-12-28T18:07:12.063113+00:00",
+  "baseline": "2026-12-28T16:40:54.945964+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
+    "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
+    "d": "2026-12-28T17:42:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "La compañía sigue el ejemplo de sus rivales Anthropic y OpenAi en restringir ciertas habilidades de sus modelos que ponen en riesgo la ciberseguridad",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-28T18:07:12.063113+00:00",
+ "updated_lima": "28/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -86,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -125,9 +138,8 @@
    "site": "https://www.infobae.com/peru/",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "cepal",
@@ -146,9 +158,8 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -177,9 +188,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -189,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 68
   },
   {
    "id": "normas-mundo",
@@ -203,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
+   "u": "https://elcomercio.pe/tecnologia/ciberseguridad/google-refuerza-gemini-neon-y-carbon-para-evitar-su-uso-en-ataques-criptograficos-noticia/",
+   "d": "2026-12-28T17:42:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La compañía sigue el ejemplo de sus rivales Anthropic y OpenAi en restringir ciertas habilidades de sus modelos que ponen en riesgo la ciberseguridad",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "Marruecos prepara una nueva regulación para proteger los datos personales frente a la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclVyMi1QNl9ORmF1eXNZV254MFRHQnlZenprS2FTODJBTk9aMkVSeHZDLVY3LVFzSTF2Z0FXOWtpOXRNVUxLOC0xMnpMUDlyX0MxVUQ4YUlfVDltVmNWT0dueUFySDl0M3JET0ZIRTI2VUNtTjdzTlQyRmpFNDNLSFBhYVpHc2d0SGJhdWd1SEFpV1hSdGl2RlZQWW10VFRVSGZUSTRfdzJjTHhDbFlrODdDYmI4cTRYWGV5djZlU3JSaGFGM20zQ1QxTkZBTkRWVFJqMVM1eFlpN2c?oc=5",
