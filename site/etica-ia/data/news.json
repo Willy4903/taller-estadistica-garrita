@@ -1,73 +1,49 @@
 {
- "checked": "2026-12-28T18:20:00.668099+00:00",
+ "checked": "2026-12-28T20:07:14.518030+00:00",
  "changes": {
-  "checked": "2026-12-28T18:20:00.668099+00:00",
-  "baseline": "2026-12-28T18:07:12.063113+00:00",
+  "checked": "2026-12-28T20:07:14.518030+00:00",
+  "baseline": "2026-12-28T18:20:00.668099+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Robots marchan exigiendo regulación de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FzSVJTWEJZckExN0NHQWxTak1XdUEycGJsVWN0SUFrMHRRSE5fZ1hMZzMtWTVPU0c5NnV6VDZoOTFKR19ncXVDTWJ4VkNxNVJEOEVDajBPYkVRek9lR1Z4ZHRyRHFEMXVjUTJmQVhPM2IxRDJKU3M3LUpkZnRJUnhSZ2Zpa0tyc2tnb0ZBSTFMZlR3?oc=5",
-    "d": "2026-12-26T22:00:26+00:00",
-    "f": "Diario EP",
+    "t": "Acelerar el uso de IA, una decisión estratégica para el crecimiento",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRIZUxQdmNkeW5DVC12REg2NHh2M2hZc1ZyOXdfRWpJNm8ySXBaR1VaMnVON2JlTzlELXVvZXF4b1dnVnI5aEVPRzFXZ1ltZlVJbW91NWsyLUFUYzBwQ1R3UTB2SVM1aktMVzNJeUNfQXdxM2lEaXU2Z0JXTnJ3SzFmX0g3eTF0R2t1OWFYT0hpSzRES2dfY205UHZKQ0t6N2U4REthbDkxSnVSQnBR0gHKAUFVX3lxTE5hbW9odDVGdUtaRW52bzFlNEoyTTdaWFZHSUUyVG16TEppanB0Ym9GdENJTE80NmYzbFlJbjkzcGRGXzlCWXBfcUN6TGZYLS02X2NQSnFwTjJzd2Qxd3dmSkViS05LVXJEZ2NmODlUNk9JYWQxa2JEaERaanpnRDBmb24tcnRGYTk2cDAxRE5xTU5KVjA2OEZHN2hDSEFJQmNlVGJ5dE9PSnZqYlIxWnI3UHlpNlRJbnQ2aDhqVG9QcTNJQkw1VlBEVHc?oc=5",
+    "d": "2026-12-26T05:00:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
-   },
-   {
-    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
-    "d": "2026-12-23T22:46:14+00:00",
-    "f": "araucanianoticias.cl",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-28T18:20:00.668099+00:00",
-  "baseline": "2026-12-28T18:07:12.063113+00:00",
+  "checked": "2026-12-28T20:07:14.518030+00:00",
+  "baseline": "2026-12-28T18:20:00.668099+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Robots marchan exigiendo regulación de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FzSVJTWEJZckExN0NHQWxTak1XdUEycGJsVWN0SUFrMHRRSE5fZ1hMZzMtWTVPU0c5NnV6VDZoOTFKR19ncXVDTWJ4VkNxNVJEOEVDajBPYkVRek9lR1Z4ZHRyRHFEMXVjUTJmQVhPM2IxRDJKU3M3LUpkZnRJUnhSZ2Zpa0tyc2tnb0ZBSTFMZlR3?oc=5",
-    "d": "2026-12-26T22:00:26+00:00",
-    "f": "Diario EP",
+    "t": "Acelerar el uso de IA, una decisión estratégica para el crecimiento",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRIZUxQdmNkeW5DVC12REg2NHh2M2hZc1ZyOXdfRWpJNm8ySXBaR1VaMnVON2JlTzlELXVvZXF4b1dnVnI5aEVPRzFXZ1ltZlVJbW91NWsyLUFUYzBwQ1R3UTB2SVM1aktMVzNJeUNfQXdxM2lEaXU2Z0JXTnJ3SzFmX0g3eTF0R2t1OWFYT0hpSzRES2dfY205UHZKQ0t6N2U4REthbDkxSnVSQnBR0gHKAUFVX3lxTE5hbW9odDVGdUtaRW52bzFlNEoyTTdaWFZHSUUyVG16TEppanB0Ym9GdENJTE80NmYzbFlJbjkzcGRGXzlCWXBfcUN6TGZYLS02X2NQSnFwTjJzd2Qxd3dmSkViS05LVXJEZ2NmODlUNk9JYWQxa2JEaERaanpnRDBmb24tcnRGYTk2cDAxRE5xTU5KVjA2OEZHN2hDSEFJQmNlVGJ5dE9PSnZqYlIxWnI3UHlpNlRJbnQ2aDhqVG9QcTNJQkw1VlBEVHc?oc=5",
+    "d": "2026-12-26T05:00:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
-   },
-   {
-    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
-    "d": "2026-12-23T22:46:14+00:00",
-    "f": "araucanianoticias.cl",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-28T18:20:00.668099+00:00",
- "updated_lima": "28/12/2026 13:20",
+ "updated": "2026-12-28T20:07:14.518030+00:00",
+ "updated_lima": "28/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -143,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "id": "gobpe",
@@ -153,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "infobae",
@@ -163,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -203,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -213,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 48
   },
   {
    "id": "normas-latam",
@@ -335,6 +311,17 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Acelerar el uso de IA, una decisión estratégica para el crecimiento",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRIZUxQdmNkeW5DVC12REg2NHh2M2hZc1ZyOXdfRWpJNm8ySXBaR1VaMnVON2JlTzlELXVvZXF4b1dnVnI5aEVPRzFXZ1ltZlVJbW91NWsyLUFUYzBwQ1R3UTB2SVM1aktMVzNJeUNfQXdxM2lEaXU2Z0JXTnJ3SzFmX0g3eTF0R2t1OWFYT0hpSzRES2dfY205UHZKQ0t6N2U4REthbDkxSnVSQnBR0gHKAUFVX3lxTE5hbW9odDVGdUtaRW52bzFlNEoyTTdaWFZHSUUyVG16TEppanB0Ym9GdENJTE80NmYzbFlJbjkzcGRGXzlCWXBfcUN6TGZYLS02X2NQSnFwTjJzd2Qxd3dmSkViS05LVXJEZ2NmODlUNk9JYWQxa2JEaERaanpnRDBmb24tcnRGYTk2cDAxRE5xTU5KVjA2OEZHN2hDSEFJQmNlVGJ5dE9PSnZqYlIxWnI3UHlpNlRJbnQ2aDhqVG9QcTNJQkw1VlBEVHc?oc=5",
+   "d": "2026-12-26T05:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Inteligencia artificial: los demócratas impulsarán su regulación en EEUU",
