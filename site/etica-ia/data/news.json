@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-28T20:20:03.645701+00:00",
+ "checked": "2026-12-28T22:07:14.081257+00:00",
  "changes": {
-  "checked": "2026-12-28T20:20:03.645701+00:00",
-  "baseline": "2026-12-28T20:07:14.518030+00:00",
+  "checked": "2026-12-28T22:07:14.081257+00:00",
+  "baseline": "2026-12-28T20:20:03.645701+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "El ‘TikTok chino’ limita el número de microdramas generados por IA “muy homogéneos”",
-    "u": "https://elcomercio.pe/tecnologia/actualidad/el-tiktok-chino-limita-el-numero-de-microdramas-generados-por-ia-muy-homogeneos-noticia/",
-    "d": "2026-12-28T20:15:00+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "La compañía dará un cupo para los usuarios de su plataforma que una vez alcanzado bloqueará la posibilidad de subir más videos. También advirtieron que intentos de evadir la norma cambiando de cuenta conllevará a sanciones",
-    "src": "elcomercio",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-28T20:20:03.645701+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-28T20:20:03.645701+00:00",
- "updated_lima": "28/12/2026 15:20",
+ "updated": "2026-12-28T22:07:14.081257+00:00",
+ "updated_lima": "28/12/2026 17:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
