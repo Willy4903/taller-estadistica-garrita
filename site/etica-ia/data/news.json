@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-28T10:07:14.034672+00:00",
+ "checked": "2026-12-28T10:19:54.919715+00:00",
  "changes": {
-  "checked": "2026-12-28T10:07:14.034672+00:00",
-  "baseline": "2026-12-28T08:19:56.443085+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-27T22:07:15.596233+00:00",
-  "baseline": "2026-12-27T20:20:14.390043+00:00",
+  "checked": "2026-12-28T10:19:54.919715+00:00",
+  "baseline": "2026-12-28T10:07:14.034672+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-    "d": "2026-12-27T15:15:00+00:00",
-    "f": "El Vocero de Puerto Rico",
-    "r": "Mundo",
+    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
+    "d": "2026-12-23T22:46:14+00:00",
+    "f": "araucanianoticias.cl",
+    "r": "Latam",
     "s": "",
-    "src": "normas-mundo",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-28T10:07:14.034672+00:00",
- "updated_lima": "28/12/2026 05:07",
+ "last_changes": {
+  "checked": "2026-12-28T10:19:54.919715+00:00",
+  "baseline": "2026-12-28T10:07:14.034672+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
+    "d": "2026-12-23T22:46:14+00:00",
+    "f": "araucanianoticias.cl",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-28T10:19:54.919715+00:00",
+ "updated_lima": "28/12/2026 05:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "infobae",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -402,7 +415,7 @@
    "t": "SENADOR HUENCHUMILLA CUESTIONA LOS LÍMITES DE LA REGULACIÓN ESTATAL SOBRE INTELIGENCIA ARTIFICIAL",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtjWDY1aFRuNExXZm5lN1I4VUlpTnFwaDNDR2pPRWxEbDdTVDI5NjZrZEFKZVpyTFdRTVNpdVpRVVlXRkFlblUxM21YYzhPTURqT21SbzB3ajQwa3JqUzFpcjNrRW44SmYtX0lsOGp2b2ZYdnVURENBSE42bWF3US11Z1c1dWRoTWNhNDFUenpPNEZ5QmppNjlsQlVlbDYyU2V6eE9yTEg2bGh2RG1ObFl2cFNqNDBlYU8tRktnYVVQZW1iQXBrbFJEVU5TcVM2aUQzdzVTWWxpdw?oc=5",
    "d": "2026-12-23T22:46:14+00:00",
-   "f": "Araucanía Noticias Temuco",
+   "f": "araucanianoticias.cl",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
