@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-28T04:19:47Z",
+ "generado": "2026-12-28T06:16:32Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -76,6 +76,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Es oficial: Jhonny Vidales es nuevo jugador de Universitario",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUJyWHlQRk9tWWQ3VDdIcUc1Z3Fkay01OEdKN2lveERJMk1fYkJtSWE4T1JQbkxHQjRuV096TzJZS2xBUmZkaWxERE0xR09fWkJvMGtKVDdHanBWN2N0SzVack82a1V3YkJnbVk1RUFtOTR4c2xVdnJCREc0cmF5elZn?oc=5",
+   "source": "Perú 21",
+   "source_url": "https://peru21.pe",
+   "date": "2026-12-28T02:35:35Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "¡Asegura los goles! Universitario anuncia el fichaje de Jhonny Vidales",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVEE2Y1p5dDBOZ09WUTR1RXV0RkFjMzJPUWVPYnlUcXgtZGN6NTEzZXRENUVSZEFWcnN4UUFwT0ZHMWMyZmotVktMM2dLSmE4RDFLaTZVR0VwLWlqUU03M3hjMDJtRXdDRDFOZ19tSzFDb0w4YUhkSmI2RWFoV29pVjB4Y3ZjY3VPRG5jam9JZ3ZoNzBrWDFObWpjRW9RZFlLS2EyS2F4VXhQbXA1NjVCMmtKckxfRDhVYk9ZbUc3SFBxcDhN?oc=5",
@@ -225,17 +236,6 @@
    "source": "Futbolperuano.com",
    "source_url": "https://www.futbolperuano.com",
    "date": "2026-12-27T18:51:21Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "\"La garra se queda en casa\": Universitario confirmó la permanencia de Jorge Murrugarra",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQblYxU2NMb0twaXFZYmFyNmN0UzVMMVFMYWVNQWlmeUNFbzhSQV8zRlRXdk1LY2dJQkZpNmNfeElHejNuMk9rdE96bVFHU2ZSWEViMnM0MTdEUzJMWEFXeE93blI0U2pRTERtM3VGeDloc3dCQU9xaURiNS1nRFhOWkVxYWlteXhBVzlmMjU1d2UxSFdfaW1kWGtETzRrbVdzZ29YQ2I4dURwNThjdzhzSWxCUWZPRUJqeTVQVE9ockJBMHNrS1hBeDNB?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-27T17:41:23Z",
    "section": "mercado",
    "type": "renovacion",
    "rumor": false,
@@ -554,11 +554,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "73 titulares 2027"
+   "detalle": "74 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "8 titulares 2027"
+   "detalle": "7 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -570,7 +570,7 @@
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "26 titulares 2027"
+   "detalle": "25 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
