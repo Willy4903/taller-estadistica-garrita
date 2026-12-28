@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-28T16:19:17Z",
+ "generado": "2026-12-28T16:40:13Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -117,6 +117,17 @@
    "date": "2026-12-28T08:00:14Z",
    "section": "mercado",
    "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario de Deportes renovó contrato con Jorge Murrugarra hasta el 2028",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0NDS2M0NnFqNEdrTU04cC1XSUNWelZ2QnhKSk5EV01RdlhkNlpxM291RGtvcFBQenNwdGZPMFNZMkhfNXV6cjJmRTZwbGNMSzBLZ3U0WF9sQl8tTmZRS0pKQy1aUmR4cTc2cEZEa1dVWlVnZ242UVp6VFU3WV9rTmJlazd1TW5qMmg5THpFNVFiZEZUVVg5S1NiMHg3OVE2Z2NldHZaeUhJWFVjOE1KaEg2WQ?oc=5",
+   "source": "Agencia Andina",
+   "source_url": "https://andina.pe",
+   "date": "2026-12-28T07:19:43Z",
+   "section": "mercado",
+   "type": "renovacion",
    "rumor": false,
    "u": true
   },
@@ -247,17 +258,6 @@
    "source": "Trome.com",
    "source_url": "https://trome.com",
    "date": "2026-12-27T21:05:39Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario apuesta por la continuidad de Jorge Murrugarra: volante renovó hasta 2028",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWExhUFVFNkZ1cElqcW9rcE9QNUw3OFVMMkZDTGM3eEtUNkJ1MjRaWHFzekVlb09kM3RwQXpfY043T3dQQV9KaUxWbm5RQlpVWDR2TkgwZjdUQS1kYkVSaHhaLVJUZlR5Q0gtaS1RRDlXN0ltanliMDN0SHhYZlVfODJhdGg1c2NtU21SeU91TzdMU3BGZ1ItNkhpTWIwZHRYUVd1TEl6cTFJcEJ5NllQWEtWVHVzV0s0SEhUZ2hoT1d3cjZTYndqQjVLbW9Tak5xSnfSAewBQVVfeXFMUEhGbjFKSHVvYzg0dmJtRGdBRHhtRUNteXdHMktvbWhLWEdMd0dRQVVHU1d4dnByRHdjeGVSeFljR3FYRV9vV1NIQ19wT2w4ZkliODBtVzdZckZRZ1FFUWJxR0xhdGFUUEVpamJ2cTZMOGJEMW15TW9ROFh2ZFpXSmllTEJ0QTdlSk56dVpjUXJwbkIxanN5Tnota2RsdE1VcUdKdG80REVacEJ4d3pSb3JYazRuZURaRTAzc0RzODlpV21EZk9NS19lY0xMV2VRYTJFdFkzTXlTdEE4UlFucjMtMHlBNWY4SXpnSzE?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-27T20:03:00Z",
    "section": "mercado",
    "type": "renovacion",
    "rumor": false,
@@ -550,7 +550,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "49 titulares 2027"
+   "detalle": "48 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -558,7 +558,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "5 titulares 2027"
+   "detalle": "4 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "33 titulares 2027"
+   "detalle": "32 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
