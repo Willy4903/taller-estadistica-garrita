@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-29T14:07:25.344479+00:00",
+ "checked": "2026-12-29T14:19:52.181403+00:00",
  "changes": {
-  "checked": "2026-12-29T14:07:25.344479+00:00",
-  "baseline": "2026-12-29T12:20:06.126930+00:00",
+  "checked": "2026-12-29T14:19:52.181403+00:00",
+  "baseline": "2026-12-29T14:07:25.344479+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-29T12:20:06.126930+00:00",
-  "baseline": "2026-12-29T12:07:17.542797+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2026-12-29T10:32:00+00:00",
-    "f": "Gestión",
+    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
+    "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
+    "d": "2026-12-29T14:12:51+00:00",
+    "f": "El Comercio",
     "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "s": "El aviso llega meses después de que se implementara esta política en septiembre",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "privacidad",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-29T14:07:25.344479+00:00",
- "updated_lima": "29/12/2026 09:07",
+ "last_changes": {
+  "checked": "2026-12-29T14:19:52.181403+00:00",
+  "baseline": "2026-12-29T14:07:25.344479+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
+    "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
+    "d": "2026-12-29T14:12:51+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El aviso llega meses después de que se implementara esta política en septiembre",
+    "src": "elcomercio",
+    "c": "etica",
+    "topic": "privacidad",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-29T14:19:52.181403+00:00",
+ "updated_lima": "29/12/2026 09:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -86,7 +99,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "andina",
@@ -146,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -200,6 +213,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
+   "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
+   "d": "2026-12-29T14:12:51+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El aviso llega meses después de que se implementara esta política en septiembre",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "privacidad"
+  },
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
