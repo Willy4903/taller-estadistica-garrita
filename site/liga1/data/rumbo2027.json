@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-28T22:21:52Z",
+ "generado": "2026-12-29T00:19:36Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -77,6 +77,17 @@
  ],
  "prensa": [
   {
+   "title": "Jairo Concha se perfila a dejar Universitario y firmar por club campeón de Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUHpETTZEeU5scUk5UTRFM3JjQVVXdWVEN3M4YUQ1Vk1randNQmZaRnJYeE9kWFBmdDVQNVJMQXpYZXhfb21EczZSZ21pN3VxMTZOZ3lzWWRtT3ExR0o3OHBkMk9SLWxfQlY0TGZELW1NUU9BaHVnQWJPZU9jMWFMWXNtdTBFQnB0cFVLdEktTmdGWTNUNjlRSnhudEtFTmhGRkhiZWkyVEtYZ1dqdTlfTU16ZGxCYlIwZGdtb1o2LWlIZDF3V3hSUjk3ZHphTnA3TmYzQW82TmtXQjFINXlCa0RJcknSAeoBQVVfeXFMTm9VbVZsdDYzY2ppMXplZnR0dmFocnhVbEFwdnN0NThhZHNMSTljUW56Q3JNU0JHRFI4NWNVSUQ5RTN1UHB5QjFtUGtLX2VrRnBwREI1WG5pMUQ5X3NoTFJJdnJZNlhHdDZsdVRkQ19nODdtcVJXeWZ3dnh1bkpiWUZjQWtEUndUejBqelBPUG5VR0xJM0V4dW9jZTg1YTloV2xaU29ycDI5S0dkUjRJQ211ZnZtb2tSalROZUZiS3poWlQwNGxqaXRkclpMTW91YW1MVkRndF8tMXJ0dnRRV2loRFJKbEx5MVNB?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-28T22:02:20Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Alianza Lima decidió la salida de un campeón de cara a la Liga 1 y Copa Libertadores 2027",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU02WWFoN2tscmtCVzlfNnRYNFVJZ3k2UnB6MW1oMW9FQzdtUUdaWlU5aG4tYV84ak0zSm5zYXExcnZreWFrOVlyUk9EZ2l4RnBLR083blhndnNQVktLVTFudzdmeHItU01SZ3J2bU5vSjJNclc3UzFUR3Z3a1VINXFJY1dBN3k3SGVLU2J0NmR5STVyVllyYU1zQjlqUnM4TUFqd2NrZUx3UWVJc3lUSS1JaEg4SEpKOXZTX0J6X2FfcmVZM1Fod19rbGZNMFVlQ0ZfMG91eHh5cU85bHlQOUhMOWfSAeoBQVVfeXFMTUdmcGRCd0JFMjVLeE5YQ2trSzE4aW1pWmdGTG1pdHNCbnplaFNmamRqTlJseTRnVThGb3hnZlU5LTFSUHQyMnpHamxpbDBodWNoZmhIX3dPWHVTejFIMURzVlUwVFliOUxSOUYzZFNERzBkQnNxTVJYUUFqU2VsVzlZVlpweEJZSFdPaUhjMm9la0xXa3JNQ2tZV1BUOFRXNmRzeHQ2NU9UYjQ0OFR0RUg3LTd2ZnRveHlYZkFuNTM0VkEtRmNLZ0Rib2M3MU9NUjFGX1ptLThFWDBRaXRDMFZuWGVQaDlUQzJn?oc=5",
    "source": "Diario Libero",
@@ -86,6 +97,17 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
+  },
+  {
+   "title": "¿Espacio para Rodrigo Ureña? Universitario prestó a Adrián Quiroz a Juan Pablo II para temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOOWVhM0RBaVFNdUc1N19xSlJyYlY3TzU2VXdoRTFycGVCb3JHcWxLRzJJY01OdzhhclhkUlVPQTJYV2djSENja3RsZlctSmtqZEVVeWV5VDNTcWpWbGhCcWNfWmhXN2dGVU5sWFZOVVZSSW1id1ZSaHhOdzJSeDlJV2xfSzZRVWl4bXlhOWdBQmZ4QWtjSndEUnp6TEFXOWhMcjF2WThobmFueElHWmtFdTlzc2RSTktQTGg0WTZFRDhwcV9CNGF0VjZuLWVBYXhSNjh2Nmp0UEMwUHAtY3hYYXhXalZwYkpzTUN1NWVTQ3oyMDhDRW90c1lsYWlnUTZ5cGxVSHdZMUVkWU9VX25OStIBpAJBVV95cUxNRldSeXhMQVJVV1dPdVJQckFWZDRWN0tQcjcybmdCQ05FcnFkd2FFR1BzbUREQktseFhZM085aTZIdVJ1WUZncnFkdWhVNW5NeFpJYjNhTFlmNTlzdEpUR20wYnltdS1UWnp0ZHdmSGtTZzFOOFFpX2prZzRUZWdCSEYtWWlwSHNBQWhqYjVVWlhlSFc2ZWRkbi02SmZTeGZSQXlNZ1JoMDdOcVBlX1Njd2tPZFduZjlPYVprTFVxdjZoR2o1VVJ0NWNmME5pcV9Pak0yOTFNZWFqMllqY0tZMDRJXzRGT1Y0RDYxS3RPMkw4UWk4SDlqbGg5Q2xQcndtdWtiZ1huejlzX1E5R3dkbGNJZHI3VzBublN1THdXMXBpSUxl?oc=5",
+   "source": "Trome.com",
+   "source_url": "https://trome.com",
+   "date": "2026-12-28T19:47:23Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": true,
+   "u": true
   },
   {
    "title": "En la búsqueda de minutos: Adrián Quiroz deja Universitario y es cedido a Juan Pablo II",
@@ -251,28 +273,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "¡Asegura los goles! Universitario anuncia el fichaje de Jhonny Vidales",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVEE2Y1p5dDBOZ09WUTR1RXV0RkFjMzJPUWVPYnlUcXgtZGN6NTEzZXRENUVSZEFWcnN4UUFwT0ZHMWMyZmotVktMM2dLSmE4RDFLaTZVR0VwLWlqUU03M3hjMDJtRXdDRDFOZ19tSzFDb0w4YUhkSmI2RWFoV29pVjB4Y3ZjY3VPRG5jam9JZ3ZoNzBrWDFObWpjRW9RZFlLS2EyS2F4VXhQbXA1NjVCMmtKckxfRDhVYk9ZbUc3SFBxcDhN?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-28T02:10:11Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario apuesta por los goles: Jhonny Vidales es anunciado como refuerzo para el 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVEdtUDNxdjlkX05yM3VrNndRMXdUMk1md2tLVy1fa3cxYmZUQ3dhNFd6SG9MRTFaQlk4Qm1ud01sd0ZJNEhoR01QdURhRWRtM1gwMVVxbWdzOENMTURmQ1hraEFjV094XzZVTTRidnEtLVVuc0V4V1hpcWhDa283NF9jMmZRMVJNdkdhM2V6V09fRmtKX0ROUlItYl9jaXdTNVlSc1EwNEZqYXFuR1pSbG8wak1aaXJSWXdMMDM4bkc5cEd1X0xpdll3QnFqVE5DQWlqWWg2V1EyZ9IB7gFBVV95cUxNb0VnSDdrQ2lQaHJyWS1LVFcwbk5vbUs4cGZfVlM4WXFOY0lZUExTRHlEWnQ0cS03aWE2Nkx5WVRzdkVMRktLSXJQLXktWTd5TWNndTh6SnRVWU1EQXFJRFV1V2pBaWhEd2lUVUNTZkVCVzdNbTlxeVprNWh1QXZyR213V2RvXy1VVmpXcmFUZGZzSzJhc0JkSWxZTEs1UWxzVDQ4NHNTNnkzSm9IandkU3ZGRV9uQ0kwRHkzNW5xY0RFNGw2Z1pxY2laMl94ZVpLWHItRG9MTWRzZ2JDZVRoU09sSG5MdkFZdERkMVVn?oc=5",
-   "source": "Depor",
-   "source_url": "https://depor.com",
-   "date": "2026-12-28T01:29:55Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
   },
   {
    "title": "Lucas Cano vuelve a Sport Huancayo para disputar la Liga 1 y la Copa Libertadores 2027: ¿Hasta cuándo se queda?",
@@ -546,11 +546,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "87 titulares 2027"
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "52 titulares 2027"
+   "detalle": "55 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -558,7 +558,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "7 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -566,11 +566,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "31 titulares 2027"
+   "detalle": "30 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "25 titulares 2027"
+   "detalle": "24 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
