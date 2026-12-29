@@ -1,48 +1,73 @@
 {
- "checked": "2026-12-29T09:31:24.484800+00:00",
+ "checked": "2026-12-29T10:07:12.860134+00:00",
  "changes": {
-  "checked": "2026-12-29T09:31:24.484800+00:00",
-  "baseline": "2026-12-29T09:24:13.497183+00:00",
+  "checked": "2026-12-29T10:07:12.860134+00:00",
+  "baseline": "2026-12-29T09:31:24.484800+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 2,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-29T01:45:50.112419+00:00",
-  "baseline": "2026-12-29T00:20:16.549689+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Ataque a Cuba y restricciones a chips hunden bolsas de mercados emergentes",
-    "u": "https://gestion.pe/mundo/internacional/ataque-a-cuba-y-restricciones-a-chips-hunden-bolsas-de-mercados-emergentes-noticia/",
-    "d": "2026-12-28T22:30:00+00:00",
+    "t": "Editorial de Gestión: Confianza en el sistema",
+    "u": "https://gestion.pe/opinion/editorial/editorial-de-gestion-confianza-en-el-sistema-noticia/",
+    "d": "2026-12-29T10:00:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "Las acciones y las monedas de los mercados emergentes cayeron después de que Estados Unidos lanzara un ataque contra Cuba y de que el presidente Donald Trump indicara que permitirá la entrada en vigor de una ley que restringe el acceso de China a los chips de inteligencia artificial, reavivando las tensiones…",
+    "s": "Una serie de ataques cibernéticos, intensificados por el uso de la inteligencia artificial (IA), ha asolado a gobiernos y empresas de varios países en las últimas semanas, causando caída de sistemas y de los servicios que brindan al público.",
     "src": "gestion",
-    "c": "etica",
-    "topic": "normativa",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    },
    {
-    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
-    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
-    "d": "2026-12-29T01:26:22+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "El paso de los asistentes a los agentes de inteligencia artificial capaces de tomar decisiones y ejecutar procesos de forma más autónoma abre nuevas oportunidades. Pero también plantea retos en materia de ciberseguridad, regulación y supervisión humana, mientras crecen las protestas por su impacto ambiental.",
-    "src": "elcomercio",
+    "t": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+    "d": "2026-12-29T09:50:22+00:00",
+    "f": "Pasquale Pillitteri",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-29T09:31:24.484800+00:00",
- "updated_lima": "29/12/2026 04:31",
+ "last_changes": {
+  "checked": "2026-12-29T10:07:12.860134+00:00",
+  "baseline": "2026-12-29T09:31:24.484800+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Editorial de Gestión: Confianza en el sistema",
+    "u": "https://gestion.pe/opinion/editorial/editorial-de-gestion-confianza-en-el-sistema-noticia/",
+    "d": "2026-12-29T10:00:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Una serie de ataques cibernéticos, intensificados por el uso de la inteligencia artificial (IA), ha asolado a gobiernos y empresas de varios países en las últimas semanas, causando caída de sistemas y de los servicios que brindan al público.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+    "d": "2026-12-29T09:50:22+00:00",
+    "f": "Pasquale Pillitteri",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-29T10:07:12.860134+00:00",
+ "updated_lima": "29/12/2026 05:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -68,7 +93,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "gestion-tec",
@@ -88,7 +113,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "elcomercio",
@@ -107,9 +132,8 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -129,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "infobae",
@@ -158,9 +182,8 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -190,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -214,6 +237,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Editorial de Gestión: Confianza en el sistema",
+   "u": "https://gestion.pe/opinion/editorial/editorial-de-gestion-confianza-en-el-sistema-noticia/",
+   "d": "2026-12-29T10:00:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Una serie de ataques cibernéticos, intensificados por el uso de la inteligencia artificial (IA), ha asolado a gobiernos y empresas de varios países en las últimas semanas, causando caída de sistemas y de los servicios que brindan al público.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+   "d": "2026-12-29T09:50:22+00:00",
+   "f": "Pasquale Pillitteri",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
    "u": "https://elcomercio.pe/mundo/actualidad/una-inteligencia-artificial-que-decide-y-actua-los-desafios-claves-para-esta-tecnologia-en-el-2027-noticia/",
