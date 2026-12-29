@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-29T17:53:13.536645+00:00",
+ "checked": "2026-12-29T17:59:31.482821+00:00",
  "changes": {
-  "checked": "2026-12-29T17:53:13.536645+00:00",
-  "baseline": "2026-12-29T16:20:14.200286+00:00",
+  "checked": "2026-12-29T17:59:31.482821+00:00",
+  "baseline": "2026-12-29T17:53:13.536645+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Huenchumilla plantea debate sobre los límites de la inteligencia artificial y el rol del Estado en su regulación",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlBNUWR3RnlZVEJDMWRVYlBzR1FwS0NjVzBXaTNMZEJEcGFiSTJxb19DWEk3M2g3X2VMMUh2QVhOT2xpdHdtRmE1LWlidGhWX0VNMXVTbEl6ay1wemlobnhwajAyVzFHSkVjRHQweVhNbWhWUXNjZUs2aGxVRzNBeWRhSkxhZFE?oc=5",
-    "d": "2026-12-26T13:34:41+00:00",
-    "f": "Alerta Noticias Temuco.cl",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-29T17:53:13.536645+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-29T17:53:13.536645+00:00",
- "updated_lima": "29/12/2026 12:53",
+ "updated": "2026-12-29T17:59:31.482821+00:00",
+ "updated_lima": "29/12/2026 12:59",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "infobae",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "id": "normas-mundo",

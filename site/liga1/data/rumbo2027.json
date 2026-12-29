@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-29T16:19:32Z",
+ "generado": "2026-12-29T17:58:47Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Futbolista que ganó varios títulos con Universitario dejará el club para 2027: \"Opciones\"",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLWcweFJPMC1CbU1xUHBGeTFpb2lUaUFhVHVQLWZBNmU4U1piTTRtTlRLSmdSOGUzNDc5ak5lMUoycjlpOEM3SkRhSGc5S1A2aVZBeGhDZ0RLYXhzUVhBX0FJdFM2WDJyWlFPMnRUcVRpTkRPeDNybTVXWkJVY2VDNnZWTEpPaHJUTHIzRWo5NDRrLVE1UkN1bldOSW5mRHJFbTZNNnRrcWZNSEplTlpsMGFhVk8yMW1waU1RZ19qSVQtdzA4V2tBdUpha1Vqa2RuVnfSAdcBQVVfeXFMT3BKdmR4dmJXanh0WU1BVGtaRWVDYWVTZmRST0xuRmxkMkF4bk9VOERXUG1Hbl9xR2t6dWM1RklLLXEzbWlTTEpiNkZEVDA1QWJXZWUtY05iRG45MkZsa0JEQVVlcDExR3V6MHBpamJlb1JYdFUxQXVDTVQtb2wxbzlYSVc3UUdsQmFGbVdaR3BNdllGLVQtOEJtVkVReWR2UXF5WS0tMlB6OUFXY3ZaN2NKaVhKdVl2ajVmWUtxb29xUkdldmRnRHdkeGZZTWY2M0Z4NWsyem8?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-29T17:31:34Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": true,
+   "u": true
+  },
   {
    "title": "Copa Libertadores y Sudamericana 2027: calendario, formato y cupos peruanos",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZEdoZTJlMUlqUjJtSEtHdHpGMTk5eWdhbXNNODkzT1F4RHR3cU9mSmhnTHlBZ2JCSlN4QjJMQkhqX2JFNDNTT25pUjh3djdJNzBCZGFrUXpleGRtU2dVVXdqQmJDZ0M4emNtX3dHMmN0VkZqM25wUw?oc=5",
@@ -171,6 +182,17 @@
    "type": "liga1",
    "rumor": false,
    "u": false
+  },
+  {
+   "title": "Arquero de Elche FC de España se perfila como nueva figura de Universitario para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV0NXSERhMVVZTDdmSTFMUkFCdVNvaGxOTnRXdVdzTTNuX19JRHByOHM2aEozM21uemMzN1FMM0l0VlJSLVJ4bXkyWHNlQkFjbzRqN1MyQ2FxbHdlSms2bXdVYXNLY25WMXFUVUNtekFmNUliWENXcmJRcm90M3kxYjQ4QkJjMmI4T3B6am5wTnpUdDBJT21qOVhCZEk3cGFZWE9SbnlzcS1NN251VktFYlBIVEFDUVpvZkJfZjZmZTMydEhMUkxMNmlRWi1kM0NGX1l1MVh1UUh5OUF2S0psY3hIRXh4RUxSUDF6dUp2a3lSbno10gH6AUFVX3lxTFA2d00zVk9PenREQkJ2TFZmbUZoWnk5elo5VkM3VGprTUJzTlZfaF93aDc5Y2ZlOU1MY3ZWekFlRW1NSUtHTDVEWEFPcndEbU4tMlBXLUVFZmY3YXNlRWJteTBZRTlBRDBGQi03TlNqdGNVTXhiSmRiOWQ3SUhZTktMZmUwWUN6dURjbGpQN085RkZ5bUtDTzl1emlsTktyTDNkSEFwMlc0RWdONFpZZ0p5NjNHQWU4WVdLXy1tV3dmSjRoVXRsZjZvMmViTkdDaHpGTXRzSDl1ODNxN3ZBeW1hTHpCdWxkOWFxZ1NSUDZJU2lJVUZzb1llRHc?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-28T23:31:38Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
   },
   {
    "title": "Jairo Concha se perfila a dejar Universitario y firmar por club campeón de Colombia",
@@ -279,28 +301,6 @@
    "date": "2026-12-28T17:42:07Z",
    "section": "mercado",
    "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario da el golpe en el mercado: Jhonny Vidales es nuevo refuerzo crema para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3JxX0pmTTVJa0pQMi10OWc0STBBeFJVSUZVVUpoTFlybW5CaHEzRFVnUHlKNG53eEFrVTRwUTFGVjF4OWwxNWJjd2JvV1ZWeFBac3lESGRNMTBiVHprTloyeXY5MnNWZjRVZjZBekRTYjh4bDFkQzY2QzJpMlByN2M3eGVQcEVxYmthUVJjcmd4NGEwUExvTnMzdmlvU2VOYnJOWFhHY2RpOUpsUlcyZ2EwV3NuOE1rR0R3QUthdUvSAcYBQVVfeXFMTm5Ddm1VT05hejRxTm9YdHlvbWhrdW9Ob3VoSHk2c09IUUhyX2VacFI1ZFJ1Y1JjdE1NUkFGSGVvaVJaVU4tYmZibzd5VXpGMXIwUEJndWFMM2JlWlZmTU9McVVuX2lKN0MzcmlEU3F2X3Rvb2xOYV80cm4tY1h2RHdCeVZfWGNGREYwSmhBVVNjanNUWmQ0MjlnSXN1V0k4bG9FSk5POU11Tmpad3lGdi1sbWlmRUFkSV9GaUtEeVVPOUktTS1B?oc=5",
-   "source": "Evidencia.pe",
-   "source_url": "https://evidencia.pe",
-   "date": "2026-12-28T17:30:53Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Se pone a punto: Alex Valera se entrena en solitario previo a la pretemporada 2027 de Universitario",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbVhBbEJHcjFFSzlEbmhKbVY5NWR0c3l6bWthelgyS08wVmQxU1BCamlKSnh0ME5yNHFDWmJ4VE9xXy1KcVdNbVA4Ul94R3hPdHJreURlTUpGNlA4R1F3cEFfVW9rRUo3dDJzaVd0c3psYWpwWVAza2V1Vnh4Nmp0WGtHOUhjZHk3OWp6anJkRUZ6V0IzOVlTQ0RIemJEMWxoLWFSTDFtVG1OandCemVDX3lxZUl4LUdmQlVlRlNJU01FU0JCY25uTlpaYUwwUG96UUhEOG94ZWNYTzhER1F2c2FqT0NYekE?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-28T16:47:07Z",
-   "section": "mercado",
-   "type": "pretemporada",
    "rumor": false,
    "u": true
   },
@@ -554,7 +554,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "86 titulares 2027"
+   "detalle": "87 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -562,7 +562,7 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "76 titulares 2027"
+   "detalle": "77 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
