@@ -1,13 +1,13 @@
 {
  "temporada": 2027,
- "generado": "2026-12-29T04:19:34Z",
+ "generado": "2026-12-29T06:19:52Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
    "url": "https://universitario.pe/noticias/noche-crema-2027-el-monumental-se-prepara-para-una-fiesta-inolvidable",
    "date": "2026-12-28",
    "type": "pretemporada",
-   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FCOVER-WEB.jpg-1.jpg&w=640&q=75",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ftobiasymatias.jpg&w=640&q=75",
    "source": "Universitario de Deportes (oficial)"
   },
   {
@@ -85,6 +85,28 @@
  ],
  "prensa": [
   {
+   "title": "Liga 1 2027: ¿un nuevo formato solucionará los problemas del fútbol peruano?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQlpzRjI3eVRMRzdWVnhCc2NfTUFtbndpNGIwM3ZKOHdaMDZxTEpoR1FXUGVnMHJ3MnNXYjN1SmhIaEFqVXlUY3dzWDBzNWJKbjhyeHBxTFZtMDV6YkRuREQyN240S1lfeVZDc25uMjhFVkUtREZMWEJYWm42WGtuVlpnU1pYeGx3Q0g0d0RBaktxTDctelBabnRTUm9LSFBIejJfS3dRVzR5M0hGdzRycG9kX1ZJQjNsM2ZxSkxjRlBDdEVYOXc?oc=5",
+   "source": "betsson.sport",
+   "source_url": "https://betsson.sport",
+   "date": "2026-12-29T05:02:25Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Universitario tomó una decisión final con el futuro de Bryan Reyna para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ1BOSjZndnk2WG53d3VXX1BhOTlGS19JUENVNm00Y09XN0FKRHBSTEhuNjBBQ0EyeV9obW1YSjdXTGMzQzV3dERKeHdDWDY1NEozT3BiQ0Q3MnN3cDJWWmx4VVNNTVBRZkljQWp5Q3Q1WWp4M0JqRG1VNXVUWnBpWkpaUmVQaktrZTg0b194emZJQTF3VFFqTl9JQkh0aENWT08tS0t6elNfY2lybHZsNUhqcFdpejNFLXV0Mi0wd05UUF95TDJ0eEZ1TnlHXzNILWlmZlpQd2N0RXBFdjlGUkR3?oc=5",
+   "source": "América TV",
+   "source_url": "https://www.americatv.com.pe",
+   "date": "2026-12-29T02:45:55Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
+  },
+  {
    "title": "Universitario vivirá una fiesta inolvidable: La T y La M animarán la Noche Crema 2027",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYncydUFrSHMwRUs3ZldlWVRUUmhidmdOR0JMeV82VTFNejJqbHhXNzdlRm51R1FZVHdUUC13X2lGbWpVSXZaTXdsYXpLUXVJLVhSdDNqTWN0NGpJZGtfM2w0ZmFyQm1VN1lRZXo4dFQtank3YlU4b0JxSDNoSkgzWFpyQ091eU9lOWdEZW51MlZOekIzMlBIWjNJcGdiMG0yc1I2WlpUZDZIdTJldUl0TUh0RDJ4N2NRTnJoV1B1RlpseFUzajN1ai1lbWF6d3JDNE1pQWxZYUs0eXVqTmk5bGtZckdzUk9KcEJCU3lNX1VpM1lraW9VMmhyT1diQ0JITEVzQlRxSmEwd0N6d0JKWVJZdw?oc=5",
    "source": "América TV",
@@ -148,6 +170,17 @@
    "section": "libertadores",
    "type": "libertadores",
    "rumor": false,
+   "u": true
+  },
+  {
+   "title": "¿Todavía puede llegar Rodrigo Ureña? Universitario corre a contrarreloj para pagar la cláusula de salida",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdktrUU4wRzIzdWNlLWNvUlB4YjZ6ZjVIY1lfUGROTzZ1TzFiQ0RTOUxyUTRJRUFIUHFrNm05RENBM1hfSVRqTDZ0cDQzX1V0UUtrbkxpblJUOTBOSDliLXBZRmd1VTFUemtFUXNnRnNVb2tMVEZZSnlGMmhwMk1wYXNDN2dING1Qa3ltaVZ6VGhpZDhxeVVNLURlSngwSV9iMGhVczlTR01RSm92Y09wRlF1aVRZY1hydENQZm9nZjAyYmtHSHdKRzlnYm9FUV9qdk5kU1BnVmpCbWVlQkcwQ3dBZFhmNkNNYndtQ0pLdG5XUmZBcldpWTZjbjJNMVhjUTdyUjZXRTJJWDR4S2Ztc1hmTUvSAagCQVVfeXFMTXFhVFd3cVhya3pubkJBWFRxVlZUOFNfNHdSbHVtOGxRbXVkYnRXMkE2UmVfWTEwUzdsbk1pdWdnNTRxSl96cDdwelVBMlJZYUtBdmY0aFU2QmgyaWNXVGJoUGoxY2gyTTV2Mk9Sd3ZkTW9wYjdwZWZBV2R5VmV1dTdld0ZPQ084bHBLQXNUaXVfeEN2aGRsUk5MYWpjUTR4MEF5dC1oYlNVeUdwcFhrREtXanh4dERSdVlrQlpIU0RJMW1fd0ZCREVlanhxNWZrdlA1U21rWURKTFhRa0tqazRkN1ZJNEtfc2NNcENXTkhrWHV3SVlXSnJ5QW5yWEVubFdlV1Nxb25LcEhDdExSNG5Cak5uYlBmTGFRb09oUEdjNVBrSjZlU2g?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2026-12-28T21:40:18Z",
+   "section": "mercado",
+   "type": "salida",
+   "rumor": true,
    "u": true
   },
   {
@@ -246,28 +279,6 @@
    "date": "2026-12-28T15:14:51Z",
    "section": "mercado",
    "type": "general",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "“En Millonarios no saben nada de su salida”: periodista colombiano fue rotundo sobre Rodrigo Ureña y su posible regreso a Universitario",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlE4aUZHRUpqNHhwSFN1a0d0RDM5QjJRMFVQZUhOTmVJVzk1ZUZuQ29LVEV5ZF9wN1FNTV92LU01WDI4YjlDV1RxR3dRVE40ZjFyOEZ4a3pkSWs1UVQ0a1BDRHZXTXVsVG01ZTFUZUs1T2dlWGExMUtzRkJsVE1IaU1KZmI5MHZudXBxZVdWSlZfWTUtbGZWc0ZHSG1TWkNEei10RFJoaWo4NlVmQUt2YUJsTG5ETGpJV0h6WVFxRW11VnFZQ1hDYXhySGJDVDRxZ2pLV0JjaFFPd1RQbS1oazBGbVVBZGx4ajE0Y2hLSmFybW9Rc3VHbXBlZWNGR2RxaU90NmhtanJ3bVI2eHd30gGqAkFVX3lxTE1qcDN6eXU1MkEyRi1fUHhUOU1iZVJsbE1jMm91U2QwUVdoUzlaMUdrUFlqYy0yUXpZN19wMURWZllkNl9tYzVRMFZHaE51TjZCenpYallVZXFjSzFFcU1TbERPYUhZY05xM3p4Tno1SzM3XzE5R3JzM3Z0N0FMZm5xRVhYeFRLSnhsaURlLV9CMlFZOHN5OXloY2RGWWFiWDBFMW9ZczhtOXhkNjV6d2pHQl9nZzU3OWhSbldwaGVZQUJjN0c0MzhjQXRhVDNfM0ZYVmhjSTJpNjlzenJwQnJTSUFtNWdiS0pBa2wxc2tLSDRaalh0Yi1fUTNObTVRanEzY1VBcXRfajFwVGh0bVdtNUNNbFNCR2VDLWFmdV9aU3JtX3ROMnFBbEE?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-28T14:51:00Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Caín Fara dedicó conmovedor mensaje a Universitario tras confirmarse su salida",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTlfblJTVGVMTUxDTTNaZklyamhrekNmNTd0Q3B4d1dad1hBYi1JSUIzVzJLWURfUXo2OFpxVjd4OFZGZ3dXTDVGQnpta0MyR1FzSkoxdjhCU2NMbXNEbjI2NFNvT0pWeWFjYjZlMVF0Y0h3Rk5BVmtkUkhMR01FOVlSTlFzRXFsMHIwNDVmc2g1bWhMS3NmNGtRTThPbFR6d0Z0Q2RzQ0J2b25tLWNLQ2EyQWhuZ0s0UE9yNDZn?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-28T14:15:51Z",
-   "section": "mercado",
-   "type": "salida",
    "rumor": false,
    "u": true
   },
@@ -534,17 +545,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Liga 1 2027: conoce a los 19 equipos participantes",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb1pGRTg4SjhVbGtGWjBYTUpkdHlOUHpQVVVzVEk0aTlIUk55NkwwcVEzSUpNN08xZVdGQm15eWhmRzFIMmdxMGV0cWNJOGlLZkVfQ2diNXIydDI1LVg2R1RYU3hSZ3FCekdyb0VYQl9QQmZfMUk0T0FJSHctQm1Kb0VrSllZV3c0b29ON2w3bG1GbzJVajA1QzVxS0Y4N3dSemIzRDVvbkhKTzhOWFpzZ2VQbjBBOFE5T01XcklXWG9HYkpQTlNhNDQ5eGt4ME1VbExvSUtKVEZlTTdlWjlmNldjQWd3d0ZRbVlxcmg4bjdsUEk?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-13T08:00:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -554,7 +554,7 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "88 titulares 2027"
+   "detalle": "87 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -566,11 +566,11 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "8 titulares 2027"
+   "detalle": "9 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "1 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
