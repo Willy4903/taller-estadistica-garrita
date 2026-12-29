@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-29T17:58:47Z",
+ "generado": "2026-12-29T18:19:31Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -115,6 +115,17 @@
    "section": "mercado",
    "type": "renovacion",
    "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Nuevo obstáculo en negociación de Universitario por Rodrigo Ureña: fecha límite para definir el regreso del chileno a Ate",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaHVSX0VCV0Z6VUVWTUNLZy1ldHZVemFNU0t0QjZ6RGt5Um9iaTBMRFdLMllyMzIweFoxUFhNNjJwR2xHbFR3dXNha3BzYlRQLTBtUmNHOGRUS21iVF84Z25IUjVVOFRicmxzZUlQNlZJeHZRdFdVVG51RU5Nek5yNDBVQjNxTUhXdUQwSVYyZ21XVGJPa0U5ZGRxOTNxbzJ6TkJlakpRXzJMUmptbDFmSE4wZXNxVWJlX25GTDRuSnpuVjBfbmQ0ek9MUFZQcE1Iam8tSlJ5MkRoV0ZjLUVZWTdVWDdBSEluOXVST1FzZEFramRvTEx0NUR2QVBkZGvSAZoCQVVfeXFMT3pnUmloX3NRalhiQXJMeVdJYkxXVVRFazV6UUUwMjNEbVRidjl6MGxyOUZpVWZOT05xQ1liR2xYMVhfblRzZ09acWRVdlJfQ25wNnZMUFNFdm5SLXJLRFVMc1dWRk9PVl92LXRlb0RfcG1aN2pGN0dOYzRrYmVYM3lfRE5iZzJyZ2NweG1vSUJta09oSG1QZnhaNmJYSEpZbVBZd2ZOLXFSa2J4R1RmVGFhWk5MaG9DLXp1S1o4ZlItdF90cTR6djVyazVmMWE3Y3JvbjlZck9zN3pBVVRvOTExUFNDLXZJOWVKazRKQk9SMTlhREFNZ3I2VzdPdzdaaWF1TUJXZHh3UG1sVXJaRkdxMm55Q2lnYVlR?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-29T12:08:00Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": true,
    "u": true
   },
   {
@@ -288,17 +299,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-28T17:48:28Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario anunció la salida de Adrián Quiroz: jugará a préstamo en Juan Pablo II",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLW9jLUlRZ3g5N0FKUm9hcUNJMDRhYjJhbUpaMUhqc3poTklvN3VlcFJZYkpkUWVoMzBXOWdBRW1KVldWaW14anRNckJoTy1lcDAxTjNYRk9tdHhEX3R3VnVFUjF6bmR4eXVkOHVEN3lxVllMdFpnR3RxR096UzFDSElINlctTW00eGZWdlFYWHhiRnZCMUdMUmlUYkcxN2E3cHIzLVp2U1FZVXNrRzd4UmJ2R2Y?oc=5",
-   "source": "ovacion.pe",
-   "source_url": "https://ovacion.pe",
-   "date": "2026-12-28T17:42:07Z",
    "section": "mercado",
    "type": "salida",
    "rumor": false,
@@ -558,11 +558,11 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "52 titulares 2027"
+   "detalle": "51 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "77 titulares 2027"
+   "detalle": "78 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
