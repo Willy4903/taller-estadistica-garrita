@@ -1,73 +1,49 @@
 {
- "checked": "2026-12-29T12:07:17.542797+00:00",
+ "checked": "2026-12-29T12:20:06.126930+00:00",
  "changes": {
-  "checked": "2026-12-29T12:07:17.542797+00:00",
-  "baseline": "2026-12-29T10:20:36.854329+00:00",
+  "checked": "2026-12-29T12:20:06.126930+00:00",
+  "baseline": "2026-12-29T12:07:17.542797+00:00",
   "comparable": true,
-  "added_count": 2,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
     "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
     "d": "2026-12-29T10:32:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Esteban Savignone y el mundo del trabajo en tiempos de IA: “El aprendizaje es parte del trabajo”",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVJWSXJJRW9BSkdxQUJLVHdzT3EyX2VXZGlYMElrRW1NemxmWDJCbDRLc0RQX2YzVzZTdF9CSUwzZUg3d0x2cW9zX0tpWkpaSmkxYW9iUjM2WmZpVjRmZ3lCNTY5cnJZRVE4enZvVnNrZk5BTVJnVlVwdkN0ZmgzYWZIcEN4WGRoUVZGZkgwemVsQ09lYWlBQmNkb3o1bk5TZjdiQVZSbHZyUFQxeFRyRnRJSW5iYWE2MmF1VmMyejd5UHdOQ1FRcjh4SnB4dTU5b00wVkFn0gHwAUFVX3lxTE1lYzFFTDdoMHdTWHA4TkxxcHJiRURscV9fOFBOR1hTenNRaEZmR3V5dDdCLXRwUEtMVmhXaHZ3NnNFQ0ZnbTZZOXk0UDJVX0Ffd2lubmJwb2R2d3FmeWItSEZkTGdXb3dVaWNCX3NaUEFtd09KX3ktbkFiVTV0cDZuUHpfSURnZVNWaDd3VWdQcFZNNlB4d2VxeWNha1dYSEp3T3BybXhEd1NuWGpad2tzUWEzVEU0RUNaNXZKS0d5b3UySFFUX1FMN01qd1IybmYtRXNNYXBwRUMxY3NqVUtWemgxVWJmSXF5aGlTdWM3Qg?oc=5",
-    "d": "2026-12-29T03:05:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-29T12:07:17.542797+00:00",
-  "baseline": "2026-12-29T10:20:36.854329+00:00",
+  "checked": "2026-12-29T12:20:06.126930+00:00",
+  "baseline": "2026-12-29T12:07:17.542797+00:00",
   "comparable": true,
-  "added_count": 2,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 1,
   "items": [
    {
     "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
     "d": "2026-12-29T10:32:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Esteban Savignone y el mundo del trabajo en tiempos de IA: “El aprendizaje es parte del trabajo”",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVJWSXJJRW9BSkdxQUJLVHdzT3EyX2VXZGlYMElrRW1NemxmWDJCbDRLc0RQX2YzVzZTdF9CSUwzZUg3d0x2cW9zX0tpWkpaSmkxYW9iUjM2WmZpVjRmZ3lCNTY5cnJZRVE4enZvVnNrZk5BTVJnVlVwdkN0ZmgzYWZIcEN4WGRoUVZGZkgwemVsQ09lYWlBQmNkb3o1bk5TZjdiQVZSbHZyUFQxeFRyRnRJSW5iYWE2MmF1VmMyejd5UHdOQ1FRcjh4SnB4dTU5b00wVkFn0gHwAUFVX3lxTE1lYzFFTDdoMHdTWHA4TkxxcHJiRURscV9fOFBOR1hTenNRaEZmR3V5dDdCLXRwUEtMVmhXaHZ3NnNFQ0ZnbTZZOXk0UDJVX0Ffd2lubmJwb2R2d3FmeWItSEZkTGdXb3dVaWNCX3NaUEFtd09KX3ktbkFiVTV0cDZuUHpfSURnZVNWaDd3VWdQcFZNNlB4d2VxeWNha1dYSEp3T3BybXhEd1NuWGpad2tzUWEzVEU0RUNaNXZKS0d5b3UySFFUX1FMN01qd1IybmYtRXNNYXBwRUMxY3NqVUtWemgxVWJmSXF5aGlTdWM3Qg?oc=5",
-    "d": "2026-12-29T03:05:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-29T12:07:17.542797+00:00",
- "updated_lima": "29/12/2026 07:07",
+ "updated": "2026-12-29T12:20:06.126930+00:00",
+ "updated_lima": "29/12/2026 07:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -92,9 +68,8 @@
    "site": "https://gestion.pe",
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "gestion-tec",
@@ -134,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -184,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "id": "regulacion-pe",
@@ -193,8 +168,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 53
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "uso-pe",
@@ -240,12 +216,12 @@
  "items": [
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
    "d": "2026-12-29T10:32:00+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
    "c": "uso",
    "topic": "uso"
   },
