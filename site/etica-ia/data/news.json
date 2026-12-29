@@ -1,48 +1,73 @@
 {
- "checked": "2026-12-29T10:20:36.854329+00:00",
+ "checked": "2026-12-29T12:07:17.542797+00:00",
  "changes": {
-  "checked": "2026-12-29T10:20:36.854329+00:00",
-  "baseline": "2026-12-29T10:07:12.860134+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-29T10:07:12.860134+00:00",
-  "baseline": "2026-12-29T09:31:24.484800+00:00",
+  "checked": "2026-12-29T12:07:17.542797+00:00",
+  "baseline": "2026-12-29T10:20:36.854329+00:00",
   "comparable": true,
   "added_count": 2,
   "revised_count": 0,
   "items": [
    {
-    "t": "Editorial de Gestión: Confianza en el sistema",
-    "u": "https://gestion.pe/opinion/editorial/editorial-de-gestion-confianza-en-el-sistema-noticia/",
-    "d": "2026-12-29T10:00:00+00:00",
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "d": "2026-12-29T10:32:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "Una serie de ataques cibernéticos, intensificados por el uso de la inteligencia artificial (IA), ha asolado a gobiernos y empresas de varios países en las últimas semanas, causando caída de sistemas y de los servicios que brindan al público.",
-    "src": "gestion",
+    "s": "",
+    "src": "gestion-gn",
     "c": "uso",
     "topic": "uso",
     "change": "new"
    },
    {
-    "t": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
-    "d": "2026-12-29T09:50:22+00:00",
-    "f": "Pasquale Pillitteri",
-    "r": "Mundo",
+    "t": "Esteban Savignone y el mundo del trabajo en tiempos de IA: “El aprendizaje es parte del trabajo”",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVJWSXJJRW9BSkdxQUJLVHdzT3EyX2VXZGlYMElrRW1NemxmWDJCbDRLc0RQX2YzVzZTdF9CSUwzZUg3d0x2cW9zX0tpWkpaSmkxYW9iUjM2WmZpVjRmZ3lCNTY5cnJZRVE4enZvVnNrZk5BTVJnVlVwdkN0ZmgzYWZIcEN4WGRoUVZGZkgwemVsQ09lYWlBQmNkb3o1bk5TZjdiQVZSbHZyUFQxeFRyRnRJSW5iYWE2MmF1VmMyejd5UHdOQ1FRcjh4SnB4dTU5b00wVkFn0gHwAUFVX3lxTE1lYzFFTDdoMHdTWHA4TkxxcHJiRURscV9fOFBOR1hTenNRaEZmR3V5dDdCLXRwUEtMVmhXaHZ3NnNFQ0ZnbTZZOXk0UDJVX0Ffd2lubmJwb2R2d3FmeWItSEZkTGdXb3dVaWNCX3NaUEFtd09KX3ktbkFiVTV0cDZuUHpfSURnZVNWaDd3VWdQcFZNNlB4d2VxeWNha1dYSEp3T3BybXhEd1NuWGpad2tzUWEzVEU0RUNaNXZKS0d5b3UySFFUX1FMN01qd1IybmYtRXNNYXBwRUMxY3NqVUtWemgxVWJmSXF5aGlTdWM3Qg?oc=5",
+    "d": "2026-12-29T03:05:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-29T10:20:36.854329+00:00",
- "updated_lima": "29/12/2026 05:20",
+ "last_changes": {
+  "checked": "2026-12-29T12:07:17.542797+00:00",
+  "baseline": "2026-12-29T10:20:36.854329+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "d": "2026-12-29T10:32:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Esteban Savignone y el mundo del trabajo en tiempos de IA: “El aprendizaje es parte del trabajo”",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVJWSXJJRW9BSkdxQUJLVHdzT3EyX2VXZGlYMElrRW1NemxmWDJCbDRLc0RQX2YzVzZTdF9CSUwzZUg3d0x2cW9zX0tpWkpaSmkxYW9iUjM2WmZpVjRmZ3lCNTY5cnJZRVE4enZvVnNrZk5BTVJnVlVwdkN0ZmgzYWZIcEN4WGRoUVZGZkgwemVsQ09lYWlBQmNkb3o1bk5TZjdiQVZSbHZyUFQxeFRyRnRJSW5iYWE2MmF1VmMyejd5UHdOQ1FRcjh4SnB4dTU5b00wVkFn0gHwAUFVX3lxTE1lYzFFTDdoMHdTWHA4TkxxcHJiRURscV9fOFBOR1hTenNRaEZmR3V5dDdCLXRwUEtMVmhXaHZ3NnNFQ0ZnbTZZOXk0UDJVX0Ffd2lubmJwb2R2d3FmeWItSEZkTGdXb3dVaWNCX3NaUEFtd09KX3ktbkFiVTV0cDZuUHpfSURnZVNWaDd3VWdQcFZNNlB4d2VxeWNha1dYSEp3T3BybXhEd1NuWGpad2tzUWEzVEU0RUNaNXZKS0d5b3UySFFUX1FMN01qd1IybmYtRXNNYXBwRUMxY3NqVUtWemgxVWJmSXF5aGlTdWM3Qg?oc=5",
+    "d": "2026-12-29T03:05:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-29T12:07:17.542797+00:00",
+ "updated_lima": "29/12/2026 07:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -67,8 +92,9 @@
    "site": "https://gestion.pe",
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "gestion-tec",
@@ -88,7 +114,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "elcomercio",
@@ -98,7 +124,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "andina",
@@ -138,7 +164,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "cepal",
@@ -158,7 +184,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 59
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -198,7 +224,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "id": "normas-mundo",
@@ -212,6 +238,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+   "d": "2026-12-29T10:32:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Editorial de Gestión: Confianza en el sistema",
    "u": "https://gestion.pe/opinion/editorial/editorial-de-gestion-confianza-en-el-sistema-noticia/",
@@ -233,6 +270,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "Esteban Savignone y el mundo del trabajo en tiempos de IA: “El aprendizaje es parte del trabajo”",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVJWSXJJRW9BSkdxQUJLVHdzT3EyX2VXZGlYMElrRW1NemxmWDJCbDRLc0RQX2YzVzZTdF9CSUwzZUg3d0x2cW9zX0tpWkpaSmkxYW9iUjM2WmZpVjRmZ3lCNTY5cnJZRVE4enZvVnNrZk5BTVJnVlVwdkN0ZmgzYWZIcEN4WGRoUVZGZkgwemVsQ09lYWlBQmNkb3o1bk5TZjdiQVZSbHZyUFQxeFRyRnRJSW5iYWE2MmF1VmMyejd5UHdOQ1FRcjh4SnB4dTU5b00wVkFn0gHwAUFVX3lxTE1lYzFFTDdoMHdTWHA4TkxxcHJiRURscV9fOFBOR1hTenNRaEZmR3V5dDdCLXRwUEtMVmhXaHZ3NnNFQ0ZnbTZZOXk0UDJVX0Ffd2lubmJwb2R2d3FmeWItSEZkTGdXb3dVaWNCX3NaUEFtd09KX3ktbkFiVTV0cDZuUHpfSURnZVNWaDd3VWdQcFZNNlB4d2VxeWNha1dYSEp3T3BybXhEd1NuWGpad2tzUWEzVEU0RUNaNXZKS0d5b3UySFFUX1FMN01qd1IybmYtRXNNYXBwRUMxY3NqVUtWemgxVWJmSXF5aGlTdWM3Qg?oc=5",
+   "d": "2026-12-29T03:05:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos",
