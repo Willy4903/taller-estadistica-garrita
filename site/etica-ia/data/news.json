@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-29T08:07:14.661454+00:00",
+ "checked": "2026-12-29T08:20:29.060305+00:00",
  "changes": {
-  "checked": "2026-12-29T08:07:14.661454+00:00",
-  "baseline": "2026-12-29T06:20:37.479907+00:00",
+  "checked": "2026-12-29T08:20:29.060305+00:00",
+  "baseline": "2026-12-29T08:07:14.661454+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-29T08:07:14.661454+00:00",
- "updated_lima": "29/12/2026 03:07",
+ "updated": "2026-12-29T08:20:29.060305+00:00",
+ "updated_lima": "29/12/2026 03:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -128,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "infobae",
@@ -168,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "id": "uso-pe",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
