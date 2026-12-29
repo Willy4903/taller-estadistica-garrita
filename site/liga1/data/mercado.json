@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-29T04:30-05:00",
+ "updated_at": "2026-12-29T05:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -357,7 +357,7 @@
      "title": "Universitario busca la salida de seleccionado peruano para la Liga 1 2027: “Préstamo”",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzBKZ2pQUWtQa3ROWE9NTmxzUzZxWXl6VGZrQkw2YUp3YVBlenNpWW1TZmZDckJScU83Qkt6a0ZzaEdyRjEzX0VUeFhJbW05c1ZWbTZWZFZOSzVDR3VmY0tRQXJEeUEwYjdwOG8wR0Q4OWZVZm96SnZlcnNJUjd3VW1RTjJDNTRkUW9iMWNPOTlTR3cydHRaaWp6SW5vdElzSXNKdk9jVkxjVUdmUktVZy1fT19QcVh4cTVtcTNyTmNMOUc4ckFOS0JBdVBCb2lTaEcw0gHYAUFVX3lxTE9IcGwtWkEzVG4xcHp2NkV6eTZtSE9lSkFkWENaLVdCd0pmcEIzekFTNDlrWk5zMmhuNXJIZGV0QlBHVENWOTR0dlBfMEFZcUQ2ZmU2cU4tNktyaFdzaWhUVFludlVBLXhBaV9NVGVMT29RdU5aU2F5SjhUdmdPZmNFS0g4ZjRHeXZvX2ZOWlpSaXFEaDdQTzd5ZzBrZlN1ZmI5Y0drbmlnNlRXSld2MnROTTVnN2VOekxCb25ZdW0zVW9PUF9EQ1FvdzFTbVBzTl9FU2JaNmpHUw?oc=5",
-     "date": "2026-12-15T11:04-05:00"
+     "date": "2026-12-15T03:00-05:00"
     },
     {
      "title": "El ‘Tunche’ Rivera define su futuro para el 2027: el club que lo pretende tras su salida de Universitario",
@@ -512,6 +512,28 @@
        "outlet": "Perú 21",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmctdVNPeXI0VnZ0MWtDUkMxRXpSQktDSEdiMDR4eTFMTlNxMFM1aXRGY0JtaDlacGJGdU9wRVlleUxnUTZudVotMnVFSHhDT3RfdmZfUUtLTzRSbVB3cmJ3Z1lsc0ROcllmWF9KUW1YeGdiUE1MVnVtMTM2UE8zOEl3SllBOUQzYmdEMm10Q182dFk?oc=5",
        "date": "2026-12-25T19:04-05:00"
+      }
+     ],
+     "auto": true
+    },
+    {
+     "player": "Eryc Castillo",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-20",
+     "sources": [
+      {
+       "title": "Alianza Lima confirmó la renovación de Eryc Castillo hasta 2029",
+       "outlet": "ESPN Deportes",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWJER2xIZzMtNXItZ2daTDF0amVvUnc3TEI1WVlybmxLd1FkZ3BJZFB3TVlJUVg0akFKZnNFVE53b3k0UVAzT1RZM3VDWEdVQi1TSnBrLUc5UzBiOGlXWW5WVEtOandtNEJSOVlmcDhHX1lFWUlGY0dQTjVScm52U2FjemEzX25OdjY1dnBHc3pMUGlLeHc2MUtRY2Zaa2RPbHBHWlNIZHdsZlNJUERQSUYyX3BUWUE?oc=5",
+       "date": "2026-12-20T03:00-05:00"
+      },
+      {
+       "title": "¡Seguirá siendo ‘blanquiazul’! Eryc Castillo renovó con Alianza Lima hasta el 2029",
+       "outlet": "El Comercio Perú",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTNNb2h1UTlfZHA3cjlhRWZna3ZUWjdUa2NfMFVnWGc4Z1R5cmJkdmlQOUlMTVFvV1l0Qi1TSHZIa2VsOGZrZEdsQ0F0R0p1a2c3d0VsNzk3dW9aMURYUHdKYWNyYUtxbGUteHg4TTlpbW96bHhGUDFGdHFTZXlTYy1UNG9oeHltemtCd1VlYTE1YTc0SktzcURsMWQ5eVhrNEU5VEV1ZUpoQ2d6cDgyMldnYldxQzR5WHBYbWszX1p6Vzk4YjZRc0dWaUE3UW1SQ3hJV9IB6AFBVV95cUxPZndZSEgtbEdXeEgySS1DTXBCU2MyNUZ1c3FkdDh5ZTFQbGt4a2NnbHVMZkdfbjNYTnlMS0dGaGpHaXlZeXItN21RTWEwclRnZjZ0Vk40MTlUVXpjVHJGamhXdEFyN1A0Y05ENTFWdDNiRUU4UUdSbjFJVFZFUUhYcFMtazZuX05NOTcyR0lnRVc1emt2SWxnZ3dfdnAybGZFLWtwUWVsenNzb3JqR0pKTV9IS29rV213djJsRzF6bERtVUszdDVuWGEyWU1sODl0NlIzNHRRY2FBbmNQVF9va2tDUjVva3VD?oc=5",
+       "date": "2026-12-21T06:00-05:00"
       }
      ],
      "auto": true
@@ -1949,8 +1971,8 @@
       {
        "title": "Alianza Atlético oficializó el fichaje de Neri Bandiera para la Liga 1 2027",
        "outlet": "Diario Ahora",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQW1uRExldHdzWDNJNHNhT2docU8tOXJsTmVIQnJiN3ZvTUh3Qmx6UmRWM2p5cmhJZDJ2OVRTNkltaWFIWVh6VmhsUHdXalFSN09TNW5na3FaZmtpOVZPTnJTWmM5aWJBblhIVXduTU9jNWszaGh2UzB0YkZ5V09qZkZhcHlTQQ?oc=5",
-       "date": "2026-12-29T01:17-05:00"
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNnpBN0RDa0o4Z2ZlbjF4SFlxSDl3WV95dXlVdXY1ZjhLOXFrYWZPMktMUjR2dV9PXzhBYjhYZ0pnMjV3NTg5UlZfUmdOS1N4M0hiOW96VmFDaWxZRUxYMXVhT0g3T0N3amVub1YyRXh1Mlp5UTY4MERKZDRael81M05Rb09razA?oc=5",
+       "date": "2026-12-29T01:14-05:00"
       }
      ],
      "auto": true
@@ -2185,12 +2207,6 @@
     }
    ],
    "rumores": [
-    {
-     "title": "Chankas podría denunciar a su propio jugador por INSÓLITO motivo: \"Acciones legales\"",
-     "outlet": "Diario Deportivo El Diez",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGJpUW8tUUJUeGZMcXRmWmJCNTdJd2RHcDNKZzJFUWtNN1IxY1dsV3B5MF9lc3ZjRDR5dFdjajJEdEFlZTRFV1ROM0NUTDltNERETUgwc3JXYXNUN1BZUVpqeVM4WDYtR0RvVGFjaWhHNjAzSzlZV3FST2VxNkx4bUpoaXNnbjFudEN4SDhoOHRLWGNocmJhSVBWbmtPTVlrUzRQeXFmd1UxcUVMSWQxV3VCRW1ER1Bra0xrZmt5NmNQZDBnNEFpN19BMDBRdWRwR21xdGtTZlFtM3A0UzVrM0JrQlZxMUw4bVE?oc=5",
-     "date": "2026-12-01T14:02-05:00"
-    },
     {
      "title": "Sebastián Montivero sería el nuevo DT de Los Chankas para la Liga 1 2027: del ascenso argentino al fútbol peruano de Primera División",
      "outlet": "Infobae",
@@ -2535,7 +2551,7 @@
      "title": "Noticias de Universitario hoy: la caída ante San Martín en la Liga de Vóley y el interés por Rodrigo Contreras",
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMjA0WDJBcFJzRGZST19tWEVYRklHRkxOSTdOWUQybExVbmJRVzhHblozYmR5MkYyUHNTcTVDVmVOOFlUTkpLUWFOVUxrN0xpbW9CUDEtWFI0NTl6UlZBWmh5ZHVxWVNoaHBmamRGWkR1QzVJNXdFTWVVMzVUZHlpZlA0ektqSTZUSF9yNmpWZnJEeEcwQmt0T00tdmx1S3FlbzlsQlB1X3ZiWnlXVjRfMDh0T1lTZW5MWFh4cjluZGhqYm93Q0VxUDhwLW10YzN6aTMzc3JFQTRrLTR0WXVj0gHkAUFVX3lxTE9jVzZMTjFrSGR2S1dwdG8yYjZHdUhmdHphVHY0M3ZiR0VLcy1kcnBFdmtoNGZNb1h2R2Q4VC01aXp2TURKUnJELXhQLTdCdkliLUlGSXFYVWFfZlBmZmZPRVVBbFBKNDNkYXAxY3dYdUFLdXJ0SmJmdTFxLTRqQVlMUlBqVk53ZmtRblE2QTI2WVRTaU9TSjJ4dnVkZDlYNzR3ekNISlRZR282dnplNUhzU1hZNFpuUVZ2T21OZzF1TjI5UHY2TGZHNk5GWG9SNVlGbjdTUHdETDRMSDFZdFdXWkZVbw?oc=5",
-     "date": "2026-12-21T10:08-05:00"
+     "date": "2026-12-21T03:00-05:00"
     },
     {
      "title": "Además de Caín Fara, Universidad San Martín busca tres jugadores figuras en Liga 1",
@@ -2728,92 +2744,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 58,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 68,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 85,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "items": 88,
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 75,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 64,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "items": 63,
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 44,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 87,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 58,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "items": 57,
+   "retrieved_at": "2026-12-29T05:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T04:30-05:00"
+   "retrieved_at": "2026-12-29T05:19-05:00"
   }
  }
 }
