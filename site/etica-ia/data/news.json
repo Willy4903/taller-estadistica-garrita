@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-29T02:07:12.458000+00:00",
+ "checked": "2026-12-29T02:19:58.175440+00:00",
  "changes": {
-  "checked": "2026-12-29T02:07:12.458000+00:00",
-  "baseline": "2026-12-29T01:51:38.089959+00:00",
+  "checked": "2026-12-29T02:19:58.175440+00:00",
+  "baseline": "2026-12-29T02:07:12.458000+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-29T02:07:12.458000+00:00",
- "updated_lima": "28/12/2026 21:07",
+ "updated": "2026-12-29T02:19:58.175440+00:00",
+ "updated_lima": "28/12/2026 21:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -127,8 +127,9 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "infobae",
@@ -2171,17 +2172,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "El Confidencial",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -2191,6 +2181,17 @@
    "src": "gobpe",
    "c": "etica",
    "topic": "etica"
+  },
+  {
+   "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "El Confidencial",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",

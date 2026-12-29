@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-29T01:50:57Z",
+ "generado": "2026-12-29T02:19:16Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -136,6 +136,17 @@
    "date": "2026-12-28T21:59:52Z",
    "section": "libertadores",
    "type": "libertadores",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Jhonny Vidales en Universitario: reveló la conversación que tuvo con Fabián Bustos previo a su fichaje",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkVwbVpBLWlLS2VidU1kajhjd3lUZ3NUUWdyZ0pmcklhX3lwMklmX0pubmFaTlhjOTQ2OVVXbUs4RjNmaDF4aXBNUEo4T0lxdGRtdGZWLWdZV1lmc2VUUlN4RF96amZHU1lTTjdINmtfUmIxYmxsUWpQal9jb3IySk52cmhTWTNPU1BsbkhmVk8xUTB6NExmU3ZjRVAzUWpUbmlyRm51VGRTZlMyMkFCY0pTRnZ0M3VBRVY0WnY1OVZFVmxmNFJ2MUxfeDJyYldLX0s5b3VlUkppZERzLTV3NmIyd29MQ1U?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-28T21:38:16Z",
+   "section": "mercado",
+   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -279,17 +290,6 @@
    "date": "2026-12-28T12:31:19Z",
    "section": "libertadores",
    "type": "libertadores",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario apuesta por los goles: Jhonny Vidales es anunciado como refuerzo para el 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVEdtUDNxdjlkX05yM3VrNndRMXdUMk1md2tLVy1fa3cxYmZUQ3dhNFd6SG9MRTFaQlk4Qm1ud01sd0ZJNEhoR01QdURhRWRtM1gwMVVxbWdzOENMTURmQ1hraEFjV094XzZVTTRidnEtLVVuc0V4V1hpcWhDa283NF9jMmZRMVJNdkdhM2V6V09fRmtKX0ROUlItYl9jaXdTNVlSc1EwNEZqYXFuR1pSbG8wak1aaXJSWXdMMDM4bkc5cEd1X0xpdll3QnFqVE5DQWlqWWg2V1EyZ9IB7gFBVV95cUxNb0VnSDdrQ2lQaHJyWS1LVFcwbk5vbUs4cGZfVlM4WXFOY0lZUExTRHlEWnQ0cS03aWE2Nkx5WVRzdkVMRktLSXJQLXktWTd5TWNndTh6SnRVWU1EQXFJRFV1V2pBaWhEd2lUVUNTZkVCVzdNbTlxeVprNWh1QXZyR213V2RvXy1VVmpXcmFUZGZzSzJhc0JkSWxZTEs1UWxzVDQ4NHNTNnkzSm9IandkU3ZGRV9uQ0kwRHkzNW5xY0RFNGw2Z1pxY2laMl94ZVpLWHItRG9MTWRzZ2JDZVRoU09sSG5MdkFZdERkMVVn?oc=5",
-   "source": "Depor",
-   "source_url": "https://depor.com",
-   "date": "2026-12-28T11:59:39Z",
-   "section": "mercado",
-   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -550,15 +550,15 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 1 anuncios nuevos"
+   "detalle": "33 notas leídas, 0 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "88 titulares 2027"
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "52 titulares 2027"
+   "detalle": "53 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "8 titulares 2027"
+   "detalle": "9 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
