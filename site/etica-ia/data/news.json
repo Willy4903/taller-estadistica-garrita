@@ -1,49 +1,73 @@
 {
- "checked": "2026-12-29T14:19:52.181403+00:00",
+ "checked": "2026-12-29T16:07:13.663901+00:00",
  "changes": {
-  "checked": "2026-12-29T14:19:52.181403+00:00",
-  "baseline": "2026-12-29T14:07:25.344479+00:00",
+  "checked": "2026-12-29T16:07:13.663901+00:00",
+  "baseline": "2026-12-29T14:19:52.181403+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
-    "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
-    "d": "2026-12-29T14:12:51+00:00",
-    "f": "El Comercio",
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-29T14:57:14+00:00",
+    "f": "Gestión",
     "r": "Perú",
-    "s": "El aviso llega meses después de que se implementara esta política en septiembre",
-    "src": "elcomercio",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-29T03:50:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "privacidad",
-    "change": "new"
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2026-12-29T14:19:52.181403+00:00",
-  "baseline": "2026-12-29T14:07:25.344479+00:00",
+  "checked": "2026-12-29T16:07:13.663901+00:00",
+  "baseline": "2026-12-29T14:19:52.181403+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 0,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
-    "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
-    "d": "2026-12-29T14:12:51+00:00",
-    "f": "El Comercio",
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-29T14:57:14+00:00",
+    "f": "Gestión",
     "r": "Perú",
-    "s": "El aviso llega meses después de que se implementara esta política en septiembre",
-    "src": "elcomercio",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-29T03:50:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "privacidad",
-    "change": "new"
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-29T14:19:52.181403+00:00",
- "updated_lima": "29/12/2026 09:19",
+ "updated": "2026-12-29T16:07:13.663901+00:00",
+ "updated_lima": "29/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -69,7 +93,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "gestion-tec",
@@ -129,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "infobae",
@@ -139,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cepal",
@@ -148,8 +172,9 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "unesco",
@@ -159,7 +184,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -169,7 +194,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 57
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -189,7 +214,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 50
   },
   {
    "id": "normas-latam",
@@ -199,7 +224,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 68
+   "count": 76
   },
   {
    "id": "normas-mundo",
@@ -214,6 +239,17 @@
  ],
  "items": [
   {
+   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "d": "2026-12-29T14:57:14+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
    "u": "https://elcomercio.pe/tecnologia/videojuegos/sony-notifica-que-utiliza-los-datos-personales-de-los-usuarios-de-playstation-para-entrenar-su-ia-noticia/",
    "d": "2026-12-29T14:12:51+00:00",
@@ -223,17 +259,6 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "privacidad"
-  },
-  {
-   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-   "d": "2026-12-29T10:32:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-   "src": "gestion",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Editorial de Gestión: Confianza en el sistema",
@@ -251,6 +276,17 @@
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
    "d": "2026-12-29T09:50:22+00:00",
    "f": "Pasquale Pillitteri",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+   "d": "2026-12-29T03:50:00+00:00",
+   "f": "El Vocero de Puerto Rico",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -328,17 +364,6 @@
    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclVyMi1QNl9ORmF1eXNZV254MFRHQnlZenprS2FTODJBTk9aMkVSeHZDLVY3LVFzSTF2Z0FXOWtpOXRNVUxLOC0xMnpMUDlyX0MxVUQ4YUlfVDltVmNWT0dueUFySDl0M3JET0ZIRTI2VUNtTjdzTlQyRmpFNDNLSFBhYVpHc2d0SGJhdWd1SEFpV1hSdGl2RlZQWW10VFRVSGZUSTRfdzJjTHhDbFlrODdDYmI4cTRYWGV5djZlU3JSaGFGM20zQ1QxTkZBTkRWVFJqMVM1eFlpN2c?oc=5",
    "d": "2026-12-27T15:47:40+00:00",
    "f": "Marruecom",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-   "d": "2026-12-27T15:15:00+00:00",
-   "f": "El Vocero de Puerto Rico",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -2783,7 +2808,7 @@
    "f": "La República",
    "r": "Perú",
    "s": "",
-   "src": "uso-pe",
+   "src": "privacidad-pe",
    "c": "uso",
    "topic": "uso"
   },
