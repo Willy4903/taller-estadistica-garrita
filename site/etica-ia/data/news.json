@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-29T16:07:13.663901+00:00",
+ "checked": "2026-12-29T16:20:14.200286+00:00",
  "changes": {
-  "checked": "2026-12-29T16:07:13.663901+00:00",
-  "baseline": "2026-12-29T14:19:52.181403+00:00",
+  "checked": "2026-12-29T16:20:14.200286+00:00",
+  "baseline": "2026-12-29T16:07:13.663901+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 2,
-  "items": [
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2026-12-29T14:57:14+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-    "d": "2026-12-29T03:50:00+00:00",
-    "f": "El Vocero de Puerto Rico",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-29T16:07:13.663901+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-29T16:07:13.663901+00:00",
- "updated_lima": "29/12/2026 11:07",
+ "updated": "2026-12-29T16:20:14.200286+00:00",
+ "updated_lima": "29/12/2026 11:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -133,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -172,9 +147,8 @@
    "site": "https://www.cepal.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "unesco",
@@ -194,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "id": "uso-pe",
@@ -214,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "id": "normas-latam",

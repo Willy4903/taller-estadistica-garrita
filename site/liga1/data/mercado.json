@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-29T09:19-05:00",
+ "updated_at": "2026-12-29T11:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -1249,12 +1249,6 @@
      "date": "2026-12-14T03:00-05:00"
     },
     {
-     "title": "Melgar pierde pieza fundamental a puertas del arranque de su pretemporada: Matías Sarue dejó la dirección deportiva tras oferta de Racing Club",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSzM3b0dDTmdzYmJ6SDcxakJqMFVjOXlUWHRzdmR4Mm5iNXlzRzdyU1FFRFNJUUNuaXpkX1JfaUp1dURhNWdYa2U4bHlaVHRVWThvQlpmZnVvU0dRSWlLNEwyemFXdmsxeFdGTnczMTRSNDEzMm9DWVk4YmJqRm42NEMwVHdxbjNvbzdzUnZycm54RTVJSVE2eV9vcUtsYnk3eE9ZcDlZclladWM5bzhKZmtJMWVmdUZ3UExyZV9IVWpxcFp1OXl0RFhuUlRIZlhISnpyODI3cm1jQVBuSEtjTERtUm00LU4zVDNZVjdmRDBtNjI5RFRMUWQ0WTc5NTE4QTlxQXg5TVdYWnF1QjI4OTVNQmwzNmp6NE1z0gG2AkFVX3lxTE02cFZDcHBoRU9KdnRzb2FBdFI3dmVETUdqQzlOWEFqcHNZRldRUjc3c0VzTWo1UG5Jc1hrU3NtdlZoOW43ZkR5TldOdG5DWVpoNUdRMmFBeDBFMXZ5RlEyYlhPaGVhV0RYVVozYXRoR2pJOEJNMHFDVHFBNmdKTFRPX1dZeGpWZURIZkdtZkdwVlktNDdER0VhWVBiSnc0bWJyUF9zUWR3NEl2SW5PVEprZFh0WE4waTRwXzgyU2Q2VnV0X0gtTkhWNGhlMmFvMUhlcFJzNjFoOTAtcml4Q3k0QmhfTWFmamhsV2RoTEtYNnBHa1REci0xZTRkRmoxT3VTS2FfQ3ZZazVBemdwbzhVMUZhVy1TVU1KMXM4ZnEzYTNuN0x3M0JPYUIyTXFMSTJmakNLR3c?oc=5",
-     "date": "2026-12-10T03:00-05:00"
-    },
-    {
      "title": "Piero Magallanes fichó por Melgar con un extenso contrato, pese a interés de Universitario y Alianza Lima para la Liga 1 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQmRMcWtfblhTMXk1bzZrU294bVpGMUZ0aEMyeVZkRm1MeVZkMF92OTFGa1JDVHNnWmFjWWd4NmJ3cU9kTFNzb2RNU0w1QnNtaV9mcDUtTUZDZXNWT3BFc3R0NXFoVWdxd0JUS0RWcDdKSU82QWxsM3lMcmM4M1FPMTg4M0hqMno3UjZaZEw1NEZnMGtxR2JTS1l3RFZncURTQ1h2OXY2Mm1rbTA2ZXM2Y3N1TWpMYnZUU29yQUN6RlpzZmZsc25QUk1BRDNCcmZBYWFnUWJuN3JfS0NtX01HNXVvcTkxYjZMbEtNQWxXdTI1Z1ZVaHhBM0tiYi1iZFF3MTR3bNIBnwJBVV95cUxOcFhlNll1ZndiTWk0dlhxZHlibERNb3p6Zmk1d2RKZ2dzN3E5OUtZZFN2MUtialZZNjEzcDBLOUh6S2QwcVdnVEdOekZRVkpqS3B0OUVBb28zZTRtci1JSUxuN21EdTVhUmhIVTN2RGVLa05OUkxqS0ZyOEFuUWRiU3BvTlk0TnVKN2cwMWdhUVZSNENMRkJ5RkxScWRMR3lxZmhDOUJObkpZV2FEVWVRMnhUam8yMWVMakxlT2d0Z2F5aTRGejBXSmdPbGdVdkFjai01N3dqVF9PeEdDdTRlT09uR0picW1kcl9PcWFQa3gtajRRaXp3NEI3eHVtZFJUR0dqMlNEZ0tGNlhzMjVuNXZ6eHJJSVpWb0Q0N0VJOA?oc=5",
@@ -1283,6 +1277,12 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd215bUZvVVB2ZlpqdGR4cUtwb2NXUEthMHI0aWpnSEw3RHlSNW1iZjhHSE1PSllqdk8zUUNVWXA5NllCQ0c1TkNRcUpYM3VxMktFTkR0ZXBUSWRzUmRaUU55QnduczFXZHpHU3A1Vm5YUml6b3Rpa09KWXotVTcxNHA3OTFzdEtuQklCeHZNYm9NdTQ3NjBCWWdhRm5JTF96NG5ZS3dhenMtbkJTUXduU2QyMGhsdjda?oc=5",
      "date": "2026-11-21T03:00-05:00"
+    },
+    {
+     "title": "Carlos Cáceda llegaría a un grande de la capital tras acabar contrato con Melgar: \"Interesa\"",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
+     "date": "2026-11-20T03:00-05:00"
     }
    ]
   },
@@ -2180,6 +2180,12 @@
    ],
    "rumores": [
     {
+     "title": "Chankas podría denunciar a su propio jugador por INSÓLITO motivo: \"Acciones legales\"",
+     "outlet": "Diario Deportivo El Diez",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGJpUW8tUUJUeGZMcXRmWmJCNTdJd2RHcDNKZzJFUWtNN1IxY1dsV3B5MF9lc3ZjRDR5dFdjajJEdEFlZTRFV1ROM0NUTDltNERETUgwc3JXYXNUN1BZUVpqeVM4WDYtR0RvVGFjaWhHNjAzSzlZV3FST2VxNkx4bUpoaXNnbjFudEN4SDhoOHRLWGNocmJhSVBWbmtPTVlrUzRQeXFmd1UxcUVMSWQxV3VCRW1ER1Bra0xrZmt5NmNQZDBnNEFpN19BMDBRdWRwR21xdGtTZlFtM3A0UzVrM0JrQlZxMUw4bVE?oc=5",
+     "date": "2026-12-01T14:02-05:00"
+    },
+    {
      "title": "Sebastián Montivero sería el nuevo DT de Los Chankas para la Liga 1 2027: del ascenso argentino al fútbol peruano de Primera División",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNX1NJMlBnN1ZtSEFWcFRKQV91d2RFRmxyOTFmdE9CeWpRaVpVQnA2VGhKNG0xMFJicTBSZnRUUGZaTlV3d2tpTFE2cWk5NGlHVENtSVJoU1RLUHR3RUdjalRWaF9lNnVpb3B2S005aVU1cjJsQUt5emRrZlZzOGRkM0lLQk9kYjhUYjVCQnFzajZRRTFrYnNHS1NCcC16RHNVZTgyVFlPcUJsc3dSei1rdjFJVm1kTXdYdDVYNHhFVGtSUGlhZzZJQ2xLSzdVUDZTaktjU3gzVy1OQXVxRGY1QVFnRGxVY2VyUWtkdm8wbzFjb1BqWVFJZEdxR3NubF9rZ0RIZkxLb0w3TG1FMXBJ0gGqAkFVX3lxTE1VYTI0ekVwTXlLeXl5bEItQU8wY3kyMGE5RHIxRmVrWG81Y3owM2JGVk9WNURGZS1qVFZfUjFqUE1LM0lubUlQemp0X1Y2eUFPemZ1cTBxUWdES2k4Z2hmbldyaVNkc25XZGVxSWNRT3N2V1lPMVlFWklkT3pPZ2xPdy0xNFpoRlY0N3RicG1FQUh5V1p1aXFVa0R1bElMRUtjS2FiUkhRdURxZnA4bkpzR2Jmc0RMTUJ0c09wd0NrLXF4bmdUSksybUxYaWMyYy16YW9jYkNyNEJIdW4tbVNwTTdHS2p4WmlZcm9ZV2Ytd2tnUmZVZVlmengyak4yY19obWprcVVtbDB1RkhwNGlDbm9JeG8zM0p1alhKd2dtUEZKY3d3TTd2NFE?oc=5",
@@ -2722,92 +2728,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "items": 58,
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 87,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "items": 88,
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 63,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 44,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 81,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "items": 85,
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 58,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T09:19-05:00"
+   "retrieved_at": "2026-12-29T11:19-05:00"
   }
  }
 }
