@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-30T02:19:40Z",
+ "generado": "2026-12-30T04:19:46Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,28 @@
   }
  ],
  "prensa": [
+  {
+   "title": "FPF fija el 29 de enero de 2027 como inicio de la Liga 1 y deja abierto el número de descensos",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMaGcxTl9oMTY3Y3NyV25BRTlabTFqQ0JUZmx4MHZhX3VqaHFPa2hJcVJRQl9RWGk5ajdOZFM0SGVabDlKaTFsTE44cHNtMThQS0VzSnMyTUE2cmtGdWxlNGNQeEpXd0hBS1BDbmM2TGp0Yng3Zmc?oc=5",
+   "source": "Diario Ahora",
+   "source_url": "https://ahora.com.pe",
+   "date": "2026-12-30T03:04:03Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Todo listo para la competencia: La Liga 1 tiene fecha de inicio para la temporada 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWJqZF90QkZsTTFyUFpYYWZ6MFRoRkZydzI1a1JYeEh4am1EcjJ1TGZHNWtPajdfTExPdDhkSnhxM2lRakFhVW82SWQyb1pXX2NMRFhrR0J3Q1ViMDVwb1ljVFJFSkxUT2VtTmE3WVRBcXVrcHpVSmxXakd5YWpiVWdDempiUmVxMnhGU2RITVc5b3dGRksxRFBETVFWbF9ueFpYQjREMGVZTHM?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-30T02:51:57Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "La Liga 1 2027 ya tiene fecha de inicio confirmada: el número de equipos y descensos sigue sin definirse",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNanp4Rm9lUGtoWmJNN3Q1VktVZVJtc3paWUtwLVk2cjRCbTVxZlVrVEc3RWhmcUJNY2RyTjlpREJUQ0ZoVFlnM01QWWlUVU1pNGdtWDJlRFRNaVVfbjhZLWRXU2JnSUpxczJJVGtnNVJIVGNkTktSeUdOOHNTMkRsck9xUlFoN0k1eE1VSmNCZ3Jvbnl0SndZdFlTV0pSbTBxVDlWUUo2SXd3TnMtV01hdjU4bHZBRDBoRVV1TFBnNE9GOW9MVUFsQjg5VDBtamNjYmpWTTQ1bm11Wi1yZTBYMjhuUGRQTlpz0gGDAkFVX3lxTFA1eXZYV1VCbnpDeFotWVFpU05SVXNHaUROTTNqeUljbDdNcEJjcWVlX3dqVjE4bDU5dVBaV3BCeXY3d0xIaXVHbWl2M0VjYTFWQnNNZ1lKdm05dVQ4NHhzQy1NTy1LazNSV0RMbVlhMFNLeEJRMXNXQXpUQ3pWQnRYYmgtQm40bXc4dFl2QmJoMFdHVC1aWV9WUWExMUFZU2JPYjBNb2QzUlllY2pQaDFlQzlVcGJvZzJkS0RxTTM0OS1xTlUtVTFPZmtLakI5Tk1oNmRLUEJaQ1BMNHV1QWV5dzE4VTdCV1JubGxteW1MVmFHbG1LZkVxQ0R3VlN1STFNckU?oc=5",
@@ -181,6 +203,17 @@
    "section": "mercado",
    "type": "salida",
    "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Universitario presentó oferta formal para firmar a seleccionado peruano para 2027: \"Negociación\"",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa0NSN1JBOE04cXFJdU5vQ2lmVG1FMzQ5NzdXODFDSkZweW5ZSmdzOFM0LWxVd1NpTG9mZEV4RTVZVlBISlo2ZkpOelRxcEFibnI0TXY1dkVib0oyR3ZBV1liS2NrT2M5OEU0eXN2eVhONGM5RWR4aHZpcXJEVkJzZ2NBMlRpeGw4eFktY0dVS1pxSGJqN0VidG1XM09ueUtmcHVfdmt0MEJtM2lUMk1CVTJMYlg4eDhXRzUzWURQbUtNWTlic3BYVlp3X3VuVDctN0JMQXJBUTRPV3M3UndtM3hsTmFoUUEyN3E00gHwAUFVX3lxTFB0YTgxbndJRjlJUG1BN3lPTGxMajhSMUxZMnA1LV9fTU1ibC04ZHNOeXZTanpkblktZGwyUWNORkgzVERUa3QxWXNoWklqT1lzc3BmOUhzWVQ2bmpzRi1QZkVEcmRvYk5nUldZWXJSTVJuc2U3bl9EUTUwQ04xNFZPc0NVX2JKOHNhWVktSmZ0akR4MDd0ekszeUFSa3pYanA1NzU5YUhUdzhCek1uNm1RclF6VU5qS01XTEQxa3JINmEtV0hWWnB5Y3ZaX081dEdNNnNKZEtjT1VvdFFSTWtvdTRPMWotMTRvbGZ1dWpXcg?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-29T20:57:13Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": true,
    "u": true
   },
   {
@@ -318,17 +351,6 @@
   {
    "title": "Jairo Concha se perfila a dejar Universitario y firmar por club campeón de Colombia",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUHpETTZEeU5scUk5UTRFM3JjQVVXdWVEN3M4YUQ1Vk1randNQmZaRnJYeE9kWFBmdDVQNVJMQXpYZXhfb21EczZSZ21pN3VxMTZOZ3lzWWRtT3ExR0o3OHBkMk9SLWxfQlY0TGZELW1NUU9BaHVnQWJPZU9jMWFMWXNtdTBFQnB0cFVLdEktTmdGWTNUNjlRSnhudEtFTmhGRkhiZWkyVEtYZ1dqdTlfTU16ZGxCYlIwZGdtb1o2LWlIZDF3V3hSUjk3ZHphTnA3TmYzQW82TmtXQjFINXlCa0RJcknSAeoBQVVfeXFMTm9VbVZsdDYzY2ppMXplZnR0dmFocnhVbEFwdnN0NThhZHNMSTljUW56Q3JNU0JHRFI4NWNVSUQ5RTN1UHB5QjFtUGtLX2VrRnBwREI1WG5pMUQ5X3NoTFJJdnJZNlhHdDZsdVRkQ19nODdtcVJXeWZ3dnh1bkpiWUZjQWtEUndUejBqelBPUG5VR0xJM0V4dW9jZTg1YTloV2xaU29ycDI5S0dkUjRJQ211ZnZtb2tSalROZUZiS3poWlQwNGxqaXRkclpMTW91YW1MVkRndF8tMXJ0dnRRV2loRFJKbEx5MVNB?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-28T22:02:20Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Fichajes | Jairo Concha se perfila a dejar Universitario y firmar por club campeón de Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUHpETTZEeU5scUk5UTRFM3JjQVVXdWVEN3M4YUQ1Vk1randNQmZaRnJYeE9kWFBmdDVQNVJMQXpYZXhfb21EczZSZ21pN3VxMTZOZ3lzWWRtT3ExR0o3OHBkMk9SLWxfQlY0TGZELW1NUU9BaHVnQWJPZU9jMWFMWXNtdTBFQnB0cFVLdEktTmdGWTNUNjlRSnhudEtFTmhGRkhiZWkyVEtYZ1dqdTlfTU16ZGxCYlIwZGdtb1o2LWlIZDF3V3hSUjk3ZHphTnA3TmYzQW82TmtXQjFINXlCa0RJckk?oc=5",
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-28T22:02:20Z",
@@ -523,28 +545,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Liga 1 2027: 18 clubes figuran para la próxima temporada, con Binacional y Sport Boys en duda",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmdVM0djcXJubGNnRFFEOE1UT1I5enNOUEZfYjZ5OTluLWxWMExQYkk3VTJteENFQVlMcHptTG9ic09hLWZPbUJRSE5LYkZGOUh0TXl2YWVvZnozczJBbjFyWlQ1RGd4Si03NzZrSHhUTDBkV3pmOXhwZnloeXU0WHlET3RyQkZRS2hWRmVBYzY1RTJxRE1iMFNSbFdiVHU5X2RfOFdlbmlndGRaUkp1cVNIXzIzYURoU1N0YzQ1dw?oc=5",
-   "source": "Exitosa Noticias",
-   "source_url": "https://www.exitosanoticias.pe",
-   "date": "2026-12-17T14:56:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Liga 1 2027: ¿Cuántos y qué clubes jugarán la próxima temporada en la máxima división?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWDQ1dmRiSkFaXy1uUzJ2dDlqRFl1dk9od1VON1Yxb1ltUFRRMW9FR3d4aER1SG9HQ2Q2SHRsdVhDTm4yWm9mTXNtR1J5RmRsWGpRSHM2Um5JMDlGcWVxSDg4R3VFVFFGbWRURTA5b1Q5YXk0ei1GQ2pjZ2RzZ3RHeGhJRXBVanMyakVramJBbVRRR3cwNFEwMXFuRTRRWk5aUVI2WVFDN1pEdXVWU01CYkQxVERrMDRiVm5uLQ?oc=5",
-   "source": "Agencia Andina",
-   "source_url": "https://andina.pe",
-   "date": "2026-12-17T08:00:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -566,11 +566,11 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "10 titulares 2027"
+   "detalle": "8 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "5 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
@@ -578,7 +578,7 @@
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "28 titulares 2027"
+   "detalle": "27 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
