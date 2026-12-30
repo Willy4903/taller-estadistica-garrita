@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-30T06:20:12.277582+00:00",
+ "checked": "2026-12-30T08:07:13.672982+00:00",
  "changes": {
-  "checked": "2026-12-30T06:20:12.277582+00:00",
-  "baseline": "2026-12-30T06:14:15.569679+00:00",
+  "checked": "2026-12-30T08:07:13.672982+00:00",
+  "baseline": "2026-12-30T06:20:12.277582+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-30T06:14:15.569679+00:00",
-  "baseline": "2026-12-30T06:07:13.297633+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2026-12-30T01:30:28+00:00",
-    "f": "Gestión",
-    "r": "Perú",
+    "t": "La IA cobra más empleos: Endava, con sedes en Argentina y México, despedirá a 1.300 trabajadores",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1E0NFNlUldWV19Gd0d1UlYtTkhDVzBtbUMzcDl2a0RLOHowa0J2TDUxeG1ULWZwNXNzMXZDRjk5NmNPdnc3Q2pqTU5vQ1NkQjQ0M2tQbUhDaDFMTGJmNUVPUzBlc1RVdkltTVp3T1FUWmM4MTNvclhDM1l1ZGwyV0l2emc4Y25KZ3FwVEZBczVHaEZFX0lZdmJFSGlpN2tvLVlVVnJ6TDRsSWN3LTFha21GMmhLS2VKVVp1bDg4NlhnaWVa0gHfAUFVX3lxTE1kUWVOdzZnZXA5eGlieGplRlRaMTZKdS1JUml4SGgwb1Vja0FoSUNkS2x0bnVyTE5nMmQyUDNzSkc0bmlvbWFYZTRQTHlTY2dVRVJ3eVFKN0VFR3RtaUQxRkFfaXNvZjdpd0ZiR3hfNVl4LWxwZnZCT29PQ0xrcVFJLWFicUxUT1FyTWRmYURJWFVZQllObmxRV2ltdjM5SlV6RlM0N3plN1M2VTZoeTJxM3MzSm5Id1B5MVFnLTZ2Zk5fOXEtVUF4WUllc2hMdF9xakI0LTZvZjE1b1pNYWs?oc=5",
+    "d": "2026-12-29T12:24:00+00:00",
+    "f": "Infobae",
+    "r": "Latam",
     "s": "",
-    "src": "gestion-gn",
+    "src": "infobae",
     "c": "uso",
     "topic": "uso",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-30T06:20:12.277582+00:00",
- "updated_lima": "30/12/2026 01:20",
+ "last_changes": {
+  "checked": "2026-12-30T08:07:13.672982+00:00",
+  "baseline": "2026-12-30T06:20:12.277582+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "La IA cobra más empleos: Endava, con sedes en Argentina y México, despedirá a 1.300 trabajadores",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1E0NFNlUldWV19Gd0d1UlYtTkhDVzBtbUMzcDl2a0RLOHowa0J2TDUxeG1ULWZwNXNzMXZDRjk5NmNPdnc3Q2pqTU5vQ1NkQjQ0M2tQbUhDaDFMTGJmNUVPUzBlc1RVdkltTVp3T1FUWmM4MTNvclhDM1l1ZGwyV0l2emc4Y25KZ3FwVEZBczVHaEZFX0lZdmJFSGlpN2tvLVlVVnJ6TDRsSWN3LTFha21GMmhLS2VKVVp1bDg4NlhnaWVa0gHfAUFVX3lxTE1kUWVOdzZnZXA5eGlieGplRlRaMTZKdS1JUml4SGgwb1Vja0FoSUNkS2x0bnVyTE5nMmQyUDNzSkc0bmlvbWFYZTRQTHlTY2dVRVJ3eVFKN0VFR3RtaUQxRkFfaXNvZjdpd0ZiR3hfNVl4LWxwZnZCT29PQ0xrcVFJLWFicUxUT1FyTWRmYURJWFVZQllObmxRV2ltdjM5SlV6RlM0N3plN1M2VTZoeTJxM3MzSm5Id1B5MVFnLTZ2Zk5fOXEtVUF4WUllc2hMdF9xakI0LTZvZjE1b1pNYWs?oc=5",
+    "d": "2026-12-29T12:24:00+00:00",
+    "f": "Infobae",
+    "r": "Latam",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-30T08:07:13.672982+00:00",
+ "updated_lima": "30/12/2026 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "elcomercio",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cepal",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 41
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "id": "normas-latam",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 67
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -196,7 +209,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 91
+   "count": 92
   }
  ],
  "items": [
@@ -265,6 +278,17 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "privacidad"
+  },
+  {
+   "t": "La IA cobra más empleos: Endava, con sedes en Argentina y México, despedirá a 1.300 trabajadores",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1E0NFNlUldWV19Gd0d1UlYtTkhDVzBtbUMzcDl2a0RLOHowa0J2TDUxeG1ULWZwNXNzMXZDRjk5NmNPdnc3Q2pqTU5vQ1NkQjQ0M2tQbUhDaDFMTGJmNUVPUzBlc1RVdkltTVp3T1FUWmM4MTNvclhDM1l1ZGwyV0l2emc4Y25KZ3FwVEZBczVHaEZFX0lZdmJFSGlpN2tvLVlVVnJ6TDRsSWN3LTFha21GMmhLS2VKVVp1bDg4NlhnaWVa0gHfAUFVX3lxTE1kUWVOdzZnZXA5eGlieGplRlRaMTZKdS1JUml4SGgwb1Vja0FoSUNkS2x0bnVyTE5nMmQyUDNzSkc0bmlvbWFYZTRQTHlTY2dVRVJ3eVFKN0VFR3RtaUQxRkFfaXNvZjdpd0ZiR3hfNVl4LWxwZnZCT29PQ0xrcVFJLWFicUxUT1FyTWRmYURJWFVZQllObmxRV2ltdjM5SlV6RlM0N3plN1M2VTZoeTJxM3MzSm5Id1B5MVFnLTZ2Zk5fOXEtVUF4WUllc2hMdF9xakI0LTZvZjE1b1pNYWs?oc=5",
+   "d": "2026-12-29T12:24:00+00:00",
+   "f": "Infobae",
+   "r": "Latam",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
   },
   {
    "t": "Editorial de Gestión: Confianza en el sistema",
@@ -3048,17 +3072,6 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "Regulación de IA está en la agenda del Senado: Yeidckol Polevnsky",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEtkR2t2QmV0WnZRRGxRVnM2TThWSFpFNkhWMlJfMXRZbEQ1X0VoTk1yMW8yY2h2T1JScFdhd19vcDVSQXBjM0JpOU9ybEVPN0thRThTVUpmTEhpSXRFVE90UUQ0WGQ4dG1ldHU2azM3ZDdPc1ZlWDhTX1hoOHJjMWQwVklLd1g1eVp3dVR3WS1RYW5oNmF2anVsVEhlMTRQTGFiUEo0OUVfNURhdjVMeUlwZGnSAboBQVVfeXFMUEdxdHdwdE5WcUdhd1pjcUZIdTgxZHBrbE1TcWtBVWNqaHNIMDRxU0dXYlFKckU4Wmh6TlQySDJPRGtVYmh2V05Nemd2aXduY01IalQteE9Dc0tvUEFFMEEyRnpxWlo0VG45VzZuay1JR0xuUDRIU0xneVAzbUtGQkRSU0FnbUprY3VlRkFxNy1TSFpwZkk0bHRWdTVSNG9uSDJCdnZLSFd4ckxPWUkzQ1FUT3dSV2dJVTBn?oc=5",
-   "d": "2026-11-30T08:00:00+00:00",
-   "f": "El Economista",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }
