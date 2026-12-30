@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-30T12:19:33Z",
+ "generado": "2026-12-30T14:14:41Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "La Federación Peruana de Fútbol fija para el 29 de enero del 2027 el inicio de la Liga 1",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWktDUDB3dkZWSTlJWjdlNjkwTXdLeWFqV1hxa3QwbXhlR2tGdU5leld6NGstbGRKa2hYNC1Nbk5GTmJlemJGNXJYMTVXREtUQmloZkJPd3N5MnZmbHJhejRaaHA0ellDYU04ZU9ya0dfeW96UlFSV0Q4NnBfa3hpZ2k5RDNiVHNfdUg4akw1Q0NVaXB0MW1GbVVkMlh2aFFoanRMZ2hCcG1CdUlUMmJhRHE2VC1HUnJo?oc=5",
+   "source": "Crónica Viva",
+   "source_url": "https://www.cronicaviva.com.pe",
+   "date": "2026-12-30T13:42:43Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "¿Pedro Gallese será nuevo arquero de Universitario para el 2027? Esto es lo que se sabe",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRmp5Ri0xaWQyd3UwLTU2V3hJQ3FVMGE2czVsTzBqUDk3Ml9vSGtWN05OY25kd0RTVGRHNWtGWjNvR3M2Q0YzZDVEcWVqR3RkQmRzZHhfUk5tVHVZaVVVZjVLeExiaEQxbGFXWVV1bmxGNlpZdnlvaEwxU2xLWlBYWWJJbE9rc3ZvcHlEV04wUUY2ZW9odFRqdTJjMkJWNlY4NUVtQkxBQmNaUzdiRE9XMmo4MjJGV0tZQTdFYWZIUWk1eXBrekk2Vzl6WV9TRUV3eW9NSUY0a0hIQi1wMEYwaHRDdGFyRHdvVVF0SzdGVkw3YWJk?oc=5",
@@ -534,17 +545,6 @@
    "type": "liga1",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Sport Boys y Binacional buscan sus licencias para jugar la Liga 1 2027 con 19 equipos",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXJRYzJaSkNkRW40WTFLMkVrUmhoaXhUTjFpZklzS3dBOE5IcmthVXBaTW4wODZ3Nzgyd2dkZmpZQXRNamhWOUdUU2QySVFiLUZQOHNIVGtOTVQzVm9BSkE3b2Q0VldwZi1PVS1MMG9QV1c0WDZGc0JNYkVGX0lJbw?oc=5",
-   "source": "Crónica Viva",
-   "source_url": "https://www.cronicaviva.com.pe",
-   "date": "2026-12-17T15:31:42Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -558,7 +558,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "52 titulares 2027"
+   "detalle": "53 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -570,7 +570,7 @@
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "2 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
