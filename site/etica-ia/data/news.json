@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-29T23:40:47.076882+00:00",
+ "checked": "2026-12-30T00:07:13.123787+00:00",
  "changes": {
-  "checked": "2026-12-29T23:40:47.076882+00:00",
-  "baseline": "2026-12-29T23:26:14.355650+00:00",
+  "checked": "2026-12-30T00:07:13.123787+00:00",
+  "baseline": "2026-12-29T23:40:47.076882+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-29T22:07:28.391163+00:00",
-  "baseline": "2026-12-29T20:19:50.496219+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
-    "d": "2026-12-29T21:30:00+00:00",
-    "f": "El Comercio",
+    "t": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOU5sc3R0MzduaTRoUHZrWVZ6T0hHR2dYNHVQV0pyRDBZWEtBek9IenJ0UVYyVkZtdk1lemh3OFNDR3B2UTF3a3VKQVY5azVSeGREQmk4Rzh4SDh1SHE1Mm0zMFR5VDFYSl9KRC1tbVRhZlJ4Tlk0ZnlBTVljX0VZdHhyYWhVdkZ5YUdYamE1Wm1KT2xaa1Q3alpfR2hGR0RLclA4VlEzVksyZG4yQVFkd2toa3NDc0ZMWU1WYnVBa3RVX01RS0kwZDdhSmNFeDRmTUNfS2MyVXZMdmozV0NQT1NnNDR6eFhTeTBpOFBsWGFvT1Ro0gH6AUFVX3lxTFBFaFVZYXBvNG9EaHdadHcxVmpJdUJRUFY3cDljam9aMERHc3VEQWt0MGtJX1NmNnpaZjZTY0lHUUtpR2FUQWpVbUlsTGFjLVJYbmgtRDJMSks0dHVfRS1HNjFfbVB6V0czdm4xN084aU9CaFhaQVA3NGNtZVU2cXJKb0NFTTJGMTl2QndQQ3dIRzY2Y1pWUmNSSGVGUHJmZGlRVDB5aU00R0ptaXE0c1dRa3pUaEJ1aklfUXBNLWFxZlBlWEdOcXA1TGlQVTdCS0FKV052OTBCb1lFM21QZ2l1MkNHN3U0WVV1elQ0QmVnanAxQmRuTGZZbVE?oc=5",
+    "d": "2026-12-29T18:39:32+00:00",
+    "f": "La República",
     "r": "Perú",
-    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "s": "",
+    "src": "regulacion-pe",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-29T23:40:47.076882+00:00",
- "updated_lima": "29/12/2026 18:40",
+ "last_changes": {
+  "checked": "2026-12-30T00:07:13.123787+00:00",
+  "baseline": "2026-12-29T23:40:47.076882+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOU5sc3R0MzduaTRoUHZrWVZ6T0hHR2dYNHVQV0pyRDBZWEtBek9IenJ0UVYyVkZtdk1lemh3OFNDR3B2UTF3a3VKQVY5azVSeGREQmk4Rzh4SDh1SHE1Mm0zMFR5VDFYSl9KRC1tbVRhZlJ4Tlk0ZnlBTVljX0VZdHhyYWhVdkZ5YUdYamE1Wm1KT2xaa1Q3alpfR2hGR0RLclA4VlEzVksyZG4yQVFkd2toa3NDc0ZMWU1WYnVBa3RVX01RS0kwZDdhSmNFeDRmTUNfS2MyVXZMdmozV0NQT1NnNDR6eFhTeTBpOFBsWGFvT1Ro0gH6AUFVX3lxTFBFaFVZYXBvNG9EaHdadHcxVmpJdUJRUFY3cDljam9aMERHc3VEQWt0MGtJX1NmNnpaZjZTY0lHUUtpR2FUQWpVbUlsTGFjLVJYbmgtRDJMSks0dHVfRS1HNjFfbVB6V0czdm4xN084aU9CaFhaQVA3NGNtZVU2cXJKb0NFTTJGMTl2QndQQ3dIRzY2Y1pWUmNSSGVGUHJmZGlRVDB5aU00R0ptaXE0c1dRa3pUaEJ1aklfUXBNLWFxZlBlWEdOcXA1TGlQVTdCS0FKV052OTBCb1lFM21QZ2l1MkNHN3U0WVV1elQ0QmVnanAxQmRuTGZZbVE?oc=5",
+    "d": "2026-12-29T18:39:32+00:00",
+    "f": "La República",
+    "r": "Perú",
+    "s": "",
+    "src": "regulacion-pe",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-30T00:07:13.123787+00:00",
+ "updated_lima": "29/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "gobpe",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cepal",
@@ -221,6 +234,17 @@
    "src": "gestion",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOU5sc3R0MzduaTRoUHZrWVZ6T0hHR2dYNHVQV0pyRDBZWEtBek9IenJ0UVYyVkZtdk1lemh3OFNDR3B2UTF3a3VKQVY5azVSeGREQmk4Rzh4SDh1SHE1Mm0zMFR5VDFYSl9KRC1tbVRhZlJ4Tlk0ZnlBTVljX0VZdHhyYWhVdkZ5YUdYamE1Wm1KT2xaa1Q3alpfR2hGR0RLclA4VlEzVksyZG4yQVFkd2toa3NDc0ZMWU1WYnVBa3RVX01RS0kwZDdhSmNFeDRmTUNfS2MyVXZMdmozV0NQT1NnNDR6eFhTeTBpOFBsWGFvT1Ro0gH6AUFVX3lxTFBFaFVZYXBvNG9EaHdadHcxVmpJdUJRUFY3cDljam9aMERHc3VEQWt0MGtJX1NmNnpaZjZTY0lHUUtpR2FUQWpVbUlsTGFjLVJYbmgtRDJMSks0dHVfRS1HNjFfbVB6V0czdm4xN084aU9CaFhaQVA3NGNtZVU2cXJKb0NFTTJGMTl2QndQQ3dIRzY2Y1pWUmNSSGVGUHJmZGlRVDB5aU00R0ptaXE0c1dRa3pUaEJ1aklfUXBNLWFxZlBlWEdOcXA1TGlQVTdCS0FKV052OTBCb1lFM21QZ2l1MkNHN3U0WVV1elQ0QmVnanAxQmRuTGZZbVE?oc=5",
+   "d": "2026-12-29T18:39:32+00:00",
+   "f": "La República",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Sony notifica que utiliza los datos personales de los usuarios de PlayStation para entrenar su IA",
