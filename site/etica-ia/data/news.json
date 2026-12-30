@@ -1,24 +1,40 @@
 {
- "checked": "2026-12-30T14:20:37.646848+00:00",
+ "checked": "2026-12-30T16:07:32.363299+00:00",
  "changes": {
-  "checked": "2026-12-30T14:20:37.646848+00:00",
-  "baseline": "2026-12-30T14:15:26.037001+00:00",
+  "checked": "2026-12-30T16:07:32.363299+00:00",
+  "baseline": "2026-12-30T14:20:37.646848+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-30T14:15:26.037001+00:00",
-  "baseline": "2026-12-30T14:07:14.339038+00:00",
-  "comparable": true,
-  "added_count": 0,
+  "added_count": 2,
   "revised_count": 3,
   "items": [
    {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2026-12-30T13:23:51+00:00",
+    "t": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará?",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/quien-es-alexandr-wang-el-jefe-de-ia-de-meta-que-llamo-estupidos-a-los-humanos-y-predice-que-la-tecnologia-los-reemplazara-noticia/",
+    "d": "2026-12-30T15:08:20+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El joven ejecutivo de Meta desató una polémica al vaticinar un futuro en el que la IA desplazará a los trabajadores y dominará la economía.",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "La inteligencia artificial aplicada a la catalogación bibliográfica : retos, herramientas y oprtunidades. Implicaciones éticas de la inteligencia artificial en bibliotecas. Biblioteca hacker, inteligencia artficial y…",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcExWYTNJZzFsYTh3R1ZkbmdHTHRiSkNiREtHdFpVNUFRZUZRRm9ZZ3FXTUszUldHSGEzOThEbUtVSm1wRVNBQUM0cjF5QklCY216SnVXcHJNTWlMMFR6LWVuQWFMOGJGOHU4X3YtcnVWblNmRGxDVmJ2V1JXOWFhTzlRdnR0Tmx0cV9JSWJfTnV6bnp5aUE?oc=5",
+    "d": "2026-12-29T20:11:29+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2026-12-30T16:03:50+00:00",
     "f": "Gestión",
     "r": "Perú",
     "s": "",
@@ -28,33 +44,102 @@
     "change": "revised"
    },
    {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son la clave",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-    "d": "2026-12-30T10:00:00+00:00",
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-30T13:23:51+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
    },
    {
     "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
+    "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
     "d": "2026-12-30T09:58:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+    "src": "gestion",
     "c": "etica",
     "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-30T14:20:37.646848+00:00",
- "updated_lima": "30/12/2026 09:20",
+ "last_changes": {
+  "checked": "2026-12-30T16:07:32.363299+00:00",
+  "baseline": "2026-12-30T14:20:37.646848+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 3,
+  "items": [
+   {
+    "t": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará?",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/quien-es-alexandr-wang-el-jefe-de-ia-de-meta-que-llamo-estupidos-a-los-humanos-y-predice-que-la-tecnologia-los-reemplazara-noticia/",
+    "d": "2026-12-30T15:08:20+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "El joven ejecutivo de Meta desató una polémica al vaticinar un futuro en el que la IA desplazará a los trabajadores y dominará la economía.",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "La inteligencia artificial aplicada a la catalogación bibliográfica : retos, herramientas y oprtunidades. Implicaciones éticas de la inteligencia artificial en bibliotecas. Biblioteca hacker, inteligencia artficial y…",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcExWYTNJZzFsYTh3R1ZkbmdHTHRiSkNiREtHdFpVNUFRZUZRRm9ZZ3FXTUszUldHSGEzOThEbUtVSm1wRVNBQUM0cjF5QklCY216SnVXcHJNTWlMMFR6LWVuQWFMOGJGOHU4X3YtcnVWblNmRGxDVmJ2V1JXOWFhTzlRdnR0Tmx0cV9JSWJfTnV6bnp5aUE?oc=5",
+    "d": "2026-12-29T20:11:29+00:00",
+    "f": "Plataforma del Estado Peruano — gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2026-12-30T16:03:50+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-30T13:23:51+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
+    "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
+    "d": "2026-12-30T09:58:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+    "src": "gestion",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-30T16:07:32.363299+00:00",
+ "updated_lima": "30/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -80,7 +165,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "gestion-tec",
@@ -110,7 +195,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "andina",
@@ -130,7 +215,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "id": "gobpe",
@@ -140,7 +225,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
@@ -150,7 +235,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cepal",
@@ -220,14 +305,14 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
   {
-   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-   "d": "2026-12-30T13:23:51+00:00",
+   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+   "d": "2026-12-30T16:03:50+00:00",
    "f": "Gestión",
    "r": "Perú",
    "s": "",
@@ -236,24 +321,35 @@
    "topic": "uso"
   },
   {
-   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son la clave",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-   "d": "2026-12-30T10:00:00+00:00",
+   "t": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará?",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/quien-es-alexandr-wang-el-jefe-de-ia-de-meta-que-llamo-estupidos-a-los-humanos-y-predice-que-la-tecnologia-los-reemplazara-noticia/",
+   "d": "2026-12-30T15:08:20+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El joven ejecutivo de Meta desató una polémica al vaticinar un futuro en el que la IA desplazará a los trabajadores y dominará la economía.",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "d": "2026-12-30T13:23:51+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
    "c": "uso",
    "topic": "uso"
   },
   {
    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
+   "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
    "d": "2026-12-30T09:58:00+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+   "src": "gestion",
    "c": "etica",
    "topic": "seguridad"
   },
@@ -289,6 +385,17 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
+  },
+  {
+   "t": "La inteligencia artificial aplicada a la catalogación bibliográfica : retos, herramientas y oprtunidades. Implicaciones éticas de la inteligencia artificial en bibliotecas. Biblioteca hacker, inteligencia artficial y…",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcExWYTNJZzFsYTh3R1ZkbmdHTHRiSkNiREtHdFpVNUFRZUZRRm9ZZ3FXTUszUldHSGEzOThEbUtVSm1wRVNBQUM0cjF5QklCY216SnVXcHJNTWlMMFR6LWVuQWFMOGJGOHU4X3YtcnVWblNmRGxDVmJ2V1JXOWFhTzlRdnR0Tmx0cV9JSWJfTnV6bnp5aUE?oc=5",
+   "d": "2026-12-29T20:11:29+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "etica"
   },
   {
    "t": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
@@ -3072,28 +3179,6 @@
    "src": "unesco",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Capacitación minera: inteligencia artificial y análisis de datos lideran las demandas de formación del sector",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2c3QWlJZEZObVhkMk5IT2VnSGVqZURmSUlIVmtLcWIwX1N1dWVNeTI0NEF3SUNHNERjRG1NM2RyU2dlV3UyLUZXeS1JOFlhVmZuS3JFS1Y2M3c3YTRpOVIycUVFaEU5bE5KSDBvdDFSWktYTVpucVdSYmtlU1RGblIzUmFmU0FZc0VOWTRacktUaENjS1BlNlpDWEM3THNrN0UyZVZVUmRGREZyTDZodGNNUS1YQ1pTY21DeENXSERjSXlfODNGdDk4YnNLRGpwNDIw?oc=5",
-   "d": "2026-11-30T16:02:37+00:00",
-   "f": "Portal Minero",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "5.000 nombres del cine piden al Gobierno británico leyes que les protejan de imágenes IA",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTA3QkVuU3J1S2t5bHh2bVpscnNTMzk2eGg1UHJRa0IwWGdSS29hMlUyVEhQRnZxbEM3UFFKZTkxeEdIXzhybEZSR1I1ak9YdXpnYkJRVGJMQTdqSWNnWkUzV1Rfc2hoTERHcE9GVXBZalVqNDVUOHhiN19vc21oVkF5dU1JakFUYlVJT3kyeGhXQ1ZaSGtKNElLMkExNTczT3BwOGU1R3hNcUZDelJiLUUzM3NMUW11SzF1cnZBV2E4dWJDV3JzRGNDY9IB5gFBVV95cUxQY3FQalNXUVJQWC01TVNrdXFVWGZ1N2VRR3dSZUJpa2RQcmc4SnFSTUNSa1lfQUtwYmVkb3ktQkQzRFJUb29hLVA1cldlYjBYUUZWcldnWjhvaVZ0TGQ1RjBCZE5UQl9OM3pVRGZIQUVXRDJtYkpCM1RWNnlPcGMzR2RwdXFITDdVU2VLeHdobXlGbXozN21iQXFUOHRQenlQMU9CTXQ3cmJJMEFWLVdqQ3Rtb2JLdVN2TEpkVUVUa3ZpMFlvelRoZmRRMWtYVmcxOGE2THE5OVIzVnVSd0c3REItanZ4UQ?oc=5",
-   "d": "2026-11-30T15:33:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "infobae",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }
