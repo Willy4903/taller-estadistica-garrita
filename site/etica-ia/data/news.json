@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-30T02:20:20.904642+00:00",
+ "checked": "2026-12-30T04:07:10.305703+00:00",
  "changes": {
-  "checked": "2026-12-30T02:20:20.904642+00:00",
-  "baseline": "2026-12-30T02:07:15.407910+00:00",
+  "checked": "2026-12-30T04:07:10.305703+00:00",
+  "baseline": "2026-12-30T02:20:20.904642+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "De Musk a Zuckerberg: quiénes son los CEO citados por el Congreso de EE. UU. debido a la seguridad de la IA",
-    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXY0cS1nakFOWFNTYVBTSHV5RlZ6U1B0d014eUxKMDdQOFVmNzJLY0N5eDFZNjNITUwwSjU2Rll4dnozR0wyNUQzN1JRajdTTHhuVGc0aFNPTFN0SFNadTR1VF9RQ2pZMkhNYlZXemdGazE4U0N1MHBIaXM3aVJGMlU1Yy1xLVZGZkNLM3g1cnBhYUVqaFluMEZYLVRMN0ZJR0tFbmo0bDd5STlWcGRGQ1ZtU05JYUFnb2I1YlZoVVRfdm1NS1IyMjRFWE13djZsYXZWNWZXWHd3alpBbEdn0gH6AUFVX3lxTFBXZlQwVERvQ2g4SzkzRGs4ai0wOXlON0oxNnZnb1BEVDRyR1NiV01mZVNyMkF2OEF4bkVRd3dYalVUN190Vm02eVFGY0RkejJlSFNQRjJtSHhYVTg0VW5tTlZ6ZGp3Z3I0ZTVCWE5Va0lIVHZuUTVTSlJIMGdCaUNEejJ6V0tIYWVfeGk1Vm93RjlUTzFHRGdsb3JBQjNBT202MzViZ1Rmdm1RX29jQ2VKbElLR19TUzVFdktQeUZueFlBN21ZTFJPZEJtaVdqUDYzTXhCbUttYnNZdjVwTlFra1NjRnhaUFAzUUR6MmVYdVkyUENyTWg5c2c?oc=5",
-    "d": "2026-12-29T23:09:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2026-12-30T01:30:28+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-30T02:20:20.904642+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-30T02:20:20.904642+00:00",
- "updated_lima": "29/12/2026 21:20",
+ "updated": "2026-12-30T04:07:10.305703+00:00",
+ "updated_lima": "29/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -113,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "elcomercio",
@@ -133,7 +108,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "elperuano",
@@ -173,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "unesco",
@@ -193,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 55
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -203,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 41
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -213,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -3091,17 +3066,6 @@
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEtkR2t2QmV0WnZRRGxRVnM2TThWSFpFNkhWMlJfMXRZbEQ1X0VoTk1yMW8yY2h2T1JScFdhd19vcDVSQXBjM0JpOU9ybEVPN0thRThTVUpmTEhpSXRFVE90UUQ0WGQ4dG1ldHU2azM3ZDdPc1ZlWDhTX1hoOHJjMWQwVklLd1g1eVp3dVR3WS1RYW5oNmF2anVsVEhlMTRQTGFiUEo0OUVfNURhdjVMeUlwZGnSAboBQVVfeXFMUEdxdHdwdE5WcUdhd1pjcUZIdTgxZHBrbE1TcWtBVWNqaHNIMDRxU0dXYlFKckU4Wmh6TlQySDJPRGtVYmh2V05Nemd2aXduY01IalQteE9Dc0tvUEFFMEEyRnpxWlo0VG45VzZuay1JR0xuUDRIU0xneVAzbUtGQkRSU0FnbUprY3VlRkFxNy1TSFpwZkk0bHRWdTVSNG9uSDJCdnZLSFd4ckxPWUkzQ1FUT3dSV2dJVTBn?oc=5",
    "d": "2026-11-30T08:00:00+00:00",
    "f": "El Economista",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRnZ4cjJIWFVNNzZDeXo1Rk9XZkV4RXlBNmt0LXFRVVZscGRQLTJBVGJFcFg4Vi1YRWZxUG9vUXhQWFZoNWJZZHdiU0dsZjdhdnBRMWhNNkRhUzVpVVJEakZwSTZNOEJHTkwtcDlKb1MydmlWNGhGVmlIakd6NTFmMW5FZFZObXI4NVZ3blpVTi1KLUh0ZU1vMnNqak5tZXExYkFVOUgyVEVOWGNBOUxrc0pxTHJnZHBlQWpPOC1fZi1DQTBJWkJYeXJBbV9tMjFfaDd0RnREZjJGTzB4TDAwLXlNWUM4TFQyZGfSAe8BQVVfeXFMUE5HMk9ISkJibU1ydzNHc2o1VFM1VURSVGNJRHpPS2RaSEJTVTM0OXJXMmtMb05zWFhDVXFTWXh2X3E5TG8xcDdaODA2akpzSk50OG56MHlRc09zVlZFY0o4MmJBYXhWOVJETzdIVWlFWlpoeEM2RGZPN2U5Q3c2eE1pWTZqRDdvWGVJNllabDM0VTVEeGFGeWJNeUtaeWNtYTByZGlBRDItOFZpdlNGTkN0NHIycThSVG9JNmlVWFpiem56VUVMaWY5Ti1ZSVBHd1VtNXk3YnBIQU04RnU0RUNCbi00ZDd6SzQ5NXI4RE0?oc=5",
-   "d": "2026-11-30T03:30:00+00:00",
-   "f": "El Debate",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
