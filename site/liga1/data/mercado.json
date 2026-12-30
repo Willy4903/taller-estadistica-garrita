@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-29T18:35-05:00",
+ "updated_at": "2026-12-29T19:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -440,7 +440,30 @@
      "auto": false
     }
    ],
-   "bajas": [],
+   "bajas": [
+    {
+     "player": "Josué Estrada",
+     "type": "baja",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-26",
+     "sources": [
+      {
+       "title": "Josué Estrada no seguirá en Alianza Lima y ahora se convertirá en flamante fichaje de club campeón",
+       "outlet": "Diario Libero",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOUVrNHY5UW1XRVdCS1NVcmFFWUdFN3M0ZHFYekVIbkxUNU81ZUNEcTJBdWlVOTd0Y3E1djhSQjg4STBUb3FPWUJsZzFHNEdGd2tyYk00NVVfdGJfY0E3M3p4RWpLQ3Q3U2R5Z0YzRlptS0lacTFJbDBiSE55cTZyMHBpUV9FTXJ6bVFkR2VRcXNHeTNRdjhKaUE4cW9OWk9UOWlUc19DdjJzaHlvcGhaWnAwcmhjQkVUd25GSU53Qy1LY3Q5N3lIVHY0ajV6eVZFYU9lNkw1R1FjTjVsenF4TGcyMWdkV2ZQR2pLcF94TdIB9AFBVV95cUxQcWh3SWd0clphM191MGRnM1dXYTBjYVRfcUpDc2I5WDZzWU9lLW5rNC1hNFg5Z2RlNkJOMmNkX0xqU1lrejNpc0NwdTNIRFNjM3U4MmlzSG9MMEdFUnJDQ1I4TkVSRTVoY1A3MmlkTFB0MkZyeXY4UmZGRjBTZmNIRlJNZ1NNNUVfSWh5MDZndk5HR01QX0FHVnMtZlY1VTEtZWhmNGFfQXliR3VMSmZQNUNqak82TFBDa3R0N0hzV015eWtmMGlFR3FBMVNvUS1EMDJXejl6MW0tUFc5bGRzeU9xWDBLa3dfa0ZrZy1WLU9qOVJu?oc=5",
+       "date": "2026-12-26T11:33-05:00"
+      },
+      {
+       "title": "\"Gracias por vestir nuestro colores\": Alianza Lima anunció la salida de Josué Estrada",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEpWYXBka2hfT1o0YUg2SkY4REd6QnNDdXZSZkRRc0hLcmV1NW0wMjgzOVZNNWJSQkVTODBLa3U3aFZJMG9JTWk5R1ZuNlFqUDZaYnN3S002QjRoeEd4R0c3Vk1qMGFCQ3o2cFdoYlZHZ09EenItenE2YlVoN2Z1YXMzTXk5UVQtdS1ELTJvN0VpQmRPSTFTMFp1aVFLQXd3QW9DS0stdzEzMXVuS2x6N0hCME9NanIx?oc=5",
+       "date": "2026-12-29T18:07-05:00"
+      }
+     ],
+     "auto": true
+    }
+   ],
    "renovaciones": [
     {
      "player": "Fernando Gaibor",
@@ -2003,6 +2026,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Lupu se despidió de Alianza Atlético y habló sobre su futuro: ¿llegará a Universitario?",
+     "outlet": "ovacion.pe",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJ4dWJqZ01ZajU1aUVpR0c3Y3NJOGRDM0t0c0pad1ZYdHljcjFrNkRMcjRFYlN6NmhDWjFNMlgxWDNNYV9wa3VUbmxjTGhaQjUxeXZiSm9fZ1BVbENZeDVMTmo4M3l1eDVqX3ZlR2xxZl82d1pvLUZERVpRX3h5LXV5UFYzSUcwM0VDajUxcm5wamtXamRpZ21mQnhlVWNoV1dPZ05UMmc1NXFW?oc=5",
+     "date": "2026-12-01T03:00-05:00"
+    },
+    {
      "title": "El primer fichaje de Sport Boys para su centenario: Germán Díaz, el ‘10′ de Alianza Atlético, se suma por pedido de Carlos Desio",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMGgwOW43R2NTdFZoR1dfNlNhWm4zTkdNMXhkTlhRLXRTN0RVdWxUb3NMV3RTMzR3TWZEU3VzVl9FVkZfRU90QWZndjQ4SDlFR2hXSTdqaGo5dmRqWThkV3ptdWdCSkRJdllYajg1YS1SNnlmRVktbDRDLVczTDVaN2VaYTFJU21nUFpIYWdpazFmbmJYOERQX1JyNS1CWEUzZDYzOVV5LVluZmlyTXpkelYwV2dTajM2UzdEOUZEbmZ2NTJNa2UxcDNwREhHNnZ5c3FfcFRCUXlKYmxFMHU2TllKMkFUeUxjMWlJaWZSMmxHeWlmLTNPODMyQzJhY3EzX3pz0gGeAkFVX3lxTFBtLVNHTXNpZDlZQ196SWlSYl9IOXdTbkJ2cy1EZlYtc0pzSjFRTl9ZUk1UdFFmeTRiQ3I3Y19GeHM2WkNIaEhodEVFRWw1UDBGcFdMQWFFVU53Uk9iOGo0Wmt1SU5TNTBuaHB0UzVOdzdyLW5WWWVuSnM1dDlOYkhzWVhSeDhlQURTTDFxUkJQUDV1dVdGR0VBMC0wX1pqMzI2ZXJCYXpZTjU0RnhYNExEVG10dXNRdHNEZmk5bzFlRkZELXRWdFowMUJkMUxFVzYwY01FaE5tSkhxUUpha1ZQUmV2dFNvNjROSlhGRDAxVENqN3lqU0FNVXlFcjlrdjltMi1sVUVGR2V5czBuT1dtQ29QWldacGQ2czdFMlE?oc=5",
@@ -2720,94 +2749,94 @@
  ],
  "sources": {
   "UNI": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Universitario%22+OR+%22la+U%22+Liga+1+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+co",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "ALI": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Alianza+Lima%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+sa",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "CRI": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Sporting+Cristal%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+O",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "MEL": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Melgar%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+salida+O",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "CIE": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Cienciano%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+salid",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "GAR": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Garcilaso%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+salid",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 59,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "HUA": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Sport+Huancayo%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 100,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "CUS": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Cusco+FC%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1%22+OR+salida",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 74,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "AAT": {
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22Alianza+Atl%C3%A9tico%22+%28fichaje+OR+refuerzo+OR+renov%C3%B3+OR+renueva+OR+renovaci%C3%B3n+OR+%22nuevo+jugador%22+OR+%22se+despide%22+OR+%22no+continuar%C3%A1",
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "ok": true,
+   "items": 71,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 86,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 74,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 44,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 78,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "items": 80,
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 61,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-29T18:35-05:00"
+   "retrieved_at": "2026-12-29T19:19-05:00"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-29T23:32:46Z",
+ "generado": "2026-12-30T00:19:14Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -149,6 +149,17 @@
    "type": "renovacion",
    "rumor": false,
    "u": true
+  },
+  {
+   "title": "Fichajes Alianza Lima: altas, renovaciones y bajas para la Liga 1 y Copa Libertadores 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlltVHh3d1NpTHU2X0ZLdDREZkc0a3VZaWNDdnpQTzJDdXVWamYydU0tcTVCRFFfQWNQWVlVekZTdGRGNmdLaTZKemUzRHZwMnlYaDBjRmlSYXhna2NIcGZlYlNWTm9HdnBQdkMtdlhpbTk1VTQtM2hVakVfWk1SUV93VEh0YkRKZE0tUkpPUjgyZzdDZzhDYkcwQ2hqc1RpQ3NUc1ByTWJaYTNQT2lrQmJCQjRZRllOLTNuOVhkWVJGUVRaWmZoRTBvODlBM1M3MFFfUDdURGrSAd4BQVVfeXFMTkZoSnhBZXFueWpFa3N2ckx2NHo0TjhWWmZtYVZrdnpIZmI2eDlHYVNVMUcxQ3haODlKQ0FUVHdzQWhhb1VxQmREWUI4TG54U215ZG1xbjhGMkhxdWhuNEZ1aDZUSmRQVW52Z2xsVHVPTmVjWktKdEtyWHJKM1JBRkNBNFFhTkxkYzZsTUJ4UnhKOHdodmgxSXlxUVBLRFRHbTQ1cGlVMkVlNnU4S0w2VTNaUU44QTBET3NkbGZjakluV1pIS2pwaXdkUFVwY2ZsNkJPOHZoY1ByU1kxNFZn?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-29T12:21:06Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
   },
   {
    "title": "Nuevo obstáculo en negociación de Universitario por Rodrigo Ureña: fecha límite para definir el regreso del chileno a Ate",
@@ -404,17 +415,6 @@
    "u": false
   },
   {
-   "title": "Alianza Lima anunció la renovación de Esteban Pavez para la Liga 1 y Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSU9qMFFOSGNBNGpnLTNsd1BvbGxITHNnU3pYUXN5dThCVlRfeENacm5UdEZpVjhoTWlkUExObVdkSEpHZWdlMUpHSHpGNmw4MndkelhicndIMi1UdWFXLUN2MHpMcVlhUHpjZzVDVUg3THpaanZMdE15OUFDU3lBSTlNWkZUeVQ1UU9pdXJ0WWl6ZDg2NGg2aERZeHlzbFlQM0VScDBfbU5BUGcxakZmOTdJYkJiT3NfbmJfVFZWaUpySUM0N3RIRllELTVPOG9GYXpLdUxmX1_SAfMBQVVfeXFMT2NjNVdWV2VLRXR1X3gweUxjdmtjNmV4RUkwVkFZVENNbXRjUjVmYWZVVm1WYk5jSWRRb2lIRmZwYmJfaGJJNUd3TXFlSnFyTjc0clA1MFVNNUlIWjJWWmNOMUxyWVJEZnp3ZU53aXYxZkNHMGNhX2hxOFhLZFBCQlRWNGxhYlR5RDQ3Z29UWl9ZTWNMYURjSWZScmtXUFB2dkRTYl9MdXpLSzFQVkxWcHh0R211RkNTRjZTMnNrNXFYYk5RYWhjSVBLUXpaWDNQdHdPUmRCRTU5aURaNnZYeXlmZllBMUhFVzdqLWtwTHRCOE5v?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-25T22:57:00Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Liga 1 2027: formato, cómo se jugará el torneo y cuándo empieza el fútbol peruano",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0pEUk5VOXJpdExOTFRVQkk3eFdpWkFHUnpKUmVHOXVGTnNNdnhUSmFDSHJNR29pWUZwbWlZc0hkSWdYUnpNSUJrQ2x1cENLMGhoVDBRWURLS1dkOFNUU0tVUTZGWGNOTG5kRk1Xb2tybzdQMVFwd3ZZRTZzSUJpbGF2c3Jld1RaMmhCSmdrSWNWbmlkUVoxa3kzbDVjZFJheHRkWUVaT09zT01iXzRYMS1ESE55VjdQZ1FhWjZrZHdxa2E1ZjhacHpn0gHPAUFVX3lxTE91NVlEbDYxZE03Qy1NV3E0WHNzcG1iVkZMUFFhNG9rcnpqOUlMNXJMcWJCVGZRd3ZuZXR3eU9LTzE3TVBzekRZT0dTak91TGJ4Wk9wMG9TaWllUEh0cmRscEtfbEkxcDQzeXpRLVQxWjc5U2xuNjBxdXpNVUtjR2J6RG5VeVV0VlVsQlBKc1Q5dDVPb3dJcVpvZlFlZEFMSE5FR2dvOU5JbjdBMmdLRlozTl9YTlNRNU90T0FlSTlnQ2h1UFI0ZkRFcE9rOS14RQ?oc=5",
    "source": "Diario Libero",
@@ -553,32 +553,32 @@
    "detalle": "33 notas leídas, 0 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%202027%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "86 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%20fichajes%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "53 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Universitario%20renov%C3%B3%20OR%20refuerzo%20OR%20salida%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "80 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=%22Liga%201%202027%22%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "8 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Liga%201%202027%20calendario%20OR%20formato%20OR%20inicio%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Copa%20Libertadores%202027%20Universitario%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "31 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
-   "ok": false,
-   "detalle": "https://news.google.com/rss/search?q=Libertadores%202027%20equipos%20peruanos%20when%3A30d&hl=es-419&gl=PE&ceid=PE:es-419: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "detalle": "28 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."

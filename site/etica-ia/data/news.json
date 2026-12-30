@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-30T00:07:13.123787+00:00",
+ "checked": "2026-12-30T00:19:56.644476+00:00",
  "changes": {
-  "checked": "2026-12-30T00:07:13.123787+00:00",
-  "baseline": "2026-12-29T23:40:47.076882+00:00",
+  "checked": "2026-12-30T00:19:56.644476+00:00",
+  "baseline": "2026-12-30T00:07:13.123787+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOU5sc3R0MzduaTRoUHZrWVZ6T0hHR2dYNHVQV0pyRDBZWEtBek9IenJ0UVYyVkZtdk1lemh3OFNDR3B2UTF3a3VKQVY5azVSeGREQmk4Rzh4SDh1SHE1Mm0zMFR5VDFYSl9KRC1tbVRhZlJ4Tlk0ZnlBTVljX0VZdHhyYWhVdkZ5YUdYamE1Wm1KT2xaa1Q3alpfR2hGR0RLclA4VlEzVksyZG4yQVFkd2toa3NDc0ZMWU1WYnVBa3RVX01RS0kwZDdhSmNFeDRmTUNfS2MyVXZMdmozV0NQT1NnNDR6eFhTeTBpOFBsWGFvT1Ro0gH6AUFVX3lxTFBFaFVZYXBvNG9EaHdadHcxVmpJdUJRUFY3cDljam9aMERHc3VEQWt0MGtJX1NmNnpaZjZTY0lHUUtpR2FUQWpVbUlsTGFjLVJYbmgtRDJMSks0dHVfRS1HNjFfbVB6V0czdm4xN084aU9CaFhaQVA3NGNtZVU2cXJKb0NFTTJGMTl2QndQQ3dIRzY2Y1pWUmNSSGVGUHJmZGlRVDB5aU00R0ptaXE0c1dRa3pUaEJ1aklfUXBNLWFxZlBlWEdOcXA1TGlQVTdCS0FKV052OTBCb1lFM21QZ2l1MkNHN3U0WVV1elQ0QmVnanAxQmRuTGZZbVE?oc=5",
-    "d": "2026-12-29T18:39:32+00:00",
-    "f": "La República",
-    "r": "Perú",
-    "s": "",
-    "src": "regulacion-pe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-30T00:07:13.123787+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-30T00:07:13.123787+00:00",
- "updated_lima": "29/12/2026 19:07",
+ "updated": "2026-12-30T00:19:56.644476+00:00",
+ "updated_lima": "29/12/2026 19:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "gobpe",
@@ -159,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 63
+   "count": 60
   },
   {
    "id": "regulacion-pe",
