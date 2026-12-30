@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-30T06:14:15.569679+00:00",
+ "checked": "2026-12-30T06:20:12.277582+00:00",
  "changes": {
-  "checked": "2026-12-30T06:14:15.569679+00:00",
-  "baseline": "2026-12-30T06:07:13.297633+00:00",
+  "checked": "2026-12-30T06:20:12.277582+00:00",
+  "baseline": "2026-12-30T06:14:15.569679+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2026-12-30T01:30:28+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-30T06:14:15.569679+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-30T06:14:15.569679+00:00",
- "updated_lima": "30/12/2026 01:14",
+ "updated": "2026-12-30T06:20:12.277582+00:00",
+ "updated_lima": "30/12/2026 01:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -98,9 +85,8 @@
    "site": "https://elcomercio.pe/tecnologia/",
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "andina",
@@ -180,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 41
   },
   {
    "id": "privacidad-pe",
