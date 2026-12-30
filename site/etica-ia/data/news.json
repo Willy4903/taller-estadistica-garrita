@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-30T10:07:11.617077+00:00",
+ "checked": "2026-12-30T10:19:56.370770+00:00",
  "changes": {
-  "checked": "2026-12-30T10:07:11.617077+00:00",
-  "baseline": "2026-12-30T08:19:49.805969+00:00",
+  "checked": "2026-12-30T10:19:56.370770+00:00",
+  "baseline": "2026-12-30T10:07:11.617077+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son la clave",
-    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-    "d": "2026-12-30T10:00:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-    "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
-    "d": "2026-12-30T09:58:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
-    "src": "gestion",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-30T10:07:11.617077+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-30T10:07:11.617077+00:00",
- "updated_lima": "30/12/2026 05:07",
+ "updated": "2026-12-30T10:19:56.370770+00:00",
+ "updated_lima": "30/12/2026 05:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -143,7 +118,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "gobpe",
@@ -163,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 12
   },
   {
    "id": "cepal",
