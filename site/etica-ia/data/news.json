@@ -1,32 +1,44 @@
 {
- "checked": "2026-12-31T02:20:13.479165+00:00",
+ "checked": "2026-12-31T02:28:40.969221+00:00",
  "changes": {
-  "checked": "2026-12-31T02:20:13.479165+00:00",
-  "baseline": "2026-12-31T02:07:10.836079+00:00",
+  "checked": "2026-12-31T02:28:40.969221+00:00",
+  "baseline": "2026-12-31T02:20:13.479165+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 2,
+  "revised_count": 3,
   "items": [
    {
     "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
+    "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
     "d": "2026-12-31T00:47:45+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+    "src": "gestion",
     "c": "etica",
     "topic": "seguridad",
     "change": "revised"
    },
    {
     "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
     "d": "2026-12-31T00:42:20+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+    "d": "2026-12-30T21:22:23+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
@@ -34,40 +46,52 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-31T02:20:13.479165+00:00",
-  "baseline": "2026-12-31T02:07:10.836079+00:00",
+  "checked": "2026-12-31T02:28:40.969221+00:00",
+  "baseline": "2026-12-31T02:20:13.479165+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 2,
+  "revised_count": 3,
   "items": [
    {
     "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
+    "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
     "d": "2026-12-31T00:47:45+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+    "src": "gestion",
     "c": "etica",
     "topic": "seguridad",
     "change": "revised"
    },
    {
     "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
     "d": "2026-12-31T00:42:20+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+    "d": "2026-12-30T21:22:23+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-31T02:20:13.479165+00:00",
- "updated_lima": "30/12/2026 21:20",
+ "updated": "2026-12-31T02:28:40.969221+00:00",
+ "updated_lima": "30/12/2026 21:28",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -93,7 +117,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "gestion-tec",
@@ -239,23 +263,23 @@
  "items": [
   {
    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
+   "u": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
    "d": "2026-12-31T00:47:45+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "La búsqueda de descuentos y promociones lleva a algunos consumidores a realizar compras apresuradas, una situación que es aprovechada por los estafadores para captar víctimas mediante falsas tiendas virtuales, páginas que imitan a comercios conocidos y mensajes fraudulentos.",
+   "src": "gestion",
    "c": "etica",
    "topic": "seguridad"
   },
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
    "d": "2026-12-31T00:42:20+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
    "c": "uso",
    "topic": "uso"
   },
@@ -272,12 +296,12 @@
   },
   {
    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+   "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
    "d": "2026-12-30T21:22:23+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
+   "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+   "src": "gestion",
    "c": "uso",
    "topic": "uso"
   },
