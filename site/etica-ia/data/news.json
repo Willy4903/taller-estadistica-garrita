@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T06:07:13.288220+00:00",
+ "checked": "2026-12-31T06:20:09.773934+00:00",
  "changes": {
-  "checked": "2026-12-31T06:07:13.288220+00:00",
-  "baseline": "2026-12-31T04:20:29.013130+00:00",
+  "checked": "2026-12-31T06:20:09.773934+00:00",
+  "baseline": "2026-12-31T06:07:13.288220+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -53,8 +53,8 @@
    }
   ]
  },
- "updated": "2026-12-31T06:07:13.288220+00:00",
- "updated_lima": "31/12/2026 01:07",
+ "updated": "2026-12-31T06:20:09.773934+00:00",
+ "updated_lima": "31/12/2026 01:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -120,7 +120,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -130,7 +130,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -3059,17 +3059,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "El gran freno de México en IA no es la regulación, sino la falta de adopción e implementación",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQjc5VkcxNmtuMXZ4Q1FCVER1MnMwUkxxcDcyY1loTlhzd0Y2N2RhODFnZW0wNVNIX2c0SUtnbUxxMXc0TGZyNU50MEZXTEF0LUxZVzN5MmN1VGtfSWpFbE1tYk5QaWROblJfcDE4RW1kRkdpREY1dFNJZk1XSVJLMTBqMjNxcFNRR2NGcEVScEtIcjd0YkFvYk51MnpMMDl1azcxa0ttQWl4VnZfTW1HQTBYM3A0SDhBbjR2RWw1YmluVl9pQkRaTVMwcDhwMDQ2NE9iVzRPWWVSTWM1NFk0aWF3V3g?oc=5",
-   "d": "2026-12-01T06:10:00+00:00",
-   "f": "Reporte Indigo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   }
