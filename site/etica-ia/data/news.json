@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-31T16:20:00.358258+00:00",
+ "checked": "2026-12-31T18:07:10.962633+00:00",
  "changes": {
-  "checked": "2026-12-31T16:20:00.358258+00:00",
-  "baseline": "2026-12-31T16:07:24.358578+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-31T16:07:24.358578+00:00",
-  "baseline": "2026-12-31T14:19:57.335010+00:00",
+  "checked": "2026-12-31T18:07:10.962633+00:00",
+  "baseline": "2026-12-31T16:20:00.358258+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-    "d": "2026-12-30T12:19:38+00:00",
-    "f": "Blogthinkbig.com",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-31T16:41:33+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-31T16:20:00.358258+00:00",
- "updated_lima": "31/12/2026 11:20",
+ "last_changes": {
+  "checked": "2026-12-31T18:07:10.962633+00:00",
+  "baseline": "2026-12-31T16:20:00.358258+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2026-12-31T16:41:33+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-31T18:07:10.962633+00:00",
+ "updated_lima": "31/12/2026 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +69,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "gestion-tec",
@@ -76,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "elcomercio",
@@ -106,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -125,9 +138,8 @@
    "site": "https://www.infobae.com/peru/",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "cepal",
@@ -186,8 +198,9 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": true,
-   "count": 64
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "normas-mundo",
@@ -196,11 +209,23 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 91
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "d": "2026-12-31T16:41:33+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
@@ -255,17 +280,6 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-   "d": "2026-12-31T00:42:20+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial",
