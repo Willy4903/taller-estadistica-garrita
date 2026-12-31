@@ -1,84 +1,49 @@
 {
- "checked": "2026-12-31T14:19:57.335010+00:00",
+ "checked": "2026-12-31T16:07:24.358578+00:00",
  "changes": {
-  "checked": "2026-12-31T14:19:57.335010+00:00",
-  "baseline": "2026-12-31T14:07:08.098391+00:00",
+  "checked": "2026-12-31T16:07:24.358578+00:00",
+  "baseline": "2026-12-31T14:19:57.335010+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-31T14:07:08.098391+00:00",
-  "baseline": "2026-12-31T12:21:24.710829+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 4,
+  "revised_count": 1,
   "items": [
    {
-    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
-    "d": "2026-12-31T11:26:00+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
+    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+    "d": "2026-12-30T12:19:38+00:00",
+    "f": "Blogthinkbig.com",
+    "r": "Mundo",
     "s": "",
-    "src": "privacidad-pe",
+    "src": "normas-mundo",
     "c": "etica",
-    "topic": "seguridad",
-    "change": "new"
-   },
-   {
-    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
-    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-31T12:43:34+00:00",
-    "f": "El Comercio",
-    "r": "Perú",
-    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
-    "d": "2026-12-31T03:00:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-    "d": "2026-12-31T02:47:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2026-12-31T00:42:20+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-31T14:19:57.335010+00:00",
- "updated_lima": "31/12/2026 09:19",
+ "last_changes": {
+  "checked": "2026-12-31T16:07:24.358578+00:00",
+  "baseline": "2026-12-31T14:19:57.335010+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+    "d": "2026-12-30T12:19:38+00:00",
+    "f": "Blogthinkbig.com",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-31T16:07:24.358578+00:00",
+ "updated_lima": "31/12/2026 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -104,7 +69,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "gestion-tec",
@@ -154,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -184,7 +149,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "unesco",
@@ -214,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -233,9 +198,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -351,7 +315,7 @@
   {
    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-   "d": "2026-12-30T11:22:53+00:00",
+   "d": "2026-12-30T12:19:38+00:00",
    "f": "Blogthinkbig.com",
    "r": "Mundo",
    "s": "",
@@ -3084,17 +3048,6 @@
    "r": "Perú",
    "s": "El Gobierno canadiense reveló este lunes que ha detectado un ciberataque contra sus sistemas informáticos, aparentemente realizado mediante herramientas de inteligencia artificial (IA), y advirtió de que podría suspender temporalmente algunos servicios públicos en internet.",
    "src": "gestion-tec",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Dengue en Perú: desarrollan plataforma con IA que identificará zonas de riesgo antes de que aumenten los contagios",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTEVTRVYxbHJlRjhrWG90cTc1QXBObC1ST3g1bTNyTkhQVGpWVGVGQThiRF9xc25rZ2pfUk1YWGdfcTZKNFVHN2FnclVvbWhiaGFGTlowMWJtYkx3TzNETkxFbmpnWnZmN3UzaU9WRVhpdmdpeXdTNk1BZGRPN3lXblZjMTBDUVkzdUtDbmVrVGw0VzlsRHU0N2lCUU52Wkt6ZzlQbnZEV2l5V3d0aWpfM3ZYUkFScXl3TGpZSzAyX3VoR1pDdThOd2JDeDBOUi1VNDFWaG5XdTFYUnZZb3Q1Q0tqZnlnakpJS0HSAYQCQVVfeXFMT0lIWFozZzNMM0pKVHFUYXkxWWtUTnFUOGQ4dkF0RXNzY1FGNDN2a3hueFAwM25aR2l0UmVJNW1CaUZYYWx1TGJ6aHJreC1BQjVxNlNfYnh0eGpVRG1RTEpTcDlzclB0R3RQSURaSjM1M09lSHduejFNNUk0NjVxUEE5TnZwS20zVzg0WUUxR0xqUzNKTWIyblZMa1lBeF95dU8zQkVVU01kaVhQM0ZNaEFfRFp3S1FyN2xoU0RrM3pVc2lGTjNnZFphek1EbGhrMVVlUUtCM1ZsS1J5QTBwVzNsRzlGdGxGSFJSLUtxVWlzMF9zenhTMjJITkZKSmRDQ0tNbWY?oc=5",
-   "d": "2026-12-01T15:53:00+00:00",
-   "f": "Infobae",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
   }
