@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-31T06:19:30Z",
+ "generado": "2026-12-31T08:19:06Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -116,6 +116,17 @@
    "type": "liga1",
    "rumor": false,
    "u": false
+  },
+  {
+   "title": "Universitario arma su plantel 2027: altas, renovaciones, salidas y el caso Gallese",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOelE0QW9FX0hkWTg5Z05QeXB0VEd3MXFxejhLUUxXTDZQUU9Ld1ZYVlp3UktsRHZBYmNtUFdZRlo2dGl5UGdXcWFLdE1GN2xPcE5pVklTRDlBdmdlRlpma2lHV3lxMjJaSHVQUUlxSGNYdEtKNDZjVGkxZUNSdENTWHV0UEtlUDU0WlNTTg?oc=5",
+   "source": "Diario Ahora",
+   "source_url": "https://ahora.com.pe",
+   "date": "2026-12-31T01:52:30Z",
+   "section": "mercado",
+   "type": "renovacion",
+   "rumor": false,
+   "u": true
   },
   {
    "title": "Arquero Pedro Gallese arregló de palabra con Universitario y será el refuerzo principal para el 2027",
@@ -290,17 +301,6 @@
    "date": "2026-12-30T13:23:55Z",
    "section": "mercado",
    "type": "pretemporada",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario quiere remecer el mercado y contratar a defensa del Real Betis: \"Conversaciones\"",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQnNTUWdKWEJleDVNMmh1aHViUUpRNlpucmlIdmhIWVBkQzEyUUFSckNkMVpPVkJGNGVQcUhkelBDYUl1SnZHMWc5MVNRcEZqd2RORVJzZmw3dmpReHVjTDI2a1RpS0hjWXd2dzhwbmtOZXBRVW11b1BSa21YbGVtdElyZ1VSVlNJZ2Z5c1V3OVdGT0NQMjFOZHBMVlpPQU5vd1I5T2xXUHB3UlRkOWxrdmx3U05BSVEtdGM1NlYydW1VTThHTU1uWUJORVlPcDFJd3pRN1JLaEJQUGsxM3ExeUZtb0pJNV9IekVVUkk0OVTSAfYBQVVfeXFMT3dmR3dkSW1sbGpfekVRMG5OelJQYzZmbmVaSlB5NlAtVzI1bFVwdEJCb0YxNkJHRGpLQW1pb0pxY2NNbjJ0bzVnbGE4UFJ4cjZUNldNVS1BMXJaeDhjTktWazFfcFpOY2VUdlNNbGdHR28teWxndU51QU5reUloVmFuV0FIbENtdlhBbEh0dTExRUZ0SXI1U09vcnRhTktySGFzeU9od3hZeUlXUnEwY2JPRTZDdnY1NnpKUzJoanc2MmZKVGdyMFg0YXl0WW9xV3hFWml0OUlkbG1kQnJlQkJTUGc5RlJaTWxLZTF0YTBUN2FWYUZ3?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-30T12:12:19Z",
-   "section": "mercado",
-   "type": "alta",
    "rumor": false,
    "u": true
   },
@@ -558,11 +558,11 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "54 titulares 2027"
+   "detalle": "55 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "80 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -574,11 +574,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "36 titulares 2027"
+   "detalle": "38 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "27 titulares 2027"
+   "detalle": "26 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
