@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-31T11:19-05:00",
+ "updated_at": "2026-12-31T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -330,12 +330,6 @@
      "date": "2026-12-27T20:56-05:00"
     },
     {
-     "title": "¿Universitario le quitaría el fichaje de Pedro Gallese a Alianza Lima?: Deportivo Cali pone precio para la ...",
-     "outlet": "Bolavip Perú",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXVlY3RhaThnRjhpNm5EYTRaQkQ2YXFqc2M3bTdmckNSRVFlR3BnWGo3bmtENDMwT2M3cHFkMkktMV9vOTR0ekVBTVZZR2RUaExGeDRaYnJzdEd2UDhVbWZHY2RRM3ZBTE5SbjNOQUtXeG1WaGNvZXNEUVVQWmtnN2hRWWZGSHFPVy14Ni1XTFg0U0NNNmtoQ0FMc3dWMHZkMTdMSVNaekFTb29YSUt4MXpDSktnYThab1BnYm5pd1BabERkUENBT3ZuaVBmX0pEZ3M2cmVn0gHbAUFVX3lxTE5MbTh1UlNRMUV5cmpjbW56QWJyWHIzUVRFNFpEaVlIaTJFUFNtX1pvaTBQQ3NYSWgtZmZFZ3REYURvanhoN0FROVhzeDZnSUI4cTQwcFB0cktNblA3YnNHYmxXTFhTVTJRMzE2SmVWZlJKTG03MGd2Ym1qbjlBcUo0dHpBOWdxVjNldmpNV2F3Q2pIWG1naFJSbHZVMGxCc3lLTmdfWG9fYlhqSEk1emkwUEtBS3Z0d0dRcTlmd3h6RHYzeV9MdVotYUZTV2otVUR2Z1VpejJkY0Vhcw?oc=5",
-     "date": "2026-12-23T09:13-05:00"
-    },
-    {
      "title": "El defensa ecuatoriano que Universitario de Deportes tiene en la mira para la Liga 1 y la Copa Libertadores 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOEJIcndLQjNuelV5M0ZkMGVTeC1rVjZJVldOMm5Sbl9iQXFxWlEtaGQ0NXVNTHRTWE1NbU9raDRPcTBRZWQ0SE1FZHRBWFB3d3N3YXoyY19LdFpoVzlxckxDQkRmck8wbVlsTjd0SDRoOHRLSm9ab0NSTk5mRXJWTE5VVHhDXy1ORF9NWGtDUjUxN3FRUzhSNjBCQWdaZU9ZU21VQjV2QTZCNDVweFVQU2hEd0E4VjhZN0JOcGhIZk1xVTVmNEticVVqU3pST2kzRUh3U01uTzM5MXNZZk15S0xtOFptVHNodnJCVmlLeV8tcXNG0gGPAkFVX3lxTE9iN2k5ZTBwMnBTVjhZR0ZKVXJac2JfZ2owMVBBQmtONDRMOW5ybEY0LUx0eUltNE5jUUxHRE5kU1pZanJqMklBaGJ4Vnd6V21udV93Y050VU1MMWZjd214WkhJNnluek16RnZuZ0g5cXA3WmJybGlRV2lSV2tSM2VpLUZkQzQwNnlKZGxyN012eEVyRmdVWWtzMGpaSmF4ZXVHZEIyeFp3VzdRYmpySE5rSlBWRnczODlodU9VRUhFU242QXRjeVZmNm85UUYzRnZMNnJJYjJQemxHRDNDTDFCaXN0NkZEMzFKeWw4OTE2V0xDUkZFcElhS0dDMUZuS0lhRGdaX3dZZVRYRkw4cFE?oc=5",
@@ -364,6 +358,12 @@
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYlZBRktOcnVRU2tybVBXaUdGNUlKRy1GQkxKX29WVG5TWFQxWm1WX08tMmRiVGpGV3dWTjVxMjBjY3MzbWkyOGprVEtrSVJuc3RWeVMweGZpOW9Sai0tOVF1S1liM2FaV1BOZllHV1hXaVZ4bW1lbXhyQzRiLWxGaU5xUDZHTHllX3ZqZ3pOaHJTWEtFN2FfY1VvOVRtQ3NTSkNlc1gyZGRmSkpyeHFFbHUtMlpEemJWaHltcWVHNE1vbldRbkd6dXptX2lVVUVDbEcxaEpsendDR0xhcVB5LdIB5gFBVV95cUxNZ2tjYjJZeUI1YlI5aGV6QlpDZWcyRDJSY2xrZTlBaEM2TThPSk1Ed3EzdkxUWWh1ZElhMFpYYnhnQWc4ZW1aeHF3YnI3SzRVb3I1OGsyc3dhLVNlQnRMQ0lsX1h6OHVEdm1kWXplUzhwRDlLamIzSFRsMU14X3N2cTFpMmRjMUlQM1BYRlVJT3cwSmdlSjM4NkxoeG9DUXdndG9yRFRrY2xsSHA1UEliTmplbmRqVjVESFZKS2VwQ3dLSHMxbEs1TzRBZ1NFWUlKVXFLYmVXMldxOTBxRXJKWHpzZXhDdw?oc=5",
      "date": "2026-12-16T03:00-05:00"
+    },
+    {
+     "title": "Universitario busca la salida de seleccionado peruano para la Liga 1 2027: “Préstamo”",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzBKZ2pQUWtQa3ROWE9NTmxzUzZxWXl6VGZrQkw2YUp3YVBlenNpWW1TZmZDckJScU83Qkt6a0ZzaEdyRjEzX0VUeFhJbW05c1ZWbTZWZFZOSzVDR3VmY0tRQXJEeUEwYjdwOG8wR0Q4OWZVZm96SnZlcnNJUjd3VW1RTjJDNTRkUW9iMWNPOTlTR3cydHRaaWp6SW5vdElzSXNKdk9jVkxjVUdmUktVZy1fT19QcVh4cTVtcTNyTmNMOUc4ckFOS0JBdVBCb2lTaEcw0gHYAUFVX3lxTE9IcGwtWkEzVG4xcHp2NkV6eTZtSE9lSkFkWENaLVdCd0pmcEIzekFTNDlrWk5zMmhuNXJIZGV0QlBHVENWOTR0dlBfMEFZcUQ2ZmU2cU4tNktyaFdzaWhUVFludlVBLXhBaV9NVGVMT29RdU5aU2F5SjhUdmdPZmNFS0g4ZjRHeXZvX2ZOWlpSaXFEaDdQTzd5ZzBrZlN1ZmI5Y0drbmlnNlRXSld2MnROTTVnN2VOekxCb25ZdW0zVW9PUF9EQ1FvdzFTbVBzTl9FU2JaNmpHUw?oc=5",
+     "date": "2026-12-15T03:00-05:00"
     }
    ]
   },
@@ -530,12 +530,6 @@
      "date": "2026-12-30T20:08-05:00"
     },
     {
-     "title": "¿Quién dirigirá a Alianza Lima frente Deportivo Géminis?: DT interino tras la salida de Alejandro Schneider",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM3B1SWJfTS1KOVpFbENTb3REME9ySmJoa1VrdVd6WnB6VWpmbEp4WEx5YkxoT2dfMDRMVldKdFFSS1dRZUZSODkxcThwMnVOS21jbjdPTjJSRDRUOWhXRVdFZUNuUi1lUWxBLUtUQkRlWWVOazJxbjFXanFGZDVxMWpSYmEtTlJoUy1FaFdnSGh5Q0Z0ckVvUTF3SFhJRUFDUnE0dElmMTVmMThsMU5PT0ZaeUdycTBJWVRNWU5TZm9ETlgxd0dTWXpZSlM2VXJmZi1Xb0w3bzVwS0JlMlNydXFHcGphZEpjSmfSAYQCQVVfeXFMUC04U1NOUHJGOXZ6ZFpHUXBPWWFPNFRjakp0N3dlMklqQU9DSTJUajBBSHNDc2hyVTJkUmJiUVQ2Sy1zVWlhVlJ2SFN0eWVjQ2NOcnllTkkweDJTcko3R19uLXlxODBvWTJ2M3dLNy13QnBOM1NIeTlVZlFkZWFtSGhOam5uUFV2OUpLVkFmQ244bXU5cE5JUU9XNEhhWktmdVNwS1BqbDJnNExvSWNic0tjNXRpYlRURzIyNzUzNWF4Mmhwbko1M19EZEFCTmNDMGxpamlEWE1OWnkzUHhNaXowODNwSE90RHo3elpjTjJFQ3hjR0pBNER5aFdFdWpNSnpCX2E?oc=5",
-     "date": "2026-12-29T08:21-05:00"
-    },
-    {
      "title": "Alianza Lima renovó a Fernando Gaibor por todo 2027: ¿Por qué su continuidad es clave?",
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmxfVGRwSzJxUHpIUldseDlkWk15V1ZkY1k0Z2ZXb3poT0lZTlRsX1R6cjlDRWFWa0FlSFFjY1VfYUgzRTB1MUpnMWs0OEptZzBsdTZ2Q1BFTHVlMlZCN0ZteENMaXR2ZExXeS1kRnUwT1FGU0tHQ25XUzdfWkdqaHhSUnhCOXR5NXhSZkoxeGJBamdNU2xMMHhPV3R2LTNZcFpCWEIxMy02NEs5Y2JEQURNdzVySEJHenVr0gHAAUFVX3lxTE5UT3dTXzBtWEwtbFZFVHg4MkFZQVhkakhCclJKRDBURFFMb1pYSDFrc0RES0xGQ0g4SzlVWER2MUhZRnM3TmJ6Q3BabFAydDE5eDJpLWpTWl9HUE84Y2pjbExZRWpia1VEbDBxZVFIVjlISFJsdl9uR3V2aXFMWUdIdHNtQlU3b01tMmlsbFp3S3BXTWtWZWxTRHdXM3ZLTDV1bXVmR3NhVmlVZ2JjcllSN2lTV2NVOExiRllvR1FJeQ?oc=5",
@@ -570,6 +564,12 @@
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR213ZDF1THQxSXVqOGNlY28tbzdoWUdXaXNHRkt3aTd4U2JZS2NicEw1UWNSVmF5UFNSTDFWaEsya1ZHamszb3BxbFJuRHJFTERRM1RSYU9FQm8tNmk3Q0dzbXo1ZWw2VXdxUllHTHVnZWJwS3Q5VHVJdmFsdEpRdVdSdHAzMkdnbTJQbkpkOENOeTNpZmZRRm5pYVgzSzItSlFBampkaFRVa1RPb3Q2cGpkV3RQS3hkRVVZREo4ZmFTc1ZyOW9TVTRjNjhiemFkdVhEOVVDdVptVURfems1NGhaZmQ3YmpBWDItZg?oc=5",
      "date": "2026-12-24T09:09-05:00"
+    },
+    {
+     "title": "Alianza Lima Vóley busca nuevo técnico tras la salida del argentino Alejandro Schneider",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlndXhhNWk0QVpBSDZFai1VYmk0MERCNGgxMlgwRmZBcXcyejRHUUk5SUswRmdNRmZFQzFSZHluaWNYU25hbXdjLUVyREdaSzk5eDF4aHVGRk0yZWNuUktwWktUdEJJOFVHZXI1bFVpbDAtckR2MC1pOEZGSjhyU0ZmVF80SHZUVV9lcWk0MDR6MWlvRng5ZVBnTGg4QjFzeWZIVHU2MHZnYzVkVlRENWJSRmhTWUctOWE1V2RJRjhBNmNjSmxNTg?oc=5",
+     "date": "2026-12-23T12:48-05:00"
     }
    ]
   },
@@ -1447,7 +1447,7 @@
      "title": "Cienciano busca darle mayor peso su ataque con delantero argentino, pedido expreso de Claudio Biaggio",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnN1bVQ5aU5mUG5jV2dJUHEtX3VoTWJ1WWhXakFpaFhPZVlQbHVXWnpReE1CUWlSZ2M5XzRnbDBCaGR2eWhRU3dmYURiVTduOFpBQUR5bE9Qb2VFVUVNcjFiZTBfMDVFN2ZxX3dNUWw0ZTMwbWo1Q0VqX3c0aUFrUUtNMEwtOGhNdmJUOExJWmF1M3dhbnJZanFEeU5BQ3hjUFJRdjVrekJBNldoN2Zvc0h2WHpoSWdXQlE?oc=5",
-     "date": "2026-12-17T11:30-05:00"
+     "date": "2026-12-17T03:00-05:00"
     },
     {
      "title": "Franco Zanelatto acepta la propuesta de Cienciano para disputar la temporada 2027 con el objetivo de retomar el protagonismo",
@@ -1899,6 +1899,12 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG5nenVnRkRyLWplQmdNNl90aTdOTF9WbUp2Wi1OblVjb3dFNUZGbmpnMnNZRG5POEdfRDlhSlBuQklLNDJERkV0ZzlSWlpyRExWSU9jMXYzdU8wb1JIMTBfZUhOcUlUTWNHaHJoYkRUUk81MHV2T0tBdk1RQVZ4bUpCQmN0cy1hUXJNd3gxTkw0ZXVVRGF1LUoxLVlNYzhfWE96NGQ1Z0FHM3g4eXJQemJjT1ZTNWFoRW5NaG10Y1hKQm5P?oc=5",
      "date": "2026-12-17T03:00-05:00"
+    },
+    {
+     "title": "Andy Velasco acordó su llegada al Cusco FC por pedido de Javier Rabanal",
+     "outlet": "Vistazo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpHWXpYc3JLbVdaM1pTcVhKeUlrSGNkUVBJeE93TTRESXhPT3hEY0htYVZCYlVaR3RJV3d1TEVTMEdWYUx5Yk8zSTA5bDU1NGdDOTF4TUZCTDRzRVA0YmNsbEd5b3NpQ1lRS0d6b244aWtwYXFHTG5BdHdWSzV6ZGE4c1V2NzduUU5rcmFsSHI0LXVHWGFqVEwzV29rcUFqejY2Q2NORXVnYWVvazFYX2pSd9IBuAFBVV95cUxPaEpjS3FZaXQ4NnQ3UGYtaUtiOTRoT2IyTUl6Y2plMmVndGhET19vQWJLU0dKNmt4YmI0TFNQa2ZOeTlES3hGeDQ2T01mVlE4c2VBeGQtX25wVmJuSnNnN29zaEEzMnRlVTFHc0V4VXNyT1hIOFRROHhGQWZIdXNXdTczNm5DSl9MSHhkLXJVUGxVQmR0YTNSM3RJZV9kRWgtMWJsT0d2dWV5UTRFNmo0dHAzMjRXNzRu?oc=5",
+     "date": "2026-12-10T03:00-05:00"
     },
     {
      "title": "Selección peruana: ¿Cuándo llega y entrena la Bicolor al Cusco para jugar con Honduras?",
@@ -2774,92 +2780,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 58,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "items": 59,
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 64,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 80,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "items": 78,
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 58,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 87,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "items": 86,
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 55,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "items": 56,
+   "retrieved_at": "2026-12-31T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-31T11:19-05:00"
+   "retrieved_at": "2026-12-31T13:19-05:00"
   }
  }
 }
