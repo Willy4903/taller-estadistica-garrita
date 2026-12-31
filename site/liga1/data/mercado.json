@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-30T19:19-05:00",
+ "updated_at": "2026-12-30T21:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -542,12 +542,6 @@
      "date": "2026-12-28T18:01-05:00"
     },
     {
-     "title": "¿Quién es y cómo juega Juan Fedorco, posible nuevo jugador de Alianza Lima para el 2027?",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUpKc01YTGtqeU9LNjBJMmtOOXc5MU96Ylc2V2NGU0VCdVkxdktFcWNEOTdDZmdESVJBSFBpeDltRVhTRk9uRm9kWUtjMnBGeno2cENHWEZHcWJzbUFRNmd4N3hyX1RraEFncnZjMXZ3Qmd6eHVmcDVHWE44ZFJQUmxfelFTcmdybjY2clpDMG02YkhPb0FVMDViRXNTa0tFaXJyRDFqVjhJbXFqOHFyTEd2cTA0elF0R1l2UzMwVzlzdFE?oc=5",
-     "date": "2026-12-28T09:24-05:00"
-    },
-    {
      "title": "Administrador de Alianza Lima explica el cambio en el equipo de vóley tras salida de Alejandro Schneider: “Podría estar a un nivel más arriba”",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcXhUN0J3Z1dDUzR2N0xDN3BlTXdJU1dQZ194aUloXzRkdXoxMHk1UkVWMkRDdUxlN05GU1ZXVEMxckVwZ0V5X1FnRnFEMDMxWWNzSmJ3S3o1RUZRckd2cmJPYzNDZEUycVpneXVpSXBFaFh6UDFOYzVOT2F3aVpqQXZ1eU5SNGgxZTBxMDVLUS1POVQ5RmtzVjdUblBCZHdWT2JmNVc5QUl3TEh2SzZkUHhlT2drWUtWaTIwWklXY2lyQ0FvSFdkSHhOeHRVeHNPdENueXpuSTFrV19aYzktMzZlSlhOOHdJcUctT0kxdHV0dDdYTFJ1QTRYT0VXS3VKNVd2bjZ4LVFZOXdFM0FnUlNMTzlGdGhW0gGzAkFVX3lxTE9JSnl5TWs4cjZxT2JVQkVHcWFQQ1diUmhReHpsTTY2Vm1lOVNhNEF2MW1XLTl0aHFOZVlNRHFxOFhmXy1MbGZoY3daWGhXR3lNRlVOaGpOaUhuS1ZVUTNiYlAwVlVHbUpnVEZRS2JXTUloNDJZb2ZqaU1tQlQweXZ6ZGlkUXpHbG1ZcTNZQk5GQVJDeGo3a05obWc4TXNtZm9uLXozdzBDamVIUTc3MElJR0c3YnBrYkg2elFXRkV0TVpSaEw2OVRneGFtbS0xT0lCd3o4d1VlYmVpc3F4T1dVTFFEa3BTS2xMQ2ZKLWVkRXAtdGNkbG5kTS1HVmtmaGZIaHlmMkxVUkZRcE9uTnJmWVZqcmE5d1hDYU1YMXYyVVNLUDdsMGw1Tmt6UFd1MXFjN1k?oc=5",
@@ -570,6 +564,12 @@
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR213ZDF1THQxSXVqOGNlY28tbzdoWUdXaXNHRkt3aTd4U2JZS2NicEw1UWNSVmF5UFNSTDFWaEsya1ZHamszb3BxbFJuRHJFTERRM1RSYU9FQm8tNmk3Q0dzbXo1ZWw2VXdxUllHTHVnZWJwS3Q5VHVJdmFsdEpRdVdSdHAzMkdnbTJQbkpkOENOeTNpZmZRRm5pYVgzSzItSlFBampkaFRVa1RPb3Q2cGpkV3RQS3hkRVVZREo4ZmFTc1ZyOW9TVTRjNjhiemFkdVhEOVVDdVptVURfems1NGhaZmQ3YmpBWDItZg?oc=5",
      "date": "2026-12-24T09:09-05:00"
+    },
+    {
+     "title": "Alianza Lima Vóley busca nuevo técnico tras la salida del argentino Alejandro Schneider",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlndXhhNWk0QVpBSDZFai1VYmk0MERCNGgxMlgwRmZBcXcyejRHUUk5SUswRmdNRmZFQzFSZHluaWNYU25hbXdjLUVyREdaSzk5eDF4aHVGRk0yZWNuUktwWktUdEJJOFVHZXI1bFVpbDAtckR2MC1pOEZGSjhyU0ZmVF80SHZUVV9lcWk0MDR6MWlvRng5ZVBnTGg4QjFzeWZIVHU2MHZnYzVkVlRENWJSRmhTWUctOWE1V2RJRjhBNmNjSmxNTg?oc=5",
+     "date": "2026-12-23T12:48-05:00"
     }
    ]
   },
@@ -900,6 +900,12 @@
      "date": "2026-12-15T03:00-05:00"
     },
     {
+     "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYThBX3luVmxScTBDeEQ2OTlNWGFGLVJNRndRVEFmSTlUSTZsbUZ6b0J0NU10eFh4MUlFQXJSNHVkR3BYZW9iRTN6WGl4bUVpRU91OUpocmp3TGhZTUgwamwtYXA3blpFRm5oT0ZaeWk5RFh1aU9oak04enZvUlViWmdlZXdzQ19PZzJ1OHk2Mmt1OUZVOFhVNzBYemFhbXczd3VXQ24zdkhlakVJVUlaMW5Xa3lPT0NjMWpOOUVzcDFleUYzYjZPeUlacHdVTEpscHdXLURsTDZubWtFVzZKSG9PRExMV2Q0Y2FzZ1dKRWxsQdIB9wFBVV95cUxQM1JIbDNBaVdJOUVtYXFpMGlrVEw2NGFFVlNWWGJwT1FYY2dvWjNEVnN4TzlVVEdQd0xROWpvREg0cXlQTHRYTDhJd3FHalRndmFRRHMyekp6bUpxbkFEbFZfZHd3MHB6WklSdExsVTl0UUlRZ0NfaWdHMVJwSTFXRExUQzgtY3I2R09GcTBxS0kycHhKYjR0LWRTVFUzdjRrRHpUZl9hNEcyMGhWdUtfSkFsMVJ5RjNwZVUxa19WMnU5NVlMaWNTMVBzbGZySDczUFM3VnFBZWE3U1doMEw1aEFrTVRYdllQYjgtSFlaSW1Wei1xaVdN?oc=5",
+     "date": "2026-12-14T03:00-05:00"
+    },
+    {
      "title": "Sporting Cristal oficializó la llegada de Santiago Arias al Rímac: ¿Hasta cuándo firmó el uruguayo?",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0w5dGM0NDh6Z0c3aVB3UVhjMGlTaWI2bHVSMUw5TnltWkZOakhUN2R5TThpUEZkcW5hZHNfZjhneGp3MWQxMHptZGdiMFp5SDRpYy1rMEV0dWpJem11b2ZYYzNWZFNyUi1ybjBVTVNWZ2doX0Z6YnRpdmRjbGpSWEtjalJZVE12SWsyVHlGTkJGWUw3X3NvS1VqX3AyLVpEREJwUEt3TkpDbW43YWVlOXM1RS1vT1Q0RDhLR1NIT3F3RVpaU1UyQU4xOFAzcWhGNjNRS3B4MW1kLUJZTXZV0gH6AUFVX3lxTE03X2xLWkNIVjFUVHM0SGVvUGo1bWFFRTNBOVJ3NjcxcmhVTjB2ME04MGZadUNYbE1yVURjdWxFNkpDam1hR2RUbmo2VkFIcm5iUWRFMXlJQ0lYejJtT19NZjcwbVB3bE5kTFNNSVhQVmVkbWg4MGQwcmkxRFI0VEpNZ1hOYVFNU3VzQ21VcU1CUXVVMWVxSUY3dHZNN1YwRGx2aE1JM3JCYUZ0WV9tNFcyRnZqS3pPM2tWejZVNWFfS3p6X01EVnFLQVdDZEtWN09NQ2Itd19qTkpJZXdsbzQ3ZTlnRF9nWF83Umd2ekNOTXhScnRxSHZ5Wnc?oc=5",
@@ -921,12 +927,6 @@
      "title": "¿Se va o renueva? Sporting Cristal definió el futuro de Santiago González",
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcGZ2MEY3T2RHd0UyRHRaTm1XbVVVb1Y2RG5mUWo0VlBrY3g5NTR4WkdKbl9UcjJYS1lJM0J2TFRVaVVld1FwS0hyT0tLZXpTdnpDNFRneENBczk3OWdVWndHb2VHVVg3QXpFSldOSmIxekUtVUt6SGYxdzhkbzRHSnVyM1g5QUVCQ0taQzhpTU91WXYzR0FvSllfaE1xMkVNbkFEalJMamx2Y0FCOUhOUHRRT1hUc28?oc=5",
-     "date": "2026-12-01T03:00-05:00"
-    },
-    {
-     "title": "Santiago González asegura su continuidad con Sporting Cristal: ¿Hasta cuándo renovó el argentino en La Florida?",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHVTcGVDOXFRUlBUWFNuOGEwQnpESm82UUZybGw1YkxxdG01MllkRl9JbDVXRk9JY295MFZGTG9WYnE2QXZLdXZTcUlfcmhpc1dLc3VHMGNjOUtGMmF4anl2SENDamYxSmptY243akNlMHpaQmt1RzJ1VXVQNldrd2RGbEVTWjRaaUFZMzl2THlRQy1BbWIxMnhNVFk2SV84Wmdsd3NmLTM3OEk1ZVU3UXcwZXNVNC1GRTQzVVRWUWh3Q3VuYWFVY05yN21kMmRjVnpFSWJLYi1GVjd2TUx5czFFa3hIeVRZSzNQdllPd9IBigJBVV95cUxPSlJQOTE3OTZBOUFxVWVaWE4yWG16VENEd3pZVGc0QjdnOXh0dFFzMTl5LUlCcm80S3Rqbml5OU1xWmwzTXBrMUNaaWFXWFU5SVJwT1FUbGdRN3VOdVZJS0gxbk9fVEVpZlB3bnVUaHRZZ3ZySEF0c1pCX1ZMcFd5VGJ5bmlQdWE1RHhJd1dMOTEtdFFVMy02UXI4NDNfTEFaRVcySlNESFMtMUJpcXpWQ3hyRUdIeWlzTFB3d2ZPcWhvWkxZT1E2Rzd0bXdHT0R0eDQybFBNLTJSeXhjTE93ZUJ1MFdGck1pM2I2SUR5NWl0a1JjRVZpd09ubkVMS2RoTlRmU2RNX21TUQ?oc=5",
      "date": "2026-12-01T03:00-05:00"
     }
    ]
@@ -1738,6 +1738,12 @@
      "date": "2026-12-05T03:00-05:00"
     },
     {
+     "title": "Universitario publicó su lista de convocados para revancha ante Sport Huancayo: ¿jugarán Lapadula, Inga y Santamaría?",
+     "outlet": "RPP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObWJjWHY4ckp5SmhiREl0MU96ZS1xUzYtakhSSmVfcjhpRUJ1X2V6Y1BZVklzS3dzMkEybG92bWFUSU5TNUhTRm5sR0puVFJ2X0h0SjJTUl9oYkMydVZuYXdPLWlCeXpvaWdMQS1YTi1ZRG5vb1R1dXNBTUFYbmpVNjhaeWdGclF0YmZNRUgtcENYUjZzcFZKZ2JERzFSa2o5RHJrZlF4WExkWXlkUEUySk1JY1czZ0RYV1RzeEt2UDBlTnVZVEJIWkItMkNLbENiSnk5ekVOR2xoVFp4VVFxM0Ztc3FVRllqYm5UNERUalV2U0d6dmNNQ0plWQ?oc=5",
+     "date": "2026-12-03T03:00-05:00"
+    },
+    {
      "title": "🔴🔵 ¿Llega Gianluca Lapadula para partido de vuelta ante Sport Huancayo?: \"Va a estar\", señala Óscar Paz",
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbTVYZWZSOUF5SkRwNDJBM2pKN2E4WGNfODRkMldOZ0ItSDQyUFVsX2p1LTBmYzRiWTlkbW90UWtoMVA3MTkxT0h2LVpzOTllMUF0UjNGSFBYTl9FMXFmdl9wLUFLa1o5REhfTEhaQ1JFYXJ0cy01VW51RDFJVDVWR0NocW81Z1dBVlhnc0N1X0sxLWgySzRab2hobDhrUmkxb0drVlZpdkpCZlVpMUpmQVNXZWJGc2h2T200WWxUT2FSbXI3TGZBRG5HNm9JMmppaHZyVEJMVFZibE5za2c?oc=5",
@@ -1759,12 +1765,6 @@
      "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes mencionó cuál podría ser la oncena con la que Sport Huancayo se mida ante Universitario en el estadio Monumental el próximo viernes 4 de diciembre. Ello, tras perder a dos jugadores claves como Daniel Porozo y Piero Magallanes ayer en el empate 0-0 por la semifinal de ida de la Liga 1.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUlJkMS0tbXdsWUNoM1FMQTY3cDZTX0JfNDlMVWdDbl9RRlg2RlFiRWNyeDhBOFV5VFVaNzB5TnQ2VzlpN29ON1lWN3NOX3MtSWEyUXpLZ2otZTZaSkFkbFh0YnR3QUFCZGZBVTN3djViZ1Z3clJva1BSRmtUUFNUS1dab1JWOU1RYzJpNGpvbzVNZGRybUVKMVJyQ1l1NjdOV3lkQldHYnM5VV9lNkN2YWdhS3BQcVljNkIzOHV3NmlHdW9zR3k0SEpqT3dhS0hXZC1DUkdjdmN6VUNRaklCdVdTNkQwYWUxSGxzeGlpcUllQQ?oc=5",
-     "date": "2026-11-30T03:00-05:00"
-    },
-    {
-     "title": "Universitario estaría interesado en fichar a extranjero de Sport Huancayo para el 2027",
-     "outlet": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWElkSHA3RThmemw4SEUxNUt2YUg0QmU2SWoxS0dha2xXX3QzTC1ndTNUQlZ6cFczV2Y2aWlzRnRmcl8yRVN3eGtDY2FLTUZUNkZfWkdRVWhxS29UbVd2YjZ0ZDNzRVAzVnFON1V1YUVlYmVmREoxMVpHLVVNWXhTWG5SNWNqRElDZl90SmlndXZCNzJfY3JMWUd2VXdra2JqRm9JYXZhNjJpODhWcTVZNmxKaDhJTWZ2YVlqXzlYOXpsQXl0SWMzTTFIeE5ueFZTdXBPRHBkeG5jUmZFRFHSAeMBQVVfeXFMTWtQME9fZmdIUkdkdnNHM3VFUDQxODZhMGNZQkRRdDBFdllxSllxYnNZRTBLREJFVWJvakVqb0RXcWo3cXVsakJuLUdQR3IxLW9KZHE4MWUyRHNmcnNhSkgwRnI2aV9QVi1wWVBmaE5uMEEwWGwwYnZXbUJZVFItTzMwbFN2LVVTVVJJTzZDV0VaRkVScm9GTXVYMXRITXY0WGxvTkdVdld2YUd4WnB2ejB3cDNmeTg4VkFfRmJpSkdodnU2VnlENnRTckMzZ3dCV2dFZmxIV1VoblhmOGpRZUc0R1E?oc=5",
      "date": "2026-11-30T03:00-05:00"
     }
    ]
@@ -2622,7 +2622,7 @@
      "title": "Carlos A. Mannucci visita al ADA Jaén por el ascenso a la Liga1: ¿cuándo juegan y dónde ver el partido?",
      "outlet": "Buena Pepa",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVXA2Z1kzV3h1bGRZR0ptdGZkWDJZQm5sNjg4YVVvV0JLSVp1OGh4TVE2MVFvdjhyOWd3TllWUzhpdTlrams1RHh2UEZWWWNQSTl5QnkzNFcwX21EWU9DanN6ZDdhaGE4blN0UG4xZGZFRlgwc0JQNXZkWEk?oc=5",
-     "date": "2026-12-09T16:00-05:00"
+     "date": "2026-12-09T03:00-05:00"
     },
     {
      "title": "¿Cuándo se jugará la revancha entre Mannucci y Comercio?",
@@ -2720,10 +2720,10 @@
    "renovaciones": [],
    "rumores": [
     {
-     "title": "Sport Boys busca nuevo administrador para su centenario: SUNAT abrió convocatoria tras la renuncia de Martín Noriega",
+     "title": "Sport Boys anuncia el fichaje del portero Carlos Solís para el centenario en medio del interés de Alianza Lima por Diego Melián",
      "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQW4wM3BlUWN5YndHcWdTS2NLNkE0eWZZMzVWQ1RqcVVIQy1NOXhpcEg2b3BEdElYajhOVHNrbmlfWjZRX3N3ZWFET1RuMkRPZUNzSnlkNzdkUHUzRTZJZHVfRlh4azFKMUpSNTZpRWFBb1JUODJ3cUFUMjFpdjYtTk9xZUVyZUEzTHdGYnlHekZwRFdab0M2UFliR3lTWEh6V0l1MklMV1NDY0w0dTd5ZnFncUdpTnJMRlFnU2Y3cGVyYzFvM2ZWNVJFYWZyMDEtb051TGZuNlc2YU1MRldNb2UzdVczTGMxSFphSy1ZdzB0bE1XcUNxddIBkwJBVV95cUxPZ0l2YUVINVdKbmtXWGRmVTZnWmZLTUhPbjV3OG83S1R0R0Rpb3FsRmxNTnZWc0NWaXBFLUdrR0ZsbWk3elh3UGJCbjFQLXJCUUtEeG12N193c0p3MjNzem9MZFJQeTUtenNYd0UzX29CVW9qQjkzM1BLXzBGaU1xMHFlLWRrSFc2d2dMWWg4X3JiUjc1bDNlU2NhQnBYN3BHY3ZGMHZlZVl1TXgyLU5GNE1OdUVSSHMwRmdRbHJ4VjhUVFVjUWFGb3lRcDRaQVl1Mmh6a0hHUzNxel9TY2JybU0wSFMtQ29UNkFPVUpOX3pzb29oRHQ1YktlTEpXRVRlWFA1TmtPc2NpN1Q0Z1VQWlp1UQ?oc=5",
-     "date": "2026-12-24T17:52-05:00"
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS2ljQjVIV1FWV3FYZXdDcjAxYktrM2t6cXZJU1lYM1RiUkU0a2RmMmhPQ1JXcGFSNXZiUklYbFNjLXFZOUg5ellodFU5WmI1M2s4VnM1WFF0MWxmR2M5U2lJbHB3N1dtREJxaTZ1T2d5VFZldnBKenZ4anM2WXphd1B4ZVNoUlFsTmlHS01yR1pkRjZtVE1nU0NOUnpnS0dtakhJYk9xT05VNGRiczdHaDFLRUFXRjRsMDQ3cmdzVE1hM3g4V194NnFFUTNZMEVOVmc4QjVlc0kzc3NoakhjWWp5YTJVV3ZBWWFyazNvVHJtUGZjS3NOWlBldnZjLXVrby1mS3kxYU7SAaMCQVVfeXFMT0ZBUUJjMWhPenpKTUxJT2JRQ2dzamNmSnRTYlR0ZGJKb3FrREhjb25sUmUxVG5Wdl9XQVUydGl3bTNfOWZIaXBYTzQ2Nmw2Mm1yaldPQW5QcTBldnBQc0t3ajhtMnA4Vk55c2JjYTRCQUktMmRLVVVJX0lwNU9jLXB3OEwxOHB1ck5XcFI2NGkxY2Y0ZG95M1lJdmVlVm0zYk9ROUZuVWN4OFpoT1dTVXFxbERVQlhSUTd5d1JnbzlRci1hVEwzLThBOTAwZV82SkFvRUxxODNxNDM0MVUtbDRkZDk5N3FacUpJdmI5WktIOTE0aWZXeE05eTkxSWxNcE1pYS12YmxFZzVWdjlZLUJNaUtrX2tRbXZYY1dOOXdRS3JN?oc=5",
+     "date": "2026-12-30T20:57-05:00"
     },
     {
      "title": "¿Carlos Zambrano continuará en Sport Boys para el centenario?",
@@ -2774,92 +2774,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "items": 74,
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "items": 67,
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 84,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "items": 69,
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 58,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 89,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-30T19:19-05:00"
+   "retrieved_at": "2026-12-30T21:19-05:00"
   }
  }
 }
