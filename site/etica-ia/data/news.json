@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T20:20:12.460192+00:00",
+ "checked": "2026-12-31T20:52:50.005303+00:00",
  "changes": {
-  "checked": "2026-12-31T20:20:12.460192+00:00",
-  "baseline": "2026-12-31T20:07:30.767101+00:00",
+  "checked": "2026-12-31T20:52:50.005303+00:00",
+  "baseline": "2026-12-31T20:20:12.460192+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-31T20:20:12.460192+00:00",
- "updated_lima": "31/12/2026 15:20",
+ "updated": "2026-12-31T20:52:50.005303+00:00",
+ "updated_lima": "31/12/2026 15:52",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -128,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "infobae",
@@ -138,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cepal",
@@ -178,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -198,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -3036,17 +3036,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "México | Regulación de IA está en la agenda del Senado: Yeidckol Polevnsky",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUlvZmJmdVp4Y2FHV3hXczBfcGxmanFDZmM4RExjMWxHbVFQdDdGQ2E3b0h6NjZyS0U3R2pTbGZyVHByYndEMWJjS2ljVTN2dEVHcXNzWWY1cEFKY3lVMXR4Z0tkdXNyYnZzZUhLU1VfR1NjQUtzVHRQeUJBZWI2QU53Y1dtY2RBRHJwZE1CdEhJUGYyZkRv?oc=5",
-   "d": "2026-12-01T20:31:44+00:00",
-   "f": "DPL News",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   }
