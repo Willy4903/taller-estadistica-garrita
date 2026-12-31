@@ -1,25 +1,12 @@
 {
- "checked": "2026-12-31T22:07:09.214348+00:00",
+ "checked": "2026-12-31T22:20:02.122559+00:00",
  "changes": {
-  "checked": "2026-12-31T22:07:09.214348+00:00",
-  "baseline": "2026-12-31T20:52:50.005303+00:00",
+  "checked": "2026-12-31T22:20:02.122559+00:00",
+  "baseline": "2026-12-31T22:07:09.214348+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-    "d": "2026-12-31T21:17:54+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-31T22:07:09.214348+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2026-12-31T22:07:09.214348+00:00",
- "updated_lima": "31/12/2026 17:07",
+ "updated": "2026-12-31T22:20:02.122559+00:00",
+ "updated_lima": "31/12/2026 17:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "privacidad-pe",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 65
+   "count": 64
   },
   {
    "id": "normas-mundo",

@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-31T20:19:28Z",
+ "generado": "2026-12-31T22:19:20Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -116,6 +116,17 @@
    "type": "liga1",
    "rumor": false,
    "u": false
+  },
+  {
+   "title": "Universitario buscaría a fichar a futbolista de Real Betis para lograr el título en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX0lPUmlaVmQyZnE0T2stZWFjWE5qa0UtOWVqcnpxTkVtQkNWOFBxYTVjaFNTVUs1Q2RiSC1WY2lrWllqaENaU2FoQjB6VnhsWHR4aklTWTlJcTBwbzRObEhDQVVIemc1LVlRN2tob3FOYmVjdE5SRXUzQ3N2cUsxRmNWcllIN1FrWHdCdGhxUVdXZDhlOF9YbUZQX19RZXRpNTJQRzhUNXNrdkJKeDRXd0ZUazNkYWZVZElkV09WTjZWcXRIRmxDTDNDRzk4a1kwWU80SVlKSXd2UXU5dEd4eTJTNW5PZVk?oc=5",
+   "source": "América TV",
+   "source_url": "https://www.americatv.com.pe",
+   "date": "2026-12-31T07:08:23Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
   },
   {
    "title": "Universitario | El futuro de Pedro Gallese el 2027: tres verdades sobre su posible fichaje con Universitario",
@@ -323,17 +334,6 @@
    "date": "2026-12-30T13:42:35Z",
    "section": "mercado",
    "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "🔴🔵 Universitario de Deportes ya alista una nueva edición de la Noche Crema 2027, evento con el que presentará oficialmente a su plantel para afrontar la próxima temporada. El Estadio Monumental U Marathon será escenario de una jornada que combinará fútbol, música y entretenimiento, con la participación de su hinchada.",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTJXVWROekJhbFg4RHVjMlI1Nm9uX3BqOTAzaG1UVURYTjZHaVhPWFZmaHI1VmxoU2FYMmxSbWNHa3NrTmhYbUd5dV9DWnVXOFBuUEpleXZsOVVwYS1XUlN0V1ZZRXdLX0JSajhocUl4T3dIbDg2S3J1VVk2RE5fNE53WW1hS3JacGxZMmdXMkdRUFZIN3RBODduOURNWGFGSklsdnQ3azVnanpjT2RlMDhaN09XNXhUeDRxUmJ0N2VkMU9KUi15QTNXVlE5cFJaNy1wclp4WjV6YWwwTFF2dWEwbzM?oc=5",
-   "source": "Facebook",
-   "source_url": "https://www.facebook.com",
-   "date": "2026-12-30T13:23:55Z",
-   "section": "mercado",
-   "type": "pretemporada",
    "rumor": false,
    "u": true
   },
@@ -558,19 +558,19 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "53 titulares 2027"
+   "detalle": "54 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "81 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "9 titulares 2027"
+   "detalle": "10 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
@@ -578,7 +578,7 @@
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "26 titulares 2027"
+   "detalle": "27 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
