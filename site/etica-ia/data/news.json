@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T20:07:30.767101+00:00",
+ "checked": "2026-12-31T20:20:12.460192+00:00",
  "changes": {
-  "checked": "2026-12-31T20:07:30.767101+00:00",
-  "baseline": "2026-12-31T19:52:51.998135+00:00",
+  "checked": "2026-12-31T20:20:12.460192+00:00",
+  "baseline": "2026-12-31T20:07:30.767101+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-31T20:07:30.767101+00:00",
- "updated_lima": "31/12/2026 15:07",
+ "updated": "2026-12-31T20:20:12.460192+00:00",
+ "updated_lima": "31/12/2026 15:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
