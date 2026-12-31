@@ -1,37 +1,12 @@
 {
- "checked": "2026-12-31T19:52:51.998135+00:00",
+ "checked": "2026-12-31T20:07:30.767101+00:00",
  "changes": {
-  "checked": "2026-12-31T19:52:51.998135+00:00",
-  "baseline": "2026-12-31T18:19:47.965343+00:00",
+  "checked": "2026-12-31T20:07:30.767101+00:00",
+  "baseline": "2026-12-31T19:52:51.998135+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "IA 2027: 5 tendencias, del gasto en seguridad al AI Act",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDhjY3d3NXVJWk5hX0N1V2FrV0xhbjlyTzM2dVU5akcyUXRrREQ0N2ZEbW5aMmVWS3NZcU9QWk5tUHdoTkVGTjNLVVJueGRDZDBWdDJGbkZjZVd4N2Y4WVJtdi0yZGppbHlZd0dNQ1k0R2Y3ZVVlem1SLXVrelFLZ2psLWZkekdNaEROWg?oc=5",
-    "d": "2026-12-31T16:27:26+00:00",
-    "f": "El Ecosistema Startup",
-    "r": "Europa",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "IA y empleo: una ganancia que hay que saber cómo usar",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSUVDcmhoUjRURmhOR3JxckJXa0RxY2NDUm14d0FxRGhkajJBMmM3dUFzMEMwUURUdnVpck1vR0owS3FYSXNiaElzMEU0WThPWHFwRmFNanJfbWlqQVZsOFMwbGhMa0lkWGJQblRLeGFMbm5jLXIwOXQ2S1dwbkQ4RmloYkFQQUViRHJ0dldfWHg4UFBIcjhRZ1N5TUfSAbcBQVVfeXFMTlRSVjNDZTMwZDdpeDJEeV9acXFBMlkyMFlFcExsZ0pEUFJpazJrRWNJYnJKbDBpX1gwaTZtZ0NIRHVQNERhdGlzMnBFTm4zRFJ6MUVTSmFKYkhzcnlKU1pDOEZRYklWeWNyMlRUTjlGRDFLQ2xhQjVNWUVvX2tmMTRYWG5zWld0bDRpaTJ5RjJkMllYSzFneUdHNzBEWl9RZVhNdUl4b0tvS2dDMTUxTHNSLXlySFdn?oc=5",
-    "d": "2026-12-31T05:29:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2026-12-31T19:52:51.998135+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-31T19:52:51.998135+00:00",
- "updated_lima": "31/12/2026 14:52",
+ "updated": "2026-12-31T20:07:30.767101+00:00",
+ "updated_lima": "31/12/2026 15:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -203,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "privacidad-pe",
@@ -223,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 65
+   "count": 72
   },
   {
    "id": "normas-mundo",
