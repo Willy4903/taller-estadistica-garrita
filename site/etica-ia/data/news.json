@@ -1,25 +1,12 @@
 {
- "checked": "2027-01-01T10:07:08.291661+00:00",
+ "checked": "2027-01-01T10:19:45.978085+00:00",
  "changes": {
-  "checked": "2027-01-01T10:07:08.291661+00:00",
-  "baseline": "2027-01-01T09:44:54.374650+00:00",
+  "checked": "2027-01-01T10:19:45.978085+00:00",
+  "baseline": "2027-01-01T10:07:08.291661+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2027-01-01T10:00:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2027-01-01T10:07:08.291661+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-01T10:07:08.291661+00:00",
- "updated_lima": "01/01/2027 05:07",
+ "updated": "2027-01-01T10:19:45.978085+00:00",
+ "updated_lima": "01/01/2027 05:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -129,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "infobae",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "cepal",
@@ -178,9 +165,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "privacidad-pe",
