@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-01T16:20:11.600191+00:00",
+ "checked": "2027-01-01T18:07:11.052640+00:00",
  "changes": {
-  "checked": "2027-01-01T16:20:11.600191+00:00",
-  "baseline": "2027-01-01T16:07:08.247806+00:00",
+  "checked": "2027-01-01T18:07:11.052640+00:00",
+  "baseline": "2027-01-01T16:20:11.600191+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-01T16:20:11.600191+00:00",
- "updated_lima": "01/01/2027 11:20",
+ "updated": "2027-01-01T18:07:11.052640+00:00",
+ "updated_lima": "01/01/2027 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "infobae",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 48
   },
   {
    "id": "normas-latam",
