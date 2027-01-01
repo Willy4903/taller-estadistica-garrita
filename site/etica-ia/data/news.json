@@ -1,20 +1,32 @@
 {
- "checked": "2027-01-01T22:19:46.413423+00:00",
+ "checked": "2027-01-01T23:34:39.183128+00:00",
  "changes": {
-  "checked": "2027-01-01T22:19:46.413423+00:00",
-  "baseline": "2027-01-01T22:07:07.806149+00:00",
+  "checked": "2027-01-01T23:34:39.183128+00:00",
+  "baseline": "2027-01-01T22:19:46.413423+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 2,
   "revised_count": 0,
   "items": [
    {
-    "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
-    "d": "2027-01-01T15:58:00+00:00",
+    "t": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
+    "d": "2026-12-31T11:11:00+00:00",
     "f": "Infobae",
     "r": "Perú",
     "s": "",
     "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "China presenta una ley de IA que permite apagar o destruir sistemas",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+    "d": "2026-12-29T09:50:22+00:00",
+    "f": "Pasquale Pillitteri",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
     "change": "new"
@@ -22,16 +34,16 @@
   ]
  },
  "last_changes": {
-  "checked": "2027-01-01T22:19:46.413423+00:00",
-  "baseline": "2027-01-01T22:07:07.806149+00:00",
+  "checked": "2027-01-01T23:34:39.183128+00:00",
+  "baseline": "2027-01-01T22:19:46.413423+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 2,
   "revised_count": 0,
   "items": [
    {
-    "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
-    "d": "2027-01-01T15:58:00+00:00",
+    "t": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
+    "d": "2026-12-31T11:11:00+00:00",
     "f": "Infobae",
     "r": "Perú",
     "s": "",
@@ -39,11 +51,23 @@
     "c": "etica",
     "topic": "normativa",
     "change": "new"
+   },
+   {
+    "t": "China presenta una ley de IA que permite apagar o destruir sistemas",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+    "d": "2026-12-29T09:50:22+00:00",
+    "f": "Pasquale Pillitteri",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2027-01-01T22:19:46.413423+00:00",
- "updated_lima": "01/01/2027 17:19",
+ "updated": "2027-01-01T23:34:39.183128+00:00",
+ "updated_lima": "01/01/2027 18:34",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "cepal",
@@ -149,7 +173,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "unesco",
@@ -179,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -189,7 +213,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 48
   },
   {
    "id": "normas-latam",
@@ -300,6 +324,17 @@
    "src": "elcomercio",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
+   "d": "2026-12-31T11:11:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
@@ -476,6 +511,17 @@
    "src": "gestion",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "China presenta una ley de IA que permite apagar o destruir sistemas",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
+   "d": "2026-12-29T09:50:22+00:00",
+   "f": "Pasquale Pillitteri",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
@@ -2896,28 +2942,6 @@
    "src": "cepal",
    "c": "etica",
    "topic": "gobernanza"
-  },
-  {
-   "t": "Instagram restringirá circulación de audios, fotos y videos creados con IA sin etiquetar",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFktNXRKWVZEdW5JVHJkT09YSGE3bTRNT3dEVGphOXFUUnNLbGptZWVLSnZ4dC1xbVRHdm1CcTJXVlExV0ZKdDBmVE9nWWdlaFFFM000ME85ZzdEVExEQjYxSFctZERVRGx3ME4wanZjTUF0RjNNeFVXcG9IeXNfdlVNTWNOcXFYT2UxbXlnQnB5c3JJc05Jc3VreXNsc1dxY0MySU1pMXVOUC1URWdZR2ZGb1Q2Q1U1ZExqWEdESTZnYUlv?oc=5",
-   "d": "2026-12-02T22:34:16+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "etica",
-   "topic": "seguridad"
-  },
-  {
-   "t": "Comisión de Justicia aprueba por unanimidad proyecto para sancionar la violencia digital con inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jWkFfelNpRFk5NkQ1c0VPNUhRQW53QmlKM2tacExHSlpic0tlR2tDclV1dWVNZ2lVb3ZfQWdLS2ZITTlMZm04UXZ2WTgxVjJpdUE1NFJzUVN6RjRvT0pKbWJ6eHBqWmRWYTZmckJXTkg?oc=5",
-   "d": "2026-12-02T22:20:48+00:00",
-   "f": "Congreso",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }

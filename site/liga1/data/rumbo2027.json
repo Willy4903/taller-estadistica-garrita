@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T22:19:07Z",
+ "generado": "2027-01-01T23:34:00Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -118,6 +118,17 @@
    "u": false
   },
   {
+   "title": "Liga 1 2027: así serán los descensos si Sport Boys y Binacional no participan",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzU1WTNpMHZCbFRYcTJJS2paYjFTWlAtM3VUMFJ5emdsMHY0RHNYSmZESl9GVHBqTHZWTDNXXzBzNlRET1E4QlV0RVIzSU1KWVY5dGR6LThFWERURThkX2V2UEREZVpGT25UNFB5ZTdzSVFVYmk2TWZTM0xadWlCYmVWS09sYl9MYXc2aThEekM4cFAwNlE1d2ROWUp2UTFZbzBaYURsMXExTThqcHVpbnkyd2Q3OFhyZXpPMWdwVFPSAcYBQVVfeXFMTWJ0a3U0TXVSUGprT0tlNzBaaWZVNUplQ25hSlZTV3hNV21wcksxRUhoZXdIZUxQVmpSZDJCb2dPWk5pRmEtZXUzRW5ubTdZWldNc1ZYNDJSZTN0YnZGSjExcTlMZjZKazJHYVZkVUJ4TWxrbFF6MFg2dVU4M09XX2t0ZlplMVZQbXkxOFppdnVtcU8wRXZZZzl3NDVWMEhpb29pd1Y1cWdBZmJvSnlRSTVIb0FuVjE3bUtLZExURWh1VDdiWmlR?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2027-01-01T02:04:48Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
    "title": "Fichajes de Universitario 2027 EN VIVO: altas, bajas, rumores y renovaciones confirmadas",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdU4tdmdCYVdvLU9XNkhBMU9UTmJ4LVo1Nnk4VUROSGQwNDN2Tkx1Nmk0UFZWT0RCeEl2N1JrNFAtY1F2MXZIVG9YSjM4UkdwUFctcTgzMkZhWEFCdHpBY0ptNjFFcHY2aENhejVIbDNXc1BEbGpZWFptcFIwMEZPaTgxcUlLanE0V0JlNjJSa2I3VGNscmhaOEp6TTFFVlZxT3VjZWtxRHdnbl9nR1pWRUJSTW0xRjFGUDVnTk1EOHUwYzFIRXd2UzYxc0I0OUlhbUJabXd2MVllSUHSAe8BQVVfeXFMTzFUTUQzSTFubnNwVkJwVGFDVjlXcFpEX1dCOHdpRjhlRlhVaUFubERfNkZkRi05TWlTVmVZZmc4LW1jV3NDd2tWY0JJNHJKSm4xaGxGdVAwZjlJVkxRMFQ5SEs5endncko4NHp6MVpBR3lON0dCLXdKTlJFcVVxX0Yyc09BcUZPOWltaTUwWXNsczZ1anI4MUpCQ01qOEcyXzd1SnI3SVpvN1FJOG5tLWFWV2t2NUNOOS1yeEVmRjZTMG1hb05hcnF1OTFXcnl2NEh0YmUzVWhHTGZWMWJlVDd3ZTVXY2tORVdZTm1tWVE?oc=5",
    "source": "Depor",
@@ -178,6 +189,17 @@
    "source": "https://zona.palmsbet.pe/",
    "source_url": "https://zona.palmsbet.pe",
    "date": "2026-12-31T13:00:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Liga 1 definió la fecha en que iniciará el torneo 2027: ¿qué sucederá con los clubes si su localía es afectada por el Fenómeno de El Niño?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUVMb2RBZVZQdTVwVTZhN0Jrc1RVOEhWblcyd3RpTzQ2YzlEOFBabDg2Mzd0RlJ2cmloejNxOFVTNy1uUU5WakM4VHJXLTcwVWljc2dlT3FETng0SGJSVmR3MmJVeTZ3eUlfc2FhTHRmQW9FdUhtZVR0S1p0a0dsejV0SQ?oc=5",
+   "source": "Willax",
+   "source_url": "https://willax.pe",
+   "date": "2026-12-31T08:44:00Z",
    "section": "liga1",
    "type": "liga1",
    "rumor": false,
@@ -393,28 +415,6 @@
    "u": false
   },
   {
-   "title": "La Federación Peruana de Fútbol fija para el viernes 29 de enero de 2027 inicio de Liga 1",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWktDUDB3dkZWSTlJWjdlNjkwTXdLeWFqV1hxa3QwbXhlR2tGdU5leld6NGstbGRKa2hYNC1Nbk5GTmJlemJGNXJYMTVXREtUQmloZkJPd3N5MnZmbHJhejRaaHA0ellDYU04ZU9ya0dfeW96UlFSV0Q4NnBfa3hpZ2k5RDNiVHNfdUg4akw1Q0NVaXB0MW1GbVVkMlh2aFFoanRMZ2hCcG1CdUlUMmJhRHE2VC1HUnJo?oc=5",
-   "source": "Crónica Viva",
-   "source_url": "https://www.cronicaviva.com.pe",
-   "date": "2026-12-30T13:42:43Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Liga 1 2027: ¿cuándo empieza el torneo y cuáles son las nuevas reglas que deberán cumplir los clubes?",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xMUJpTDNndVRHVW40MGw5VVdGeG5IdFM0d01qS3BiZ3p1am1oSGtVelZPcnluNDNzX0N4dEhidjlnOTZSNUtaT0VZT1c1ZWl1TW1tUUpCNWh5RlNndXFMeXpueGt5SV80dWo1ZUpYSnJmcEpaZkJLRjhjcjQ?oc=5",
-   "source": "Willax",
-   "source_url": "https://willax.pe",
-   "date": "2026-12-30T11:42:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Copa Libertadores y Sudamericana 2027: calendario, formato y cupos peruanos",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZEdoZTJlMUlqUjJtSEtHdHpGMTk5eWdhbXNNODkzT1F4RHR3cU9mSmhnTHlBZ2JCSlN4QjJMQkhqX2JFNDNTT25pUjh3djdJNzBCZGFrUXpleGRtU2dVVXdqQmJDZ0M4emNtX3dHMmN0VkZqM25wUw?oc=5",
    "source": "https://zona.palmsbet.pe/",
@@ -570,15 +570,15 @@
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "3 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "38 titulares 2027"
+   "detalle": "40 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "31 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."

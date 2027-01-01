@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-01T17:19-05:00",
+ "updated_at": "2027-01-01T18:34-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -37,28 +37,6 @@
    "status": "confirmado",
    "note": "",
    "altas": [
-    {
-     "player": "Ricardo Adé",
-     "type": "alta",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-12-21",
-     "sources": [
-      {
-       "title": "Refuerzo de peso: Ricardo Adé será nuevo jugador de Universitario",
-       "outlet": "RPP Noticias",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWxxXzRvM0UwZE5DMnhqT1N5R19aQUZFVmgzOEs4SzJvbV9tdDdiOEVSLVc4MGVEX0RwNUl1RzZQMVFFSDcyVWMydXdFUGxseTJ3d2tLS0dfT1VjSFF3d25ZYUMtSFZ1MndINE4xSWRuU0FQUnJtalZOSjAtaWlHV0ZlRDFYdm04V29MNV9OVDIteEtlX3pFb1JzTUp2Rm54WUlrVmNxcVpyaDNmdGFYbFFfX2R3Zk5zcmtZTUhoVzd5U2pw?oc=5",
-       "date": "2026-12-21T03:00-05:00"
-      },
-      {
-       "title": "Ricardo Adé es nuevo fichaje de Universitario de cara a la Liga 1 2027: \"Bienvenido\"",
-       "outlet": "Diario Libero",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3gzM3BiN2cwX1dEbG1DX0Nrb0NHOTk3V3kzM2owQlZISnYwblV4UHBFcTQ1Zi1fNDFFRkswTXVNeU1yZkk4V1Njd251aXlNdzcwVmdKQS1ielljaHR2YXRBbWVLQTFUM0x4R1pYWk5EQ2g2ekdzVWhSU3dVU1lwS01sbngtRkpqUUR6Wnh5UkJzRW9uWGZ6eDRhVjhUQzdlMjlUUTN6anpDR0s5NlJISElRWFpDcXc5RTBvVXRsMThldjJlQXFkMTNLM3JXRXlJVWxWSk9iQi16Z9IB3wFBVV95cUxOeTZxeFhMWVNjSDZjeEw2TzZZclBVNFEydWNHdENPbVMwa0ZFLURXdGg1cTBCbWJyMUdXTDJmV3JpSGFOam5Zb1FZNEJMZGo1aVJLSGZQY2hjNmNrVlYyQXlfbkl6dndFWkF5WTRYUTB1Y0xMUkZLbW9HSGxQUVpZV0IxRlpxRlZHZGNfMmU2LWpvVnBGU1BPeGFnYTYzeXBkN0ZIc1M3RHFUZy1qM0dXZG1hYUdZc3Z2eU1OTVBjYWZ2R1hLZU1GQ1RzOTdfaDZvUko1NV9kRWkyendpVGE0?oc=5",
-       "date": "2026-12-22T03:00-05:00"
-      }
-     ],
-     "auto": true
-    },
     {
      "type": "alta",
      "player": "Carlos Gruezo",
@@ -2619,6 +2597,12 @@
      "date": "2026-12-13T03:00-05:00"
     },
     {
+     "title": "Carlos A. Mannucci visita al ADA Jaén por el ascenso a la Liga1: ¿cuándo juegan y dónde ver el partido?",
+     "outlet": "Buena Pepa",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVXA2Z1kzV3h1bGRZR0ptdGZkWDJZQm5sNjg4YVVvV0JLSVp1OGh4TVE2MVFvdjhyOWd3TllWUzhpdTlrams1RHh2UEZWWWNQSTl5QnkzNFcwX21EWU9DanN6ZDdhaGE4blN0UG4xZGZFRlgwc0JQNXZkWEk?oc=5",
+     "date": "2026-12-09T03:00-05:00"
+    },
+    {
      "title": "¿Cuándo se jugará la revancha entre Mannucci y Comercio?",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXFRVm9nRjFieXl0VmRBcFlleGI1M0ZsNjc2ZGVYZXhfaUhlMHV0OGVWZnQ4MDhxQzROOTUzemUtMTZJMFJXMVIzNzBVdDZ3WF9OdTloYUIyRmN6a2NJaTIzWDJKWXlNTnlIZldyQldmSkZ2MXBjMVpZYWxMRmhPTVpnTXZPalZzanNDUm5zUS1SWDVuQzJxQUpVeW5MLS1BWVVBQTNxNkRadE40S0RLT2NwOTZPU21wM3I4UQ?oc=5",
@@ -2768,92 +2752,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 64,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "items": 72,
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 72,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "items": 70,
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "COM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 62,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "USM": {
    "ok": true,
    "items": 87,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 56,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T17:19-05:00"
+   "retrieved_at": "2027-01-01T18:34-05:00"
   }
  }
 }
