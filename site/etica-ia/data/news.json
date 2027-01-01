@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-01T18:07:11.052640+00:00",
+ "checked": "2027-01-01T18:12:50.375379+00:00",
  "changes": {
-  "checked": "2027-01-01T18:07:11.052640+00:00",
-  "baseline": "2027-01-01T16:20:11.600191+00:00",
+  "checked": "2027-01-01T18:12:50.375379+00:00",
+  "baseline": "2027-01-01T18:07:11.052640+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-01T18:07:11.052640+00:00",
- "updated_lima": "01/01/2027 13:07",
+ "updated": "2027-01-01T18:12:50.375379+00:00",
+ "updated_lima": "01/01/2027 13:12",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -186,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 71
+   "count": 70
   },
   {
    "id": "normas-mundo",
