@@ -1,48 +1,49 @@
 {
- "checked": "2027-01-01T22:07:07.806149+00:00",
+ "checked": "2027-01-01T22:19:46.413423+00:00",
  "changes": {
-  "checked": "2027-01-01T22:07:07.806149+00:00",
-  "baseline": "2027-01-01T21:15:58.305670+00:00",
+  "checked": "2027-01-01T22:19:46.413423+00:00",
+  "baseline": "2027-01-01T22:07:07.806149+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2027-01-01T21:15:58.305670+00:00",
-  "baseline": "2027-01-01T20:20:10.421120+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 2,
   "items": [
    {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-    "d": "2027-01-01T03:00:00+00:00",
-    "f": "Gestión",
+    "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
+    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
+    "d": "2027-01-01T15:58:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   },
-   {
-    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
-    "d": "2026-12-03T01:43:17+00:00",
-    "f": "tvperu.gob.pe",
-    "r": "Perú",
-    "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2027-01-01T22:07:07.806149+00:00",
- "updated_lima": "01/01/2027 17:07",
+ "last_changes": {
+  "checked": "2027-01-01T22:19:46.413423+00:00",
+  "baseline": "2027-01-01T22:07:07.806149+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
+    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
+    "d": "2027-01-01T15:58:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2027-01-01T22:19:46.413423+00:00",
+ "updated_lima": "01/01/2027 17:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -128,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "infobae",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "cepal",
@@ -158,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "id": "regulacion-pe",
@@ -208,10 +209,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 94
   }
  ],
  "items": [
+  {
+   "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
+   "d": "2027-01-01T15:58:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
