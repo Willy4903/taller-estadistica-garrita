@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T01:24:38Z",
+ "generado": "2027-01-01T02:19:30Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -90,6 +90,17 @@
    "source": "Depor",
    "source_url": "https://depor.com",
    "date": "2027-01-01T00:55:04Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "¡Con algunos mundialistas! Conoce cómo se refuerzan los clubes para la Liga 1-2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHR4Z1JTazAwWHRhdDJqTV8xM1VCbHdwWkRXeTdRRmJSUnVMa0ctNUVhUXFDa3RzUEs2WV9vRUVoa0pxMGFma2NqNVRJcDIwbjRGYXhtOVU2SkFRWUNPOE1faGtoRnI2cE05eHlkM3RDTHdiUkJSSnFzLXB1bFFFaE1mUEpSdmliNUo3RTNXcnl1UDlvZmZlUTBBSFY1eGc?oc=5",
+   "source": "ovacion.pe",
+   "source_url": "https://ovacion.pe",
+   "date": "2026-12-31T23:51:41Z",
    "section": "liga1",
    "type": "liga1",
    "rumor": false,
@@ -349,6 +360,17 @@
    "u": true
   },
   {
+   "title": "Liga 1 2027: así serán los descensos si Sport Boys y Binacional no participan",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzU1WTNpMHZCbFRYcTJJS2paYjFTWlAtM3VUMFJ5emdsMHY0RHNYSmZESl9GVHBqTHZWTDNXXzBzNlRET1E4QlV0RVIzSU1KWVY5dGR6LThFWERURThkX2V2UEREZVpGT25UNFB5ZTdzSVFVYmk2TWZTM0xadWlCYmVWS09sYl9MYXc2aThEekM4cFAwNlE1d2ROWUp2UTFZbzBaYURsMXExTThqcHVpbnkyd2Q3OFhyZXpPMWdwVFPSAcYBQVVfeXFMTWJ0a3U0TXVSUGprT0tlNzBaaWZVNUplQ25hSlZTV3hNV21wcksxRUhoZXdIZUxQVmpSZDJCb2dPWk5pRmEtZXUzRW5ubTdZWldNc1ZYNDJSZTN0YnZGSjExcTlMZjZKazJHYVZkVUJ4TWxrbFF6MFg2dVU4M09XX2t0ZlplMVZQbXkxOFppdnVtcU8wRXZZZzl3NDVWMEhpb29pd1Y1cWdBZmJvSnlRSTVIb0FuVjE3bUtLZExURWh1VDdiWmlR?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-30T04:00:52Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
    "title": "FPF fija el 29 de enero de 2027 como inicio de la Liga 1 y deja abierto el número de descensos",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMaGcxTl9oMTY3Y3NyV25BRTlabTFqQ0JUZmx4MHZhX3VqaHFPa2hJcVJRQl9RWGk5ajdOZFM0SGVabDlKaTFsTE44cHNtMThQS0VzSnMyTUE2cmtGdWxlNGNQeEpXd0hBS1BDbmM2TGp0Yng3Zmc?oc=5",
    "source": "Diario Ahora",
@@ -376,28 +398,6 @@
    "source": "Infobae",
    "source_url": "https://www.infobae.com",
    "date": "2026-12-30T01:26:00Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "¡La Liga 1 2027 ya tiene fecha de inicio! Conoce los detalles y cuántos descenderán",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnBRYnJjS0QwTHBKckF3NlBvOFljRHdHVjJST2hlNDZIWFQzXzdnbmFpMHlVTGhzdWpQQS1QZnJ3aGhtejBWMk5RWEh2cFdrNzktUFFETVJCdGEzQTVpOGJtRmhhclRhUFFYX1cycnl0UDl6Vnk4SU1vZ1JyQUhsTVJLMW5lZWpxNFlxUmlaVkx3YUlrRC1pLVE4ejA4U3Y2b2NOTUctOWNybTRyWjZrZ2xWN1N5VDBnbjZCOXhzaElZMUo4S2l5WnE3elhNd1NSMjVPSS1qb9IB6wFBVV95cUxPUVpnVnY1N18wQTltWXRmOTVHSUt0QklJWlNXYW4xbTh5dV95c0ZqanZmUzJ1MC1iZWxHNjUxb0JLUlFoazJOcTJIdHpLUzQtRThfT2dmeHU4bTFEVzB3cG53YVZuYTAzUE41Z1I2T1VXSGFQZHlHb0U0U0JzX2tjdWF6Q1FkRWJJWUc3TWlqbGVaS3I0Tm90bmswdld4OU9XTUVrYmE3Z0puc0p4bWlsUHJfUUZ2b20tNkYycUVQeU5UOXZVRU9BbnZkS1lMbm9udTNfUklUUk9yWVJTal9nNlV5dHNHeUZ2VEJJ?oc=5",
-   "source": "Depor",
-   "source_url": "https://depor.com",
-   "date": "2026-12-30T01:15:32Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "Se confirma el inicio de la Liga 1 2027: fecha, formato y novedades del torneo peruano",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHVKc0FFaTJfR3NpNHB4amdNNDFtSjdmSFZzWGZNUjRoalVuRmE0WVFPbVRLeDdjMWhjeXl1WDdxSmFCMTZtdFdydEhwVVZTOXAzVm5wakE0aVZxLTZNR1hVSUdWeWYxY09rekNHaTNyNzRYYi0yOFZEcktRSHo2U1RNdkh1TndoZ3N0ZWxwVmFPNE5TSk05Tmk1SDFGRllPZk9HNzRZNzFKNmRRVFdXdnQ5MHdXLUI2YXNKaFAxTHFLZlRuNVpJT0NqSE9fSFg30gHWAUFVX3lxTE8tOWRBWGNCdmdadmpYX1BIeVlEdElTQ2hVaUI4dVpNVW9veWYxRFY2NGlJQS1mRnNJa1lCVy1nMExxVHNEV0Y3c1ZrTHRRdEFjaHl1ZndIY2tUYlZXb1VQMjJGZzhWVlRPb193ejQtUjhIZmhPQ3FSS1hrVUliYnlOMTFmdHJib2llS1kzbWVZbFlrdU9VTzBGNENrcnB5M2szRUZZY1RxdEdHOGQtcHI5czUtTExBM2gxTm1jZGlUaVdmeDFjekFhY2tGdjNTUzU1UG12dHc?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-30T01:04:02Z",
    "section": "liga1",
    "type": "liga1",
    "rumor": false,
@@ -566,7 +566,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "9 titulares 2027"
+   "detalle": "10 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -574,7 +574,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "37 titulares 2027"
+   "detalle": "38 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
