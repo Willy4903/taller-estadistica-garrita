@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-01T08:20:10.276216+00:00",
+ "checked": "2027-01-01T09:44:54.374650+00:00",
  "changes": {
-  "checked": "2027-01-01T08:20:10.276216+00:00",
-  "baseline": "2027-01-01T08:07:07.715370+00:00",
+  "checked": "2027-01-01T09:44:54.374650+00:00",
+  "baseline": "2027-01-01T08:20:10.276216+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2027-01-01T08:20:10.276216+00:00",
- "updated_lima": "01/01/2027 03:20",
+ "updated": "2027-01-01T09:44:54.374650+00:00",
+ "updated_lima": "01/01/2027 04:44",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -88,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "elcomercio",
@@ -138,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 5
   },
   {
    "id": "cepal",
@@ -178,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -188,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 51
   },
   {
    "id": "normas-latam",
