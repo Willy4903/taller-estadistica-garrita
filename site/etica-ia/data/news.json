@@ -1,36 +1,121 @@
 {
- "checked": "2026-12-31T22:20:02.122559+00:00",
+ "checked": "2027-01-01T00:07:08.005715+00:00",
  "changes": {
-  "checked": "2026-12-31T22:20:02.122559+00:00",
-  "baseline": "2026-12-31T22:07:09.214348+00:00",
+  "checked": "2027-01-01T00:07:08.005715+00:00",
+  "baseline": "2026-12-31T22:20:02.122559+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-31T22:07:09.214348+00:00",
-  "baseline": "2026-12-31T20:52:50.005303+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "added_count": 2,
+  "revised_count": 2,
   "items": [
    {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-    "d": "2026-12-31T21:17:54+00:00",
-    "f": "Gestión",
+    "t": "El despliegue de la inteligencia artificial en 2027: agentes autónomos, costos operativos, regulación y límites en el trabajo cotidiano",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzdOX2htMTN6YWZZWEE0Y3JRQ3QtTGxfWFJjanBaVWlaSzJLcXpuTEdLa3FBY2I2VXlRY1V6OXFESmxrNVVScFRlTUdxR19sMm8wSVRwd1RYeXNiaUMzOVNObHB5ajZYNjkzWW5LcFBpbEYxM2czRmdFMTI5TWdWbjFpY0p0M0Q4ZWlwb3l1TXY5MUdieVpWNU5NVU16OXJORXBVcjJLV2VBbzV6aEtaalRjYkRJTTlUOW15dlIzQkpyUHVaTEpXUU5ZNDZYdTZwNTV4ZUVKZlIxdjYxVGF2S21Wdjg3aW12WG9waWJqeUhoS1R3Vmtlbndn?oc=5",
+    "d": "2026-12-31T21:03:55+00:00",
+    "f": "Noticias24hrs.com.ve",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
+    "u": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
+    "d": "2026-12-30T14:55:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-    "src": "gestion",
+    "s": "",
+    "src": "infobae",
     "c": "uso",
     "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-31T23:11:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
+    "d": "2026-12-31T21:16:39+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "privacidad-pe",
+    "c": "etica",
+    "topic": "seguridad",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-31T22:20:02.122559+00:00",
- "updated_lima": "31/12/2026 17:20",
+ "last_changes": {
+  "checked": "2027-01-01T00:07:08.005715+00:00",
+  "baseline": "2026-12-31T22:20:02.122559+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 2,
+  "items": [
+   {
+    "t": "El despliegue de la inteligencia artificial en 2027: agentes autónomos, costos operativos, regulación y límites en el trabajo cotidiano",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzdOX2htMTN6YWZZWEE0Y3JRQ3QtTGxfWFJjanBaVWlaSzJLcXpuTEdLa3FBY2I2VXlRY1V6OXFESmxrNVVScFRlTUdxR19sMm8wSVRwd1RYeXNiaUMzOVNObHB5ajZYNjkzWW5LcFBpbEYxM2czRmdFMTI5TWdWbjFpY0p0M0Q4ZWlwb3l1TXY5MUdieVpWNU5NVU16OXJORXBVcjJLV2VBbzV6aEtaalRjYkRJTTlUOW15dlIzQkpyUHVaTEpXUU5ZNDZYdTZwNTV4ZUVKZlIxdjYxVGF2S21Wdjg3aW12WG9waWJqeUhoS1R3Vmtlbndn?oc=5",
+    "d": "2026-12-31T21:03:55+00:00",
+    "f": "Noticias24hrs.com.ve",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
+    "u": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
+    "d": "2026-12-30T14:55:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+    "d": "2026-12-31T23:11:00+00:00",
+    "f": "El Comercio",
+    "r": "Perú",
+    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+    "src": "elcomercio",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
+    "d": "2026-12-31T21:16:39+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "privacidad-pe",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2027-01-01T00:07:08.005715+00:00",
+ "updated_lima": "31/12/2026 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -86,7 +171,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "andina",
@@ -106,7 +191,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "gobpe",
@@ -116,7 +201,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "infobae",
@@ -186,7 +271,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 64
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -201,6 +286,17 @@
  ],
  "items": [
   {
+   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
+   "d": "2026-12-31T23:11:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+   "src": "elcomercio",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
    "d": "2026-12-31T21:17:54+00:00",
@@ -210,6 +306,28 @@
    "src": "gestion",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
+   "d": "2026-12-31T21:16:39+00:00",
+   "f": "El Comercio Perú",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "etica",
+   "topic": "seguridad"
+  },
+  {
+   "t": "El despliegue de la inteligencia artificial en 2027: agentes autónomos, costos operativos, regulación y límites en el trabajo cotidiano",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzdOX2htMTN6YWZZWEE0Y3JRQ3QtTGxfWFJjanBaVWlaSzJLcXpuTEdLa3FBY2I2VXlRY1V6OXFESmxrNVVScFRlTUdxR19sMm8wSVRwd1RYeXNiaUMzOVNObHB5ajZYNjkzWW5LcFBpbEYxM2czRmdFMTI5TWdWbjFpY0p0M0Q4ZWlwb3l1TXY5MUdieVpWNU5NVU16OXJORXBVcjJLV2VBbzV6aEtaalRjYkRJTTlUOW15dlIzQkpyUHVaTEpXUU5ZNDZYdTZwNTV4ZUVKZlIxdjYxVGF2S21Wdjg3aW12WG9waWJqeUhoS1R3Vmtlbndn?oc=5",
+   "d": "2026-12-31T21:03:55+00:00",
+   "f": "Noticias24hrs.com.ve",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
@@ -243,17 +361,6 @@
    "src": "elcomercio",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
-   "d": "2026-12-31T11:26:00+00:00",
-   "f": "El Comercio Perú",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "etica",
-   "topic": "seguridad"
   },
   {
    "t": "IA y empleo: una ganancia que hay que saber cómo usar",
@@ -311,6 +418,17 @@
    "topic": "uso"
   },
   {
+   "t": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
+   "u": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQi0yWXNrYzlrV2JCXzNESjA3TUZfQW83Smlrc19haTZlbUxQWDdOc2d2Y0tsY3BDQXRrbXNWU19iLW1aODE1emUtODdCaEZObUwxQU95ZE1UeXQyNGNxNzE2ZEtoWHJUNk96c2YxcU9jWkJqekRqdmR6LU55LV9YQ0FBaXdfNFZZVFltdVZYY3ozcVM4Um5HYzMxaFI3eWxhWnlsZWFhRlZHQjl3cmx4aW1tZTJETzBIUDJSeUFnZmZGTEp1WmwwamNiQnZ1T0pCeUMyRmtzSHA2TDYxVGpGeWpIZm14bXRCRll4Rjl2RzhmVWtqbGZnWndFZ2VYSDVEaHprMlI2V3pENzBtc253WERza3ZIWGxua1RGUUNZV29uc0VSSExhellEalVQWEVPSEwzWm9vQTdubHdzS09lRFdmRnh5N2xVME5obVNkeTBod9IB7AJBVV95cUxOSTY4ZEJOdFlibkRtNGlocUhQNGZHVm9qcFZJMF95SG5xZXhFekZrTjVaVzZpenFyNVlrTFZEYy1IX2dPSHNRV0JUQms5clhEQnRNZzdwd3hURi1RRHd4NnJIY0xzc2lsUUt4S1Z1YVhweEZPbnZqSW42djA0ak94Y25WOXhSNzNYdW9CdTdldkJ0YmkwVXF0OWtxUzNGX0NoWkVaSlBLM29Xb1d5NE9yV095RDBuRHRETzNYZGpOZ1Y0dDZlSTlTM0I2MHdsZjItRjc4bzZfSWtNZUhCNWNZd3BrTU9lUXlKb2paa2ZuRjI2Q255NldybEMtYnZPU21IU052TjJGb21BRjBHTGVsaFQ2VEVFSzJfT2hMRHZpUnlVUktiWjVSX0xyYnp3RjI1OWlkSHN1QkFySW5SZnc2MWpxRGxUNWZMYnRQV05mcXk1TktweTJLQjMyNEdfekIzci11RW5sU3pqeW53?oc=5",
+   "d": "2026-12-30T14:55:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Corte Suprema dicta autoacordado que regula uso de inteligencia artificial en el Poder Judicial",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUxOQmY2Q0k0dlhhQ09pVmZhSVFHSXU2c3BYZFphX3NrSXVUN1R5Z241b0VKYzlqd05aU1J3RVpCelY1RkhOWGxoOGhNN2tmMDVEWW9zcm5GUmVXSTBxZ1QxMXFqaGFCUUxYa1FoMmZNNFVuSE0xd1JqSUdZcVdVWmhjTEw?oc=5",
    "d": "2026-12-30T14:18:44+00:00",
@@ -342,17 +460,6 @@
    "src": "infobae",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
-   "d": "2026-12-29T21:30:00+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
-   "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
@@ -3013,17 +3120,6 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Aprueban dictamen para sancionar la difusión de contenido alterado con inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbVdVd1Rndm9vQnhMaFJPWWZCRTNBXzJ4eWxibGRxaDd4LS0xQ1NVcFZEa1B2bERvYzJsVVhHWjFhdGdnRkU4TzVlZkZCVlFPWmlxNUR6TThIeWpjQ1htWTMzMmctc3p0OURrMkExLUNMVkJVNFpaN0ZzYlJEZmIxNldoRzNsZWRzRldJLW5YOVR0a2xua3pmSGlBM21PVkFlQ0JFQ1ZhZENQUE96eE5rdzAwVmFMRVo5M0dqZXF6emhKT0hwYW14SGtGLWI1NDVzZTdaMmw3OTdZWGc?oc=5",
-   "d": "2026-12-01T22:23:59+00:00",
-   "f": "Congreso",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
    "c": "etica",
    "topic": "normativa"
   }
