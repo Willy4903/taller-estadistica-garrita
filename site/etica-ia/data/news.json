@@ -1,36 +1,73 @@
 {
- "checked": "2027-01-01T20:20:10.421120+00:00",
+ "checked": "2027-01-01T21:15:58.305670+00:00",
  "changes": {
-  "checked": "2027-01-01T20:20:10.421120+00:00",
-  "baseline": "2027-01-01T20:07:08.494616+00:00",
+  "checked": "2027-01-01T21:15:58.305670+00:00",
+  "baseline": "2027-01-01T20:20:10.421120+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2027-01-01T10:07:08.291661+00:00",
-  "baseline": "2027-01-01T09:44:54.374650+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "revised_count": 2,
   "items": [
    {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2027-01-01T10:00:00+00:00",
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2027-01-01T03:00:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
+    "d": "2026-12-03T01:43:17+00:00",
+    "f": "tvperu.gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2027-01-01T20:20:10.421120+00:00",
- "updated_lima": "01/01/2027 15:20",
+ "last_changes": {
+  "checked": "2027-01-01T21:15:58.305670+00:00",
+  "baseline": "2027-01-01T20:20:10.421120+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 2,
+  "items": [
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2027-01-01T03:00:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
+   {
+    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
+    "d": "2026-12-03T01:43:17+00:00",
+    "f": "tvperu.gob.pe",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2027-01-01T21:15:58.305670+00:00",
+ "updated_lima": "01/01/2027 16:15",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +93,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "gestion-tec",
@@ -96,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -116,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "infobae",
@@ -136,7 +173,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "unesco",
@@ -166,7 +203,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -213,12 +250,12 @@
   },
   {
    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-   "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
    "d": "2027-01-01T03:00:00+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-   "src": "gestion",
+   "s": "",
+   "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
   },
@@ -2831,9 +2868,9 @@
   },
   {
    "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbENZMHkzWWtYM0JyLXZ1R1JQZmNzQUt5dUdJcUNUaDkxbnlHTnhqTnltREE5a0xNWDBRV0JKWk1xNDhfVVp4d0diVExQZjFZcTJremFBYldMTldueXgzR2tWdkRNOVNEM2N5R3FlRFJ4WHM3eUtGU3ZRd0xnemRHaEJ5ejk0VVBEbllrQW84NGVCd0sxNXlmTVl4LS1ZbzBDWWM5R2ptRkMzMGcxNkpVZ0dGZF9qR2RVTHdBYWViVG91YWpIa193NzZn?oc=5",
-   "d": "2026-12-03T01:43:01+00:00",
-   "f": "www.radionacional.gob.pe",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
+   "d": "2026-12-03T01:43:17+00:00",
+   "f": "tvperu.gob.pe",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
@@ -2914,17 +2951,6 @@
    "r": "Perú",
    "s": "",
    "src": "gestion-gn",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
-   "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
-   "d": "2026-12-02T20:56:33+00:00",
-   "f": "Plataforma del Estado Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   }
