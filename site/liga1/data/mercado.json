@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-01T01:19-05:00",
+ "updated_at": "2027-01-01T03:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -435,6 +435,28 @@
     }
    ],
    "bajas": [
+    {
+     "player": "Mateo Antoni",
+     "type": "baja",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-31",
+     "sources": [
+      {
+       "title": "(VIDEO) Alianza Lima oficializó la salida de Mateo Antoni",
+       "outlet": "ovacion.pe",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHRUb283Z3lEQ2dHMkx6YktuU2ZrbUEzQWVhSEs3OFM4ZldSeV9QVUxWMXRrR1lNallJcnBfN0tIOVZ0WUF5Sm1ubGpEa2VNRmMyczJydFpJRXlLUGJDWXE4UUNPZzJQWlAxV2xuVzZETFFwTFZQWlQzVUFrUkpFSnEzQWU2MjRBRE1qT3p4bTA5Z2Mt?oc=5",
+       "date": "2026-12-31T19:44-05:00"
+      },
+      {
+       "title": "\"Gracias por todo\": Alianza Lima anunció la salida de Mateo Antoni",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREpxWFViRlhGLVFfclNGd2FEMkxUdmhCbEJ5V25SNTRaejZEWlNWa1V4WlRESWpfdGhDdlZyeHhLMVZyZ2t1N1U5T2RGYWdjLU5Xbko5ZGgwaWxRZXNXNThuU1dReU5kWlFxYVZncGRtd05QOTZtQm05Tk5kRDJwcWdMOFZPR0wwUFJUNjkwTktrMHNpb1JKc1lZZmwyUUhZQUVERlhKeWdaTDg?oc=5",
+       "date": "2026-12-31T20:31-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "player": "Alejandro Schneider",
      "type": "baja",
@@ -1895,6 +1917,12 @@
      "date": "2026-12-17T03:00-05:00"
     },
     {
+     "title": "Andy Velasco acordó su llegada al Cusco FC por pedido de Javier Rabanal",
+     "outlet": "Vistazo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpHWXpYc3JLbVdaM1pTcVhKeUlrSGNkUVBJeE93TTRESXhPT3hEY0htYVZCYlVaR3RJV3d1TEVTMEdWYUx5Yk8zSTA5bDU1NGdDOTF4TUZCTDRzRVA0YmNsbEd5b3NpQ1lRS0d6b244aWtwYXFHTG5BdHdWSzV6ZGE4c1V2NzduUU5rcmFsSHI0LXVHWGFqVEwzV29rcUFqejY2Q2NORXVnYWVvazFYX2pSd9IBuAFBVV95cUxPaEpjS3FZaXQ4NnQ3UGYtaUtiOTRoT2IyTUl6Y2plMmVndGhET19vQWJLU0dKNmt4YmI0TFNQa2ZOeTlES3hGeDQ2T01mVlE4c2VBeGQtX25wVmJuSnNnN29zaEEzMnRlVTFHc0V4VXNyT1hIOFRROHhGQWZIdXNXdTczNm5DSl9MSHhkLXJVUGxVQmR0YTNSM3RJZV9kRWgtMWJsT0d2dWV5UTRFNmo0dHAzMjRXNzRu?oc=5",
+     "date": "2026-12-10T03:00-05:00"
+    },
+    {
      "title": "Selección peruana: ¿Cuándo llega y entrena la Bicolor al Cusco para jugar con Honduras?",
      "outlet": "Agencia Andina",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV29uVDc2UVlVZW9NVDlRWUtrVTJVYmhQeFN2ZDYyYUk1UlZmc0ZFTEs1ak1tSkw5QzVXSHd1VkJRcVRrODRPTVM5TUdiVmY5d05ycmxyaDlKbnQ2bjNmTDYzSXZOLThrbVhJcFV1d1ZBM0k5OEk1MlNBd1JVZGdxRzJxdWE4ejc3SUdDdHhwdXMtZHBFcHdJYjhKU1RTUDhzLUw2LWI0VVhNWG9HT2RST29rNkVXa1RGckl2WE85VzlBUQ?oc=5",
@@ -1932,12 +1960,6 @@
        "outlet": "Depor",
        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ3FnZlR4enVnZ0hfVzZ3dUQzRmVQX0xDOXNMNHBMLUZoMk5rRTBBeG13dXRMVXlHblRmOER2bUdRMDZ1RFhoUzV3OUdPZWQ4Z3VteHc1Y3dLd3lVVGhYZ3hfZkR6bU9hbURZMVFVRTZKbU1VMmNpaDJLb0dpN1NOc1RGTjdyOWlZZmRkdGVYVnZlbzZGRWVvLWtQb2VhWXVuS285MVlwVEQ3UlZGbjFuQWtQSjMxQVY0cnZyRThqZXBKc1QtMWlMVnVUbkZIb1lQaWtLYkUzN0FudHlXQkRvdGw5eGNXS0pud1F4QlExb2JJb2twa3o1RUwzTEZCSktIaVc2WGdqUDh3TzR5VnfSAaICQVVfeXFMTmhXRTRlRmZKV0Y2cUYtTFI2NjRRXy1tZkg5X1ZYdXN6OWtFcTJySWgxV3NlMXA2Q0FQQXBEX3BHY3RscnI4WDMxWEVBLVJjejNYdV9Kc09uNFBHSzJONkxSemQwSnJHMUJmcG5TSFowVGRsODVfNWg5U3ZsZHcyYTl2LWp5bTZORGRscmpCWVJmNUM5SzdGcVBNTWZZLWNtSjNyMmN3X1kwbFFldUx2RGVGOHV6S0RtRmtRbVZVMXFjR1RrU1VlaVZKZnhXd0JoOGQzeXNQMGdfVXFSTzk5Ri10Q1RFeHpDbTRNVFl2dnI3SzNpczFxeU5TY1htOENsY3o1UVBVelVqYVNxZmtLa1NQYk9USjZHcHlBWUhiV20zbWc?oc=5",
        "date": "2026-12-28T20:28-05:00"
-      },
-      {
-       "title": "Alianza Atlético oficializó el fichaje de Neri Bandiera para la Liga 1 2027",
-       "outlet": "Diario Ahora",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNnpBN0RDa0o4Z2ZlbjF4SFlxSDl3WV95dXlVdXY1ZjhLOXFrYWZPMktMUjR2dV9PXzhBYjhYZ0pnMjV3NTg5UlZfUmdOS1N4M0hiOW96VmFDaWxZRUxYMXVhT0g3T0N3amVub1YyRXh1Mlp5UTY4MERKZDRael81M05Rb09razA?oc=5",
-       "date": "2026-12-29T01:14-05:00"
       }
      ],
      "auto": true
@@ -2006,6 +2028,12 @@
      "outlet": "ovacion.pe",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUV96WWJ6c2k4Y09XRUhlanl6TFBiYzV3clhoRXhrOFlrem1SWmdQSkNjaHJMclVCTkZ4Vms1dTMxUm96d3puMndtWVZsbFBLQmNKVnhoQnVBS1VVRHZyRkgwQkhKd0R4YmhmWVhYYmo4cWc3VnVqRGFqYnVNUS1qNHB4bEpnSU5xckllc3paYmJSTEF6MFUtOUg1Mmt6UHBTZTByZTJCbVQzZ3ZIdmF0VA?oc=5",
      "date": "2026-12-15T03:00-05:00"
+    },
+    {
+     "title": "Hernán Lupu habló de su salida de Alianza Atlético, de la selección peruana y el interés de Universitario",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaktQSGYwQU5DeWdRWVhacEVXQS1UU05LVWxMRDlwZlloempCZ19vSXN3TGN6Q0ZpRVpXUUZWS1pBN0Z4T09iY0RMUnBvU24tNXBiM2RTWUZqa0ZqUUR6aGVUcEYzV1JXY0tqdjJGSkZXbU5JT21BTExlYnZNSnNkN3hlSUx4LXk5elMtWnRaOG9WRTV3aGpFbXNxSjkwRDJ0c2h5RkJLVEhaNF8xRV8xbENPOEFWUEdPY0o2ZFUxVFN2LWZuVUlFQ1dPcXQzZmw5eVBHV1JwQ1loMmpBdlFoSkh6eWFzU2FI?oc=5",
+     "date": "2026-12-01T03:00-05:00"
     },
     {
      "title": "Lupu se despidió de Alianza Atlético y habló sobre su futuro: ¿llegará a Universitario?",
@@ -2780,92 +2808,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 63,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 66,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 76,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 75,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 65,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 65,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 47,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 46,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 90,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 87,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "items": 54,
+   "retrieved_at": "2027-01-01T03:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T01:19-05:00"
+   "retrieved_at": "2027-01-01T03:19-05:00"
   }
  }
 }
