@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-01T13:12-05:00",
+ "updated_at": "2027-01-01T13:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -524,6 +524,12 @@
      "date": "2026-12-30T20:08-05:00"
     },
     {
+     "title": "¿Quién dirigirá a Alianza Lima frente Deportivo Géminis?: DT interino tras la salida de Alejandro Schneider",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM3B1SWJfTS1KOVpFbENTb3REME9ySmJoa1VrdVd6WnB6VWpmbEp4WEx5YkxoT2dfMDRMVldKdFFSS1dRZUZSODkxcThwMnVOS21jbjdPTjJSRDRUOWhXRVdFZUNuUi1lUWxBLUtUQkRlWWVOazJxbjFXanFGZDVxMWpSYmEtTlJoUy1FaFdnSGh5Q0Z0ckVvUTF3SFhJRUFDUnE0dElmMTVmMThsMU5PT0ZaeUdycTBJWVRNWU5TZm9ETlgxd0dTWXpZSlM2VXJmZi1Xb0w3bzVwS0JlMlNydXFHcGphZEpjSmfSAYQCQVVfeXFMUC04U1NOUHJGOXZ6ZFpHUXBPWWFPNFRjakp0N3dlMklqQU9DSTJUajBBSHNDc2hyVTJkUmJiUVQ2Sy1zVWlhVlJ2SFN0eWVjQ2NOcnllTkkweDJTcko3R19uLXlxODBvWTJ2M3dLNy13QnBOM1NIeTlVZlFkZWFtSGhOam5uUFV2OUpLVkFmQ244bXU5cE5JUU9XNEhhWktmdVNwS1BqbDJnNExvSWNic0tjNXRpYlRURzIyNzUzNWF4Mmhwbko1M19EZEFCTmNDMGxpamlEWE1OWnkzUHhNaXowODNwSE90RHo3elpjTjJFQ3hjR0pBNER5aFdFdWpNSnpCX2E?oc=5",
+     "date": "2026-12-29T08:21-05:00"
+    },
+    {
      "title": "Alianza Lima renovó a Fernando Gaibor por todo 2027: ¿Por qué su continuidad es clave?",
      "outlet": "Bolavip Perú",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmxfVGRwSzJxUHpIUldseDlkWk15V1ZkY1k0Z2ZXb3poT0lZTlRsX1R6cjlDRWFWa0FlSFFjY1VfYUgzRTB1MUpnMWs0OEptZzBsdTZ2Q1BFTHVlMlZCN0ZteENMaXR2ZExXeS1kRnUwT1FGU0tHQ25XUzdfWkdqaHhSUnhCOXR5NXhSZkoxeGJBamdNU2xMMHhPV3R2LTNZcFpCWEIxMy02NEs5Y2JEQURNdzVySEJHenVr0gHAAUFVX3lxTE5UT3dTXzBtWEwtbFZFVHg4MkFZQVhkakhCclJKRDBURFFMb1pYSDFrc0RES0xGQ0g4SzlVWER2MUhZRnM3TmJ6Q3BabFAydDE5eDJpLWpTWl9HUE84Y2pjbExZRWpia1VEbDBxZVFIVjlISFJsdl9uR3V2aXFMWUdIdHNtQlU3b01tMmlsbFp3S3BXTWtWZWxTRHdXM3ZLTDV1bXVmR3NhVmlVZ2JjcllSN2lTV2NVOExiRllvR1FJeQ?oc=5",
@@ -558,12 +564,6 @@
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDFNUzZORTBVNk1IWlJ5Z2Vnc0U4RU5uZWN0Q01RTlhFOHVUM0hBRlphRFpWd3kweEtHd29WWkE2RUhEMzJwWlM1NVB6LXloc3lHaVJPMFRiRzc0bmQ2NV9EcGFqMUdGRF9uR1ByRGpSSVcwWGtJWDZnYjdlZlZySVNDdlVxRndmOWhxUF9jUlNDREJ4bEZlUHQwMGF1QzRjVGRtNTI3d1Noc0x3bDZSc0dlWENhaDBZdzRlUno3N093TG5HV0RtWnEtNVhGM0dXdW1QRXJn0gHbAUFVX3lxTFBtVElFUXVIcXdDQ0s3b3dTOExEMG9kdmo2RTRsRG5QbXZfV0tWTnh1LUk5QmdQYVJwdWQ1QmhyMDVmWkhTbU1OY1RCOE4yMW00R0d0T0lQSjRoT3lrQVhlSFNqR2tIOUl4ZW5Pc1JhVWxhN3dXWUttdm1EbE5vZVhCNjEteVR0MkEwck1VM1JEZGdoT1pNS2tHeFNvNzdRUEk4QlBDa1ZJZUxrZDluUEJIYkdtRDJFd0JUa2JWQUZWS2VSaEllM1ptYlVER3RtcUprTDBhQjNzdUlBWQ?oc=5",
      "date": "2026-12-24T03:00-05:00"
-    },
-    {
-     "title": "Alianza Lima Vóley busca nuevo técnico tras la salida del argentino Alejandro Schneider",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlndXhhNWk0QVpBSDZFai1VYmk0MERCNGgxMlgwRmZBcXcyejRHUUk5SUswRmdNRmZFQzFSZHluaWNYU25hbXdjLUVyREdaSzk5eDF4aHVGRk0yZWNuUktwWktUdEJJOFVHZXI1bFVpbDAtckR2MC1pOEZGSjhyU0ZmVF80SHZUVV9lcWk0MDR6MWlvRng5ZVBnTGg4QjFzeWZIVHU2MHZnYzVkVlRENWJSRmhTWUctOWE1V2RJRjhBNmNjSmxNTg?oc=5",
-     "date": "2026-12-23T12:48-05:00"
     }
    ]
   },
@@ -2537,6 +2537,12 @@
      "date": "2026-11-11T03:00-05:00"
     },
     {
+     "title": "¿Dónde ver ADT Tarma vs Sporting Cristal EN VIVO? Canales y streaming de la Liga 1",
+     "outlet": "365Scores",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYnpRVTNxQjQ0ekQxeWtLaHdTUW1UUVdjQVRmd0dhY0pzc0pnQXdzeDY1b2o3TzZ5bXN6QVpNeE9wdkdtUTgzWEgxSHZfR3lxTVB1NkxrYjYwNy1GbEQzbm5MRXVEbDJsSGJ4VnRyLVVUYUJVSkxtaWdpVEpaczA?oc=5",
+     "date": "2026-11-07T03:00-05:00"
+    },
+    {
      "title": "¿A qué hora juegan ADT vs. Sporting Cristal? El duelo que define la punta del Clausura",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWxvQ1I4dVMzSU9rMXlYVWR0d3JxYjdQY2lOeDY1TkU4Z0VUM0VrY2x4TzBEeW5ESGpCdHJaSVRxaWltRk04WTVacVk4eGtSNGF6QndNc0lEblpLaTF4X2JNUEMyUWtWSk9qSlN1M2FuamxQS3NrQzdYUF9TbXRzd2I0NVdxZHNhX2tLYWFOU1hWZmJlNlRjVUlmODU4X2VkTjBiRHFmNHFxZ3B0aVR6el9n?oc=5",
@@ -2617,12 +2623,6 @@
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbVVxOFZ2UDFUTVd0R3dscjJZaHJkcFVva2RCdmlGYVNrNlc4dFVjaU5ZRWd6c3pyUXNZQ19jWG9SdmFfeXVfNjVuQk5tVExYekhWaTZJY24zV0NCWkh6Q3hFN2FlRmdzVmQ4akRuTHhkVEtHbDZuUnh2b3FDN3BSbVVBTmtjUnYzZm9jdXlCRDgtVWtXcHU3LW9Fakd6bGFTWE9GYnlFVmZPRlA4ZEtvNGN5TGp2UDNQNjF3VmRxMXJZR19KQ3BFUXVEcGFBeW9GZnBTUmpId2NXRzM3TUZyQ2tEa2JtaUU2dXlGczgweVBIekNJZ0ZV?oc=5",
      "date": "2026-12-13T03:00-05:00"
-    },
-    {
-     "title": "Carlos A. Mannucci visita al ADA Jaén por el ascenso a la Liga1: ¿cuándo juegan y dónde ver el partido?",
-     "outlet": "Buena Pepa",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVXA2Z1kzV3h1bGRZR0ptdGZkWDJZQm5sNjg4YVVvV0JLSVp1OGh4TVE2MVFvdjhyOWd3TllWUzhpdTlrams1RHh2UEZWWWNQSTl5QnkzNFcwX21EWU9DanN6ZDdhaGE4blN0UG4xZGZFRlgwc0JQNXZkWEk?oc=5",
-     "date": "2026-12-09T03:00-05:00"
     },
     {
      "title": "¿Cuándo se jugará la revancha entre Mannucci y Comercio?",
@@ -2774,92 +2774,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 64,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 64,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 89,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "items": 87,
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 55,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T13:12-05:00"
+   "retrieved_at": "2027-01-01T13:19-05:00"
   }
  }
 }
