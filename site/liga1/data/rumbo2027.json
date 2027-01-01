@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T12:19:32Z",
+ "generado": "2027-01-01T14:19:06Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -305,6 +305,17 @@
    "u": true
   },
   {
+   "title": "Alianza Lima se refuerza para la Copa Libertadores 2027 y la Liga 1: ¿qué jugadores faltan llegar a Matute?",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTV85TFVJSHZ5NkxqSHVHSXdXMkhuaU5pa0FDWEo1cjdSQWc1TzNfcE93akhIdjlXaVR5NjRhQjNnQ1REX09yYXdsRG8xZVNhWDNZRmVHNEcwWnpsVkRaNTM5ME50UVhXNmpTRTdKc2gtUlpPV2Q0WTBPMG5vVlRTTHFBWVpEYkR3NENwUVNtVQ?oc=5",
+   "source": "Willax",
+   "source_url": "https://willax.pe",
+   "date": "2026-12-30T16:35:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
    "title": "Universitario busca fichar a defensa del Real Betis para la temporada 2027",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2VPRmh3R3J3eWRYZVJQMWMydFlxT3JXMHpBeGc3Uk5mc0xfQWdoVVZWb28tY1UtQUF6Zkh5T1FXdVNtYjY0YmFBNTFmMXZhTFBTR2RMak5XOWgtWVczLTJyLXpnQ0FzNThnQWRTYWlzOG1INUw3NVlRdFhuZEIxLWJKVEpHT1BIMW5yR24xMmpscUg4NEpxYThmUldQaG55N1FnR3VzZjhKVDNfNnZKd1JoMW9tMk9XTHEzRVdoQWszdU9wMVRlcA?oc=5",
    "source": "Futbolperuano.com",
@@ -534,17 +545,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": false
-  },
-  {
-   "title": "Alianza Lima aseguró a campeón chileno para la Liga 1 y Libertadores: \"Hasta 2027\"",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGdpeWdwakduU1JuY3JGVU9CVFVBVnVLeDAxM04zclZFTGpuektXT3pFdG15Yzg2bHhlUWI1ZXBtdkpxYzBpZUlvN3JpUVJDTzhJSUY3VzA0cFh4MmJTaHhqc28yZ0Q1UFNDalh1S3YyTTJZanQwNTBoSVBFYnBMLXowYkVYekp2dUpKYTE5bmp4QjNNNVF5Y3U3YUlNeFVoZjRFZ2lFREtkUUd4Z0FfN2dvRm9rNHItZjVVUjdDdzktejcwMTlvbDdXONIB0AFBVV95cUxPY1Yxa1FMYmNUc0VYYlBOUUJNd0NjZThtYUlGb1ZfWGpwNnVGLXR3aWp1Y1VVVkF5MVlSR1lqVmF2Z0pqV2FLMGNqNlRMOG96YlowQ19fSmtub09SSzFUOHFyZU9MS2lkSjZfd29KS3NTM0tmMGhZUzc4MHd2bTV6NzFMZkg2UmNCMUpweUk0NEhXNTZrc2NzbDJHeURvajZCTzJBejA0di1BUENhS1pNbUNWXzNpTmtIUkJsaFFKQzIyZUNZeVczbi1oN19KcS1U?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-26T18:06:28Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -558,7 +558,7 @@
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "55 titulares 2027"
+   "detalle": "54 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -570,11 +570,11 @@
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "1 titulares 2027"
+   "detalle": "2 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "37 titulares 2027"
+   "detalle": "38 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
