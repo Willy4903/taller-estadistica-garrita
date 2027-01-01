@@ -1,49 +1,73 @@
 {
- "checked": "2027-01-01T04:07:18.439641+00:00",
+ "checked": "2027-01-01T04:20:35.660439+00:00",
  "changes": {
-  "checked": "2027-01-01T04:07:18.439641+00:00",
-  "baseline": "2027-01-01T02:38:27.415005+00:00",
+  "checked": "2027-01-01T04:20:35.660439+00:00",
+  "baseline": "2027-01-01T04:07:18.439641+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-    "d": "2027-01-01T03:00:00+00:00",
-    "f": "Gestión",
+    "t": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUhpeUpSQnRCTHdfUndRT2huVWFfSkpCd3RHXzBHdVRYUUR2VWpDdWtvUm4wYWFRbWtMZV85dkw2a25oU3oxNlRkNW1DVU5VY2lfZXppUXJOTFc0b09DMzN0T1dLdzQ4UUhUcmpqRUZlUl9GWnN4RDg3NWZpS0drT1ZDcE9pRUc2dTN1Nk1ZUk5vQl81YzhwV2hCd3Q0NHFWWDFLR0FlU2g1TzYzOUNkM3Z4bEVGa2RBTXNRUTRyYTBNWW83S2Nsd3M1SlhHZ0NnZHVfRtIB7wFBVV95cUxPMTZudmc4NWx0ZjRneUN1S3Bwd3MtYkNqR3pIRGFKSDQ1NlZXb1k5UnNTQXhseDBTUGpCZVBuejl1bFVrYXIwTFJpQjRfR2R1dEg2RXZOakwtQmdVaWVodnltUElaV09obG1WbVFHdzZ0V1k0S25kT3EtQTMyYjFyN0ZLSnBzOVlzTl9aYjI0TVlEZDhFb3doWkFZNXlIVkxfcUxHQkR4R2xNWU44WWlJWlhFTDdxZTZMdXd6YzRxTlJHYnJwd2xqLUZERWEyOXF1dGpBMEpybkpweWVlZk44ZUprZ3U1Y2dMMDdfU3dnZw?oc=5",
+    "d": "2026-12-31T10:41:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
+    "d": "2026-12-16T08:00:00+00:00",
+    "f": "La Ecuación Digital",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
  "last_changes": {
-  "checked": "2027-01-01T04:07:18.439641+00:00",
-  "baseline": "2027-01-01T02:38:27.415005+00:00",
+  "checked": "2027-01-01T04:20:35.660439+00:00",
+  "baseline": "2027-01-01T04:07:18.439641+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-    "d": "2027-01-01T03:00:00+00:00",
-    "f": "Gestión",
+    "t": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUhpeUpSQnRCTHdfUndRT2huVWFfSkpCd3RHXzBHdVRYUUR2VWpDdWtvUm4wYWFRbWtMZV85dkw2a25oU3oxNlRkNW1DVU5VY2lfZXppUXJOTFc0b09DMzN0T1dLdzQ4UUhUcmpqRUZlUl9GWnN4RDg3NWZpS0drT1ZDcE9pRUc2dTN1Nk1ZUk5vQl81YzhwV2hCd3Q0NHFWWDFLR0FlU2g1TzYzOUNkM3Z4bEVGa2RBTXNRUTRyYTBNWW83S2Nsd3M1SlhHZ0NnZHVfRtIB7wFBVV95cUxPMTZudmc4NWx0ZjRneUN1S3Bwd3MtYkNqR3pIRGFKSDQ1NlZXb1k5UnNTQXhseDBTUGpCZVBuejl1bFVrYXIwTFJpQjRfR2R1dEg2RXZOakwtQmdVaWVodnltUElaV09obG1WbVFHdzZ0V1k0S25kT3EtQTMyYjFyN0ZLSnBzOVlzTl9aYjI0TVlEZDhFb3doWkFZNXlIVkxfcUxHQkR4R2xNWU44WWlJWlhFTDdxZTZMdXd6YzRxTlJHYnJwd2xqLUZERWEyOXF1dGpBMEpybkpweWVlZk44ZUprZ3U1Y2dMMDdfU3dnZw?oc=5",
+    "d": "2026-12-31T10:41:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
+    "d": "2026-12-16T08:00:00+00:00",
+    "f": "La Ecuación Digital",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2027-01-01T04:07:18.439641+00:00",
- "updated_lima": "31/12/2026 23:07",
+ "updated": "2027-01-01T04:20:35.660439+00:00",
+ "updated_lima": "31/12/2026 23:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -139,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "cepal",
@@ -209,7 +233,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
@@ -289,6 +313,17 @@
    "src": "elcomercio",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUhpeUpSQnRCTHdfUndRT2huVWFfSkpCd3RHXzBHdVRYUUR2VWpDdWtvUm4wYWFRbWtMZV85dkw2a25oU3oxNlRkNW1DVU5VY2lfZXppUXJOTFc0b09DMzN0T1dLdzQ4UUhUcmpqRUZlUl9GWnN4RDg3NWZpS0drT1ZDcE9pRUc2dTN1Nk1ZUk5vQl81YzhwV2hCd3Q0NHFWWDFLR0FlU2g1TzYzOUNkM3Z4bEVGa2RBTXNRUTRyYTBNWW83S2Nsd3M1SlhHZ0NnZHVfRtIB7wFBVV95cUxPMTZudmc4NWx0ZjRneUN1S3Bwd3MtYkNqR3pIRGFKSDQ1NlZXb1k5UnNTQXhseDBTUGpCZVBuejl1bFVrYXIwTFJpQjRfR2R1dEg2RXZOakwtQmdVaWVodnltUElaV09obG1WbVFHdzZ0V1k0S25kT3EtQTMyYjFyN0ZLSnBzOVlzTl9aYjI0TVlEZDhFb3doWkFZNXlIVkxfcUxHQkR4R2xNWU44WWlJWlhFTDdxZTZMdXd6YzRxTlJHYnJwd2xqLUZERWEyOXF1dGpBMEpybkpweWVlZk44ZUprZ3U1Y2dMMDdfU3dnZw?oc=5",
+   "d": "2026-12-31T10:41:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "seguridad"
   },
   {
    "t": "IA y empleo: una ganancia que hay que saber cómo usar",
@@ -1369,6 +1404,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
+   "d": "2026-12-16T08:00:00+00:00",
+   "f": "La Ecuación Digital",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
    "d": "2026-12-16T08:00:00+00:00",
@@ -1376,17 +1422,6 @@
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
-   "d": "2026-12-16T07:32:13+00:00",
-   "f": "La Ecuación Digital",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },

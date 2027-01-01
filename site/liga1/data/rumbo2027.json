@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T02:19:30Z",
+ "generado": "2027-01-01T04:19:52Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,28 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Se confirma el inicio de la Liga 1 2027: fecha, formato y novedades del torneo peruano",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHVKc0FFaTJfR3NpNHB4amdNNDFtSjdmSFZzWGZNUjRoalVuRmE0WVFPbVRLeDdjMWhjeXl1WDdxSmFCMTZtdFdydEhwVVZTOXAzVm5wakE0aVZxLTZNR1hVSUdWeWYxY09rekNHaTNyNzRYYi0yOFZEcktRSHo2U1RNdkh1TndoZ3N0ZWxwVmFPNE5TSk05Tmk1SDFGRllPZk9HNzRZNzFKNmRRVFdXdnQ5MHdXLUI2YXNKaFAxTHFLZlRuNVpJT0NqSE9fSFg30gHWAUFVX3lxTE8tOWRBWGNCdmdadmpYX1BIeVlEdElTQ2hVaUI4dVpNVW9veWYxRFY2NGlJQS1mRnNJa1lCVy1nMExxVHNEV0Y3c1ZrTHRRdEFjaHl1ZndIY2tUYlZXb1VQMjJGZzhWVlRPb193ejQtUjhIZmhPQ3FSS1hrVUliYnlOMTFmdHJib2llS1kzbWVZbFlrdU9VTzBGNENrcnB5M2szRUZZY1RxdEdHOGQtcHI5czUtTExBM2gxTm1jZGlUaVdmeDFjekFhY2tGdjNTUzU1UG12dHc?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2027-01-01T02:05:09Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Fichajes de Universitario 2027 EN VIVO: altas, bajas, rumores y renovaciones confirmadas",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdU4tdmdCYVdvLU9XNkhBMU9UTmJ4LVo1Nnk4VUROSGQwNDN2Tkx1Nmk0UFZWT0RCeEl2N1JrNFAtY1F2MXZIVG9YSjM4UkdwUFctcTgzMkZhWEFCdHpBY0ptNjFFcHY2aENhejVIbDNXc1BEbGpZWFptcFIwMEZPaTgxcUlLanE0V0JlNjJSa2I3VGNscmhaOEp6TTFFVlZxT3VjZWtxRHdnbl9nR1pWRUJSTW0xRjFGUDVnTk1EOHUwYzFIRXd2UzYxc0I0OUlhbUJabXd2MVllSUHSAe8BQVVfeXFMTzFUTUQzSTFubnNwVkJwVGFDVjlXcFpEX1dCOHdpRjhlRlhVaUFubERfNkZkRi05TWlTVmVZZmc4LW1jV3NDd2tWY0JJNHJKSm4xaGxGdVAwZjlJVkxRMFQ5SEs5endncko4NHp6MVpBR3lON0dCLXdKTlJFcVVxX0Yyc09BcUZPOWltaTUwWXNsczZ1anI4MUpCQ01qOEcyXzd1SnI3SVpvN1FJOG5tLWFWV2t2NUNOOS1yeEVmRjZTMG1hb05hcnF1OTFXcnl2NEh0YmUzVWhHTGZWMWJlVDd3ZTVXY2tORVdZTm1tWVE?oc=5",
+   "source": "Depor",
+   "source_url": "https://depor.com",
+   "date": "2027-01-01T02:00:00Z",
+   "section": "mercado",
+   "type": "resumen",
+   "rumor": true,
+   "u": true
+  },
   {
    "title": "¿Cuándo comienza la Liga 1 2027 y cuáles son las claves del nuevo formato del campeonato?",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONlNfdFNVLXU1blllSWxOc24tdHl4bDFWZGg3Mkh6UmVnZFE4dE9CRWtNeEdTcUNnaUxPencxMGtlMUhkdElxNW9IcGtsSTBwS3phRklxR2RIeTVmX3NTblZzOFdza2JFeDcyU3BPaWhfNHJMaFBkbWhCdHh2MkRRWUkzXzNWN2Q3ZEh6T1VUNDgxQTlYcnVWTnM2QVROUFoxV1AyMzFhSTY3ODU0Rnk4U2tjY0ZNcWRhSmxZcnl3X2F3MmlkcFFfN04tdGtEVEQ1TDB3cTBmUmNCUFU3a2NvdUdCeG81eXZndjNrM0NhTE1xLUJLRzNmS1pCb3RfUdIBkgJBVV95cUxPc3VsSFFORW16V29BTEFZRnpqTUVkLWR5Sl9Qd2ZLOVVlVDcya3JkMEZXaU1IM1Fid0xzV19neUtQOEl2ZzBMdEZob2d1clpMREJHclJVRjFPYnFCekZmVF84SWd5THoybUFuX2ZKU0pKYjdYWmZFWDJCUVNZMHlBQ2lYWDNueDUzWmxEWms1N21kMXZMQ0ZEUkc5dHk0T1E1VDJfdFlVdF9IbGt2QUpod1RKVFJPS3dDc0t4MlJNclFxNjd6NXZOczY2aDBQVER0ZGRSdEhVcUVNTjgzS2Vrejd3TjlycEViOWxoQnNZSHY2dTcwdVFOZWk3M1p6eC1fZGswWFVBR0hFMURXd05KUUtB?oc=5",
@@ -349,17 +371,6 @@
    "u": false
   },
   {
-   "title": "¡Fin de una era en la 'U'! Universitario anuncia la salida de Aldo Corzo tras una década en el club",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmJmNjd3bEhoQXdHallUVUlNcXFJX3kySm8zOGMtY1QwRFd1OEN5WEw2QnB0dXVfNHE4R0luNi1iMVFsZ1NZREpfNmRQOEw5SjJCbkNyUDBwWjFWcktIeHVTaWRpbnN4OGlJbkZXeTFlVmhYaDh3eXNvaEJ1OWU5Q2tXa2RZQVBLVDJudldwMlFRYlQ2OE04?oc=5",
-   "source": "Perú 21",
-   "source_url": "https://peru21.pe",
-   "date": "2026-12-30T13:42:35Z",
-   "section": "mercado",
-   "type": "salida",
-   "rumor": false,
-   "u": true
-  },
-  {
    "title": "Liga 1 2027: así serán los descensos si Sport Boys y Binacional no participan",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzU1WTNpMHZCbFRYcTJJS2paYjFTWlAtM3VUMFJ5emdsMHY0RHNYSmZESl9GVHBqTHZWTDNXXzBzNlRET1E4QlV0RVIzSU1KWVY5dGR6LThFWERURThkX2V2UEREZVpGT25UNFB5ZTdzSVFVYmk2TWZTM0xadWlCYmVWS09sYl9MYXc2aThEekM4cFAwNlE1d2ROWUp2UTFZbzBaYURsMXExTThqcHVpbnkyd2Q3OFhyZXpPMWdwVFPSAcYBQVVfeXFMTWJ0a3U0TXVSUGprT0tlNzBaaWZVNUplQ25hSlZTV3hNV21wcksxRUhoZXdIZUxQVmpSZDJCb2dPWk5pRmEtZXUzRW5ubTdZWldNc1ZYNDJSZTN0YnZGSjExcTlMZjZKazJHYVZkVUJ4TWxrbFF6MFg2dVU4M09XX2t0ZlplMVZQbXkxOFppdnVtcU8wRXZZZzl3NDVWMEhpb29pd1Y1cWdBZmJvSnlRSTVIb0FuVjE3bUtLZExURWh1VDdiWmlR?oc=5",
    "source": "Diario Libero",
@@ -387,17 +398,6 @@
    "source": "Futbolperuano.com",
    "source_url": "https://www.futbolperuano.com",
    "date": "2026-12-30T02:51:57Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
-   "title": "La Liga 1 2027 ya tiene fecha de inicio confirmada: el número de equipos y descensos sigue sin definirse",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNanp4Rm9lUGtoWmJNN3Q1VktVZVJtc3paWUtwLVk2cjRCbTVxZlVrVEc3RWhmcUJNY2RyTjlpREJUQ0ZoVFlnM01QWWlUVU1pNGdtWDJlRFRNaVVfbjhZLWRXU2JnSUpxczJJVGtnNVJIVGNkTktSeUdOOHNTMkRsck9xUlFoN0k1eE1VSmNCZ3Jvbnl0SndZdFlTV0pSbTBxVDlWUUo2SXd3TnMtV01hdjU4bHZBRDBoRVV1TFBnNE9GOW9MVUFsQjg5VDBtamNjYmpWTTQ1bm11Wi1yZTBYMjhuUGRQTlpz0gGDAkFVX3lxTFA1eXZYV1VCbnpDeFotWVFpU05SVXNHaUROTTNqeUljbDdNcEJjcWVlX3dqVjE4bDU5dVBaV3BCeXY3d0xIaXVHbWl2M0VjYTFWQnNNZ1lKdm05dVQ4NHhzQy1NTy1LazNSV0RMbVlhMFNLeEJRMXNXQXpUQ3pWQnRYYmgtQm40bXc4dFl2QmJoMFdHVC1aWV9WUWExMUFZU2JPYjBNb2QzUlllY2pQaDFlQzlVcGJvZzJkS0RxTTM0OS1xTlUtVTFPZmtLakI5Tk1oNmRLUEJaQ1BMNHV1QWV5dzE4VTdCV1JubGxteW1MVmFHbG1LZkVxQ0R3VlN1STFNckU?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-30T01:26:00Z",
    "section": "liga1",
    "type": "liga1",
    "rumor": false,
@@ -562,7 +562,7 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "78 titulares 2027"
+   "detalle": "79 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -574,7 +574,7 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "38 titulares 2027"
+   "detalle": "39 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
