@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-01T12:20:14.123675+00:00",
+ "checked": "2027-01-01T12:37:08.070634+00:00",
  "changes": {
-  "checked": "2027-01-01T12:20:14.123675+00:00",
-  "baseline": "2027-01-01T12:07:10.817805+00:00",
+  "checked": "2027-01-01T12:37:08.070634+00:00",
+  "baseline": "2027-01-01T12:20:14.123675+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-01T12:20:14.123675+00:00",
- "updated_lima": "01/01/2027 07:20",
+ "updated": "2027-01-01T12:37:08.070634+00:00",
+ "updated_lima": "01/01/2027 07:37",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -105,8 +105,9 @@
    "site": "https://elperuano.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gobpe",
@@ -115,8 +116,9 @@
    "site": "https://www.gob.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "infobae",
@@ -145,8 +147,9 @@
    "site": "https://www.unesco.org",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 60
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "regulacion-pe",
@@ -176,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 51
+   "count": 48
   },
   {
    "id": "normas-latam",
@@ -196,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
@@ -2390,17 +2393,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
-   "d": "2026-12-06T08:00:00+00:00",
-   "f": "El Confidencial",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Juezas y Jueces analizarán implicancias éticas y ventajas de inteligencia artificial en servicio de justicia",
    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWUhWVzFnTFFFQTAwRVMyWGFzOWtkNEM2X3djSzBSN2dMRkRSX2xmcVBjT0FtYWlUTzJWVV9hUnUwRFdsaEo2dUlEWTF0WXptSHB6SVRHTk1Gblpnd21sQk5XRlhmRWdGM0IyMDJNZ1hHakpnbk5qWHREd1hBM2dBUHRGZ1FzS2liVUdNalRqcXlDN3JXMWx0UmlwQlJQWXhkWFBERmk0RktabVNfNTVKTnQ4cngwcElCTGZmMjBwcWFmQnZKVF8tVEpKcHJndHN6ZFpITzlkVHhXYngzbmdRSFlxYlU1VWd6MXVzZEtIbUQ?oc=5",
    "d": "2026-12-06T08:00:00+00:00",
@@ -2410,6 +2402,17 @@
    "src": "gobpe",
    "c": "etica",
    "topic": "etica"
+  },
+  {
+   "t": "Estados Unidos podría superar a Europa en la regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+   "d": "2026-12-06T08:00:00+00:00",
+   "f": "El Confidencial",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia",
@@ -3015,17 +3018,6 @@
    "src": "gobpe",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Las pymes españolas ante el AI Act: formar a sus equipos en inteligencia artificial ya no es opcional",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcDNhbVZ1Yl8wZ3RTWVhoLS1HRnJXazRkb1I4dnBrTk9xRHZYNUZHa3lUZUFWQTdJSzUyT0xfdUhzMHdXclpTUDRoazA2QnlPR0w1c1c2czNrd0RTRUNHWU1LV1ZnQUxjY2VKN1hKX3hVNlBhVGt5ZEVNTzRtRU5OWmRHXzRUdzJBSHNpYXluNXBnVlJTUTVudDVxeTVhLXpHYjNQbTR3RGFBc0p5aG1rbHBORVpUQVloLWE2bUVxVzY4YVZyX1ZvWkM3a29UWmVNZC1nLWNWSEJNaUpWcnAzY1ZUR2Y0bjlYNWRJ0gHwAUFVX3lxTE1BSzdsVDdJOFhvX2FkcnEycENpcXBWMkJnN3N0djJmdENmaFRHQjJoS0R6dWF6ZVBEa21FVGtMb3AzblFPYnpfQTBUOVVJMmw4Q3MyQ0dhTUlSbEhPR1JQZ3BtOHYtOV9PTnZxSDUyRGJVN1E2VkFGcWNSNzhEM2poSG9mMjZRZXdMcmZsa0k2ZlBpTHBBODFjckVJLVljMHhPWnRBcjAzZ0NNXzFYb2FwLXF4eE15STJiVWVDQ0pkNFo0MWI0NnZyMTF6SG82VUpmMzJPUWx6WXhLQ1RCOHFmRXNXcXQ5OWpCZk1yalB6ZA?oc=5",
-   "d": "2026-12-02T12:32:04+00:00",
-   "f": "Metrópoli Abierta",
-   "r": "Europa",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }
