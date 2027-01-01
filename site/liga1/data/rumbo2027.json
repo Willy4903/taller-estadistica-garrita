@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T18:19:13Z",
+ "generado": "2027-01-01T20:19:30Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "¿Cuándo empieza la Liga 1 2027? Fecha confirmada y las novedades del torneo peruano",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdC1LdHl2b3otc1BfOEhodnd3Qk40amszSDFGN3FKQU1ldWl1TFFHbVBFUlFRN2pJRTNrM0NleGxsOWFpMjJCajVWbWRLaWtURnJQNFZlaGRqcnAtWkVHQkxHb3VJcU9mM2Zha3JjU2w2bC13R3V2WXJkUTVpU2lPdU9jQ1plVGU4cWQwVXlpUVlrRWd4N0RDclY0RUF2UjJjSWNmVFl0emI0ck93OGExdU8xQmFzejFiMHVQOTdqQ011cGlxSzNLX9IBzgFBVV95cUxPWE5RNmZ3R0QwLWdnUjFYV2FnQ3lDbXBEXzk2Nm80QXFGT0dQamU5eE1IX0ZzVXZpS0xueENEVWRjSndpYmRjZHNyRTNOUGRnVmdwWk9YUUU4bUJPR19mYW9EX3FETllkSjRGc2V3VEstMzVtbW1NVjEtb25rODh6bkpBTTB6NmJkb05KUmpEMm96M1FYUlU1aWw1aXFuQ0VQd3ZuMTZ1Y0JqUTNxNVZfTFlYaVNpWE9SWDVxY0p3ZFJJTGZHUWRlUWRoSDFiUQ?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2027-01-01T19:54:34Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "Sport Huancayo y ADT con expectativa por Liga 1 - 2027 que inicia el 29 de enero",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTNtbnc0S1hCODQ1SDlVQTJOcVV4bmY1R2w1clk2bzQwUkEtdXNjWGphcHhvV0x1b19vV2RDMHlXTEptbnBtaHhRUHpQMExablpKSFdVYXdPUkVSTFNaTGV3OTA0MjhfdGtrSDBvdjBSOUhNRTYyV2ZGRzFfX1d0dENPbk9FejNOWFVlWFU1VmNUcWfSAacBQVVfeXFMUDV5elpvX1Utb0IzdW5MZGNSUWdmUmRwTkpZMW5ldUNPSS1ReHItOUtIZkNMWURoMjJFQVI4TFhKbUxfSG1xZEJUbU95N1FXWmgzTXd5UEdOblhCX0s3QnYyU1RCNkZaZDlvQ19Qb1dxYU5SWjRrTlZuSWhSN0I3RTM5TEJiY09jWGV2VUp1V3pZNERSa0xYWGlfVmV5a2dQcE5XcXdhTnc?oc=5",
@@ -404,17 +415,6 @@
    "u": false
   },
   {
-   "title": "FPF fija el 29 de enero de 2027 como inicio de la Liga 1 y deja abierto el número de descensos",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMaGcxTl9oMTY3Y3NyV25BRTlabTFqQ0JUZmx4MHZhX3VqaHFPa2hJcVJRQl9RWGk5ajdOZFM0SGVabDlKaTFsTE44cHNtMThQS0VzSnMyTUE2cmtGdWxlNGNQeEpXd0hBS1BDbmM2TGp0Yng3Zmc?oc=5",
-   "source": "Diario Ahora",
-   "source_url": "https://ahora.com.pe",
-   "date": "2026-12-30T03:04:03Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Copa Libertadores y Sudamericana 2027: calendario, formato y cupos peruanos",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZEdoZTJlMUlqUjJtSEtHdHpGMTk5eWdhbXNNODkzT1F4RHR3cU9mSmhnTHlBZ2JCSlN4QjJMQkhqX2JFNDNTT25pUjh3djdJNzBCZGFrUXpleGRtU2dVVXdqQmJDZ0M4emNtX3dHMmN0VkZqM25wUw?oc=5",
    "source": "https://zona.palmsbet.pe/",
@@ -566,7 +566,7 @@
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "11 titulares 2027"
+   "detalle": "13 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
