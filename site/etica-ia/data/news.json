@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-01T14:19:49.180109+00:00",
+ "checked": "2027-01-01T16:07:08.247806+00:00",
  "changes": {
-  "checked": "2027-01-01T14:19:49.180109+00:00",
-  "baseline": "2027-01-01T14:07:08.354743+00:00",
+  "checked": "2027-01-01T16:07:08.247806+00:00",
+  "baseline": "2027-01-01T14:19:49.180109+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-01T14:19:49.180109+00:00",
- "updated_lima": "01/01/2027 09:19",
+ "updated": "2027-01-01T16:07:08.247806+00:00",
+ "updated_lima": "01/01/2027 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -86,7 +86,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "andina",
@@ -95,8 +95,9 @@
    "site": "https://andina.pe",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "elperuano",
@@ -106,7 +107,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -196,7 +197,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
@@ -2971,39 +2972,6 @@
    "src": "elperuano",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "JANET TELLO GILARDI DESTACA LOGROS DE CORTE DE LIMA NORTE ENTRE ELLOS USO DE INTELIGENCIA ARTIFICIAL EN NOTIFICACIONES",
-   "u": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdVpCdlJLcThhSG5RYWEtZEFRRXdUQTFPaXhUSEVCNENtQUFMNGprM0UzWXJ5WTBwSW9hSWJlUDZVd001YklRSVBjaFhnT0lVb0MzVnZjbV9NT0RyR3N0TDFSeFZoTkU4d1hRdjNGb0NjVHNwSlh3NlJlSHJYaDktWmROak9TejAtVVZ2ZnNyT1laNWFJb2ROeG95VkJIY2JHVnAtZmpHYVVLeDZLR0NOaXQwbTZxdm54dVBrMkhRNUFnNmotVXYyekl0c3JPbU4zbk9aeFkxekIxRlVnRUdFV3I1N1lFNUt0UUxPLXN0a0UyeUFITVdQdWtqbnkybzVHdVlKVTd5UXM2YUI3cERwR3FsQXRJSHgyV25yYzk4YnQ4dklrWC1hMXFYMzV1NTA1YnBEX1JVOXB1OWpPNk5EcHpBdzlKSHoxSkdLX1dWTkF4b1NBUnc?oc=5",
-   "d": "2026-12-02T15:50:24+00:00",
-   "f": "Plataforma del Estado Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Notificaciones judiciales más rápidas: inteligencia artificial mejora la eficiencia de la Corte de Lima Norte",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRlVvZENPS1BCLXcyWE8zRWpOSVViX1ZVb3V6aFZvQ09wZjVLR29ZYmp2OTRkem1IT3RHaElVOFhYckZEU2gzNm1zd3pnRlRncUczSF9Xb1dmSkYtOTBTdV8tbW1URUxZZU1Rc2VrYkk2dXViNTFtTkEwSklVM08wSTN3YVpKVUdRZXJpeWI0Q3FXUEUwX1gwT0ZIN0lKYVZXNW9QTWpPRHQxZWQ4LVc3WFJfTGp0ek5HMFEwOFpkNFFVOFdnaVgtQjlTZGJxZXhJRHZOWjNrUk1zb0Z6?oc=5",
-   "d": "2026-12-02T15:41:00+00:00",
-   "f": "El Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "elperuano",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Pymes españolas: el AI Act ya obliga a formar en IA",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTy13VmF4enRxUXF5bHFoYWJLNHdsek1POTBuclhySkIzekswVTRpelJTUUZxUjNCdTJCbm5iY0V3RTlCME5qZHpZZEU4STl2M3ZncEJQUlFlTlNidF9VdjR5YUNWTjZsMUhUM1pfMlFRZGtDc1Bfa0h0MmJrTkp6OUMzNmQtUnU4?oc=5",
-   "d": "2026-12-02T15:21:38+00:00",
-   "f": "El Ecosistema Startup",
-   "r": "Europa",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }
