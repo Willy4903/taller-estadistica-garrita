@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-01T14:19:06Z",
+ "generado": "2027-01-01T16:19:31Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -84,6 +84,17 @@
   }
  ],
  "prensa": [
+  {
+   "title": "Sport Huancayo y ADT con expectativa por Liga 1 - 2027 que inicia el 29 de enero",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTNtbnc0S1hCODQ1SDlVQTJOcVV4bmY1R2w1clk2bzQwUkEtdXNjWGphcHhvV0x1b19vV2RDMHlXTEptbnBtaHhRUHpQMExablpKSFdVYXdPUkVSTFNaTGV3OTA0MjhfdGtrSDBvdjBSOUhNRTYyV2ZGRzFfX1d0dENPbk9FejNOWFVlWFU1VmNUcWfSAacBQVVfeXFMUDV5elpvX1Utb0IzdW5MZGNSUWdmUmRwTkpZMW5ldUNPSS1ReHItOUtIZkNMWURoMjJFQVI4TFhKbUxfSG1xZEJUbU95N1FXWmgzTXd5UEdOblhCX0s3QnYyU1RCNkZaZDlvQ19Qb1dxYU5SWjRrTlZuSWhSN0I3RTM5TEJiY09jWGV2VUp1V3pZNERSa0xYWGlfVmV5a2dQcE5XcXdhTnc?oc=5",
+   "source": "Diario Correo",
+   "source_url": "https://diariocorreo.pe",
+   "date": "2027-01-01T14:30:00Z",
+   "section": "liga1",
+   "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
   {
    "title": "Se confirma el inicio de la Liga 1 2027: fecha, formato y novedades del torneo peruano",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHVKc0FFaTJfR3NpNHB4amdNNDFtSjdmSFZzWGZNUjRoalVuRmE0WVFPbVRLeDdjMWhjeXl1WDdxSmFCMTZtdFdydEhwVVZTOXAzVm5wakE0aVZxLTZNR1hVSUdWeWYxY09rekNHaTNyNzRYYi0yOFZEcktRSHo2U1RNdkh1TndoZ3N0ZWxwVmFPNE5TSk05Tmk1SDFGRllPZk9HNzRZNzFKNmRRVFdXdnQ5MHdXLUI2YXNKaFAxTHFLZlRuNVpJT0NqSE9fSFg30gHWAUFVX3lxTE8tOWRBWGNCdmdadmpYX1BIeVlEdElTQ2hVaUI4dVpNVW9veWYxRFY2NGlJQS1mRnNJa1lCVy1nMExxVHNEV0Y3c1ZrTHRRdEFjaHl1ZndIY2tUYlZXb1VQMjJGZzhWVlRPb193ejQtUjhIZmhPQ3FSS1hrVUliYnlOMTFmdHJib2llS1kzbWVZbFlrdU9VTzBGNENrcnB5M2szRUZZY1RxdEdHOGQtcHI5czUtTExBM2gxTm1jZGlUaVdmeDFjekFhY2tGdjNTUzU1UG12dHc?oc=5",
@@ -404,17 +415,6 @@
    "u": false
   },
   {
-   "title": "Todo listo para la competencia: La Liga 1 tiene fecha de inicio para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWJqZF90QkZsTTFyUFpYYWZ6MFRoRkZydzI1a1JYeEh4am1EcjJ1TGZHNWtPajdfTExPdDhkSnhxM2lRakFhVW82SWQyb1pXX2NMRFhrR0J3Q1ViMDVwb1ljVFJFSkxUT2VtTmE3WVRBcXVrcHpVSmxXakd5YWpiVWdDempiUmVxMnhGU2RITVc5b3dGRksxRFBETVFWbF9ueFpYQjREMGVZTHM?oc=5",
-   "source": "Futbolperuano.com",
-   "source_url": "https://www.futbolperuano.com",
-   "date": "2026-12-30T02:51:57Z",
-   "section": "liga1",
-   "type": "liga1",
-   "rumor": false,
-   "u": false
-  },
-  {
    "title": "Copa Libertadores y Sudamericana 2027: calendario, formato y cupos peruanos",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZEdoZTJlMUlqUjJtSEtHdHpGMTk5eWdhbXNNODkzT1F4RHR3cU9mSmhnTHlBZ2JCSlN4QjJMQkhqX2JFNDNTT25pUjh3djdJNzBCZGFrUXpleGRtU2dVVXdqQmJDZ0M4emNtX3dHMmN0VkZqM25wUw?oc=5",
    "source": "https://zona.palmsbet.pe/",
@@ -554,11 +554,11 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "79 titulares 2027"
+   "detalle": "78 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "54 titulares 2027"
+   "detalle": "51 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
@@ -570,7 +570,7 @@
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
-   "detalle": "2 titulares 2027"
+   "detalle": "1 titulares 2027"
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
@@ -578,7 +578,7 @@
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "31 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
