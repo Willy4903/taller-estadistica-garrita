@@ -1,36 +1,49 @@
 {
- "checked": "2027-01-01T02:38:27.415005+00:00",
+ "checked": "2027-01-01T04:07:18.439641+00:00",
  "changes": {
-  "checked": "2027-01-01T02:38:27.415005+00:00",
-  "baseline": "2027-01-01T02:20:09.257494+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2027-01-01T00:19:50.322833+00:00",
-  "baseline": "2027-01-01T00:07:08.005715+00:00",
+  "checked": "2027-01-01T04:07:18.439641+00:00",
+  "baseline": "2027-01-01T02:38:27.415005+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2026-12-31T16:41:33+00:00",
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+    "d": "2027-01-01T03:00:00+00:00",
     "f": "Gestión",
     "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
+    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+    "src": "gestion",
     "c": "uso",
     "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2027-01-01T02:38:27.415005+00:00",
- "updated_lima": "31/12/2026 21:38",
+ "last_changes": {
+  "checked": "2027-01-01T04:07:18.439641+00:00",
+  "baseline": "2027-01-01T02:38:27.415005+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+    "d": "2027-01-01T03:00:00+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2027-01-01T04:07:18.439641+00:00",
+ "updated_lima": "31/12/2026 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "cepal",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 71
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -201,6 +214,17 @@
  ],
  "items": [
   {
+   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+   "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
+   "d": "2027-01-01T03:00:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/",
    "d": "2026-12-31T23:11:00+00:00",
@@ -208,17 +232,6 @@
    "r": "Perú",
    "s": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
    "src": "elcomercio",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-   "u": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-   "d": "2026-12-31T21:17:54+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-   "src": "gestion",
    "c": "uso",
    "topic": "uso"
   },
