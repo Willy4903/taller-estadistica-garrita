@@ -1,48 +1,49 @@
 {
- "checked": "2027-01-02T04:20:05.649837+00:00",
+ "checked": "2027-01-02T06:02:45.950033+00:00",
  "changes": {
-  "checked": "2027-01-02T04:20:05.649837+00:00",
-  "baseline": "2027-01-02T04:07:08.364273+00:00",
+  "checked": "2027-01-02T06:02:45.950033+00:00",
+  "baseline": "2027-01-02T04:20:05.649837+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2027-01-01T23:34:39.183128+00:00",
-  "baseline": "2027-01-01T22:19:46.413423+00:00",
-  "comparable": true,
-  "added_count": 2,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
-    "d": "2026-12-31T11:11:00+00:00",
-    "f": "Infobae",
+    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
+    "d": "2026-12-31T22:49:28+00:00",
+    "f": "El Comercio Perú",
     "r": "Perú",
     "s": "",
-    "src": "infobae",
+    "src": "privacidad-pe",
     "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "China presenta una ley de IA que permite apagar o destruir sistemas",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
-    "d": "2026-12-29T09:50:22+00:00",
-    "f": "Pasquale Pillitteri",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
+    "topic": "seguridad",
+    "change": "revised"
    }
   ]
  },
- "updated": "2027-01-02T04:20:05.649837+00:00",
- "updated_lima": "01/01/2027 23:20",
+ "last_changes": {
+  "checked": "2027-01-02T06:02:45.950033+00:00",
+  "baseline": "2027-01-02T04:20:05.649837+00:00",
+  "comparable": true,
+  "added_count": 0,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
+    "d": "2026-12-31T22:49:28+00:00",
+    "f": "El Comercio Perú",
+    "r": "Perú",
+    "s": "",
+    "src": "privacidad-pe",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2027-01-02T06:02:45.950033+00:00",
+ "updated_lima": "02/01/2027 01:02",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -259,7 +260,7 @@
   {
    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
-   "d": "2026-12-31T21:16:39+00:00",
+   "d": "2026-12-31T22:49:28+00:00",
    "f": "El Comercio Perú",
    "r": "Perú",
    "s": "",
@@ -2851,17 +2852,6 @@
    "src": "elperuano",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Jalisco: evaluación del estado de preparación en inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RDlKMkhmdDJudDhWQnBBbzFFdFpubHM5d3RiNTUtTktvM2p2akRQRFI1UkNZNld3a2g0Nmo3SUVwUTBva2FwT1NfN195LVcwZDk4STR2STE0a0VuV2hsT1ZnYldtd25QczctRA?oc=5",
-   "d": "2026-12-03T05:04:09+00:00",
-   "f": "UNESCO Digital Library",
-   "r": "Mundo",
-   "s": "",
-   "src": "unesco",
-   "c": "etica",
-   "topic": "gobernanza"
   }
  ]
 }
