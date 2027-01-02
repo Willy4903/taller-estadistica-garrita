@@ -1,25 +1,12 @@
 {
- "checked": "2027-01-02T06:02:45.950033+00:00",
+ "checked": "2027-01-02T06:07:07.667093+00:00",
  "changes": {
-  "checked": "2027-01-02T06:02:45.950033+00:00",
-  "baseline": "2027-01-02T04:20:05.649837+00:00",
+  "checked": "2027-01-02T06:07:07.667093+00:00",
+  "baseline": "2027-01-02T06:02:45.950033+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
-    "d": "2026-12-31T22:49:28+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
-    "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2027-01-02T06:02:45.950033+00:00",
@@ -42,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-02T06:02:45.950033+00:00",
- "updated_lima": "02/01/2027 01:02",
+ "updated": "2027-01-02T06:07:07.667093+00:00",
+ "updated_lima": "02/01/2027 01:07",
  "schedule_lima": [
   "01:07",
   "03:07",
