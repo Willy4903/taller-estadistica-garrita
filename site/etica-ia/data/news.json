@@ -1,37 +1,12 @@
 {
- "checked": "2027-01-02T11:18:10.660350+00:00",
+ "checked": "2027-01-02T12:07:08.404547+00:00",
  "changes": {
-  "checked": "2027-01-02T11:18:10.660350+00:00",
-  "baseline": "2027-01-02T10:20:16.680009+00:00",
+  "checked": "2027-01-02T12:07:08.404547+00:00",
+  "baseline": "2027-01-02T11:18:10.660350+00:00",
   "comparable": true,
-  "added_count": 1,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "México busca regular la IA con multas millonarias",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWlWUHhmYzE0S3pvZlpHN19UcElnNktwN3pSS2JMaGZQc05mTmFUM3p0NEctT29Od2N0WFc5SWg2X2F3dkV0azNfT1ZKSlM1Y1RubEpnZUhEZXdKUUhjdjZLcHlfUVI3SXR4X3BWRWdLaXNGX1pJVHZnb1RsUm5uR0wyOWRyOTJVMVRPanZneDZTaXdtSEd0VE8xVjgzZGs?oc=5",
-    "d": "2027-01-02T11:11:50+00:00",
-    "f": "El Sol de México",
-    "r": "Latam",
-    "s": "",
-    "src": "normas-latam",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
-    "d": "2027-01-01T10:00:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2027-01-02T11:18:10.660350+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2027-01-02T11:18:10.660350+00:00",
- "updated_lima": "02/01/2027 06:18",
+ "updated": "2027-01-02T12:07:08.404547+00:00",
+ "updated_lima": "02/01/2027 07:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -113,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -203,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -223,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 70
+   "count": 65
   },
   {
    "id": "normas-mundo",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
@@ -1448,17 +1423,6 @@
    "topic": "normativa"
   },
   {
-   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-   "d": "2026-12-16T08:00:00+00:00",
-   "f": "24-horas.mx",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
    "d": "2026-12-16T08:00:00+00:00",
@@ -1466,6 +1430,17 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+   "d": "2026-12-16T08:00:00+00:00",
+   "f": "24-horas.mx",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2863,17 +2838,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Janet Tello destaca logros de Corte de Lima Norte como el uso de la IA en notificaciones",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjVmaElkclk1WWN0aV93TmdhaEpCVy1laWxDOWVia193WkZhZE9MakdFTms5TXRsSTByUU5UQjM2MnRKeDRfQWdUQkpjTUliZ2V5Q05YTkJjMDhKLURLNjBoSktOOU02WnBDUy14QTRyaS1XLS1UenJEUWJpQW9pWHhQV2ZnTTRTTEN5bU5OXzNIRHNLR0VWSUQ5Nl9EX0JRQS1aVW9RbzhtQ2hRanVxRDEwMF8wSlIxUDRHWA?oc=5",
-   "d": "2026-12-03T11:57:27+00:00",
-   "f": "Agencia Andina",
-   "r": "Perú",
-   "s": "",
-   "src": "andina",
    "c": "uso",
    "topic": "uso"
   }
