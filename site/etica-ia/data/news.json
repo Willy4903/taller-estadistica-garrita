@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-02T16:19:44.536272+00:00",
+ "checked": "2027-01-02T18:07:09.564041+00:00",
  "changes": {
-  "checked": "2027-01-02T16:19:44.536272+00:00",
-  "baseline": "2027-01-02T16:07:09.652782+00:00",
+  "checked": "2027-01-02T18:07:09.564041+00:00",
+  "baseline": "2027-01-02T16:19:44.536272+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -53,8 +53,8 @@
    }
   ]
  },
- "updated": "2027-01-02T16:19:44.536272+00:00",
- "updated_lima": "02/01/2027 11:19",
+ "updated": "2027-01-02T18:07:09.564041+00:00",
+ "updated_lima": "02/01/2027 13:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -100,7 +100,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -121,7 +121,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "elperuano",
@@ -161,7 +161,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "unesco",
@@ -181,7 +181,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -211,7 +211,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "id": "normas-mundo",
@@ -2754,105 +2754,6 @@
    "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Agenda digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ090X3Q1VGRYaGZMMDkya1F2TGl5NHBwZEdxODctRXR2b01QWmloVGRJVk1LSkV6SXloR2FQc3NnUUZBQlF6YjRVWWFiSWx0VzctWEJDU29vQ0lhUk03Q3lhS0hOd3JRTkI2a2NxYTBmdUV2bHgwVWhFYkVqU2JtR2pPM19FYVVuRy1fMUQ1WDJ5TWpfUHhWU3J3TkRpaks5eHVFejFFR0RZZ295dHo0NzRxQlI?oc=5",
-   "d": "2026-12-03T17:48:28+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
-   "t": "Solo 8.3% de empresas peruanas logra escalar el uso de inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXJaMVFhaXUzdWFuSThiYUU1djlhNHo3dDVVMnFnbWJNeTNKVWdVczNrQjFzVlNEc0hnRDVlRlpuaWotRmtqdWN2Z1pBdEE0RlBQTzhKdWFvVDU0b1NuQ2J2MHptUHF5VDdtR3ZWQVF5YnhoRndPd2RPX0RXZlQ5ak94OGtiX21DUzVsVjRlV3M0d0ZEdGxOaGY0djdYVENnZG1zbnJPa2pyMnUzamFR?oc=5",
-   "d": "2026-12-03T17:10:24+00:00",
-   "f": "Revista Economía",
-   "r": "Perú",
-   "s": "",
-   "src": "uso-pe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Jalisco apuntala liderazgo en América Latina en IA ética con",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlBqUEtzVzVkNjZmdFQ0amw3b09qMndjR1hKT292RGxOYVdRQTc0WlBVNGVqcHUxUGVHZU9pY0s3M1loVm54dWhlLWxNekI5ZjZKbzJkMkotRHJXNnBOXzVORi11V25oMm5nNGtsY2NfSkUwR3JtbktFVHIxSU5IeGhPaWlKRkI5eTdFbWxIV1ZoSnh0WnRSZ2EzcmthOFR1M1JiN2FTR0t0QzBRRXJPWFE2N0tnMU0xa1dwRTA4dEVoYTlQ?oc=5",
-   "d": "2026-12-03T17:07:43+00:00",
-   "f": "UNESCO",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "etica"
-  },
-  {
-   "t": "Colombia | CoCrea propone una agenda de gobernanza de la Inteligencia Artificial para el sector cultural",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW4zZ29lV041al9OT0QybDJwTnVjcEZ1UE8tQWU0X05RdkhYTFg2YXZDN2Q2WFBoNUFqV21Fd0NrTWUtQm5nYXY2UU93OUdoSGF3Q1doeWxWOWRoZm5ZQnNTTEJLdWdacTc2UEYyeklLTE9yZTRBTHV3a1o1anZlV3kycXVUT3NkaHNjYURLSFNmbkh5Y3Q4UXJGSHhjOU1aYzc4QUx2YXNILVZ6NEZLZHk3ZUNkNFViT0pXbXR3SXM?oc=5",
-   "d": "2026-12-03T17:04:56+00:00",
-   "f": "DPL News",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
-   "t": "Compras navideñas: tres consejos para evitar fraudes digitales con inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekI5VURYR1VTR0gyenhINEhIMlFuS2VDZGZDSXg0YkgwUGhSX0JmcjVnSFNJTEhCMXRYaGp1NThUcDkzdzh5a053aGFXLVVNRkNTRTFVeC04TzNQelByZnQ5Ry1GWGpXbVBZbFBycVZPU1luMkVKRk5NdV93bTRQOWk4RUROX2hlY1dENkgwdElpdjlWQXF4aUlpR2loSmdjZ2xHYXE4QjBvcHdwTUtsUWlDNzZKY3REWDBZcENsY3lkV1k?oc=5",
-   "d": "2026-12-03T17:04:00+00:00",
-   "f": "El Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "elperuano",
-   "c": "etica",
-   "topic": "seguridad"
-  },
-  {
-   "t": "La presidenta Claudia Sheinbaum propone regulación de la inteligencia artificial en México para 2027",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWpXaGVUT1BZVmpBTUVueTFyeHg4c2RoRldYSzlyU3ZROTJYVnN3Q3YwOFlMMndnMzVYNWtHUk5WMmJ1QjU2SmQ1d0ZPMGdjUDdNdG1QcHFyakU2WWFYQndPOWhYeERCMXNTc3FOaFpUSGxFYk9kMXBYalVWTlk2MExGZjdLeE1ETmk0SlJFWVV2bVJKWko4aFVFc0tvREwxdEgydVFMNVA?oc=5",
-   "d": "2026-12-03T16:45:00+00:00",
-   "f": "Diario Presente",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "México alista regulación de la inteligencia artificial para 2027",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1lFVzI1QTl1MC1LMUFldnVTdWNINENhaXYxb2M5WEhPQ3VOM0lacTZWTS1mU0lycUhReU94cWQ5QVk1TE1NUHdiVTFfN0dVeXdweEgwVUpLTVlweUVROVFva0VvU01uUl9pbnBvbnRiaWUwZ1E4Z3ZyZF82SThiRk5NRFUwdXk2YkF6YmkzWF96b0tpNTlfTDdfWUlJdVJFV0QxbVdyeVlVNDlZdVJ0OFlR?oc=5",
-   "d": "2026-12-03T16:43:26+00:00",
-   "f": "El Horizonte",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "ITP capacita a empresarios de Gamarra en inteligencia artificial para potenciar la industria textil",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN3NxclpocVowYUhWWDFTWjhndXFsYjI2RXBtSGp1VTViWGpDeTdyRjdSbDd0NHM5Z21CVm5zQVpGUlozT0tybHFFa1Z2QWh0UDNpbHNfOEYzRGVLQ3plLVRobmJ4Qld2blYzal9OQU5vbzhjdmlXWHEyZ2p3YVVUTU9GTm1kYlhPa0d0QnVtWE1QLUQtSFZIX0ZWWTFPRXZ2ay1CWmlBLUN3N0xTV2wtNGJJaTEteE4yeGZES3l5ZG1hT1BYT2ZxUmo0Ylc4Xzg0aHJSYXNYckNWQmxzUTQwcWU3Q09aR1JJNHgtcw?oc=5",
-   "d": "2026-12-03T16:42:55+00:00",
-   "f": "Plataforma del Estado Peruano",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "“La IA amenaza a las matemáticas que protegen nuestra privacidad”",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/la-ia-amenaza-a-las-matematicas-que-protegen-nuestra-privacidad-noticia/",
-   "d": "2026-12-03T16:36:53+00:00",
-   "f": "El Comercio",
-   "r": "Perú",
-   "s": "En un mundo donde los algoritmos aprenden a fabricar mejores llaves, Latinoamérica no puede limitarse a comprar candados sin aprender cómo funcionan por dentro”, sostiene Omar Florez, líder del equipo de razonamiento automatico de LatamGPT en CENIA.",
-   "src": "elcomercio",
-   "c": "etica",
-   "topic": "privacidad"
   }
  ]
 }
