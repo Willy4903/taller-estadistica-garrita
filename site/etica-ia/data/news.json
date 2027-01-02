@@ -1,36 +1,97 @@
 {
- "checked": "2027-01-02T14:19:47.546133+00:00",
+ "checked": "2027-01-02T16:07:09.652782+00:00",
  "changes": {
-  "checked": "2027-01-02T14:19:47.546133+00:00",
-  "baseline": "2027-01-02T14:07:10.550176+00:00",
+  "checked": "2027-01-02T16:07:09.652782+00:00",
+  "baseline": "2027-01-02T14:19:47.546133+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2027-01-02T13:37:19.280982+00:00",
-  "baseline": "2027-01-02T12:20:15.663118+00:00",
-  "comparable": true,
-  "added_count": 1,
-  "revised_count": 0,
+  "added_count": 2,
+  "revised_count": 1,
   "items": [
    {
-    "t": "México busca poner límites al poder de la IA con multas de hasta 37 mdp",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWlWUHhmYzE0S3pvZlpHN19UcElnNktwN3pSS2JMaGZQc05mTmFUM3p0NEctT29Od2N0WFc5SWg2X2F3dkV0azNfT1ZKSlM1Y1RubEpnZUhEZXdKUUhjdjZLcHlfUVI3SXR4X3BWRWdLaXNGX1pJVHZnb1RsUm5uR0wyOWRyOTJVMVRPanZneDZTaXdtSEd0VE8xVjgzZGs?oc=5",
-    "d": "2027-01-02T11:11:50+00:00",
-    "f": "El Sol de México",
-    "r": "Latam",
+    "t": "Shadow AI: el ‘secreto a voces’ de la IA que ya usan los empleados en empresas peruanas",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2027-01-02T15:25:05+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "De ChatGPT a los bebés genéticamente modificados: Sam Altman apuesta junto a su esposo por el ADN humano",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2NUaUdpQmswMmtzeVk5V0ZsRV92OWVaWEtOWVlrWVhzbk9sOUthU3hwZzdrSEQydXFLVGZCQnZ6dkdrLUV3RlVRNHRpQWs5U1ZvVTRCZHVKcVhDZTRRWjliOFlMZUl3dUpLZVVZSV9HWElrdjI5MTU5Wnh5TEdnaTNwamwydUIzTmtwVU5NR1c0TG05eVpacERhS3JiOElTSzF4eTlQRU1CY1A5VWw5ZzlJYlNNVzRZZ05sNlY4MFpyeGF2U1UtS1dyeEJ4anFDdWY0ZkFqOTJpZjR3NWfSAfgBQVVfeXFMTnNFdk9sYi1ubHpyRTRPSEc1ZTRJLVVkTmcyb1B4cmUtcUxyWmphREZTS2hPTkZ0VVN5RnNPZEQtZXpTeDRWaU5TOVpjaGZrSUwxOEJyaVdkUHVEdTY5QVZtWXl6VG1vLUM0QzYyd2FUNThCQmE2UWQ4X3ZyMXQ1a2JGQUpHYlFGeWxrMHU2X0RVYUJlaG1HVi1Tc0QxYlEweGhIdno4aFRvbVg1SlF1cUF4eFI1WWhDdHIwTThEcURTaUhYZ1NnQjdvU3pXWmc2TFM0eTNmMjNBeGdadFM0N2U4bm1meTNSWE5NMjdyd0xjdmhUUS1RRmc?oc=5",
+    "d": "2027-01-02T12:56:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
     "s": "",
-    "src": "normas-latam",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-30T12:00:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
-    "change": "new"
+    "change": "revised"
    }
   ]
  },
- "updated": "2027-01-02T14:19:47.546133+00:00",
- "updated_lima": "02/01/2027 09:19",
+ "last_changes": {
+  "checked": "2027-01-02T16:07:09.652782+00:00",
+  "baseline": "2027-01-02T14:19:47.546133+00:00",
+  "comparable": true,
+  "added_count": 2,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Shadow AI: el ‘secreto a voces’ de la IA que ya usan los empleados en empresas peruanas",
+    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+    "d": "2027-01-02T15:25:05+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+    "src": "gestion",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "De ChatGPT a los bebés genéticamente modificados: Sam Altman apuesta junto a su esposo por el ADN humano",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2NUaUdpQmswMmtzeVk5V0ZsRV92OWVaWEtOWVlrWVhzbk9sOUthU3hwZzdrSEQydXFLVGZCQnZ6dkdrLUV3RlVRNHRpQWs5U1ZvVTRCZHVKcVhDZTRRWjliOFlMZUl3dUpLZVVZSV9HWElrdjI5MTU5Wnh5TEdnaTNwamwydUIzTmtwVU5NR1c0TG05eVpacERhS3JiOElTSzF4eTlQRU1CY1A5VWw5ZzlJYlNNVzRZZ05sNlY4MFpyeGF2U1UtS1dyeEJ4anFDdWY0ZkFqOTJpZjR3NWfSAfgBQVVfeXFMTnNFdk9sYi1ubHpyRTRPSEc1ZTRJLVVkTmcyb1B4cmUtcUxyWmphREZTS2hPTkZ0VVN5RnNPZEQtZXpTeDRWaU5TOVpjaGZrSUwxOEJyaVdkUHVEdTY5QVZtWXl6VG1vLUM0QzYyd2FUNThCQmE2UWQ4X3ZyMXQ1a2JGQUpHYlFGeWxrMHU2X0RVYUJlaG1HVi1Tc0QxYlEweGhIdno4aFRvbVg1SlF1cUF4eFI1WWhDdHIwTThEcURTaUhYZ1NnQjdvU3pXWmc2TFM0eTNmMjNBeGdadFM0N2U4bm1meTNSWE5NMjdyd0xjdmhUUS1RRmc?oc=5",
+    "d": "2027-01-02T12:56:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "etica",
+    "change": "new"
+   },
+   {
+    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+    "d": "2026-12-30T12:00:00+00:00",
+    "f": "El Vocero de Puerto Rico",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2027-01-02T16:07:09.652782+00:00",
+ "updated_lima": "02/01/2027 11:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +117,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "gestion-tec",
@@ -76,7 +137,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "elcomercio",
@@ -106,7 +167,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -126,7 +187,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "cepal",
@@ -136,7 +197,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "unesco",
@@ -166,7 +227,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -176,7 +237,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -200,6 +261,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Shadow AI: el ‘secreto a voces’ de la IA que ya usan los empleados en empresas peruanas",
+   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "d": "2027-01-02T15:25:05+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "De ChatGPT a los bebés genéticamente modificados: Sam Altman apuesta junto a su esposo por el ADN humano",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2NUaUdpQmswMmtzeVk5V0ZsRV92OWVaWEtOWVlrWVhzbk9sOUthU3hwZzdrSEQydXFLVGZCQnZ6dkdrLUV3RlVRNHRpQWs5U1ZvVTRCZHVKcVhDZTRRWjliOFlMZUl3dUpLZVVZSV9HWElrdjI5MTU5Wnh5TEdnaTNwamwydUIzTmtwVU5NR1c0TG05eVpacERhS3JiOElTSzF4eTlQRU1CY1A5VWw5ZzlJYlNNVzRZZ05sNlY4MFpyeGF2U1UtS1dyeEJ4anFDdWY0ZkFqOTJpZjR3NWfSAfgBQVVfeXFMTnNFdk9sYi1ubHpyRTRPSEc1ZTRJLVVkTmcyb1B4cmUtcUxyWmphREZTS2hPTkZ0VVN5RnNPZEQtZXpTeDRWaU5TOVpjaGZrSUwxOEJyaVdkUHVEdTY5QVZtWXl6VG1vLUM0QzYyd2FUNThCQmE2UWQ4X3ZyMXQ1a2JGQUpHYlFGeWxrMHU2X0RVYUJlaG1HVi1Tc0QxYlEweGhIdno4aFRvbVg1SlF1cUF4eFI1WWhDdHIwTThEcURTaUhYZ1NnQjdvU3pXWmc2TFM0eTNmMjNBeGdadFM0N2U4bm1meTNSWE5NMjdyd0xjdmhUUS1RRmc?oc=5",
+   "d": "2027-01-02T12:56:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "etica"
+  },
   {
    "t": "México busca poner límites al poder de la IA con multas de hasta 37 mdp",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWlWUHhmYzE0S3pvZlpHN19UcElnNktwN3pSS2JMaGZQc05mTmFUM3p0NEctT29Od2N0WFc5SWg2X2F3dkV0azNfT1ZKSlM1Y1RubEpnZUhEZXdKUUhjdjZLcHlfUVI3SXR4X3BWRWdLaXNGX1pJVHZnb1RsUm5uR0wyOWRyOTJVMVRPanZneDZTaXdtSEd0VE8xVjgzZGs?oc=5",
@@ -421,6 +504,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
+   "d": "2026-12-30T12:00:00+00:00",
+   "f": "El Vocero de Puerto Rico",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "De Musk a Zuckerberg: quiénes son los CEO citados por el Congreso de EE. UU. debido a la seguridad de la IA",
    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXY0cS1nakFOWFNTYVBTSHV5RlZ6U1B0d014eUxKMDdQOFVmNzJLY0N5eDFZNjNITUwwSjU2Rll4dnozR0wyNUQzN1JRajdTTHhuVGc0aFNPTFN0SFNadTR1VF9RQ2pZMkhNYlZXemdGazE4U0N1MHBIaXM3aVJGMlU1Yy1xLVZGZkNLM3g1cnBhYUVqaFluMEZYLVRMN0ZJR0tFbmo0bDd5STlWcGRGQ1ZtU05JYUFnb2I1YlZoVVRfdm1NS1IyMjRFWE13djZsYXZWNWZXWHd3alpBbEdn0gH6AUFVX3lxTFBXZlQwVERvQ2g4SzkzRGs4ai0wOXlON0oxNnZnb1BEVDRyR1NiV01mZVNyMkF2OEF4bkVRd3dYalVUN190Vm02eVFGY0RkejJlSFNQRjJtSHhYVTg0VW5tTlZ6ZGp3Z3I0ZTVCWE5Va0lIVHZuUTVTSlJIMGdCaUNEejJ6V0tIYWVfeGk1Vm93RjlUTzFHRGdsb3JBQjNBT202MzViZ1Rmdm1RX29jQ2VKbElLR19TUzVFdktQeUZueFlBN21ZTFJPZEJtaVdqUDYzTXhCbUttYnNZdjVwTlFra1NjRnhaUFAzUUR6MmVYdVkyUENyTWg5c2c?oc=5",
    "d": "2026-12-29T23:09:00+00:00",
@@ -430,17 +524,6 @@
    "src": "infobae",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-   "d": "2026-12-29T20:36:00+00:00",
-   "f": "El Vocero de Puerto Rico",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
   },
   {
    "t": "La inteligencia artificial aplicada a la catalogación bibliográfica : retos, herramientas y oprtunidades. Implicaciones éticas de la inteligencia artificial en bibliotecas. Biblioteca hacker, inteligencia artficial y…",
@@ -2806,39 +2889,6 @@
    "src": "elcomercio",
    "c": "etica",
    "topic": "privacidad"
-  },
-  {
-   "t": "México: la CTM plantea cambios fiscales, mejoras salariales y regulación de la IA en el trabajo",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUx6X29vQUVzSTRuNVp2d1E5Yk4zUnZSU1otdlNyNEtNYVJqd0NaRVdTbmNDQWc4VERVNXFQS09zTDNOejQtdjlGVC0yeGJmLVdfeWRGQzEzektQRGJoVVhPdkR3R0ZNYndXbHFNSFJJSF9oU3EyYmJadjBYT1dIYWllSExQVktIb0hVN3BQUDhISkpRTVJyTjdJTVEwU3V0cmp1dHhzUXBXS3hWUU9Nc3gweVR0UG1ub0Rz?oc=5",
-   "d": "2026-12-03T16:05:20+00:00",
-   "f": "Latam Gremial",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Sheinbaum anuncia foros sobre regulación de la IA en México; serán el próximo año",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajYwcElpSVg2S25IOGJiLTYwNHRhc3kzdkYxejVkUEg5NlJMM0ZManI2ZHlYYVVGR2FUUXZjMnZmRVFOdE9FRGIwcWx3QzhucEFUc2R4Vnlhak5mOXh3M0V5Z1RvUEtwQTBkNTc0bnVPeTZHUGFHSUhvb0RIekhXbGdsTkFoYkNFZHNsaV9OWDNzY0FOVVRMakxFbG5hVjhMSHJ5ZTNsd0tKYmFvR1plRWFLNTVYQXRVUUxsUzBiUU94NTdscFVN?oc=5",
-   "d": "2026-12-03T15:42:00+00:00",
-   "f": "La Jornada",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "ITP capacita a emprendedores de Gamarra en inteligencia artificial para potenciar la industria textil",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXk1UDZZQjFVWmQwTHJYQWFIbmdRaV9TaF9WTEQ5QndvRExNdUFkelVpVnlSU1BObzRxa2tsZDZhSXk1cTl4Y0kycUUyQ2dYRE14V3YySEtnMW81eE0tQzk3dmotVUJFRFdRREYtTzdDRWZMbzVOV3dYeUxLOXV2b3pHM24yZG1WWDYteG0tc1lGU2ZXaVNiMklVMEFORW03UmhtRVlfNGVLQnZEalhPZWxKVkFRN2hyZFVJb05sN2pSWjlLM284SlJ6QlNmNmJJaGQySkk2c3FpR1BzSnVOSVctRXA4WmZy?oc=5",
-   "d": "2026-12-03T14:43:05+00:00",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
