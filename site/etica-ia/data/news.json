@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-02T00:20:19.208034+00:00",
+ "checked": "2027-01-02T02:07:07.293166+00:00",
  "changes": {
-  "checked": "2027-01-02T00:20:19.208034+00:00",
-  "baseline": "2027-01-02T00:07:09.016086+00:00",
+  "checked": "2027-01-02T02:07:07.293166+00:00",
+  "baseline": "2027-01-02T00:20:19.208034+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2027-01-02T00:20:19.208034+00:00",
- "updated_lima": "01/01/2027 19:20",
+ "updated": "2027-01-02T02:07:07.293166+00:00",
+ "updated_lima": "01/01/2027 21:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +118,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -178,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 94
   }
  ],
  "items": [
@@ -2873,28 +2873,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
-  },
-  {
-   "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
-   "d": "2026-12-03T01:43:17+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Instagram limitará difusión de contenido creado con IA que no esté etiquetado",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0hFZmltZmtaYTRKT2xFcmxlaUlxeWFUdW9YVjNCeHhoUWZ5Vi1pUFI5a0VzbllvdWVaLTMzbm9BbDJoT2wyTkVCSEh1NzhGNzd0aE54VXNJRGZRN3FIVjFmdWFNbG1Kblo4TGpLRjJTSGlVMHR1T1F1YXI3eUlZSVpnckVtRUpsNjBuNHdtSGwtUm9mQl9PWVZNZ3B0a1J5WE91WWVzYm5JeS02V21RUnhWTzlYODQ?oc=5",
-   "d": "2026-12-03T01:30:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "etica",
-   "topic": "seguridad"
   }
  ]
 }
