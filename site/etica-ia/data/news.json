@@ -1,37 +1,12 @@
 {
- "checked": "2027-01-01T23:34:39.183128+00:00",
+ "checked": "2027-01-02T00:07:09.016086+00:00",
  "changes": {
-  "checked": "2027-01-01T23:34:39.183128+00:00",
-  "baseline": "2027-01-01T22:19:46.413423+00:00",
+  "checked": "2027-01-02T00:07:09.016086+00:00",
+  "baseline": "2027-01-01T23:34:39.183128+00:00",
   "comparable": true,
-  "added_count": 2,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
-    "d": "2026-12-31T11:11:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   },
-   {
-    "t": "China presenta una ley de IA que permite apagar o destruir sistemas",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2RfdE5CbG9CbkcwWmN3LW1jcjQ0Yl9ZcmZOeFF5S3ZlczY0TjdzUTFMeEFSNVJRXzU5SF9zS3BBM3hkakVkNDRMTHJOcloxRWtiQ3Jaekx5U0hlbEFUdWRaTnNTVUp1VmhLTUhqQklmdXA0OGROMjNEUXhsTGNZdWRISnMwQ0VNQWVnUkhjclpuV281TXNIUkxQTQ?oc=5",
-    "d": "2026-12-29T09:50:22+00:00",
-    "f": "Pasquale Pillitteri",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
   "checked": "2027-01-01T23:34:39.183128+00:00",
@@ -66,8 +41,8 @@
    }
   ]
  },
- "updated": "2027-01-01T23:34:39.183128+00:00",
- "updated_lima": "01/01/2027 18:34",
+ "updated": "2027-01-02T00:07:09.016086+00:00",
+ "updated_lima": "01/01/2027 19:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -173,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "unesco",
@@ -203,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 44
+   "count": 42
   },
   {
    "id": "privacidad-pe",
@@ -213,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 48
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -233,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
@@ -2920,28 +2895,6 @@
    "src": "gestion-gn",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "Dengue: plataforma desarrollada con IA busca alertar sobre posibles brotes antes de que ocurran",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmRPYkxQbkczX0xDQVlUQ2hhRTNkcV9aWjRyWVVlM0ZsWGdKbDlkNTlMLTNtNVNoRzhKNnpZVkg2R0JRZ2F0M1FZbFpINVVwNjAyWU5BRE5fOGNzaDF5amRLSzVsSEJKUDdUY1QzLVlmbjBab1BqM21fd1l6OEFzbmVLWVJyOFppazg3aWR5U2xKZ0tlZ3hNc1dNV0VpbHc0eGRBN1NubVB0RjZFaGRzd0NFYktNdEpWbzd6SnBnZFVTMnM?oc=5",
-   "d": "2026-12-02T23:52:00+00:00",
-   "f": "tvperu.gob.pe",
-   "r": "Perú",
-   "s": "",
-   "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
-   "d": "2026-12-02T23:46:59+00:00",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "r": "Latam",
-   "s": "",
-   "src": "cepal",
-   "c": "etica",
-   "topic": "gobernanza"
   }
  ]
 }
