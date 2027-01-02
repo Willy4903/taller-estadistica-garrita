@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-02T09:19-05:00",
+ "updated_at": "2027-01-02T11:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -390,7 +390,7 @@
        "title": "André Carrillo será el flamante fichaje de Alianza Lima para la Liga 1 y Copa Libertadores: \"Dos años\"",
        "outlet": "Diario Libero",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFFTOXFsYnZPdTZocjU3MkJwcVNjT1Qya0E3Z0p2ckM2dGtfRHJEYmlwS05Pdm53RUE0OHRwUkFFTHhEMDZLQTZOUlppY2VCbWVrTEcxRE95MUtWY2taMWhUdlN6eXhjakV5YUd1eHZGZ1YyRFNpdW1yMURrSEw5NVk5RGptOXhDck1YZGg3Z2FwcWwzTlNmWC1NV0pHZ1BydUFKc2g2dmh3cHlTNE9EOTBiNHFkS0otTmI5OERMNHF0X1l6eGFBVFJRSlNhaC1EdU1yYkI5MHRFRXpscldxSmZVcHFWQdIB6wFBVV95cUxNOWhobklxV2hiR3g1dFFmcEdtdHF5R2d4bFI2ZWgtX1haX2dodXN2TXFCX3NLM0ZleWtFSXpwUGUzbEw0WkJRdmExc2JjUFdMMGJXMVlxNHhzR1RLMzJ2VXFMcjVBbFE0bHVXNG9QQmVtbnBqblRfU3AtTmxYMU1CWVdyZlotSHZXeU44Z2J4YzlUTTdldE90RmI1S2hBMUlOV2VFR0prRm1oNUZ5czdvb2kzb1pqZ2htSlU2UWJyZllaeDZpRGJVVG9pNVE0N0o0aWtiLTVKbTlKNnI1ZE1EaFJsZVdyQXBwaTZZ?oc=5",
-       "date": "2026-12-24T07:33-05:00"
+       "date": "2026-12-24T03:00-05:00"
       }
      ],
      "auto": true
@@ -441,6 +441,28 @@
     }
    ],
    "bajas": [
+    {
+     "player": "Alessandro Burlamaqui",
+     "type": "baja",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-31",
+     "sources": [
+      {
+       "title": "En dirección a Portugal: Alianza Lima oficializó la salida de Alessandro Burlamaqui",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWVVRNzhobDNjWmcybVFXRm9VNWZnb3hBVUx3NU1oT3VoYlE3WDAwbHpqQUJYUFBvMkFPQXhVUC0yQ2RXS3dpTXRVeHJobm9tb1Yzc3g4M24zdW5jZ2F2M0ZPenBDMjV0aEdCMm0yZTNGSlZ0S2R6NVF1aE5LTV85Q2pvY0RicDk4SWVfZDRMem5JRmtaU3o1VmNLd2Z1dnBWMkdjc3FnRUVZRDNBd2N5T2VPZ0kwVUw3V016N2pacnplZDNPVTkzaUtYd2hDT2loclRrYjN3NA?oc=5",
+       "date": "2026-12-31T11:22-05:00"
+      },
+      {
+       "title": "¡De camino a Portugal! Alianza Lima anunció la salida de Alessandro Burlamaqui",
+       "outlet": "Depor",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUlV5TlNmYXVyVU1NSGhNclZ3T2ZjQU1OQmFOUS1xYXlCZ1ZJWENYV2Y3TVZYMXRBa1paU01TZmxHT1BzZTJ0dkZKdkR3dXAwRG9pM1VIVkphemFiNG5VY3EyQlRvTk5VZFhlWHBDUUZXWC1MeGZudTZUQ05PMXZHR0UxdmhETldvd1NNajJOcW01R3BidU4xQXB2dU52T2dYYUp4UzV2Y3o0cWl2djI1eFBVcDZBZlJvdkNlRXlpbUpMbkdTUm94YUw0MG1tS3pBaWg5QVpWZDh2dzdwT25YWXhONTJrQ19kWHfSAf4BQVVfeXFMTVlES3ZEM2tuN25EaG9Fbm1GRGlESFkzRTRzOTFnOU1oR2N6VnltNWVyd2g4aUFMUFV3MU80TTVEUmZ2US1iNWxPRlRjR1l3VTUtQnZjOTc4T0tOa2lYWVhtS1BxT21fTVpqd3d6UnhGMzhnNWctRGtQOEoxamNjZlJMMlRUbmxwSDlpMEhnWHhDYTRpMXJ2YncwZVg4dXlYdG5yTUhYMmhxS0dLYmE2ZnZHbGt4U2ZycGZvRXZRaF9CQWE3a2RxV0kxdUc4Y09nOHlyOHV4Vi1HU0E0cnJiWHhfaUdHdHk5WlhIZnkxUFBfWHY3U05vVm9PX29yUkE?oc=5",
+       "date": "2026-12-31T13:10-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "player": "Mateo Antoni",
      "type": "baja",
@@ -916,6 +938,12 @@
      "date": "2026-12-31T09:35-05:00"
     },
     {
+     "title": "💣 ¡Bomba de fin de año! 💣\n\nFederico Martínez se ha convertido en flamante fichaje de Sporting Cristal para la próxima temporada 2027 😱 ¿Quién es y de qué juega? 👇🏼 - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMkd5Y0RXdXpkZFIzY05rNWRRTExPMEVXSXpTQV9iVFVoc1Y4Q2pLZFIwdlVoYW56Ynl2TXA4NkVLTzQyOEpaMVEyVVluaTVQM18xazI5OURsSlZhajNHb01lVWN4eDNiajc4M0ZWTFlkSGlCYm1UeGhPdVVOeDZBaWFWVHZfbzRtNG5uOVRtN1E5MkJyc3o1bGR0bkkzeDEwYzhYMXIzV0N5dWFfeTlDYUZURjNla3N6TDl0aUVlc0RCcS1nRXV5YnhLQjJwRkRjT1BsaUlrS3gtTjlOYmNUcDZtZWs2Y1ZURWc?oc=5",
+     "date": "2026-12-31T08:40-05:00"
+    },
+    {
      "title": "¿Quién es Federico Martínez, el nuevo fichaje de Sporting Cristal para el 2027?",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQTRZUlZwOWdjTWEtM0lMUElEdndrUU5mdTNWTGlBUC1xanBpRThvYVY2RUt3WERod0RDUGoxOFUxSUU3dS1jLUNUanFFOHQyZ2dvNTNNNHRKU3VMOWlHUWJuUWpBUURWME5nUnlFWHdZa2pCdUZYcGx1c3o2UDB5XzNRS2hDMFgwYmJkamN5UWFpY0FUVmM1WWt2TTNnV08xdGNNbUVnc0RMOUdDN280MFNpVzNhRFhTaG5BM0k5OUJRRVdTN1pRb1Zsek5rMFlMUjhkQlExdjl6OS1YNGczRXhFMER2N1pPeVUxaS15LXlDdGJnV1RHa2hVcG4?oc=5",
@@ -944,12 +972,6 @@
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDM3S1FCLWZCMXBUYTJEUjgzOGZ4NGRBVzJ5bnFSZ0J3SFhSOUZERG05eENTRTh3ODc1RFFoUlNFWGNuS3NLQnMyYVJZZFJDQTdfMjlfcnAyRFIyUzFXOHlFc3NxQmdoVXl4cmxIY0NKVGlYdl9ISnJpaUZFZ0czVkxTTHp5ZVVNelRUb0dOLTVXMG9TT0Z5RUhqdTFFZHdLSWxjVGZmVnRmQUowclhiUHAyVnBZOWpLLXlTSjd6RFRHUzU3YXBZbWtjNFJGU0FKNWdyNVJB?oc=5",
      "date": "2026-12-15T03:00-05:00"
-    },
-    {
-     "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYThBX3luVmxScTBDeEQ2OTlNWGFGLVJNRndRVEFmSTlUSTZsbUZ6b0J0NU10eFh4MUlFQXJSNHVkR3BYZW9iRTN6WGl4bUVpRU91OUpocmp3TGhZTUgwamwtYXA3blpFRm5oT0ZaeWk5RFh1aU9oak04enZvUlViWmdlZXdzQ19PZzJ1OHk2Mmt1OUZVOFhVNzBYemFhbXczd3VXQ24zdkhlakVJVUlaMW5Xa3lPT0NjMWpOOUVzcDFleUYzYjZPeUlacHdVTEpscHdXLURsTDZubWtFVzZKSG9PRExMV2Q0Y2FzZ1dKRWxsQdIB9wFBVV95cUxQM1JIbDNBaVdJOUVtYXFpMGlrVEw2NGFFVlNWWGJwT1FYY2dvWjNEVnN4TzlVVEdQd0xROWpvREg0cXlQTHRYTDhJd3FHalRndmFRRHMyekp6bUpxbkFEbFZfZHd3MHB6WklSdExsVTl0UUlRZ0NfaWdHMVJwSTFXRExUQzgtY3I2R09GcTBxS0kycHhKYjR0LWRTVFUzdjRrRHpUZl9hNEcyMGhWdUtfSkFsMVJ5RjNwZVUxa19WMnU5NVlMaWNTMVBzbGZySDczUFM3VnFBZWE3U1doMEw1aEFrTVRYdllQYjgtSFlaSW1Wei1xaVdN?oc=5",
-     "date": "2026-12-14T03:00-05:00"
     }
    ]
   },
@@ -2300,6 +2322,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Comerciantes Unidos definió el futuro de Matías Córdova: ¿se va o se queda en Cutervo?",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUJ1c3UxZkFxQXFoSWFZUHhPY05XZzhEbjNjdHRKeGc5YzlSQTlJb1pCUG5tRGtxTFlWR1FfcFNQMWRhRkd2Vk5CVDJGdXFRMzJWSWpraVhmZ1RqeVlnX1V5MWYzZXJTeUhfbERKejNVYXJpWWtCcGk1OE10VkZfcmNFemJueGp4M3hzRUVEeklEQmNCR2R2TmVrMXVodE9pNko0UHhGQUh6RllkUTc0VlZxblhSZw?oc=5",
+     "date": "2027-01-02T11:13-05:00"
+    },
+    {
      "title": "Alianza Lima lo tenía en carpeta, pero Comerciantes Unidos anunció su renovación para el 2027",
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLVZ1Z19lXy12M2w3dG90aEhEbmYtMXAwVTh0TGswcGhNemR4ZUllY0ZGa0RNeGxuOUhNUlBYeEtJVzNZbmVxelp1RG0ybDEyUUtiNldXV1JHWjN2a3lGZm93MW1BQ09zZnZLaWhob0R1SXRUcGlYMjgzOG5HTERfZkNTTDhSSUJ1YVFGb3ZMcGpMNENhNjdtSDlzOFFJOFA4RHgta3RFNmxQTV80Q2lSMTF5ZEJUTmFydUFQbzFweHg2dFllX3FrZHp3QngxMTdNZVJZU2ZXWE9PeE9aZzNZbGpUMTctU2R3ZXNVNW1LR0FJZ1RoOEVQV3djSlNja2xZYklwMkJaRGtIU0900gGgAkFVX3lxTFBwTWFSaVc4QTB6eVdqRUdPMVlHWXVfSW1MaFU0M194ZGQwbEpaNDN3SUZpTmtONGx5OXpUUUhCYmRnNVJGcU5Cd2lCRFNsU3JKemJyYURRYVRTWmpmSm81OGY1MmlUQnJ1emFqeGl0dVZzUnYzY3EwMkJGcEp2R01zdk56dzgyazdOME1fRkl2ZTVDbVFkWDl1RDdKZW9VR1U5ZnUzZV9QR2IxSEktS0tLTUhzZWxOUzJaeHBGd0V2RVlTczBNeE1qUkM2ZDRRX2FSSkRNZk5MaDVlUDdQczlJSWQ1MmlvQjBONVRZejRDeDlVVWZkcThIeFFYaTdDM2g3ekRNUTFnUzRxekdHZFRUbW8xZmRYSm4xVGZGQjhzMw?oc=5",
@@ -2808,92 +2836,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 67,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 68,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 63,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 73,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "GRA": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 68,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 60,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 61,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 85,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 86,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 57,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "items": 59,
+   "retrieved_at": "2027-01-02T11:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T09:19-05:00"
+   "retrieved_at": "2027-01-02T11:19-05:00"
   }
  }
 }

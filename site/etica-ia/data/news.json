@@ -1,49 +1,12 @@
 {
- "checked": "2027-01-02T16:07:09.652782+00:00",
+ "checked": "2027-01-02T16:19:44.536272+00:00",
  "changes": {
-  "checked": "2027-01-02T16:07:09.652782+00:00",
-  "baseline": "2027-01-02T14:19:47.546133+00:00",
+  "checked": "2027-01-02T16:19:44.536272+00:00",
+  "baseline": "2027-01-02T16:07:09.652782+00:00",
   "comparable": true,
-  "added_count": 2,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Shadow AI: el ‘secreto a voces’ de la IA que ya usan los empleados en empresas peruanas",
-    "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
-    "d": "2027-01-02T15:25:05+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-    "src": "gestion",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   },
-   {
-    "t": "De ChatGPT a los bebés genéticamente modificados: Sam Altman apuesta junto a su esposo por el ADN humano",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2NUaUdpQmswMmtzeVk5V0ZsRV92OWVaWEtOWVlrWVhzbk9sOUthU3hwZzdrSEQydXFLVGZCQnZ6dkdrLUV3RlVRNHRpQWs5U1ZvVTRCZHVKcVhDZTRRWjliOFlMZUl3dUpLZVVZSV9HWElrdjI5MTU5Wnh5TEdnaTNwamwydUIzTmtwVU5NR1c0TG05eVpacERhS3JiOElTSzF4eTlQRU1CY1A5VWw5ZzlJYlNNVzRZZ05sNlY4MFpyeGF2U1UtS1dyeEJ4anFDdWY0ZkFqOTJpZjR3NWfSAfgBQVVfeXFMTnNFdk9sYi1ubHpyRTRPSEc1ZTRJLVVkTmcyb1B4cmUtcUxyWmphREZTS2hPTkZ0VVN5RnNPZEQtZXpTeDRWaU5TOVpjaGZrSUwxOEJyaVdkUHVEdTY5QVZtWXl6VG1vLUM0QzYyd2FUNThCQmE2UWQ4X3ZyMXQ1a2JGQUpHYlFGeWxrMHU2X0RVYUJlaG1HVi1Tc0QxYlEweGhIdno4aFRvbVg1SlF1cUF4eFI1WWhDdHIwTThEcURTaUhYZ1NnQjdvU3pXWmc2TFM0eTNmMjNBeGdadFM0N2U4bm1meTNSWE5NMjdyd0xjdmhUUS1RRmc?oc=5",
-    "d": "2027-01-02T12:56:00+00:00",
-    "f": "Infobae",
-    "r": "Perú",
-    "s": "",
-    "src": "infobae",
-    "c": "etica",
-    "topic": "etica",
-    "change": "new"
-   },
-   {
-    "t": "Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWoyQVQ5UmZydjFEZlpUTEYtODNEQkxlRWJET29UYTJvbjZlSWJUWG1MMTJ5aHRWOWFFZUNyTnhlTnJCanN0VmRoZklRQ3hSX0J6R2xjMExVZ1NtRW9fWWNRVU92djZBUVpCQ1JNSW4zcUd1QWhjcWs0Q0loTUhQQjNUcm5DZThxSVFRUDIwMnZYd1VqbFhCMTZZZFJwd0YtU2FsYzUxSzJXRnEzZzh3THZaWHNneE56OERPWUItUXpoUm1oWF9kYUJqMXN2cklVZVNUanFxWm1COGdRWDFWVERpM3pFRlA1NFlmWUpsTlJ3cmhvUGdYbGNmMNIBgAJBVV95cUxNOTNORkhkeC1SOGgwOEtNYm93ck55NUlXRkp5ZkwyaXRQV2FaMFpTTmRiQWt2ZlNwQWwwdHcwWENzY2xQSXVvbEFHRlRqb3ZWeDEwek10b0R1MDE3dV9iU2dISlItSzdud0FWbTFUQmM4UTBZYUk3blM1ZGlVNW1ob2NJUVBQcGtMT1JmcXZPVWxZdmdYX1hlODZKR1ZJS1ZNYnUxTnVIcjNqLUo4UUZJOXZTalZXaUl6RmJpRGJqaEV0bF9SZ1lOczFSeUxUb2lwNjg0X0FTWmp3YWdLaWsxS09udnVOa1oyWVdjcmdqTVpZUE9ySnNGM1JjdUdWR2JB?oc=5",
-    "d": "2026-12-30T12:00:00+00:00",
-    "f": "El Vocero de Puerto Rico",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
-   }
-  ]
+  "added_count": 0,
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
   "checked": "2027-01-02T16:07:09.652782+00:00",
@@ -90,8 +53,8 @@
    }
   ]
  },
- "updated": "2027-01-02T16:07:09.652782+00:00",
- "updated_lima": "02/01/2027 11:07",
+ "updated": "2027-01-02T16:19:44.536272+00:00",
+ "updated_lima": "02/01/2027 11:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -146,8 +109,9 @@
    "site": "https://elcomercio.pe/tecnologia/",
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "andina",
@@ -217,7 +181,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 58
   },
   {
    "id": "uso-pe",
