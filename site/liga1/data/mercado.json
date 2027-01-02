@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-01T19:19-05:00",
+ "updated_at": "2027-01-01T21:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -37,28 +37,6 @@
    "status": "confirmado",
    "note": "",
    "altas": [
-    {
-     "player": "Ricardo Adé",
-     "type": "alta",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-12-21",
-     "sources": [
-      {
-       "title": "Refuerzo de peso: Ricardo Adé será nuevo jugador de Universitario",
-       "outlet": "RPP Noticias",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWxxXzRvM0UwZE5DMnhqT1N5R19aQUZFVmgzOEs4SzJvbV9tdDdiOEVSLVc4MGVEX0RwNUl1RzZQMVFFSDcyVWMydXdFUGxseTJ3d2tLS0dfT1VjSFF3d25ZYUMtSFZ1MndINE4xSWRuU0FQUnJtalZOSjAtaWlHV0ZlRDFYdm04V29MNV9OVDIteEtlX3pFb1JzTUp2Rm54WUlrVmNxcVpyaDNmdGFYbFFfX2R3Zk5zcmtZTUhoVzd5U2pw?oc=5",
-       "date": "2026-12-21T03:00-05:00"
-      },
-      {
-       "title": "Ricardo Adé es nuevo fichaje de Universitario de cara a la Liga 1 2027: \"Bienvenido\"",
-       "outlet": "Diario Libero",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3gzM3BiN2cwX1dEbG1DX0Nrb0NHOTk3V3kzM2owQlZISnYwblV4UHBFcTQ1Zi1fNDFFRkswTXVNeU1yZkk4V1Njd251aXlNdzcwVmdKQS1ielljaHR2YXRBbWVLQTFUM0x4R1pYWk5EQ2g2ekdzVWhSU3dVU1lwS01sbngtRkpqUUR6Wnh5UkJzRW9uWGZ6eDRhVjhUQzdlMjlUUTN6anpDR0s5NlJISElRWFpDcXc5RTBvVXRsMThldjJlQXFkMTNLM3JXRXlJVWxWSk9iQi16Z9IB3wFBVV95cUxOeTZxeFhMWVNjSDZjeEw2TzZZclBVNFEydWNHdENPbVMwa0ZFLURXdGg1cTBCbWJyMUdXTDJmV3JpSGFOam5Zb1FZNEJMZGo1aVJLSGZQY2hjNmNrVlYyQXlfbkl6dndFWkF5WTRYUTB1Y0xMUkZLbW9HSGxQUVpZV0IxRlpxRlZHZGNfMmU2LWpvVnBGU1BPeGFnYTYzeXBkN0ZIc1M3RHFUZy1qM0dXZG1hYUdZc3Z2eU1OTVBjYWZ2R1hLZU1GQ1RzOTdfaDZvUko1NV9kRWkyendpVGE0?oc=5",
-       "date": "2026-12-22T03:00-05:00"
-      }
-     ],
-     "auto": true
-    },
     {
      "type": "alta",
      "player": "Carlos Gruezo",
@@ -2720,6 +2698,12 @@
    "renovaciones": [],
    "rumores": [
     {
+     "title": "Sport Boys confirmó el regreso de Sebastián Aranda para la Liga 1 2027: ¿Hasta cuándo se queda en el Callao?",
+     "outlet": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbzdkQkxScEtqazN3V2hOWFBRUUl6YnBZMGU0RXhaaVNsMFItQWpvcm04RGNpbWdES2JJTG5qaWxWa0ZPSk5iY2pha08tOENrci1LNk9LeThnV3VHWV9RTFNSX3U0NDBQZngtZk0xRjBDOGU0dGxtZE5oR25LNkktT0x0SmNWdVV0ZDNheXhSZ253OVEyVWg4Z1d6LXl3aTBzbnBlY2ljZVM0QTBhWUt2aHNSRDc1YjFXSnE0eXJFTEU0UGxsRUtkNXNBaThYLUctTHdRTEtrSWZFbzd4TkY5cnY4VVUybDQ1cjJF0gGGAkFVX3lxTE53SnFnSDBQMlNUNm1HaV9fMzBRUDdMalRYWmNsUXgwdVpSbi05ZVF4T2xleXpiQ1E4ejNVMll5dmhTdXhkdVQ0MFRYdEZxVzY4cW1ucmFuRnNwS1RvNmhMQS1DNk16YVVLS3lMWDQ3RWIxM0VEQ2VIcEtFdmVHZW5XVmlxTkl3Qll0aU51eXkzWG9BU0M3MFlzTWFOSTV2Zk4zemJ6dnhmNm1TQ19PazBFMXdBekdvTTJRTjFDQmM3RTFFTWlFekh4YndxLWJGZ011U19MekRRd2RnRjd3U21iamNmMFhjcmQzRWpfa2JQQjhCOWhfUi1OYWNPUDFZYmdCTWNDY1E?oc=5",
+     "date": "2026-12-30T21:46-05:00"
+    },
+    {
      "title": "Sport Boys anuncia el fichaje del portero Carlos Solís para el centenario en medio del interés de Alianza Lima por Diego Melián",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS2ljQjVIV1FWV3FYZXdDcjAxYktrM2t6cXZJU1lYM1RiUkU0a2RmMmhPQ1JXcGFSNXZiUklYbFNjLXFZOUg5ellodFU5WmI1M2s4VnM1WFF0MWxmR2M5U2lJbHB3N1dtREJxaTZ1T2d5VFZldnBKenZ4anM2WXphd1B4ZVNoUlFsTmlHS01yR1pkRjZtVE1nU0NOUnpnS0dtakhJYk9xT05VNGRiczdHaDFLRUFXRjRsMDQ3cmdzVE1hM3g4V194NnFFUTNZMEVOVmc4QjVlc0kzc3NoakhjWWp5YTJVV3ZBWWFyazNvVHJtUGZjS3NOWlBldnZjLXVrby1mS3kxYU7SAaMCQVVfeXFMT0ZBUUJjMWhPenpKTUxJT2JRQ2dzamNmSnRTYlR0ZGJKb3FrREhjb25sUmUxVG5Wdl9XQVUydGl3bTNfOWZIaXBYTzQ2Nmw2Mm1yaldPQW5QcTBldnBQc0t3ajhtMnA4Vk55c2JjYTRCQUktMmRLVVVJX0lwNU9jLXB3OEwxOHB1ck5XcFI2NGkxY2Y0ZG95M1lJdmVlVm0zYk9ROUZuVWN4OFpoT1dTVXFxbERVQlhSUTd5d1JnbzlRci1hVEwzLThBOTAwZV82SkFvRUxxODNxNDM0MVUtbDRkZDk5N3FacUpJdmI5WktIOTE0aWZXeE05eTkxSWxNcE1pYS12YmxFZzVWdjlZLUJNaUtrX2tRbXZYY1dOOXdRS3JN?oc=5",
@@ -2760,12 +2744,6 @@
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU21kenFGZW05LWVaalpab3VYTGFYSHRCN001YjlGQ2M2VmhEeUFzSzlHRGkyYkJFRGxWcWhMZElfNDg2QUJxaGh1MlY3ZnQ2R1REVlQ4UHRVM3B2VEhYem5LaUFtdzdkaUVJc2hRbEltOEc5SWU5QXFkcXBGZkFxUGk0ZVJ2Vi1WeHBHazJfdW92aUp4R3hMLUxXOS12bTlRR3ZzWldZUWdpX2hXekdMaHNRNWxYNXJMdVNDTkZPTWlBZTV4bzNpUHlkVGtWZWpXdDVWTTVCcEJNc2E2YnNoZGs3S004RF83ZlZkZWNUNU9KNlM5OVVZdk5B0gGUAkFVX3lxTFBwMGlOUFUxUXZFMUpycEhYbHZpT19KeTA3aWJtaldpSTlYaWpjdkh5aFhLSWNfVENpVkJRTXRQNG00RXh2MFVnSDRFcGYwSWl1OUNHeEZ2cFBUajNRQlVaN2lHbGtLTk50c0czcTl2RTg3T3lmaGl1WkVMMlVjNkYwTWEybUtPUTRia2stWFlNVm9FazluU2dqS1NMbEVIVThGb0JydFRQVmFYUDJaWExHVDQ4bVFQRkhlRmNVWmkxWWszUDV0ajhkeFBCYTNaTXdxZWpxYk5PVHdHanNGQXZuQUk4eHNtSnVORkRiQVh0UVJERmpZOEs5VTJRN2NZVE96Z1B1VUE2eDhTTllZdWljR2p5Vg?oc=5",
      "date": "2026-12-01T03:00-05:00"
-    },
-    {
-     "title": "¿Vuelve a La Victoria? Carlos Zambrano aclaró su futuro en Sport Boys y no descartó regresar a Alianza Lima",
-     "outlet": "Depor",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbktrdlpKLVpvX2U5eXFINFdSLWxXdkhlRG9IRlBfSE5VaVhCakY1ald4NzVzUk4wXzFBd1N6Z1M4ZEVZcVRLTXAwdFlFUXdqMHdCSjJPeWFqcWZQME1zSDJNVWtuQWNwemY4Q0p3OWhiY1VBSUwwYmZxQlpkQnVVTGFqM0J4cl9nUzN6clMxOEVFNGUwT01yU1RXTmFxRjFRNksyYXVRZUVKNzl6TklSR3pFdDNuM3FaLUNaU1I0UUc0WFZJWlo4N3d4RHlMWU9yTDlfV3F1OFBEaS02WlVhMkFiUG4wT21jMDNSTWxNaFZldGx2NG9PUVQzNXdNc2tRalZSa1BBVjHSAZwCQVVfeXFMTWw1QVFUUjBselBhc1Y2Mk1pcklqUDRic2ZMWnRpVkVXU3lwMjU0QVZYNFVPMzNVUU9LSHFMd0h3ZUQ4dUlreEpvUWZ2T29hNkVmOVZQWXk2R3pGUXF1bGlPVF9abHFtM3VRRzZzVk4wMl8tc1R2bzdwYU5jbkZQTDR4N2VtVkZGWlY5cnpOV2ZhR1F6UW9OTHdHSE56TU0yR3c1VkduYkxmOU9YQ1ZBaXFwRlFES0tNeGtaNTlBdWh0NEV6Y1k0Mm82U1RXWHI1Z1FkZWVyRnBfem1HZ1pCbVdwRDlQRGh4Z0F4bFVmd1JsaEJHaXVjZ3M5M0tGLUtNOXFieVNhR0FRdlpQV0ZFX2Z3R3l2bFQ0SlpPZHQ?oc=5",
-     "date": "2026-11-28T03:00-05:00"
     }
    ]
   }
@@ -2774,92 +2752,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 64,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 65,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 67,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 73,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 70,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 67,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 71,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 70,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 62,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 60,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 87,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "items": 88,
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T19:19-05:00"
+   "retrieved_at": "2027-01-01T21:19-05:00"
   }
  }
 }
