@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-02T07:19-05:00",
+ "updated_at": "2027-01-02T08:36-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -37,34 +37,6 @@
    "status": "confirmado",
    "note": "",
    "altas": [
-    {
-     "player": "Ricardo Adé",
-     "type": "alta",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-12-21",
-     "sources": [
-      {
-       "title": "Refuerzo de peso: Ricardo Adé será nuevo jugador de Universitario",
-       "outlet": "RPP Noticias",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWxxXzRvM0UwZE5DMnhqT1N5R19aQUZFVmgzOEs4SzJvbV9tdDdiOEVSLVc4MGVEX0RwNUl1RzZQMVFFSDcyVWMydXdFUGxseTJ3d2tLS0dfT1VjSFF3d25ZYUMtSFZ1MndINE4xSWRuU0FQUnJtalZOSjAtaWlHV0ZlRDFYdm04V29MNV9OVDIteEtlX3pFb1JzTUp2Rm54WUlrVmNxcVpyaDNmdGFYbFFfX2R3Zk5zcmtZTUhoVzd5U2pw?oc=5",
-       "date": "2026-12-21T03:00-05:00"
-      },
-      {
-       "title": "Universitario fichó a Ricardo Adé, mundialista con Haití, para la temporada 2027 | Fabián Bustos | LDU | Mundial 2026 | Caín Fara",
-       "outlet": "América TV",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazNUX3JIdkd6QVJOUHpYU1pIdk9iSkJWSUpoXy1tR2dDYmZLaDBwQ2NnSmhYU3A4US0zdjgwYzZVMGNuVXZta3djLS1rSk5zRktnMXlESk0zVUtINkxqMWNJeVRVdDRwU2kyWEd0allMS2RGMVZLMGVnSmlwY1BDNkdaVVpZR1V2QUlBNEZGNlN5enZ0M2c1SDNZdm1JcjlkY0pOS2tjdjRFZl94TGhwN3d5TkZqaU1CQzhPNzRnQXZGMnYwcmltVnRvWmFEaVd6YUtyeFR4OF9HTFpGazQyZXM0dV95a2FoQXVZY3drSHdRUWdzZHVjR2FR0gH_AUFVX3lxTE8wcFpud3oxZVIwYUk4UWtVMGtON2xueU5TNzVPWDdXVXF1SFhpNEx5SjNzS3hPYWNDZXhkU1J6RDg1bXMyWlI5bTh3Y2plckpyM0c1aGI1Sk1DbU5QS0NWV0NWTTdFS05rdjI3bURtY2hDSnV5aWxneV9rZGZ2eXp6dlhiaEQwNHlKNTd0LTNSTHRERF9peTQ4WnlwY3pTRFMybEFsSUhDMWItMC1kVHdoVnlIMkh2RWFvaUhQb2hWYkFTVm9QSFZMOXdKb1drWk9OMlJvV3FTU1pSaE5GRXZWSzBLaldMXzRacnBOVmVkN3pqS3QyYTdZeFJhRWxVdw?oc=5",
-       "date": "2026-12-21T03:00-05:00"
-      },
-      {
-       "title": "Ricardo Adé es nuevo fichaje de Universitario de cara a la Liga 1 2027: \"Bienvenido\"",
-       "outlet": "Diario Libero",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3gzM3BiN2cwX1dEbG1DX0Nrb0NHOTk3V3kzM2owQlZISnYwblV4UHBFcTQ1Zi1fNDFFRkswTXVNeU1yZkk4V1Njd251aXlNdzcwVmdKQS1ielljaHR2YXRBbWVLQTFUM0x4R1pYWk5EQ2g2ekdzVWhSU3dVU1lwS01sbngtRkpqUUR6Wnh5UkJzRW9uWGZ6eDRhVjhUQzdlMjlUUTN6anpDR0s5NlJISElRWFpDcXc5RTBvVXRsMThldjJlQXFkMTNLM3JXRXlJVWxWSk9iQi16Z9IB3wFBVV95cUxOeTZxeFhMWVNjSDZjeEw2TzZZclBVNFEydWNHdENPbVMwa0ZFLURXdGg1cTBCbWJyMUdXTDJmV3JpSGFOam5Zb1FZNEJMZGo1aVJLSGZQY2hjNmNrVlYyQXlfbkl6dndFWkF5WTRYUTB1Y0xMUkZLbW9HSGxQUVpZV0IxRlpxRlZHZGNfMmU2LWpvVnBGU1BPeGFnYTYzeXBkN0ZIc1M3RHFUZy1qM0dXZG1hYUdZc3Z2eU1OTVBjYWZ2R1hLZU1GQ1RzOTdfaDZvUko1NV9kRWkyendpVGE0?oc=5",
-       "date": "2026-12-22T03:00-05:00"
-      }
-     ],
-     "auto": true
-    },
     {
      "type": "alta",
      "player": "Carlos Gruezo",
@@ -916,6 +888,12 @@
      "date": "2026-12-31T09:35-05:00"
     },
     {
+     "title": "💣 ¡Bomba de fin de año! 💣\n\nFederico Martínez se ha convertido en flamante fichaje de Sporting Cristal para la próxima temporada 2027 😱 ¿Quién es y de qué juega? 👇🏼 - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMkd5Y0RXdXpkZFIzY05rNWRRTExPMEVXSXpTQV9iVFVoc1Y4Q2pLZFIwdlVoYW56Ynl2TXA4NkVLTzQyOEpaMVEyVVluaTVQM18xazI5OURsSlZhajNHb01lVWN4eDNiajc4M0ZWTFlkSGlCYm1UeGhPdVVOeDZBaWFWVHZfbzRtNG5uOVRtN1E5MkJyc3o1bGR0bkkzeDEwYzhYMXIzV0N5dWFfeTlDYUZURjNla3N6TDl0aUVlc0RCcS1nRXV5YnhLQjJwRkRjT1BsaUlrS3gtTjlOYmNUcDZtZWs2Y1ZURWc?oc=5",
+     "date": "2026-12-31T08:40-05:00"
+    },
+    {
      "title": "¿Quién es Federico Martínez, el nuevo fichaje de Sporting Cristal para el 2027?",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQTRZUlZwOWdjTWEtM0lMUElEdndrUU5mdTNWTGlBUC1xanBpRThvYVY2RUt3WERod0RDUGoxOFUxSUU3dS1jLUNUanFFOHQyZ2dvNTNNNHRKU3VMOWlHUWJuUWpBUURWME5nUnlFWHdZa2pCdUZYcGx1c3o2UDB5XzNRS2hDMFgwYmJkamN5UWFpY0FUVmM1WWt2TTNnV08xdGNNbUVnc0RMOUdDN280MFNpVzNhRFhTaG5BM0k5OUJRRVdTN1pRb1Zsek5rMFlMUjhkQlExdjl6OS1YNGczRXhFMER2N1pPeVUxaS15LXlDdGJnV1RHa2hVcG4?oc=5",
@@ -944,12 +922,6 @@
      "outlet": "RPP Noticias",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDM3S1FCLWZCMXBUYTJEUjgzOGZ4NGRBVzJ5bnFSZ0J3SFhSOUZERG05eENTRTh3ODc1RFFoUlNFWGNuS3NLQnMyYVJZZFJDQTdfMjlfcnAyRFIyUzFXOHlFc3NxQmdoVXl4cmxIY0NKVGlYdl9ISnJpaUZFZ0czVkxTTHp5ZVVNelRUb0dOLTVXMG9TT0Z5RUhqdTFFZHdLSWxjVGZmVnRmQUowclhiUHAyVnBZOWpLLXlTSjd6RFRHUzU3YXBZbWtjNFJGU0FKNWdyNVJB?oc=5",
      "date": "2026-12-15T03:00-05:00"
-    },
-    {
-     "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYThBX3luVmxScTBDeEQ2OTlNWGFGLVJNRndRVEFmSTlUSTZsbUZ6b0J0NU10eFh4MUlFQXJSNHVkR3BYZW9iRTN6WGl4bUVpRU91OUpocmp3TGhZTUgwamwtYXA3blpFRm5oT0ZaeWk5RFh1aU9oak04enZvUlViWmdlZXdzQ19PZzJ1OHk2Mmt1OUZVOFhVNzBYemFhbXczd3VXQ24zdkhlakVJVUlaMW5Xa3lPT0NjMWpOOUVzcDFleUYzYjZPeUlacHdVTEpscHdXLURsTDZubWtFVzZKSG9PRExMV2Q0Y2FzZ1dKRWxsQdIB9wFBVV95cUxQM1JIbDNBaVdJOUVtYXFpMGlrVEw2NGFFVlNWWGJwT1FYY2dvWjNEVnN4TzlVVEdQd0xROWpvREg0cXlQTHRYTDhJd3FHalRndmFRRHMyekp6bUpxbkFEbFZfZHd3MHB6WklSdExsVTl0UUlRZ0NfaWdHMVJwSTFXRExUQzgtY3I2R09GcTBxS0kycHhKYjR0LWRTVFUzdjRrRHpUZl9hNEcyMGhWdUtfSkFsMVJ5RjNwZVUxa19WMnU5NVlMaWNTMVBzbGZySDczUFM3VnFBZWE3U1doMEw1aEFrTVRYdllQYjgtSFlaSW1Wei1xaVdN?oc=5",
-     "date": "2026-12-14T03:00-05:00"
     }
    ]
   },
@@ -1778,15 +1750,15 @@
      "date": "2026-12-02T03:00-05:00"
     },
     {
-     "title": "¿Llega Gianluca Lapadula para partido de vuelta ante Sport Huancayo?: \"Va a estar\", señala Óscar Paz",
-     "outlet": "Exitosa Noticias",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVGY1bndsQjFuVlBydW1yRjE5OWEzS2FqQmlibWYxREhUZVpZV3JWOU1FRkZHcFZka1YzSkV2NzNhbGFocEZRa2wtb0RQRzZSRDh4MURyN1otQ2xyc2V4LTFHY1JoUEZGNXhpUXZKanRPaU9OT0twOXowU01EQ3VCWWhaTVlia2QwOEU3eEUyU2tWUGtoX1pKdXEzWmtJREdSS3l5Y0NnLV8yOVFHVkdmOWVsWWQ3enExZllTSkpxS2FxdjJ6YUE?oc=5",
-     "date": "2026-12-02T03:00-05:00"
-    },
-    {
      "title": "¿Universitario fichará a Daniel Porozo en 2027? Delantero de Sport Huancayo rompe su silencio",
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSk1WUzJYLXdRLVU0TWtZam4weFExTHJUM3A4MjRTdUs4LTl4RUpkZ3ZOeDFDNEEtbGQ4LTRvTWpGVWk0and4ckZFY1BocHd3cWZQdE1kVzB4WlNWNmZiSDBlYjFwbTYzdWlwY25xbkJOQnJTdDZiWEZwN0VEd0xwdzh2V2MzaHp2WG9Ma2hJNHkzVzFsbjhmemdZVW81a2k4XzNfUWhuUjdsS1hmUmUxRkJ1eXB4dzEySEtjTzB4d2NKNkNselNmNnJRNGkya3NMRmJFd1BB0gHbAUFVX3lxTE5ldVU0SE1QWXZXeWtKdWFMQ0pTaEs0ejl0MG0ycGFiY2ZmdXhVeVhTam82MzJDS2w3aHZ4Nmt5WjN6TmZ0R2NWbHFOSklzYlNrbk4zTFBpb0dCckdBeVY5aVdtdXlXYVpjbERXd0d1OXVMZTMtR1Y4RERHY0REZldXeTZTQklvUW02MDVjczNwQkczWFY3ZURKbFBDLTJKREZsMk5RQ2owbVB2bDVXU2xtWmM0bzRWbWliSXlPZGs2SlV0UWxhRHBEbThESWttWnFIVmctRS1Hak43dw?oc=5",
+     "date": "2026-11-30T03:00-05:00"
+    },
+    {
+     "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes mencionó cuál podría ser la oncena con la que Sport Huancayo se mida ante Universitario en el estadio Monumental el próximo viernes 4 de diciembre. Ello, tras perder a dos jugadores claves como Daniel Porozo y Piero Magallanes ayer en el empate 0-0 por la semifinal de ida de la Liga 1.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUlJkMS0tbXdsWUNoM1FMQTY3cDZTX0JfNDlMVWdDbl9RRlg2RlFiRWNyeDhBOFV5VFVaNzB5TnQ2VzlpN29ON1lWN3NOX3MtSWEyUXpLZ2otZTZaSkFkbFh0YnR3QUFCZGZBVTN3djViZ1Z3clJva1BSRmtUUFNUS1dab1JWOU1RYzJpNGpvbzVNZGRybUVKMVJyQ1l1NjdOV3lkQldHYnM5VV9lNkN2YWdhS3BQcVljNkIzOHV3NmlHdW9zR3k0SEpqT3dhS0hXZC1DUkdjdmN6VUNRaklCdVdTNkQwYWUxSGxzeGlpcUllQQ?oc=5",
      "date": "2026-11-30T03:00-05:00"
     }
    ]
@@ -2571,6 +2543,12 @@
      "date": "2026-11-11T03:00-05:00"
     },
     {
+     "title": "¿Dónde ver ADT Tarma vs Sporting Cristal EN VIVO? Canales y streaming de la Liga 1",
+     "outlet": "365Scores",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYnpRVTNxQjQ0ekQxeWtLaHdTUW1UUVdjQVRmd0dhY0pzc0pnQXdzeDY1b2o3TzZ5bXN6QVpNeE9wdkdtUTgzWEgxSHZfR3lxTVB1NkxrYjYwNy1GbEQzbm5MRXVEbDJsSGJ4VnRyLVVUYUJVSkxtaWdpVEpaczA?oc=5",
+     "date": "2026-11-07T03:00-05:00"
+    },
+    {
      "title": "¿A qué hora juegan ADT vs. Sporting Cristal? El duelo que define la punta del Clausura",
      "outlet": "Revista Caretas",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWxvQ1I4dVMzSU9rMXlYVWR0d3JxYjdQY2lOeDY1TkU4Z0VUM0VrY2x4TzBEeW5ESGpCdHJaSVRxaWltRk04WTVacVk4eGtSNGF6QndNc0lEblpLaTF4X2JNUEMyUWtWSk9qSlN1M2FuamxQS3NrQzdYUF9TbXRzd2I0NVdxZHNhX2tLYWFOU1hWZmJlNlRjVUlmODU4X2VkTjBiRHFmNHFxZ3B0aVR6el9n?oc=5",
@@ -2651,6 +2629,12 @@
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbVVxOFZ2UDFUTVd0R3dscjJZaHJkcFVva2RCdmlGYVNrNlc4dFVjaU5ZRWd6c3pyUXNZQ19jWG9SdmFfeXVfNjVuQk5tVExYekhWaTZJY24zV0NCWkh6Q3hFN2FlRmdzVmQ4akRuTHhkVEtHbDZuUnh2b3FDN3BSbVVBTmtjUnYzZm9jdXlCRDgtVWtXcHU3LW9Fakd6bGFTWE9GYnlFVmZPRlA4ZEtvNGN5TGp2UDNQNjF3VmRxMXJZR19KQ3BFUXVEcGFBeW9GZnBTUmpId2NXRzM3TUZyQ2tEa2JtaUU2dXlGczgweVBIekNJZ0ZV?oc=5",
      "date": "2026-12-13T03:00-05:00"
+    },
+    {
+     "title": "Carlos A. Mannucci visita al ADA Jaén por el ascenso a la Liga1: ¿cuándo juegan y dónde ver el partido?",
+     "outlet": "Buena Pepa",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVXA2Z1kzV3h1bGRZR0ptdGZkWDJZQm5sNjg4YVVvV0JLSVp1OGh4TVE2MVFvdjhyOWd3TllWUzhpdTlrams1RHh2UEZWWWNQSTl5QnkzNFcwX21EWU9DanN6ZDdhaGE4blN0UG4xZGZFRlgwc0JQNXZkWEk?oc=5",
+     "date": "2026-12-09T03:00-05:00"
     },
     {
      "title": "¿Cuándo se jugará la revancha entre Mannucci y Comercio?",
@@ -2802,92 +2786,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "GAR": {
    "ok": true,
    "items": 65,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "items": 65,
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "items": 66,
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 62,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "items": 61,
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "items": 66,
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "COM": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "ADT": {
    "ok": true,
-   "items": 44,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "items": 45,
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "USM": {
    "ok": true,
    "items": 87,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-02T07:19-05:00"
+   "retrieved_at": "2027-01-02T08:36-05:00"
   }
  }
 }
