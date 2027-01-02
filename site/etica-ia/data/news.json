@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-02T02:37:31.580220+00:00",
+ "checked": "2027-01-02T04:07:08.364273+00:00",
  "changes": {
-  "checked": "2027-01-02T02:37:31.580220+00:00",
-  "baseline": "2027-01-02T02:20:10.594005+00:00",
+  "checked": "2027-01-02T04:07:08.364273+00:00",
+  "baseline": "2027-01-02T02:37:31.580220+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -41,8 +41,8 @@
    }
   ]
  },
- "updated": "2027-01-02T02:37:31.580220+00:00",
- "updated_lima": "01/01/2027 21:37",
+ "updated": "2027-01-02T04:07:08.364273+00:00",
+ "updated_lima": "01/01/2027 23:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -138,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "cepal",
@@ -178,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 41
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -188,7 +188,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -208,7 +208,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
@@ -2860,17 +2860,6 @@
    "r": "Mundo",
    "s": "",
    "src": "unesco",
-   "c": "etica",
-   "topic": "gobernanza"
-  },
-  {
-   "t": "CoCrea propone una agenda de gobernanza de la inteligencia artificial para el sector cultural",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGNpdTdGOEZpWlI1UG5PUzB5R25xaTB6am1xOEVtUlJ1WG5nN0NxcC1HMjc5WnNRa29SWkQteGNRT0NJN0ZBRFFJTHZQXzFEcmkyMXZIUlNlcUxaWUlSY1JRM3NuS011OHV5X3RyS1U4LUVWRUtiZm5HRUJVakdlX3ViaUF1ajA3dE1vbllkMTY5TXdnRGhSLUJJNms3YjRRdjNSYWhsZmhUbnFLd19XODV3Mnk5MUhscFY3dWF0dHc1YmlCTnFmekxyb2FmNXpBUWMtM3pB0gHbAUFVX3lxTE1pa0tiNHVUTGFCSGhFNk5EZHVFYmhOcFFLT0tPNXl1dFZxRmlIVm9hWkNoZGl4ZGJaa1p6LTNtYUU0akZDc2xfUjRMYWxSRUhDRzVMQ0dZSWxVVlJpMFhYQTdQZmNjR19JMEVEaXZveGFnS3lOUmZWdzRTUVo0U0pKRWlYenVodnMzN2ZXWEpBcGZaVzVBMkdjS0JkRWppZEhzNHBlWGxnYzFDMlNBdEFjbEpDbVNzT1pmdlEyaU9tNGIwWWxycDVHSDFKS0VhMlZOU2VfUFRKM0gtQQ?oc=5",
-   "d": "2026-12-03T03:03:48+00:00",
-   "f": "El Tiempo",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
   }
