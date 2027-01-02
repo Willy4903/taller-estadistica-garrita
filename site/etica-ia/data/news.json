@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-02T06:20:05.599903+00:00",
+ "checked": "2027-01-02T08:07:25.324310+00:00",
  "changes": {
-  "checked": "2027-01-02T06:20:05.599903+00:00",
-  "baseline": "2027-01-02T06:07:07.667093+00:00",
+  "checked": "2027-01-02T08:07:25.324310+00:00",
+  "baseline": "2027-01-02T06:20:05.599903+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-02T06:20:05.599903+00:00",
- "updated_lima": "02/01/2027 01:20",
+ "updated": "2027-01-02T08:07:25.324310+00:00",
+ "updated_lima": "02/01/2027 03:07",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +116,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "infobae",
@@ -136,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "unesco",
@@ -146,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "id": "regulacion-pe",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -196,7 +196,7 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 94
+   "count": 93
   }
  ],
  "items": [
