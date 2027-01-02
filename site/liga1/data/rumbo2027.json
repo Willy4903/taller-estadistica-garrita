@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2027-01-02T02:19:28Z",
+ "generado": "2027-01-02T04:19:24Z",
  "oficial": [
   {
    "title": "Noche Crema 2027: ¡el Monumental se prepara para una fiesta inolvidable!",
@@ -92,6 +92,17 @@
    "date": "2027-01-01T19:54:34Z",
    "section": "liga1",
    "type": "liga1",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Fichajes Alianza Lima: ver las altas, bajas, renovaciones y rumores para Liga1 2027 y Copa Libertadores",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzJJRnhPS3Ruc05ZRGU0cVgtZkthZGlPMXo5OXRhajgtWXE0TGRTSWlSMk1yb1JfR1Vqb3FHR3JGUEFyZDZnUXhBQ3V2ZlNvNFhobVQ2LVEtX2hLdHgzUUViZ0k5TDN4SjZSNGJkcnVuaWtwd1dRQmY1clA3X1luMVdQcktvMW9uLVJtX3dyY3ZtLVNFb0wtU1c4WnhFcUgtdDlhZUZ2MF9uUEhaU2lyV1pOd1l0UDJhWjFScHN2SEhrU0Z4ZUh6SkR3?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2027-01-01T15:09:55Z",
+   "section": "libertadores",
+   "type": "libertadores",
    "rumor": false,
    "u": false
   },
@@ -534,17 +545,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": true
-  },
-  {
-   "title": "Fichajes Alianza Lima: altas, bajas y renovaciones para la Liga 1 y Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONkxsd3NTSFQxVlpzbjF1bVYzRlMwdnRqY1N0VS1XRVVIZ3VhSEZGX2o3Q0JfbkRpc3hrWFhWNDZFQl9MTkxCYWRtRV93cGN4MTNRajhlVi1BM0t0RUlrbTJNa2R4X0hyVzZPeVBLWWhLamhGNEQ0eUxvdnpuME90RVhDUkVVOUd3Y1A5c05yZ216VGRKUmFtbjVpV3ozRnRuZ1ZDcExfWThJQ29LSTVuaGxIOEVlcVVUeVVORks2NUJOWHNDelpGTHFkM0lQMnNLZ3Y2c0FZbFHSAd4BQVVfeXFMTU85cktfQ3M1SVJ0bGVlcThjbEtFUkpySF9sQW1XSld2LURRMzVIVm9LVzVIVlMtekN1R1owTEJfcnVCeEN1VXNfeHNtNHV5UkU4WTJxVDlWNFdWdnNPekdvZkpwTy1BR1dxSFZDOUE0dEVhQWRKbHZjUm9PS1ZQczAyM2FROEkyMzF5QTJkUUtXNEpDdks3NnVGNGNqMjZmakxDRHd6Qk9mV2g4QXpLU1F4Y0EtT3FwNEM2cXhNTWVTLUE0eUJUNXE3djJMUnpUYTE5Ul96VG83Nlg3TEhR?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-26T18:44:36Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
   }
  ],
  "estado": {
@@ -554,15 +554,15 @@
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "78 titulares 2027"
+   "detalle": "77 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
-   "detalle": "55 titulares 2027"
+   "detalle": "54 titulares 2027"
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "78 titulares 2027"
+   "detalle": "79 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
@@ -574,11 +574,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "40 titulares 2027"
+   "detalle": "39 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "31 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."

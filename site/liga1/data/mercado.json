@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2027-01-01T21:19-05:00",
+ "updated_at": "2027-01-01T23:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -465,6 +465,28 @@
     }
    ],
    "renovaciones": [
+    {
+     "player": "Marco Huamán",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2027-01-01",
+     "sources": [
+      {
+       "title": "“¡A seguir dejando el corazón!”: Alianza Lima anunció la renovación de Marco Huamán hasta 2029",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcWNCZzdQemxYcUEtUTJFNkZXcGQyS1FTc1piZXVwOG9sdEh4eXBpUEx6cmtRQ2xWQ2V4TVRPVlVTY2F5dXcyanNGLVVwQ2I4MTVQNDhOUHlYVHFYV2V3QjB1RWJYUTlnbTQyTWo4RFgzYllhYnFaMVJnVUJva1ZpUFlLUUdUcmRiSVl2Mk9vN3IwdWoxcWNQUFg0eGdhajE1ZWJ1RUVQUXhQakppd1JPekstU3ZKTXY5NW9oX2RXZEFDMFJnamxSQlNoQnI2V1JPaXZ4T3p3LTJKOGs?oc=5",
+       "date": "2027-01-01T20:16-05:00"
+      },
+      {
+       "title": "Marco Huamán renovó con Alianza Lima",
+       "outlet": "ESPN Deportes",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR3Q1V3ZiMDRYMUM0RWVBQXpMNVZuQUVYLXhKaWp2TXlyX2lFTkRRbDJ0d0tQNHBTX0EzZmtIazZId1VNdE5tN29ndTJCd2ZEVmNmV1ZsYmFqYXY3eU5GZWZSN2dTdUNxbHNLZWxFajd3TTh1bGJhbVZfUVZvQzZHZ2dPSkVTQnBSbDI4UGRkaFJoS3ZEZW50UkNKOHVUUQ?oc=5",
+       "date": "2027-01-01T20:22-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "player": "Fernando Gaibor",
      "type": "renovacion",
@@ -2603,6 +2625,12 @@
      "date": "2026-12-13T03:00-05:00"
     },
     {
+     "title": "Carlos A. Mannucci visita al ADA Jaén por el ascenso a la Liga1: ¿cuándo juegan y dónde ver el partido?",
+     "outlet": "Buena Pepa",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVXA2Z1kzV3h1bGRZR0ptdGZkWDJZQm5sNjg4YVVvV0JLSVp1OGh4TVE2MVFvdjhyOWd3TllWUzhpdTlrams1RHh2UEZWWWNQSTl5QnkzNFcwX21EWU9DanN6ZDdhaGE4blN0UG4xZGZFRlgwc0JQNXZkWEk?oc=5",
+     "date": "2026-12-09T03:00-05:00"
+    },
+    {
      "title": "¿Cuándo se jugará la revancha entre Mannucci y Comercio?",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXFRVm9nRjFieXl0VmRBcFlleGI1M0ZsNjc2ZGVYZXhfaUhlMHV0OGVWZnQ4MDhxQzROOTUzemUtMTZJMFJXMVIzNzBVdDZ3WF9OdTloYUIyRmN6a2NJaTIzWDJKWXlNTnlIZldyQldmSkZ2MXBjMVpZYWxMRmhPTVpnTXZPalZzanNDUm5zUS1SWDVuQzJxQUpVeW5MLS1BWVVBQTNxNkRadE40S0RLT2NwOTZPU21wM3I4UQ?oc=5",
@@ -2752,92 +2780,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 65,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "items": 66,
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "items": 66,
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "AAT": {
    "ok": true,
    "items": 70,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "items": 65,
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 70,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "items": 68,
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "COM": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 66,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 45,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 88,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "items": 89,
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 57,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2027-01-01T21:19-05:00"
+   "retrieved_at": "2027-01-01T23:19-05:00"
   }
  }
 }
