@@ -1,8 +1,8 @@
 {
- "checked": "2027-01-02T14:07:10.550176+00:00",
+ "checked": "2027-01-02T14:19:47.546133+00:00",
  "changes": {
-  "checked": "2027-01-02T14:07:10.550176+00:00",
-  "baseline": "2027-01-02T13:37:19.280982+00:00",
+  "checked": "2027-01-02T14:19:47.546133+00:00",
+  "baseline": "2027-01-02T14:07:10.550176+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
@@ -29,8 +29,8 @@
    }
   ]
  },
- "updated": "2027-01-02T14:07:10.550176+00:00",
- "updated_lima": "02/01/2027 09:07",
+ "updated": "2027-01-02T14:19:47.546133+00:00",
+ "updated_lima": "02/01/2027 09:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -76,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "elcomercio",
